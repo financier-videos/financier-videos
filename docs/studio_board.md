@@ -36,7 +36,7 @@
 | Financier | BK-13 Cyber Monday $15.1B at $100/day | ✅ 29-noy 21:10 | 30-noy 18:00 | ✅ 7LxvbZzReH4 |
 | Financier | BK-14 Rigged Coin Bet (Penney's game) | 2-dek 08:00 | 2-dek 18:00 | rejada (draft 017b2e5b, trig_01EiZkUJ… — QAROR 27-noy C bo'yicha BK-15 dan keyinga surildi) |
 | Financier | BK-15 Spend $100K a Day, Never Run Out | 1-dek 08:00 | 1-dek 18:00 | rejada (draft 4176b9e3, trig_01WDDaTA…) |
-| Rocco | A2 "He Visited Pump 7 Every Night" (sirli odat hikoyasi #2 — A1 g'olib formati; 3 AI-kadr + Pixabay) | 30-noy 01:00 | 30-noy 19:00 | rejada (draft 234f87bf, trig_0163Ke1h…) |
+| Rocco | A2 "He Visited Pump 7 Every Night" (sirli odat hikoyasi #2 — A1 g'olib formati; 3 AI-kadr + Pixabay) | ✅ 30-noy 01:02 | 30-noy 19:00 | ✅ 4UyApABjn0Y (private, scheduledPublishAt 14:00Z, teglar bor — tasdiqlandi) |
 | Rocco | RC-01 Scammer Calls a Detective (2D, Buffer'dan ko'chirildi) | 1-dek 13:00 | 1-dek 19:00 | rejada (draft e1eca323, trig_01Jtb6QD…) |
 | Rocco | RC-26 "POV: The Secret Santa Scam Backfires" (plan backfires #2 — RC-24 g'olib formati; 2 yangi 2D joy) | 2-dek 07:00 | 2-dek 13:00 | rejada (draft 488a693f, trig_014Erp1h…) |
 | Rocco | RC-02 $1,000 by Mistake (2D, Buffer'dan) | 2-dek 13:00 | 2-dek 19:00 | rejada (draft 7cbe2135, trig_01LGeJMK…) |
