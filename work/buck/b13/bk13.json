@@ -573,5 +573,12 @@
    "_auto": true,
    "hook": null
   }
+ ],
+ "visual_hook": {
+  "fix": "2026-11-29 B ffmpeg re-cut: luma0 0.17->0.42, motion 0.028->0.109"
+ },
+ "benchmarks": [
+  "MI-qVW1IKdU",
+  "NeI6GU94Hc4"
  ]
 }

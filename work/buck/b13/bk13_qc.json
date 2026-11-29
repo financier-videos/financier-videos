@@ -1,0 +1,87 @@
+{
+ "0_note": {
+  "status": "INFO",
+  "note": "engine changed since render, no re-render-required change"
+ },
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    34.0 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -15.7 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.5 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -15.5 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 6.8 Mbit/s, 41.9s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.989,\n \"rechecked_ok\": [],\n \"missing\": [\n  \"day\"\n ],\n \"extra\": [],\n \"heard\": \"Cyber Monday, $15 billion. Spend it at 100 a day. 100 a day. One year, $36,500. A whole lifetime of shopping, about 3 million. That's two hundredths of 1% of one Cyber Monday. You'd need 413,000 years. Humans have only existed for about 300,000. You'd start shopping before people were invented. Online, America does it in one day, $175,000 a second. So, spend $15 billion at...\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": " whole lifetime of shopping? About three millio\n 4  13.29s range=12.9 st  gap=0.62  ok  | [nervous] That's... two hundredths of one percent of one Cyb\n 5  18.37s range=12.2 st  gap=0.22  ok  | [shocked] You'd need four hundred thirteen thousand years.\n 6  21.91s range=19.4 st  gap=1.15  ok  | [deadpan] Humans have only existed for about three hundred t\n 7  29.29s range=17.4 st  gap=1.76  ok  | [deadpan] Online, America does it in one day. A hundred seve\n 8  36.38s range=13.2 st  gap=1.89  ok  | [whisper] So... spend fifteen billion. At a hundred a day.\n{\"median_f0\": 198.3, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/buck/b13/bk13_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "WARN",
+  "note": "dark/dull frames - brighten bg or less b-roll dimming"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "ok  0.66  (layout 0.87, palette 0.32, tone 0.76)  vs buck_bk17_black_friday_13b_moon.mp4\nok  0.69  (layout 0.89, palette 0.50, tone 0.58)  vs buck_bk16_holiday_275b_stack.mp4\nFAIL  0.83  (layout 0.92, palette 0.80, tone 0.67)  vs buck_bk12_black_friday_per_second.mp4\nFAIL  0.85  (layout 0.92, palette 0.81, tone 0.75)  vs buck_bk11_billion_min_wage.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "27 hard cuts (ffmpeg scene>0.22) in 41.9 s = 1.6 s/cut (need >= 20); engine planned 27"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "NOTE: rc_render 2D dialogue - footage share not applicable (drawn sets)\nbk13.json                          words  86 scenes 27 broll 27 look rc2d      line2 \"a\" end \"day\"\nbk17.json                          words 103 scenes 28 broll 28 look rc2d      line2 \"black\" end \"to\"\nbk16.json                          words  92 scenes 31 broll 31 look rc2d      line2 \"that's\" end \"cart\"\nbk12.json                          words  86 scenes 26 broll 26 look rc2d      line2 \"in\" end \"second\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "FAIL",
+  "note": "FAIL: largest one-colour flat area 59% of the frame (limit 20%); 5 frame(s) over: 1.7s=23%, 15.7s=59%, 19.2s=37%, 36.6s=28%, 40.1s=27%"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.42, \"motion1\": 0.109, \"title_block\": 0.05} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.257  hist 0.926  luma_jump 0.223  (41.9 s)"
+ },
+ "15_competitors": {
+  "status": "PASS",
+  "note": "2 fresh benchmark(s) ['MI-qVW1IKdU', 'NeI6GU94Hc4'] (need >= 2 analysed in docs/competitor_watch.md in the last 7 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.33 vs our 'I Tried to Spend Elon Musk's $869 Billion' (83 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: visual_hook.md + hook_check (1.4 s qayta kesildi: yorug'lik + punch-out), notes/2026-11-29_hook_punch_recut, competitor_watch benchmarks, voice_check, prosody_check; ishlatilmadi: qayta TTS (audio o'zgarmadi)"
+ },
+ "verdict": "FAIL"
+}
