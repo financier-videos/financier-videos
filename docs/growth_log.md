@@ -182,3 +182,8 @@ O'LCHOV: 1-dek C — BK-13 (SMOOTH) vs BK-16 (JUMP) avg view %; farq ≥10 p.p. 
 O'RGANILDI: (1) cancel_sub (skit + aniq $21 + "It Begged." burilishi) 24 soatda 414 — sovuq kanalda birinchi chiqish; BK-12 (per second, trend) 23. Demak 27-noy "skit to'xtatildi" xulosasi faqat format bo'yicha bo'lgani noto'liq bo'lishi mumkin — sarlavhadagi hissiyotli burilish ham omil (1 nuqta). (2) BK-11 4.4 soatda 1 ko'rish — Mj7LU_swigY (private) bilan aynan bir xil sarlavha; dublikat bostirish gipotezasi. (3) Adobe BF 2026 haqiqiy raqami 18:20Z da hali yo'q.
 O'ZGARTIRILDI: backlog'ga 2 band (dublikat sarlavha → keyingi qayta yuklashlarda sarlavha majburan boshqacha; skit+raqam qayta sinovi). IG Reel'lar YouTube havolasidan (BK-11, SoL#4).
 O'LCHOV: 29-noy C — BK-11 24 soatlik (≤20 bo'lsa dublikat gipotezasi kuchayadi), junk_drawer va cancel_sub 48 soatlik; KECHA vs BUGUN: kecha eng yaxshi yangi video 8 (BK-12 5.5 soat), bugun 414 (cancel_sub) — yaxshilandi, sababi aniq emas.
+
+## 2026-11-29 A (09:18 Toshkent)
+O'RGANILDI: (1) Adobe haqiqiy Black Friday 2026 >$13B (+11%), prognozdan ($12.9B) yuqori; rasmiy sahifa tarmoqda ochilmadi — Retail Dive (Adobe Analytics) manbasi, "more than" bilan va pastki chegara $13B hisobida. (2) rc_render /tmp/buck3d bo'lmasa Buck'ni ogohlantirishsiz chizmasdi — kontakt-varaqni ko'rish xatoni ushladi.
+O'ZGARTIRILDI: BK-17 (masofa masshtabi — BK-16 balandlikdan boshqa o'q); qc_gate 7c_own_title_dup (o'z sarlavhalarimiz takrori FAIL, docs/own_titles.txt); rc_render Buck kutubxonasini avtomatik ochadi.
+O'LCHOV: 30-noy C — BK-17 24 soatlik ko'rishi vs BK-16 (balandlik) va BK-12 (per second); ikkalasi ≥100 bo'lsa masshtab yo'nalishi SERIYA (keyingisi Cyber Monday haqiqiy raqami).

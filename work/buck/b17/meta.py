@@ -10,7 +10,7 @@ body = ("Would you spend it or ride it to the Moon?\n"
         "average Earth-Moon distance 238,855 mi (5.27x; round trip 2.64x). The coffee machine is a joke.")
 src = ("Adobe Analytics Black Friday 2026 results as reported by Retail Dive (Nov 2026); Adobe Digital Insights 2026 holiday forecast (Sept 28, 2026, $12.9B Black Friday forecast); "
        "Bureau of Engraving and Printing (note length 6.14 in); NASA (average Earth-Moon distance 238,855 mi).")
-foot = ("\nFootage: Pixabay (padrinan, Yasir1120, NickiAnimations, ChristianBodhi, bellergy, Vitsuyaa, BeezeeStock), Coverr (via Pixabay)."
+foot = ("\nFootage: Pixabay (padrinan, matlevesque, NickiAnimations, ChristianBodhi, bellergy, Vitsuyaa, BeezeeStock), Coverr (via Pixabay)."
         "\nNot financial advice. For education and entertainment.\nBuck is our original character.")
 tags = "#blackfriday #moneyfacts #shorts"
 open(f"{d}/{k}_desc.txt", "w").write(f"{body}\n\nSources: {src}{foot}\n\n{tags}\n")
