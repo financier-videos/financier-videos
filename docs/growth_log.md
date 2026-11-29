@@ -187,3 +187,8 @@ O'LCHOV: 29-noy C — BK-11 24 soatlik (≤20 bo'lsa dublikat gipotezasi kuchaya
 O'RGANILDI: (1) Adobe haqiqiy Black Friday 2026 >$13B (+11%), prognozdan ($12.9B) yuqori; rasmiy sahifa tarmoqda ochilmadi — Retail Dive (Adobe Analytics) manbasi, "more than" bilan va pastki chegara $13B hisobida. (2) rc_render /tmp/buck3d bo'lmasa Buck'ni ogohlantirishsiz chizmasdi — kontakt-varaqni ko'rish xatoni ushladi.
 O'ZGARTIRILDI: BK-17 (masofa masshtabi — BK-16 balandlikdan boshqa o'q); qc_gate 7c_own_title_dup (o'z sarlavhalarimiz takrori FAIL, docs/own_titles.txt); rc_render Buck kutubxonasini avtomatik ochadi.
 O'LCHOV: 30-noy C — BK-17 24 soatlik ko'rishi vs BK-16 (balandlik) va BK-12 (per second); ikkalasi ≥100 bo'lsa masshtab yo'nalishi SERIYA (keyingisi Cyber Monday haqiqiy raqami).
+
+## 2026-11-29 B (15:19 Toshkent)
+O'RGANILDI: (1) RC-25 doskada 'rejada' turgan, lekin hech kim draft yaratmagan — trigger yo'q video jimgina o'tkazib yuboriladi. (2) draft_create'dagi teglar YouTube'ga tushmaydi (draft_update'dagilar tushadi). (3) Qotgan ochilishni qayta render qilmasdan 1.2 s ffmpeg punch-out + qizil alert bilan tuzatish mumkin: motion 0.06→0.174.
+O'ZGARTIRILDI: RC-25 hook qayta kesildi, sarlavha 90 ballik variantga; QC vositalari Rocco rc spec'larini o'qiydi.
+O'LCHOV: 30-noy C — RC-25 24 soatlik ko'rishi va swipe vs RC-23/RC-24 (hook re-cut ta'siri).
