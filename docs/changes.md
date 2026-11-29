@@ -177,3 +177,4 @@ Ishlab chiqaruvchi (vazifa/chat): HAR render va HAR post oldidan `git pull --reb
 | 2026-11-29 20:55 | studiya | RC-25: publish trigger 08:00Z da ishlashi kerak edi, worker 15:50Z da ishga tushdi; 14:00Z slot o'tgan → publishAt 17:00Z (22:00 Toshkent), yuklandi cqh8Lst_WAA | QAYTA RENDER: YO'Q |
 | 2026-11-29 21:10 | studiya | BK-13 yuklandi 7LxvbZzReH4 (publishAt 30-noy 13:00Z) | QAYTA RENDER: YO'Q |
 | 2026-11-29 21:15 | studiya | QAROR 27-noy C (Financier ≤2/kun, ≥5 soat, BK-14 BK-15 dan keyin) bo'yicha: BK-15 → 1-dek 13:00Z (trigger 03:00Z), BK-14 → 2-dek 13:00Z (trigger 2-dek 03:00Z) | QAYTA RENDER: YO'Q |
+| 2026-11-29 22:05 | studiya | results_2026-11-29.md: Rocco g'oliblar A1 hikoya (163) va RC-24 backfire (95/9 soat); Financier cancel_sub skit (421); D1, BK-11 (4) yutqazdi. RC-25 dublikati cqh8Lst_WAA private; board'ga 'publish egasi' qoidasi; 5 ta qolgan trigger'ga dublikat-tekshiruv qadami | QAYTA RENDER: YO'Q |

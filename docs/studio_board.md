@@ -1,5 +1,8 @@
 # STUDIYA DOSKASI (har ishga tushishda yangilanadi — docs/studio_os.md §9)
 
+## QOIDA: PUBLISH EGASI (2026-11-29, RC-25 dublikati sabab)
+- Holat ustunida `trig_…` bo'lgan video — studiya sessiyasining plan publish'i. A/B/C sessiyalar uni O'ZI YUKLAMAYDI (draft null ko'rinsa ham): faqat board'ga izoh yozadi. Har yuklashdan oldin vidiq_user_videos (barcha statuslar) — shu sarlavha/mavzu bor bo'lsa, yuklama.
+
 ## QAROR 2026-11-27 C (docs/analysis_2026-11-27.md)
 - Financier yo'nalishi: ULKAN RAQAM MASSHTABI (trend + $ mlrd/trln → sekundiga/kuniga/qancha vaqt). G'oliblar 773–1,310; skit/sent/tarix/mystery ≤35 — TO'XTATILDI.
 - Hajm: Financier ≤2 chiqish/kun, oraliq ≥5 soat, bir vaqtda ≤1 yuklash (23–24-noy burst kanalni sovutdi). Sprint 'kuniga 8' — Shohjahon tasdig'iga.
