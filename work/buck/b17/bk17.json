@@ -1,0 +1,493 @@
+{
+ "topline": [
+  {
+   "t": "BLACK FRIDAY 2026 \u00b7 ONLINE \u00b7 USA",
+   "at": 0
+  }
+ ],
+ "id": "BK-17",
+ "title": "Black Friday's $13 Billion Reaches the Moon 5 Times",
+ "brand": [
+  "FINANCIER",
+  [
+   255,
+   205,
+   60
+  ]
+ ],
+ "tail": 0.6,
+ "speed": 1.2,
+ "amb": "room",
+ "grade": "cool",
+ "lines": [
+  [
+   "B",
+   "[excited] [fast] More than thirteen billion dollars. Online. In one day."
+  ],
+  [
+   "B",
+   "[fast] Black Friday, according to Adobe. Up eleven percent from last year."
+  ],
+  [
+   "B",
+   "[deadpan] Now turn it into one-dollar bills. Six inches each. Lay them end to end."
+  ],
+  [
+   "B",
+   "[building suspense] Out of the mall. Out of the country. Around the whole planet."
+  ],
+  [
+   "B",
+   "[shocked] Around the Earth fifty times!"
+  ],
+  [
+   "B",
+   "[excited] Or skip the Earth. Aim it at the Moon. You get there five times."
+  ],
+  [
+   "B",
+   "[whisper] That's to the Moon and back. More than two and a half times."
+  ],
+  [
+   "B",
+   "[deadpan] Meanwhile, I bought one coffee machine. On sale. Very proud."
+  ],
+  [
+   "B",
+   "[sly] And every bit of it was one little tap at a time, adding up to..."
+  ]
+ ],
+ "pool": [
+  "b17_highway",
+  "b17_earth",
+  "b17_bills",
+  "b17_road",
+  "b17_moon",
+  "b17_laptop"
+ ],
+ "hot": [
+  "BILLION",
+  "EARTH",
+  "MOON",
+  "COFFEE",
+  "TAP"
+ ],
+ "cap_y": 0.93,
+ "sfx": [
+  {
+   "line": 0,
+   "frac": 0.0,
+   "name": "impact",
+   "gain": 0.32
+  },
+  {
+   "line": 2,
+   "frac": 0.6,
+   "name": "whip",
+   "gain": 0.25
+  },
+  {
+   "line": 3,
+   "frac": 0.0,
+   "name": "riser",
+   "gain": 0.25
+  },
+  {
+   "line": 4,
+   "frac": 0.0,
+   "name": "subboom",
+   "gain": 0.35
+  },
+  {
+   "line": 5,
+   "frac": 0.4,
+   "name": "whip",
+   "gain": 0.3
+  },
+  {
+   "line": 7,
+   "frac": 0.2,
+   "name": "boing",
+   "gain": 0.28
+  }
+ ],
+ "visual_hook": {
+  "type": "B",
+  "frame1": "bright close-up of real US dollar bills, the number $13,000,000,000+ already on screen at the top third",
+  "event_at": 0.8,
+  "question": "how far does $13 billion go?"
+ },
+ "source_titles": [],
+ "sources": "Adobe Analytics via Retail Dive (Nov 2026): Black Friday 2026 U.S. online spend topped $13B, up 11%+ YoY. BEP: note length 6.14 in. Our math (lower bound $13B): 13B x 6.14 in = 79.82B in = 1,259,786 mi; Earth equator 24,901 mi -> 50.6 laps; Moon avg 238,855 mi -> 5.27x, round trip 2.64x.",
+ "shots": [
+  {
+   "kind": "kinetic",
+   "line": 0,
+   "from": 0,
+   "y": 0.2,
+   "words": [
+    {
+     "t": "$13,000,000,000+",
+     "size": 120,
+     "c": [
+      255,
+      205,
+      60
+     ],
+     "at": 0.0
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_bills.mp4",
+   "bg_start": 0.5,
+   "dim": 35
+  },
+  {
+   "kind": "kinetic",
+   "line": 0,
+   "from": 0.4,
+   "y": 0.2,
+   "words": [
+    {
+     "t": "IN ONE DAY",
+     "size": 140,
+     "c": [
+      80,
+      200,
+      120
+     ],
+     "at": 0.0
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_cartphone.mp4",
+   "bg_start": 1.0,
+   "dim": 25,
+   "buck": {
+    "x": 0.82,
+    "y": 0.99,
+    "h": 560,
+    "mood": "shocked"
+   }
+  },
+  {
+   "kind": "kinetic",
+   "line": 1,
+   "from": 0,
+   "y": 0.22,
+   "words": [
+    {
+     "t": "BLACK FRIDAY 2026",
+     "size": 110
+    },
+    {
+     "t": "+11%",
+     "size": 170,
+     "c": [
+      80,
+      200,
+      120
+     ]
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_laptop.mp4",
+   "bg_start": 1.0,
+   "dim": 30
+  },
+  {
+   "kind": "host",
+   "line": 1,
+   "from": 0.6,
+   "buck": {
+    "mood": "point",
+    "h": 1300,
+    "y": 1.04
+   },
+   "bg": "/tmp/fin/bg/b17/b17_laptop.mp4",
+   "bg_start": 6.0,
+   "dim": 20
+  },
+  {
+   "kind": "kinetic",
+   "line": 2,
+   "from": 0,
+   "y": 0.22,
+   "words": [
+    {
+     "t": "$1 BILL",
+     "size": 130,
+     "c": [
+      255,
+      205,
+      60
+     ]
+    },
+    {
+     "t": "6.14 INCHES",
+     "size": 110
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_bills.mp4",
+   "bg_start": 5.0,
+   "dim": 40,
+   "buck": {
+    "x": 0.82,
+    "y": 0.99,
+    "h": 560,
+    "mood": "sideeye"
+   }
+  },
+  {
+   "kind": "kinetic",
+   "line": 2,
+   "from": 0.6,
+   "y": 0.2,
+   "words": [
+    {
+     "t": "END TO END",
+     "size": 130,
+     "c": [
+      240,
+      240,
+      240
+     ]
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_road.mp4",
+   "bg_start": 1.0,
+   "dim": 20
+  },
+  {
+   "kind": "kinetic",
+   "line": 3,
+   "from": 0,
+   "y": 0.2,
+   "words": [
+    {
+     "t": "1,259,786 MILES",
+     "size": 115,
+     "c": [
+      255,
+      205,
+      60
+     ]
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_highway.mp4",
+   "bg_start": 1.0,
+   "dim": 25
+  },
+  {
+   "kind": "host",
+   "line": 3,
+   "from": 0.55,
+   "buck": {
+    "mood": "proud",
+    "h": 1300,
+    "y": 1.04
+   },
+   "bg": "/tmp/fin/bg/b17/b17_road.mp4",
+   "bg_start": 5.0,
+   "dim": 20
+  },
+  {
+   "kind": "kinetic",
+   "line": 4,
+   "from": 0,
+   "y": 0.2,
+   "words": [
+    {
+     "t": "50 x",
+     "size": 200,
+     "c": [
+      255,
+      205,
+      60
+     ]
+    },
+    {
+     "t": "AROUND EARTH",
+     "size": 110
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_earth.mp4",
+   "bg_start": 1.0,
+   "dim": 20,
+   "buck": {
+    "x": 0.82,
+    "y": 0.99,
+    "h": 560,
+    "mood": "shocked"
+   }
+  },
+  {
+   "kind": "kinetic",
+   "line": 5,
+   "from": 0,
+   "y": 0.2,
+   "words": [
+    {
+     "t": "OR...",
+     "size": 120
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_earthnight.mp4",
+   "bg_start": 2.0,
+   "dim": 20
+  },
+  {
+   "kind": "kinetic",
+   "line": 5,
+   "from": 0.4,
+   "y": 0.2,
+   "words": [
+    {
+     "t": "5 x",
+     "size": 200,
+     "c": [
+      255,
+      205,
+      60
+     ]
+    },
+    {
+     "t": "TO THE MOON",
+     "size": 120
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_moon.mp4",
+   "bg_start": 1.0,
+   "dim": 20,
+   "buck": {
+    "x": 0.82,
+    "y": 0.99,
+    "h": 560,
+    "mood": "laugh"
+   }
+  },
+  {
+   "kind": "kinetic",
+   "line": 6,
+   "from": 0,
+   "y": 0.2,
+   "words": [
+    {
+     "t": "THERE & BACK",
+     "size": 120
+    },
+    {
+     "t": "2.6 x",
+     "size": 180,
+     "c": [
+      80,
+      200,
+      120
+     ]
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_moon.mp4",
+   "bg_start": 6.0,
+   "dim": 25
+  },
+  {
+   "kind": "host",
+   "line": 6,
+   "from": 0.55,
+   "buck": {
+    "mood": "shocked",
+    "h": 1300,
+    "y": 1.04
+   },
+   "bg": "/tmp/fin/bg/b17/b17_earthnight.mp4",
+   "bg_start": 6.0,
+   "dim": 20
+  },
+  {
+   "kind": "kinetic",
+   "line": 7,
+   "from": 0,
+   "y": 0.2,
+   "words": [
+    {
+     "t": "MEANWHILE ME:",
+     "size": 110
+    },
+    {
+     "t": "1 COFFEE MACHINE",
+     "size": 110,
+     "c": [
+      255,
+      205,
+      60
+     ]
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_coffee.mp4",
+   "bg_start": 0.5,
+   "dim": 15
+  },
+  {
+   "kind": "host",
+   "line": 7,
+   "from": 0.55,
+   "buck": {
+    "mood": "smug",
+    "h": 1300,
+    "y": 1.04
+   },
+   "bg": "/tmp/fin/bg/b17/b17_coffee.mp4",
+   "bg_start": 3.0,
+   "dim": 20,
+   "prop": "VERY PROUD"
+  },
+  {
+   "kind": "kinetic",
+   "line": 8,
+   "from": 0,
+   "y": 0.22,
+   "words": [
+    {
+     "t": "ONE TAP",
+     "size": 150,
+     "c": [
+      80,
+      200,
+      120
+     ]
+    },
+    {
+     "t": "AT A TIME",
+     "size": 110
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_cartphone.mp4",
+   "bg_start": 4.0,
+   "dim": 20,
+   "buck": {
+    "x": 0.82,
+    "y": 0.99,
+    "h": 560,
+    "mood": "sly"
+   }
+  },
+  {
+   "kind": "kinetic",
+   "line": 8,
+   "from": 0.72,
+   "y": 0.2,
+   "words": [
+    {
+     "t": "$13,000,000,000+",
+     "size": 120,
+     "c": [
+      255,
+      205,
+      60
+     ],
+     "at": 0.0
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_bills.mp4",
+   "bg_start": 0.5,
+   "dim": 35
+  }
+ ]
+}

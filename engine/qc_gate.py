@@ -15,6 +15,7 @@ Steps (skill -> check):
   6 engine/prosody_check.py      MONOTONE / FLAT_Q / NO_LAND
   7 yt-package/title.py          title lint (>= 80, number in first 40 chars if the title has one)
   7b title copy                  our title vs trend/benchmark titles (spec "source_titles"): content-word overlap >= 0.6 = FAIL
+  7c own title dup               our title vs OUR earlier titles (work/**/*_qcspec.json "title" + docs/own_titles.txt): same or overlap >= 0.8 = FAIL
   10 engine/look_check.py      --prev <last 4 videos>: similarity >= 0.70 = FAIL (docs/looks.md)
   9 engine/color_check.py frames  CLIPPED = FAIL; CRUSHED/DULL = WARN (color skill)
   11 pacing                     ffmpeg scene>0.22 hard cuts >= duration/2 (a new picture every <= 2 s)
@@ -68,6 +69,30 @@ def title_copy(title, sources):
         if r > worst: worst, wsrc = r, s
     if not sources: return "SKIP", "no source titles (spec 'source_titles' / --source-titles)"
     return ("FAIL" if worst >= 0.6 else "PASS"), f"max overlap {worst:.2f} vs '{wsrc[:80]}'"
+
+def own_titles(exclude=None):
+    """Our earlier titles: every work/**/*_qcspec.json "title" (except the current spec) + docs/own_titles.txt (one per line)."""
+    import glob
+    out = []
+    for f in glob.glob(os.path.join(ROOT, "work", "**", "*_qcspec.json"), recursive=True):
+        if exclude and os.path.abspath(f) == os.path.abspath(exclude): continue
+        try: t = json.load(open(f)).get("title")
+        except Exception: t = None
+        if t: out.append(t)
+    tf = os.path.join(ROOT, "docs", "own_titles.txt")
+    if os.path.exists(tf): out += [l.split("|")[0].strip() for l in open(tf) if l.strip() and not l.startswith("#")]
+    return out
+
+def own_title_dup(title, olds):
+    """2026-11-29 (backlog DUBLIKAT SARLAVHA: BK-11 re-upload with the same title as Mj7LU_swigY got 1 view in 4.4 h)."""
+    tw = _tw(title); worst, wsrc = 0.0, ""
+    for s in olds:
+        if s.strip().lower() == title.strip().lower(): return "FAIL", f"identical to our earlier title '{s[:80]}'"
+        sw = _tw(s)
+        if not tw or not sw: continue
+        r = len(tw & sw) / min(len(tw), len(sw))
+        if r > worst: worst, wsrc = r, s
+    return ("FAIL" if worst >= 0.8 else "PASS"), f"max overlap {worst:.2f} vs our '{wsrc[:80]}' ({len(olds)} own titles)"
 
 def main():
     setup()
@@ -286,6 +311,7 @@ def main():
         if a.source_titles is None and a.spec and os.path.exists(a.spec):
             src += json.load(open(a.spec)).get("source_titles", [])
         put("7b_title_copy", *title_copy(a.title, src))
+        put("7c_own_title_dup", *own_title_dup(a.title, own_titles(a.spec)))
     # 13 skills line (docs/skills/INDEX.md: missing = FAIL)
     put("13_skills_line", "PASS" if re.search(r"Skillar:.+;\s*ishlatilmadi:", a.skills) else "FAIL",
         a.skills or 'no --skills "Skillar: ...; ishlatilmadi: ... (sababi)"')

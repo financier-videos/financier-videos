@@ -1,0 +1,94 @@
+{
+ "format": "short",
+ "look": "fx",
+ "scenes": [
+  {
+   "text": "More than thirteen billion dollars. Online. In one day.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/b17/b17_bills.mp4"
+    }
+   ]
+  },
+  {
+   "text": "Black Friday, according to Adobe. Up eleven percent from last year.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/b17/b17_laptop.mp4"
+    }
+   ]
+  },
+  {
+   "text": "Now turn it into one-dollar bills. Six inches each. Lay them end to end.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/b17/b17_bills.mp4"
+    }
+   ]
+  },
+  {
+   "text": "Out of the mall. Out of the country. Around the whole planet.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/b17/b17_highway.mp4"
+    }
+   ]
+  },
+  {
+   "text": "Around the Earth fifty times!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/b17/b17_earth.mp4"
+    }
+   ]
+  },
+  {
+   "text": "Or skip the Earth. Aim it at the Moon. You get there five times.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/b17/b17_earthnight.mp4"
+    }
+   ]
+  },
+  {
+   "text": "That's to the Moon and back. More than two and a half times.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/b17/b17_moon.mp4"
+    }
+   ]
+  },
+  {
+   "text": "Meanwhile, I bought one coffee machine. On sale. Very proud.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/b17/b17_coffee.mp4"
+    }
+   ]
+  },
+  {
+   "text": "And every bit of it was one little tap at a time, adding up to...",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/b17/b17_cartphone.mp4"
+    }
+   ]
+  },
+  {
+   "text": ""
+  }
+ ],
+ "benchmarks": [
+  "EpTFo_wkNwA physical scale 3.3M",
+  "siIMLJRNM0c how long until broke 3.7M",
+  "BK-16 own height scale ($275B -> space)"
+ ],
+ "title": "Black Friday's $13 Billion Reaches the Moon 5 Times",
+ "visual_hook": {
+  "type": "B",
+  "frame1": "bright close-up of real US dollar bills, the number $13,000,000,000+ already on screen at the top third",
+  "event_at": 0.8,
+  "question": "how far does $13 billion go?"
+ },
+ "source_titles": []
+}
