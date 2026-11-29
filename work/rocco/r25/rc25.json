@@ -7,7 +7,7 @@
  ],
  "speed": 1.05,
  "id": "RC-25",
- "title": "Penny Plays Dumb With a Tech Support Scammer",
+ "title": "Penny Gives a Scammer Her Password",
  "tail": 1.8,
  "hot": [
   "VIRUS",
@@ -371,5 +371,16 @@
    "amb": "room",
    "_auto": true
   }
- ]
+ ],
+ "benchmarks": [
+  "vcPnUMJNdkw",
+  "u7q17wGWxvM"
+ ],
+ "visual_hook": {
+  "type": "A+E",
+  "frame1": "Slick in front of red VIRUS warning screens, red alert border flashes from 0.0 s",
+  "event_at": 0.0,
+  "question": "what will Penny do with a fake tech support call?",
+  "fix": "2026-11-29 B: first 1.2 s re-cut (punch-out zoom 1.22->1.0 + 3 red alert flashes), audio unchanged"
+ }
 }

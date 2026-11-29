@@ -34,6 +34,14 @@ def norm(t):
     return out
 
 
+def load_spec(path):
+    """2026-11-29: Rocco/Buck rc_render specs keep the dialogue in "lines": [[speaker, text], ...] instead of "scenes"."""
+    sp = json.load(open(path))
+    if "scenes" not in sp and sp.get("lines"):
+        sp["scenes"] = [{"say": l[1]} for l in sp["lines"]]
+    return sp
+
+
 def spoken(spec):
     out = []
     for s in spec["scenes"]:
@@ -73,7 +81,7 @@ def main():
         heard = transcribe(a.video, a.model)
     except Exception as e:
         print(json.dumps({"rc": 2, "error": str(e)[:300]})); sys.exit(2)
-    exp = norm(spoken(json.load(open(a.spec)))); got = norm(heard)
+    exp = norm(spoken(load_spec(a.spec))); got = norm(heard)
     sm = difflib.SequenceMatcher(None, exp, got, autojunk=False)
     missing, extra = [], []
     for tag, i1, i2, j1, j2 in sm.get_opcodes():
@@ -82,7 +90,7 @@ def main():
     rechecked = []
     if a.rendered and os.path.exists(a.rendered) and any(len(m.split()) >= 3 for m in missing):
         # Whisper drops short lines inside long audio (a gruff 2-s line between two narrators); listen to that scene alone
-        tim = json.load(open(a.rendered)).get("timings") or []; scs = json.load(open(a.spec))["scenes"]
+        tim = json.load(open(a.rendered)).get("timings") or []; scs = load_spec(a.spec)["scenes"]
         for m in [m for m in missing if len(m.split()) >= 3]:
             mw = m.split()
             for i, sc in enumerate(scs[:len(tim)]):

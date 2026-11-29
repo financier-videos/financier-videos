@@ -11,7 +11,10 @@ Also prints words, scenes, words-per-scene and the share of scenes with full-scr
 """
 import json, re, sys
 
-def lines(spec): return [(s.get("say") or s.get("text") or "").strip() for s in spec.get("scenes", [])]
+def lines(spec):
+    if "scenes" not in spec and spec.get("lines"):  # 2026-11-29: rc_render dialogue specs ("lines": [[speaker, text]]), emotion tags dropped
+        return [re.sub(r"\[[^\]]*\]", " ", l[1]).strip() for l in spec["lines"]]
+    return [(s.get("say") or s.get("text") or "").strip() for s in spec.get("scenes", [])]
 def norm(t): return re.sub(r"[^a-z' ]", " ", t.lower()).split()
 def footage(s): return bool(s.get("broll") or s.get("shots"))  # v6.14: "shots" scenes are full-screen footage too
 def kind(s):
@@ -22,6 +25,11 @@ def kind(s):
 
 def info(path):
     sp = json.load(open(path)); ls = lines(sp); sc = sp.get("scenes", [])
+    if not sc and sp.get("shots"):  # rc_render: drawn 2D sets, no stock footage by design (docs/rocco_style_v2.md)
+        sh = sp["shots"]
+        return {"path": path.split("/")[-1], "l2": " ".join(norm(ls[1])[:1]) if len(ls) > 1 else "", "end": " ".join(norm(ls[-1])[-1:]) if ls else "",
+                "shape": [x.get("kind", "?") for x in sh], "words": sum(len(l.split()) for l in ls), "scenes": len(sh),
+                "broll": len(sh), "look": "rc2d", "rc": True}
     return {"path": path.split("/")[-1], "l2": " ".join(norm(ls[1])[:1]) if len(ls) > 1 else "", "end": " ".join(norm(ls[-1])[-1:]) if ls else "",
             "shape": [kind(s) for s in sc], "words": sum(len(l.split()) for l in ls), "scenes": len(sc),
             "broll": sum(1 for s in sc if footage(s)), "look": sp.get("look") or sp.get("style") or "-"}
@@ -39,7 +47,8 @@ def main():
     if same_shape: fails.append(f"scene-kind sequence identical to {same_shape}")
     if prev and all(abs(p["words"] - new["words"]) <= 0.10 * new["words"] for p in prev): warns.append("word count within 10% of all previous - vary the length")
     share = new["broll"] / max(1, new["scenes"])
-    if share < 0.40: fails.append(f'full-screen footage in {new["broll"]}/{new["scenes"]} scenes (<40%)')
+    if new.get("rc"): print("NOTE: rc_render 2D dialogue - footage share not applicable (drawn sets)")
+    elif share < 0.40: fails.append(f'full-screen footage in {new["broll"]}/{new["scenes"]} scenes (<40%)')
     for x in [new] + prev:
         print(f'{x["path"]:34s} words {x["words"]:3d} scenes {x["scenes"]:2d} broll {x["broll"]} look {x["look"]:9s} line2 "{x["l2"]}" end "{x["end"]}"')
     for w in warns: print("WARN:", w)

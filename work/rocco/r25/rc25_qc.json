@@ -1,0 +1,87 @@
+{
+ "0_note": {
+  "status": "INFO",
+  "note": "engine changed since render, no re-render-required change"
+ },
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    23.7 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.8 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.4 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.7 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 5.7 Mbit/s, 35.1s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.948,\n \"rechecked_ok\": [],\n \"missing\": [\n  \"tech\",\n  \"plus\",\n  \"nicetryfox\"\n ],\n \"extra\": [\n  \"text\",\n  \"nice try fox\"\n ],\n \"heard\": \"Text support! Your computer has a virus! Turn it on! Okay! It says 2 + 2 is 4! That's a calculator! It's my computer! It's very fast at math! The real computer! Download the app I'm sending you! It says... Please insert floppy disk! What year is that computer? It's older than you, sweetie! Forget it! Just tell me your bank password! Sure! It's... Nice try, Fox! All one word! That's actually a really good password!\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "sending\n 6  15.92s range=13.8 st  gap=0.71  ok  | [reading slowly] It says... 'Please insert floppy disk.'\n 7  19.96s range= 8.7 st  gap=0.12  ok  | [panicked] What year is that computer?!\n 8  22.02s range=20.1 st  gap=0.14  ok  | [innocent] It's older than you, sweetie.\n 9  23.77s range= 8.1 st  gap=0.35  ok  | [furious] Forget it! Just tell me your bank password!\n10  26.59s range= 7.8 st  gap=0.64  ok  | [cheerful] Sure! It's... 'NiceTryFox.' All one word.\n11  30.71s range=12.0 st  gap=0.18  ok  | [defeated] ...That's actually a really good password.\n{\"median_f0\": 300.1, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 90"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/rocco/r25/rc25_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "FAIL  0.80  (layout 0.95, palette 0.62, tone 0.79)  vs rocco_rc24_refund_trick.mp4\nFAIL  0.84  (layout 0.97, palette 0.67, tone 0.84)  vs rocco_rc23_penny_plays_dumb_2.mp4\nok  0.51  (layout 0.68, palette 0.27, tone 0.55)  vs rocco_p1_scam_or_legit_04.mp4\nok  0.48  (layout 0.43, palette 0.59, tone 0.40)  vs rocco_d1_package_text_confession.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "20 hard cuts (ffmpeg scene>0.22) in 35.1 s = 1.8 s/cut (need >= 17); engine planned 22"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "NOTE: rc_render 2D dialogue - footage share not applicable (drawn sets)\nrc25.json                          words  74 scenes 22 broll 22 look rc2d      line2 \"okay\" end \"password\"\nrc24.json                          words  55 scenes 14 broll 14 look rc2d      line2 \"my\" end \"said\"\nrc23.json                          words  70 scenes 21 broll 21 look rc2d      line2 \"three\" end \"what\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 10% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.48, \"motion1\": 0.174, \"title_block\": 0.17} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.251  hist 0.520  luma_jump 0.133  (35.1 s)"
+ },
+ "15_competitors": {
+  "status": "PASS",
+  "note": "2 fresh benchmark(s) ['u7q17wGWxvM', 'vcPnUMJNdkw'] (need >= 2 analysed in docs/competitor_watch.md in the last 7 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.40 vs our 'The Scammer Wrote Down Her Card Number' (82 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: visual_hook.md + hook_check (1.2 s qayta kesildi), viral-cartoon-playbook, rocco_style_v2, yt-package/title.py (76\u219290), competitor_watch benchmarks, voice_check (Whisper, rc lines), prosody_check; ishlatilmadi: TTS qayta generatsiya (audio o'zgarmadi, ElevenLabs tejaldi)"
+ },
+ "verdict": "PASS"
+}

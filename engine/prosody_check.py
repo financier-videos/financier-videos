@@ -40,13 +40,17 @@ def main():
     except Exception as e:
         print("prosody_check: parselmouth missing:", e); return 2
     spec = json.load(open(a.spec))
+    if "scenes" not in spec and spec.get("lines"):  # 2026-11-29: rc_render dialogue specs
+        spec["scenes"] = [{"say": l[1], "speaker": l[0]} for l in spec["lines"]]
     scenes = spec["scenes"]
     wav = tempfile.mktemp(suffix=".wav")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", a.video, "-ac", "1", "-ar", "22050", wav], check=True)
     snd = parselmouth.Sound(wav); os.remove(wav)
     total = snd.get_total_duration()
     if a.rendered and os.path.exists(a.rendered):
-        tm = json.load(open(a.rendered)).get("timings")
+        rj = json.load(open(a.rendered)); tm = rj.get("timings")
+        if spec.get("lines") and rj.get("lines") and len(rj["lines"]) == len(scenes):
+            tm = [[l[2], l[3] - l[2]] for l in rj["lines"]]
     else:
         tm = None
     if not tm or len(tm) != len(scenes):
