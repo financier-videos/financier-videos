@@ -1,17 +1,17 @@
 # Graph Report - financier-videos  (2026-11-29)
 
 ## Corpus Check
-- 511 files · ~617,669 words
+- 512 files · ~618,646 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 41 file(s) not represented in the graph (top: (none) 24, .blender-skills 11, .vyral 6)
 
 ## Summary
-- 5794 nodes · 8142 edges · 469 communities (401 shown, 68 thin omitted)
+- 5799 nodes · 8149 edges · 450 communities (386 shown, 64 thin omitted)
 - Extraction: 98% EXTRACTED · 2% INFERRED · 0% AMBIGUOUS · INFERRED: 193 edges (avg confidence: 0.86)
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `e4bb8322`
+- Built from commit: `017bc874`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
@@ -31,7 +31,7 @@
 - YouTube SEO Playbook
 - Color Expert
 - Pipeline
-- bpy
+- .constructor
 - YouTube Shorts Playbook
 - Thumbnail & CTR Guide
 - Glossary
@@ -47,7 +47,7 @@
 - YOUTUBE PLAYBOOK — FINANCIER (moliya, AQSh auditoriyasi)
 - AVTONOM PRODYUSER — vazifa ko'rsatmasi (v3, 2026-11-20; Default muhit, ElevenLabs ochiq)
 - SSENARIYLAR BANKI (Shohjahon yuborgan, Claude tekshirib moslagan)
-- argparse
+- export_asset.py
 - Channel Health Audit
 - Competitor Sub-Skill
 - B-roll, covers and motion: the rules and their QA
@@ -78,7 +78,7 @@
 - animate.md
 - Generate Combined Critique Report
 - Cognitive Load Assessment
-- caption.py
+- track_camera.py
 - ig-dm
 - humanize.py
 - [arxiv] BUYURTMA 2 (2026-11-20 07:25) — BAJARILDI 2026-11-20 08:05
@@ -137,7 +137,7 @@
 - Third-Party Notices
 - /impeccable foundations
 - Beat-Sync Editing (Cuts & Rhythm)
-- accel_time
+- 2026-11-29_hook_punch_recut.md
 - Dizayn va harakat skillari (Shohjahon 2026-11-20 20:23: "ko'rib chiq, saqlab ishlat")
 - detect_gpu.sh
 - 5 ta manba (Shohjahon 2026-11-20 20:11: "shu skillarni saqlab ol va o'rnat")
@@ -150,7 +150,6 @@
 - voice.md
 - 2026 YouTube Ranking Heuristics
 - Thumbnail Principles - 2026
-- beats.py
 - Voice Rules for YouTube
 - YouTube Thumbnail Brief
 - Shot Composition
@@ -278,7 +277,7 @@
 - O'ZGARISHLAR JURNALI — ishlab chiqarishga ta'sir qiladigan har yangilik (har chat yozadi)
 - skill_map.md
 - 2026-11-21_color.md
-- bodyFront
+- toon.ts
 - Lavhalar banki (footage bank) — 2026-11-22
 - sys
 - blender-stylized-npr/scripts/_bpyx.py
@@ -300,10 +299,7 @@
 - blender-rendering/scripts/_bpyx.py
 - blender-video-editing/scripts/_bpyx.py
 - blender-scene-setup/scripts/_bpyx.py
-- pushK
-- math
 - Pinned comments
-- toon.ts
 - blender-core/scripts/_bpyx.py
 - 1. The 12 principles on rigid objects
 - blender-animation/scripts/_bpyx.py
@@ -315,13 +311,11 @@
 - blender-character-rigging/scripts/_bpyx.py
 - F-curves, interpolation and the Graph Editor
 - timeline.py
-- retarget.py
 - compute_reframe.py
 - bpy animation API
 - O'SISH TADQIQOTI — Financier (Buck) va Red Flag Rocco, 2026-11-25
 - The 12 Principles in Classical Animation
 - Camera moves — full specification
-- .ell
 - music.py
 - The 12 Principles for Cinematic Storytelling
 - Animation Direction
@@ -383,10 +377,7 @@
 - uz_voice_text
 - Viral 3D cartoon study (2026-11-22, vidIQ watch — Shohjahon: "grafikadan ovozgacha, intonatsiya, ranglar, ssenariy — hammasini o'rgan")
 - extract-audio.sh
-- get_scene
 - V
-- grade.ts
-- tempfile
 - story.ts
 - SCRIPT_example.md
 - idea_inbox.md
@@ -433,24 +424,14 @@
 - _env
 - STUDIYA OS — 8 rol, ikkala kanal (Shohjahon 2026-11-25: "aytgan kasblaring kabi o'zing ishla, hammasini o'zing qil, hech biri qolib ketmasin, o'z vaqtida va a'lo darajada bo'lishini tekshirib tur")
 - Стратегия: Financier + Red Flag Rocco (26.11.2026)
-- qc_gate.py
-- .update
 - RETENTION JURNALI (sekundma-sekund tomosha grafigi → ssenariy qarori)
-- script_check.py
 - STUDIYA DOSKASI (har ishga tushishda yangilanadi — docs/studio_os.md §9)
 - Diagram & Data Animation
-- .poly
 - Loop choki va 9:16 xavfsiz zona (2026-11-28 B)
 - "Siz quryapsiz" sabab zanjiri (BUT/SO chain) — ssenariy mexanikasi (2026-11-27)
 - Shorts originallik o'zgarishi (2026-10) — platforma tekshiruvi (2026-11-27)
-- zoom
 - sfx_fxr.py
-- coverage_at
-- get_fcurve
-- follow_path
 - look_check.py
-- forced_perspective_distance
-- full_frame_equivalent
 
 ## God Nodes (most connected - your core abstractions)
 1. `ns()` - 64 edges
@@ -479,7 +460,7 @@
 ## Import Cycles
 - None detected.
 
-## Communities (469 total, 68 thin omitted)
+## Communities (450 total, 64 thin omitted)
 
 ### Community 0 - "ig-reel/hookscore.py"
 Cohesion: 0.22
@@ -541,9 +522,9 @@ Nodes (27): Accessibility — Key Numbers, Character-first harmony works (Ellen 
 Cohesion: 0.10
 Nodes (19): 0. Check the toolchain once per session, 10. Every correction is taste, 1. Prep and look, 2. Transcribe everything, 2b. Track the face, 2c. Noisy outdoor audio?, 3. Choose takes (`references/take-selection.md`), 3b. A single clean take? (+11 more)
 
-### Community 15 - "bpy"
-Cohesion: 0.12
-Nodes (9): _check(), _diff(), _poses(), run(), _w(), _find(), _rotate(), run() (+1 more)
+### Community 15 - ".constructor"
+Cohesion: 0.19
+Nodes (10): Batch, flagTex(), kitClone(), toLambert(), beam(), waterFar(), waterNear(), twoTone() (+2 more)
 
 ### Community 16 - "YouTube Shorts Playbook"
 Cohesion: 0.11
@@ -558,8 +539,8 @@ Cohesion: 0.11
 Nodes (18): Animation Vocabulary, Easing — how speed changes over an animation, Entrances & Exits — how elements appear and disappear, Examples, Feedback & Interaction — responding to the user's actions, Glossary, Initial Response, Instructions (+10 more)
 
 ### Community 19 - "re"
-Cohesion: 0.16
-Nodes (19): colour2(), cuts(), dur(), lufs(), main(), run(), silences(), speech_onset() (+11 more)
+Cohesion: 0.08
+Nodes (32): _find(), _rotate(), run(), _side(), colour2(), cuts(), dur(), lufs() (+24 more)
 
 ### Community 20 - "10-Step Interactive Pipeline"
 Cohesion: 0.11
@@ -605,9 +586,9 @@ Nodes (29): 0) BOSHLASH, >>>>>> 0-USTUVOR: STUDIYA OS (Shohjahon 2026-11-25: "ay
 Cohesion: 0.04
 Nodes (46): 3-partiya (2026-11-20) — "yashirin mexanizm" formati, ~35 s SINOV, [CHIQADI 2026-11-23 21:00 ET — "Gift Budgets Just Dropped 21%", myth_bust, work/2026-11-22t/s13_gifts.json; NerdWallet $879 vs $1,107 tekshirildi] S-13 "Gift Budgets Just Dropped 21%", [CHIQDI 2026-11-20 13:00 ET; QAYTA YASALDI 11-20 → "Guess What a 1% Fee Costs You", taxmin o'yini / ember, r1] S-10 "A 1% Fee Can Cost You $64,000", [CHIQDI 2026-11-20 19:00 ET; QAYTA YASALDI 11-20 → "The $4.99 Chicken Mystery", detektiv / noir, r2] S-09 "Costco's $4.99 Chicken Is Bait", [CHIQDI 2026-11-21 10:00 ET; QAYTA YASALDI 11-20 → "3 Secrets Hiding on a $20 Bill", sanoq / royal, r3] S-08 "Why Copiers Refuse to Copy Money", [CHIQDI 2026-11-21 13:00 ET; QAYTA YASALDI 11-20 → "Gift Cards Feel Like Free Money", afsona vs haqiqat / mint, work/remake_2026-11-20/r4] S-05 "$27 Billion Is Sitting in Junk Drawers" (2026-11-20), [CHIQDI 2026-11-21 16:00 ET; QAYTA YASALDI 11-20 → "Sorry, No Seat. Is That Legal?", hikoya / ocean, r5; 180/185 — illyustratsiya, tavsifda aytilgan] S-06 "Airlines Sell Your Seat Twice — Legally" (2026-11-20), [CHIQDI 2026-11-21 19:00 ET] S-01 "You Pay $1,332 a Year for Subscriptions" (2026-11-20) (+38 more)
 
-### Community 31 - "argparse"
-Cohesion: 0.20
-Nodes (12): classify(), detect_faces(), main(), sample_frames(), main(), status(), curl(), gql() (+4 more)
+### Community 31 - "export_asset.py"
+Cohesion: 0.29
+Nodes (6): _animated(), _coerce(), _export(), _gather(), glb_summary(), run()
 
 ### Community 32 - "Channel Health Audit"
 Cohesion: 0.15
@@ -622,8 +603,8 @@ Cohesion: 0.15
 Nodes (12): 0. Hard rules (they override everything below), 1. Covers: keep the glances, 2. Budgets (talking-head styles; the QA fails past them), 3. Sourcing priority, 4. Grade conform (`scripts/insert_prep.py`), 5. Motion and type, 5b. One fixed house look per style, 6. Style prerequisites (say so, and propose another style) (+4 more)
 
 ### Community 35 - "os"
-Cohesion: 0.10
-Nodes (20): find_blender(), main(), _ver(), _add_clip(), _frames(), _output(), run(), assemble() (+12 more)
+Cohesion: 0.06
+Nodes (40): classify(), detect_faces(), main(), sample_frames(), extract_audio(), main(), transcribe(), assemble() (+32 more)
 
 ### Community 36 - "critique.md"
 Cohesion: 0.12
@@ -729,9 +710,9 @@ Nodes (10): Design Health Score, Design Specificity Verdict, Generate Combined C
 Cohesion: 0.20
 Nodes (9): Cognitive Load Assessment, Cognitive Load Checklist, Critique rubric, Extraneous Load: Bad Design, Germane Load: Learning Effort, Heuristics Scoring Guide, Intrinsic Load: The Task Itself, The Working Memory Rule (+1 more)
 
-### Community 62 - "caption.py"
-Cohesion: 0.31
-Nodes (5): analyse(), main(), render(), render_box(), visible_window()
+### Community 62 - "track_camera.py"
+Cohesion: 0.60
+Nodes (3): _clip_area(), run(), _solve()
 
 ### Community 63 - "ig-dm"
 Cohesion: 0.20
@@ -878,8 +859,8 @@ Cohesion: 0.29
 Nodes (6): Caption and overlay safety (all styles), Keeping every reel fresh (same style, not the same reel), Picking a style, Recipes (beyond the presets), Saving a new style (from a reference study or a reel the user loved), Styles
 
 ### Community 99 - "cast.ts"
-Cohesion: 0.06
-Nodes (69): BARE, blank, blob(), BODY, CamInfo, CARD, CHEER, column() (+61 more)
+Cohesion: 0.05
+Nodes (76): BARE, blank, blob(), BODY, CamInfo, CARD, CHEER, column() (+68 more)
 
 ### Community 100 - "layout.md"
 Cohesion: 0.29
@@ -918,8 +899,8 @@ Cohesion: 0.33
 Nodes (5): Choosing takes from a multi-take recording, Procedure, The raw cut, step by step (a scripted recording with many takes), When whisper smears a long raw take (a 5:38 raw with 8 hidden restarts), Worked example (a fictional recording)
 
 ### Community 109 - "Bridge.tsx"
-Cohesion: 0.04
-Nodes (37): Cartoon 3D story short (three.js + Remotion), Final look values (bridge after 4 verifier rounds; all in `templates/bridge/`), Gotchas, Look-match loop (how the bridge look was reached; reuse for any "make it look like X" pass), Look targets (measured from the reference; see references/reports/), Pipeline, Readability traps the verifier caught (check every new prop/shot for these), BRIDGE_FRAMES (+29 more)
+Cohesion: 0.03
+Nodes (52): Cartoon 3D story short (three.js + Remotion), Final look values (bridge after 4 verifier rounds; all in `templates/bridge/`), Gotchas, Look-match loop (how the bridge look was reached; reuse for any "make it look like X" pass), Look targets (measured from the reference; see references/reports/), Pipeline, Readability traps the verifier caught (check every new prop/shot for these), BRIDGE_FRAMES (+44 more)
 
 ### Community 110 - "Visualize: Direction Comps & Asset Production"
 Cohesion: 0.33
@@ -946,8 +927,8 @@ Cohesion: 0.10
 Nodes (19): Alpha matte types explained, AME preset cautions, Bitrate cheat sheet (H.264 VBR 2-pass), Bitrate guidance (H.264 via AME), Codec & Export Matrix — Detailed Reference, Decision tree, Export Recipes — Codec, Container, Alpha, Bitrate, Full target → settings matrix (+11 more)
 
 ### Community 116 - "O'SISH JURNALI — "har kuni kechagidan yaxshiroq" (Shohjahon, 2026-11-20 07:07)"
-Cohesion: 0.08
-Nodes (25): 2026-11-20 (chat sessiyasi), 2026-11-20 (vazifa, A 09:19), 2026-11-20 (vazifa, B 15:19), 2026-11-20 (vazifa, BUYURTMA 3, 20:34), 2026-11-20 (vazifa, C 23:19), 2026-11-21 23:40 Toshkent — C ishi (vazifa sessiyasi), 2026-11-21 (chat, 00:10 — Shohjahon: "youtube-skill o'rnat, eng yaxshilarini"), 2026-11-21 (vazifa, A 01:46) (+17 more)
+Cohesion: 0.07
+Nodes (26): 2026-11-20 (chat sessiyasi), 2026-11-20 (vazifa, A 09:19), 2026-11-20 (vazifa, B 15:19), 2026-11-20 (vazifa, BUYURTMA 3, 20:34), 2026-11-20 (vazifa, C 23:19), 2026-11-21 23:40 Toshkent — C ishi (vazifa sessiyasi), 2026-11-21 (chat, 00:10 — Shohjahon: "youtube-skill o'rnat, eng yaxshilarini"), 2026-11-21 (vazifa, A 01:46) (+18 more)
 
 ### Community 118 - "Third-Party Notices"
 Cohesion: 0.40
@@ -984,10 +965,6 @@ Nodes (13): 2026 YouTube Ranking Heuristics, Character and format limits, Conten
 ### Community 134 - "Thumbnail Principles - 2026"
 Cohesion: 0.14
 Nodes (13): A/B testing, Composition cues, Consistency vs novelty, Contents, Faces, Shorts thumbnails, Text rules, The brief the skill produces (+5 more)
-
-### Community 135 - "beats.py"
-Cohesion: 0.31
-Nodes (7): analyse(), main(), pretty(), render(), split_beats(), tc(), words()
 
 ### Community 136 - "Voice Rules for YouTube"
 Cohesion: 0.20
@@ -1350,7 +1327,7 @@ Cohesion: 0.33
 Nodes (5): Anchor points, Characters (only when one appears in more than one scene), Design it once, alone, before the scenes, From photos to a character (only if the user gave photos), Poses that read
 
 ### Community 226 - "detect.py"
-Cohesion: 0.19
+Cohesion: 0.18
 Nodes (13): bar(), check_burstiness(), check_fingerprint(), check_slop(), check_specificity(), check_voice(), clamp(), main() (+5 more)
 
 ### Community 227 - "AI-generated music (optional)"
@@ -1422,8 +1399,8 @@ Cohesion: 0.22
 Nodes (8): 0.5 ROCCO: eski uslub TO'XTATILDI — docs/rocco_style_v2.md (yorug' fon, Rocco + Penny suhbati, hazil, yangi ovoz tanlovi). Ovoz tanlanguncha yangi Rocco videosi chiqmaydi; birinchi ish — rocco_voice_test.mp4., 0. Har ishga tushishda, 1. NAVBAT (qat'iy shu tartibda), 2. HAR VIDEO UCHUN MAJBURIY (bittasi yo'q bo'lsa — chiqmaydi), 3. HISOBOT, 4. NIMA TAYYOR, NIMA YO'Q (2026-11-21 22:10), 5. YANGI (vazifa sessiyasi, 2026-11-22 01:00 Toshkent) — boshqa chatlar o'qisin, SHU YERDAN BOSHLA — kod chati / vazifa uchun yagona tartib (chat Trade, 2026-11-21 22:10 Toshkent)
 
 ### Community 275 - "build.ts"
-Cohesion: 0.07
-Nodes (50): BANNER_COL, bannerGeo(), bannerProp(), bannerTex(), Batch, boxes, boxGeo(), buildTown() (+42 more)
+Cohesion: 0.08
+Nodes (46): BANNER_COL, bannerGeo(), bannerProp(), bannerTex(), boxes, boxGeo(), buildTown(), capM() (+38 more)
 
 ### Community 276 - "TO'LIQ AUDIT — 2026-11-21 (Shohjahon 20:46: "hamma narsani qayta ko'rib chiq, trend videolardan o'rnak ol, o'zgartir va o'zing ishlat")"
 Cohesion: 0.33
@@ -1465,17 +1442,17 @@ Nodes (9): 2026-11-21 23:40 Toshkent (18:40 UTC) — vidiq_user_videos (5 kredit
 Cohesion: 0.33
 Nodes (5): 2026-11-22 (kech) — viral 3D cartoon study + RC-08 (first 3D episode), 2026-11-22 (tun, 2) — "qolganlariga ham animatsiya": RC-09, RC-10, RC-11 + RC-08 v2 Instagram, 2026-11-22 (tun, 3) — 10 Buck + 10 Rocco yangi formatlar (buyurtma: "10 xil still, 2 kunda YouTube"), 2026-11-22 (tun) — GPU animatsiya: RC-12 (1:1 benchmark) + RC-08 v2, O'ZGARISHLAR JURNALI — ishlab chiqarishga ta'sir qiladigan har yangilik (har chat yozadi)
 
-### Community 288 - "bodyFront"
-Cohesion: 0.14
-Nodes (24): blobPts(), bodyFront(), drawArm(), hang(), sh(), bodySide(), swingArm(), curve() (+16 more)
+### Community 288 - "toon.ts"
+Cohesion: 0.06
+Nodes (76): puddle(), splashFx(), Arms, Blob, blobPts(), bodyFront(), drawArm(), hang() (+68 more)
 
 ### Community 289 - "Lavhalar banki (footage bank) — 2026-11-22"
 Cohesion: 0.29
 Nodes (6): Lavha tanlash qoidasi (har yangi video uchun majburiy), Lavhalar banki (footage bank) — 2026-11-22, Maket qoidasi — bo'sh panel TAQIQ, Rad etilganlar (ishlatilmaydi) va sababi, subs_r03 ("$111 a month") — sahna → lavha (qayta render), Tanlangan lavhalar (30 ta)
 
 ### Community 290 - "sys"
-Cohesion: 0.07
-Nodes (25): extract_audio(), main(), transcribe(), load_csv(), main(), classify(), main(), bgs() (+17 more)
+Cohesion: 0.05
+Nodes (35): analyse(), main(), render(), render_box(), visible_window(), check(), main(), show() (+27 more)
 
 ### Community 291 - "blender-stylized-npr/scripts/_bpyx.py"
 Cohesion: 0.06
@@ -1486,8 +1463,8 @@ Cohesion: 0.11
 Nodes (23): modal(), phase(), tt(), bird_chirps(), bolt_snap(), bolt_strain(), boot(), bubbles() (+15 more)
 
 ### Community 297 - "paint.ts"
-Cohesion: 0.10
-Nodes (51): flagTex(), beam(), beamHD(), bed(), blotch(), brick(), brickCol(), cache (+43 more)
+Cohesion: 0.12
+Nodes (41): beamHD(), bed(), blotch(), brick(), brickCol(), cache, chainHD(), chainTex() (+33 more)
 
 ### Community 298 - "FFmpeg Gotchas and Non-Obvious Commands"
 Cohesion: 0.05
@@ -1498,12 +1475,12 @@ Cohesion: 0.17
 Nodes (26): colored(), lp(), make_ir(), ns(), pan(), place(), widen(), _bounces() (+18 more)
 
 ### Community 300 - "world.ts"
-Cohesion: 0.05
-Nodes (43): blobMaterial(), CARD_K, cardShade(), GRAD_K, GRAD_KB, TINT_K, Actor, Fx (+35 more)
+Cohesion: 0.04
+Nodes (51): blobMaterial(), CARD_K, cardShade(), GRAD_K, GRAD_KB, TINT_K, Actor, Fx (+43 more)
 
 ### Community 301 - "blender-export-pipelines/scripts/_bpyx.py"
-Cohesion: 0.07
-Nodes (20): add_common(), argv(), cli(), _default(), emit(), enum_ids(), mesh_tris(), node() (+12 more)
+Cohesion: 0.08
+Nodes (14): add_common(), argv(), cli(), _default(), emit(), enum_ids(), mesh_tris(), node() (+6 more)
 
 ### Community 302 - "instruments.py"
 Cohesion: 0.09
@@ -1530,28 +1507,16 @@ Cohesion: 0.07
 Nodes (17): add_common(), argv(), cli(), _default(), emit(), enum_ids(), mesh_tris(), node() (+9 more)
 
 ### Community 308 - "blender-video-editing/scripts/_bpyx.py"
-Cohesion: 0.07
-Nodes (17): add_common(), argv(), cli(), _default(), emit(), enum_ids(), mesh_tris(), node() (+9 more)
+Cohesion: 0.08
+Nodes (14): add_common(), argv(), cli(), _default(), emit(), enum_ids(), mesh_tris(), node() (+6 more)
 
 ### Community 309 - "blender-scene-setup/scripts/_bpyx.py"
 Cohesion: 0.07
 Nodes (16): add_common(), argv(), cli(), _default(), emit(), enum_ids(), mesh_tris(), node() (+8 more)
 
-### Community 310 - "pushK"
-Cohesion: 0.18
-Nodes (27): dolly(), Fz(), pushK(), S10a(), S12a(), S12b(), S13a(), S13b() (+19 more)
-
-### Community 311 - "math"
-Cohesion: 0.09
-Nodes (15): aim_at(), camera_rig(), dolly_in(), ease_move(), fov_from_lens(), key(), key_vector(), lens_from_fov() (+7 more)
-
 ### Community 312 - "Pinned comments"
 Cohesion: 0.12
 Nodes (15): 1. Second hook / context extension, 2. Objection-killer, 3. Link / list, 4. Second hook into a related video, Comment-to-DM automation, with eyes open, Instagram (the strong case), Per-platform reality, Pinned comments (+7 more)
-
-### Community 313 - "toon.ts"
-Cohesion: 0.07
-Nodes (30): Arms, Blob, Build, BUILD, C3, clamp(), DEF_LIGHT, Expr (+22 more)
 
 ### Community 314 - "blender-core/scripts/_bpyx.py"
 Cohesion: 0.08
@@ -1562,8 +1527,8 @@ Cohesion: 0.07
 Nodes (27): 10 — Exaggeration, 11 — Solid form, 12 — Appeal, 1 — Squash and stretch, 1. The 12 principles on rigid objects, 2 — Anticipation, 2. Physics of timing, 3. Overshoot and settle patterns (+19 more)
 
 ### Community 316 - "blender-animation/scripts/_bpyx.py"
-Cohesion: 0.08
-Nodes (13): add_common(), argv(), cli(), _default(), emit(), enum_ids(), mesh_tris(), node() (+5 more)
+Cohesion: 0.05
+Nodes (29): _assign(), list_actions(), _mute(), _root_motion(), run(), add_common(), argv(), cli() (+21 more)
 
 ### Community 317 - "Anti-patterns"
 Cohesion: 0.13
@@ -1578,8 +1543,8 @@ Cohesion: 0.10
 Nodes (14): buck_line(), buck_line_el(), _buck_line_el_v5(), design_buck(), el_call(), el_speak(), el_voice_id(), _f0_stats() (+6 more)
 
 ### Community 320 - "anim_lib.py"
-Cohesion: 0.06
-Nodes (29): background_ratio(), dolly_zoom(), dolly_zoom_lens(), equivalent_lens(), fall_frames(), fall_position(), fall_speed(), fall_time() (+21 more)
+Cohesion: 0.03
+Nodes (61): accel_time(), aim_at(), background_ratio(), camera_rig(), check_framing(), coverage_at(), distance_for_framing(), dolly_in() (+53 more)
 
 ### Community 321 - "Forced perspective, lens math and the dolly zoom"
 Cohesion: 0.09
@@ -1597,13 +1562,9 @@ Nodes (20): 10. Arcs — checking them, 11. Actions and the NLA, 1. Reading a cu
 Cohesion: 0.14
 Nodes (13): amp(), column_distance(), dist_fx(), easeout(), footfalls(), hh(), _lin(), shot_at() (+5 more)
 
-### Community 325 - "retarget.py"
-Cohesion: 0.16
-Nodes (11): _assign(), list_actions(), _mute(), _root_motion(), run(), object_mode(), auto_map(), _parts() (+3 more)
-
 ### Community 326 - "compute_reframe.py"
-Cohesion: 0.16
-Nodes (9): compute_crop_center(), compute_crop_face_track(), compute_crop_screen_static(), compute_crop_screen_with_cursor(), compute_face_track(), detect_cursor_positions(), get_video_info(), main() (+1 more)
+Cohesion: 0.10
+Nodes (16): find_blender(), main(), _ver(), _add_clip(), _frames(), _output(), run(), compute_crop_center() (+8 more)
 
 ### Community 327 - "bpy animation API"
 Cohesion: 0.11
@@ -1620,10 +1581,6 @@ Nodes (16): 10. Exaggeration, 11. Solid Drawing, 12. Appeal, 1. Squash and Stret
 ### Community 330 - "Camera moves — full specification"
 Cohesion: 0.12
 Nodes (15): 10. Whip pan, 11. Hero settle / hold, 1. Slow orbit, 2. Reveal arc, 3. Turntable (looping), 4. Dolly-in, 5. Slow push-in, 6. Arc + push-in — the standard hero reveal (+7 more)
-
-### Community 331 - ".ell"
-Cohesion: 0.24
-Nodes (13): puddle(), dmouth(), ellPts(), eye(), eyeKind(), faceFront(), faceSide(), fxCloud() (+5 more)
 
 ### Community 332 - "music.py"
 Cohesion: 0.26
@@ -1841,25 +1798,13 @@ Nodes (3): uz_cyr(), uz_voice_text(), one()
 Cohesion: 0.50
 Nodes (3): Applied (engine), Viral 3D cartoon study (2026-11-22, vidIQ watch — Shohjahon: "grafikadan ovozgacha, intonatsiya, ranglar, ssenariy — hammasini o'rgan"), What they all do (and RC-01..RC-07 did not)
 
-### Community 393 - "get_scene"
-Cohesion: 0.13
-Nodes (8): check_framing(), distance_for_framing(), effective_sensor_height(), get_scene(), lens_for_framing(), push_in_target(), sample_motion(), spacing_report()
-
 ### Community 394 - "V"
-Cohesion: 0.16
-Nodes (16): addVeg(), put(), ring(), trunk(), U(), barkMat(), hedgeGeo(), lobeGeo() (+8 more)
-
-### Community 395 - "grade.ts"
-Cohesion: 0.13
-Nodes (14): E_CB, E_CR, GRADE_DAY, GRADE_DAY2, GRADE_GOLDEN, GRADE_GOLDEN2, GRADE_STRENGTH, GradeEffect (+6 more)
-
-### Community 396 - "tempfile"
-Cohesion: 0.27
-Nodes (7): main(), scene_text(), st(), main(), norm(), spoken(), transcribe()
+Cohesion: 0.15
+Nodes (17): addVeg(), put(), ring(), trunk(), U(), barkMat(), hedgeGeo(), lobeGeo() (+9 more)
 
 ### Community 397 - "story.ts"
-Cohesion: 0.08
-Nodes (31): amp(), boots(), bridgeState(), Cam, CAMS, clamp01(), CRANE, Crowd (+23 more)
+Cohesion: 0.07
+Nodes (65): amp(), boots(), Cam, camAt(), CAMS, CRANE, Crowd, Dof (+57 more)
 
 ### Community 408 - "Caption craft"
 Cohesion: 0.15
@@ -2033,33 +1978,17 @@ Nodes (12): 0. HAJM VA ORALIQ (dalil: docs/results_2026-11-25.md — burst yukla
 Cohesion: 0.20
 Nodes (9): 1. Аналитика ниш, 2. Брендинг, 3. 30 тем (актуально сейчас: праздничный сезон США, Black Friday → Рождество, GTA 6), 4. Сценарий (длинное видео, ~5 мин, Financier), 5. CTR, 6. 30 дней (с 1 по 30 декабря 2026), Financier (аудитория: США, 18–34, интересуются деньгами, но не финансами), Red Flag Rocco (аудитория: США, 18–45, покупают онлайн, есть пожилые родители) (+1 more)
 
-### Community 451 - "qc_gate.py"
-Cohesion: 0.24
-Nodes (8): main(), own_title_dup(), own_titles(), probe(), run(), setup(), title_copy(), _tw()
-
-### Community 452 - ".update"
-Cohesion: 0.20
-Nodes (8): creakFx(), makeEntry(), Pool, snapFx(), splashFx(), fxBurst(), fxCreak(), fxSplash()
-
 ### Community 453 - "RETENTION JURNALI (sekundma-sekund tomosha grafigi → ssenariy qarori)"
 Cohesion: 0.22
 Nodes (8): 2026-11-25 — begona videolar (docs/viral_beatmap_2026-11-25.md, 8 trend + 6 namuna) bilan tasdiq, 2026-11-25 — birinchi 3 ta video, Iagm5fk5JoU — Penny Plays Dumb With a Scammer (Rocco, 53.3 s, 1,298 ko'rish), omDytQ_TRVI — Free GTA 6 for PC? Free Cheese. (Rocco, 48 s, 1,316 ko'rish), QAROR (2026-11-25), RETENTION JURNALI (sekundma-sekund tomosha grafigi → ssenariy qarori), XbWyfVGCWM8 — 13 Years Later, GTA Made 4.7x More (Financier, 27 s, 1,307 ko'rish), XULOSA → QOIDALAR (barcha yangi ssenariylarga, 2026-11-25 dan)
-
-### Community 454 - "script_check.py"
-Cohesion: 0.43
-Nodes (6): footage(), info(), kind(), lines(), main(), norm()
 
 ### Community 455 - "STUDIYA DOSKASI (har ishga tushishda yangilanadi — docs/studio_os.md §9)"
 Cohesion: 0.25
 Nodes (7): Community: javoblar (Shohjahon tasdiqladi 2026-11-25; YouTube izoh ruxsati MFA kutilmoqda — canReply=false; ruxsatdan keyin keyingi ishga tushishda joylanadi), G'oyalar (tadqiqotchi + izohlar) — docs/growth_research_2026-11-25.md dan, Haftalik qaror (2026-11-25), Navbat (Toshkent vaqti; "yuklanadi" = YouTube'ga upload, "ochiladi" = public), Nazoratchi jurnali, QAROR 2026-11-27 C (docs/analysis_2026-11-27.md), STUDIYA DOSKASI (har ishga tushishda yangilanadi — docs/studio_os.md §9)
 
 ### Community 456 - "Diagram & Data Animation"
-Cohesion: 0.13
-Nodes (14): easeOut(), snapEnd(), Build-tool choice, Charts, Core principle: progressive disclosure, Deliver & verify (standalone HTML), Diagram & Data Animation, Flowing connector (marching dash + traveling dot) (+6 more)
-
-### Community 457 - ".poly"
-Cohesion: 0.31
-Nodes (9): flotsam(), shakoAlone(), fxDrum(), fxPlank(), fxRing(), fxSign(), fxStars(), rrect() (+1 more)
+Cohesion: 0.18
+Nodes (10): Build-tool choice, Charts, Core principle: progressive disclosure, Deliver & verify (standalone HTML), Diagram & Data Animation, Flowing connector (marching dash + traveling dot), Output checklist, Progressive node/edge reveal (SVG + GSAP) (+2 more)
 
 ### Community 458 - "Loop choki va 9:16 xavfsiz zona (2026-11-28 B)"
 Cohesion: 0.50
@@ -2073,20 +2002,12 @@ Nodes (5): Cheklov, Nima, Qachon, Qadamlar, "Siz quryapsiz" sabab zanjiri (BUT/S
 Cohesion: 0.40
 Nodes (4): Cheklov, Nima, Qadamlar (post oldidan, 1 daqiqa), Shorts originallik o'zgarishi (2026-10) — platforma tekshiruvi (2026-11-27)
 
-### Community 461 - "zoom"
-Cohesion: 0.25
-Nodes (8): S11a(), S14b(), S2a(), S2b(), S2c(), S6c(), S7a(), zoom()
-
-### Community 464 - "get_fcurve"
-Cohesion: 0.25
-Nodes (4): ensure_action(), get_fcurve(), set_auto_smoothing(), set_extrapolation()
-
 ### Community 466 - "look_check.py"
 Cohesion: 0.43
 Nodes (4): frames(), main(), signature(), sim()
 
 ## Knowledge Gaps
-- **68 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
+- **64 thin communities (<3 nodes) omitted from report** — run `graphify query` to explore isolated nodes.
 
 ## Suggested Questions
 _Questions this graph is uniquely positioned to answer:_
@@ -2099,7 +2020,7 @@ _Questions this graph is uniquely positioned to answer:_
   _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `Choreographing Motion` be split into smaller, more focused modules?**
   _Cohesion score 0.058823529411764705 - nodes in this community are weakly interconnected._
-- **Why does `talk_level()` connect `Rhubarb Lip Sync — ovozdan og'iz shakllari (viseme) vaqt jadvali` to `render`, `make_video.py`?**
+- **Why does `mix_sfx()` connect `make_video.py` to `prep_vs`, `el_speak`, `pyfxr — sfxr uslubidagi protsedurali multfilm SFX (Python)`?**
   _High betweenness centrality (0.003) - this node is a cross-community bridge._
 - **Should `Animation Recipes` be split into smaller, more focused modules?**
   _Cohesion score 0.06060606060606061 - nodes in this community are weakly interconnected._
