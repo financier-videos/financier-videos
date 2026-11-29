@@ -1,0 +1,313 @@
+{
+ "topline": [
+  {
+   "t": "POV: THE SECRET SANTA SCAM BACKFIRES",
+   "at": 0
+  }
+ ],
+ "speed": 1.05,
+ "id": "RC-26",
+ "title": "The Secret Santa Scam Backfires",
+ "tail": 2.2,
+ "grade": "warm",
+ "hot": [
+  "ONE",
+  "THIRTY-SIX",
+  "FIRST",
+  "BOTTOM",
+  "CHRISTMAS"
+ ],
+ "lines": [
+  [
+   "S",
+   "[sly] [fast] Join Secret Santa! Send ONE ten-dollar gift, get thirty-six back!"
+  ],
+  [
+   "P",
+   "[happy] Thirty-six? Wow! You go first!"
+  ],
+  [
+   "S",
+   "[confused] Me?"
+  ],
+  [
+   "P",
+   "[sweetly] Great! You send ME thirty-six gifts... and I mail you one. Same deal!"
+  ],
+  [
+   "S",
+   "[nervous] That's not how it... wait a second."
+  ],
+  [
+   "P",
+   "[innocent] Oh, that's exactly how it works. Somebody's always at the bottom."
+  ],
+  [
+   "S",
+   "[furious] I'M the bottom?!"
+  ],
+  [
+   "P",
+   "[happy] Merry Christmas! Gift number one, please!"
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "thirty-six",
+   "name": "impact",
+   "gain": 0.3
+  },
+  {
+   "line": 2,
+   "frac": 0.0,
+   "name": "boing",
+   "gain": 0.3
+  },
+  {
+   "line": 4,
+   "word": "wait",
+   "name": "scratch",
+   "gain": 0.3
+  },
+  {
+   "line": 6,
+   "frac": 0.5,
+   "name": "wahwah",
+   "gain": 0.35
+  },
+  {
+   "line": 7,
+   "frac": 0.3,
+   "name": "ding",
+   "gain": 0.25
+  }
+ ],
+ "sources": "FTC and BBB warnings on 'Secret Sister'/'Secret Santa' gift exchanges (pyramid schemes; USPS: illegal chain letters)",
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "call",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "bright": 1.2,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug",
+   "bg2": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright2": 1.2,
+   "hook": null,
+   "caller": "CALLER: \"SECRET SANTA CLUB\"",
+   "p": "happy"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.28,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 0,
+   "from": 0.55,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.2,
+   "r_peek": true,
+   "s": "sly",
+   "r": "sideeye",
+   "msg": "\"SEND 1 GIFT, GET 36!\"",
+   "msg_at": 0.1
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.77,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.2,
+   "r_peek": true,
+   "s": "angry",
+   "r": "smug"
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.33,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.67,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.2,
+   "r_peek": true,
+   "s": "panic",
+   "r": "smug"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 4,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 5,
+   "from": 0.55,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 6,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.2,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug"
+  },
+  {
+   "line": 7,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.6,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  }
+ ]
+}

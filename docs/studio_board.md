@@ -38,6 +38,7 @@
 | Financier | BK-15 Spend $100K a Day, Never Run Out | 1-dek 08:00 | 1-dek 18:00 | rejada (draft 4176b9e3, trig_01WDDaTA…) |
 | Rocco | A2 "He Visited Pump 7 Every Night" (sirli odat hikoyasi #2 — A1 g'olib formati; 3 AI-kadr + Pixabay) | 30-noy 01:00 | 30-noy 19:00 | rejada (draft 234f87bf, trig_0163Ke1h…) |
 | Rocco | RC-01 Scammer Calls a Detective (2D, Buffer'dan ko'chirildi) | 1-dek 13:00 | 1-dek 19:00 | rejada (draft e1eca323, trig_01Jtb6QD…) |
+| Rocco | RC-26 "POV: The Secret Santa Scam Backfires" (plan backfires #2 — RC-24 g'olib formati; 2 yangi 2D joy) | 2-dek 07:00 | 2-dek 13:00 | rejada (draft 488a693f, trig_014Erp1h…) |
 | Rocco | RC-02 $1,000 by Mistake (2D, Buffer'dan) | 2-dek 13:00 | 2-dek 19:00 | rejada (draft 7cbe2135, trig_01LGeJMK…) |
 | Rocco | RC-03 QR Code in a Box (2D, Buffer'dan) | 3-dek 13:00 | 3-dek 19:00 | rejada (draft 3c8ab42e, trig_011ZJGT4…) |
 
