@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    64.4 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -15.1 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.1 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -15.0 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 12.9 Mbit/s, 41.9s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": ".976,\n \"rechecked_ok\": [],\n \"missing\": [\n  \"the mall\"\n ],\n \"extra\": [\n  \"them all\"\n ],\n \"heard\": \"More than $13 billion online in one day Black Friday according to Adobe up 11% from last year now turn it into one dollar bills six inches each lay them end to end out of them all out of the country around the whole planet around the earth 50 times or skip the earth Aim it at the moon. You get there five times. That's to the moon and back. More than two and a half times. Meanwhile, I bought one coffee machine on sale. Very proud. And every bit of it was one little tap at a time, adding up to...\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "e country. Around the whole planet\n 5  18.80s range=13.7 st  gap=0.38  ok  | Around the Earth fifty times!\n 6  21.33s range=19.7 st  gap=0.34  ok  | Or skip the Earth. Aim it at the Moon. You get there five ti\n 7  26.47s range=22.3 st  gap=0.68  ok  | That's to the Moon and back. More than two and a half times.\n 8  31.60s range=22.3 st  gap=0.56  ok  | Meanwhile, I bought one coffee machine. On sale. Very proud.\n 9  36.60s range=18.3 st  gap=0.75  ok  | And every bit of it was one little tap at a time, adding up \n10  41.33s range=   - st  gap=-  ok  | \n{\"median_f0\": 192.1, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/buck/b17/bk17_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "ok  0.66  (layout 0.87, palette 0.32, tone 0.76)  vs buck_bk13_cyber_monday_100_a_day.mp4\nFAIL  0.73  (layout 0.90, palette 0.46, tone 0.84)  vs buck_bk14_rigged_coin_bet.mp4\nFAIL  0.71  (layout 0.84, palette 0.51, tone 0.76)  vs buck_bk15_100k_a_day_forever.mp4\nFAIL  0.72  (layout 0.96, palette 0.36, tone 0.80)  vs buck_bk16_holiday_275b_stack.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "31 hard cuts (ffmpeg scene>0.22) in 41.9 s = 1.4 s/cut (need >= 20); engine planned 28"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "bk17_qcspec.json                   words 103 scenes 10 broll 9 look fx        line2 \"black\" end \"\"\nbk16_qcspec.json                   words  92 scenes 10 broll 7 look fx        line2 \"that's\" end \"\"\nbk10_qcspec.json                   words  52 scenes  6 broll 5 look fx        line2 \"that's\" end \"\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 18% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.53, \"motion1\": 0.118, \"title_block\": 0.3} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "MIXED  seam 0.139  hist 0.202  luma_jump 0.048  (41.9 s)"
+ },
+ "15_competitors": {
+  "status": "PASS",
+  "note": "2 fresh benchmark(s) ['EpTFo_wkNwA', 'siIMLJRNM0c'] (need >= 2 analysed in docs/competitor_watch.md in the last 7 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.33 vs our '$275 Billion in $100 Bills Reaches Space' (80 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks (3 hook varianti: raqam/savol/paradoks, raqam tanlandi), viral-youtube-shorts (loop, 42 s), viral-captions-and-ctas (tavsif 1-qator savol), dataviz (masofa raqamlari), animation-direction (cutaway tempi ASL 1.75 s), viral-video-decomposer (EpTFo/siIMLJ benchmark); ishlatilmadi: blender-* (Buck kutubxonasi tayyor), cartoon-3d-short (Buck formati boshqa)"
+ },
+ "verdict": "PASS"
+}

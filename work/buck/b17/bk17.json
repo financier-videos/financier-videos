@@ -63,7 +63,7 @@
   "b17_bills",
   "b17_road",
   "b17_moon",
-  "b17_laptop"
+  "b17_boxes"
  ],
  "hot": [
   "BILLION",
@@ -169,6 +169,20 @@
    }
   },
   {
+   "kind": "host",
+   "line": 0,
+   "from": 0.67,
+   "buck": {
+    "mood": "happy",
+    "h": 1300,
+    "y": 1.04
+   },
+   "_auto": true,
+   "bg": "/tmp/fin/bg/bank/b17_bills.mp4",
+   "bg_start": 0.5,
+   "dim": 20
+  },
+  {
    "kind": "kinetic",
    "line": 1,
    "from": 0,
@@ -188,9 +202,23 @@
      ]
     }
    ],
-   "bg": "/tmp/fin/bg/b17/b17_laptop.mp4",
+   "bg": "/tmp/fin/bg/b17/b17_boxes.mp4",
    "bg_start": 1.0,
    "dim": 30
+  },
+  {
+   "kind": "host",
+   "line": 1,
+   "from": 0.267,
+   "buck": {
+    "mood": "happy",
+    "h": 1300,
+    "y": 1.04
+   },
+   "_auto": true,
+   "bg": "/tmp/fin/bg/bank/b17_road.mp4",
+   "bg_start": 2.8,
+   "dim": 20
   },
   {
    "kind": "host",
@@ -201,8 +229,8 @@
     "h": 1300,
     "y": 1.04
    },
-   "bg": "/tmp/fin/bg/b17/b17_laptop.mp4",
-   "bg_start": 6.0,
+   "bg": "/tmp/fin/bg/b17/b17_boxes.mp4",
+   "bg_start": 0.2,
    "dim": 20
   },
   {
@@ -236,6 +264,20 @@
    }
   },
   {
+   "kind": "host",
+   "line": 2,
+   "from": 0.247,
+   "buck": {
+    "mood": "sideeye",
+    "h": 1300,
+    "y": 1.04
+   },
+   "_auto": true,
+   "bg": "/tmp/fin/bg/bank/b17_moon.mp4",
+   "bg_start": 5.1,
+   "dim": 20
+  },
+  {
    "kind": "kinetic",
    "line": 2,
    "from": 0.6,
@@ -253,6 +295,20 @@
    ],
    "bg": "/tmp/fin/bg/b17/b17_road.mp4",
    "bg_start": 1.0,
+   "dim": 20
+  },
+  {
+   "kind": "host",
+   "line": 2,
+   "from": 0.78,
+   "buck": {
+    "mood": "sideeye",
+    "h": 1300,
+    "y": 1.04
+   },
+   "_auto": true,
+   "bg": "/tmp/fin/bg/bank/b17_boxes.mp4",
+   "bg_start": 0.2,
    "dim": 20
   },
   {
@@ -274,6 +330,20 @@
    "bg": "/tmp/fin/bg/b17/b17_highway.mp4",
    "bg_start": 1.0,
    "dim": 25
+  },
+  {
+   "kind": "host",
+   "line": 3,
+   "from": 0.248,
+   "buck": {
+    "mood": "point",
+    "h": 1300,
+    "y": 1.04
+   },
+   "_auto": true,
+   "bg": "/tmp/fin/bg/bank/b17_highway.mp4",
+   "bg_start": 4.699999999999999,
+   "dim": 20
   },
   {
    "kind": "host",
@@ -317,6 +387,20 @@
     "h": 560,
     "mood": "shocked"
    }
+  },
+  {
+   "kind": "host",
+   "line": 4,
+   "from": 0.45,
+   "buck": {
+    "mood": "shocked",
+    "h": 1300,
+    "y": 1.04
+   },
+   "_auto": true,
+   "bg": "/tmp/fin/bg/bank/b17_earth.mp4",
+   "bg_start": 2.0,
+   "dim": 20
   },
   {
    "kind": "kinetic",
@@ -364,6 +448,20 @@
    }
   },
   {
+   "kind": "host",
+   "line": 5,
+   "from": 0.653,
+   "buck": {
+    "mood": "happy",
+    "h": 1300,
+    "y": 1.04
+   },
+   "_auto": true,
+   "bg": "/tmp/fin/bg/bank/b17_bills.mp4",
+   "bg_start": 4.299999999999999,
+   "dim": 20
+  },
+  {
    "kind": "kinetic",
    "line": 6,
    "from": 0,
@@ -386,6 +484,20 @@
    "bg": "/tmp/fin/bg/b17/b17_moon.mp4",
    "bg_start": 6.0,
    "dim": 25
+  },
+  {
+   "kind": "host",
+   "line": 6,
+   "from": 0.247,
+   "buck": {
+    "mood": "happy",
+    "h": 1300,
+    "y": 1.04
+   },
+   "_auto": true,
+   "bg": "/tmp/fin/bg/bank/b17_road.mp4",
+   "bg_start": 1.5999999999999979,
+   "dim": 20
   },
   {
    "kind": "host",
@@ -423,6 +535,20 @@
    "bg": "/tmp/fin/bg/b17/b17_coffee.mp4",
    "bg_start": 0.5,
    "dim": 15
+  },
+  {
+   "kind": "host",
+   "line": 7,
+   "from": 0.247,
+   "buck": {
+    "mood": "sideeye",
+    "h": 1300,
+    "y": 1.04
+   },
+   "_auto": true,
+   "bg": "/tmp/fin/bg/bank/b17_moon.mp4",
+   "bg_start": 3.8999999999999986,
+   "dim": 20
   },
   {
    "kind": "host",
@@ -467,6 +593,53 @@
     "h": 560,
     "mood": "sly"
    }
+  },
+  {
+   "kind": "host",
+   "line": 8,
+   "from": 0.275,
+   "buck": {
+    "mood": "smug",
+    "h": 1300,
+    "y": 1.04
+   },
+   "_auto": true,
+   "bg": "/tmp/fin/bg/bank/b17_boxes.mp4",
+   "bg_start": 0.2,
+   "dim": 20
+  },
+  {
+   "kind": "kinetic",
+   "line": 8,
+   "from": 0.507,
+   "y": 0.22,
+   "words": [
+    {
+     "t": "ONE TAP",
+     "size": 150,
+     "c": [
+      80,
+      200,
+      120
+     ]
+    },
+    {
+     "t": "AT A TIME",
+     "size": 110
+    }
+   ],
+   "bg": "/tmp/fin/bg/b17/b17_cartphone.mp4",
+   "bg_start": 4.0,
+   "dim": 20,
+   "buck": {
+    "x": 0.82,
+    "y": 0.99,
+    "h": 560,
+    "mood": "sly"
+   },
+   "cont": true,
+   "_auto": true,
+   "hook": null
   },
   {
    "kind": "kinetic",

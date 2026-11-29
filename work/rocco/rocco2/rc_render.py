@@ -200,6 +200,15 @@ def char3d(im, who, cx, feet_y, height, mood, talk, t, flip=False, pose=None):
 
 BUCK3D = os.environ.get("FIN_BUCK3D_DIR", "/tmp/buck3d")  # assets/buck3d_v3.tar + buck3d_v3_talk.tar extracted (15 fps loops, t1..t3 = mouth)
 _BK = {}
+if not os.path.isdir(BUCK3D) or not os.path.exists(os.path.join(BUCK3D, "happy_00.webp")):  # 2026-11-29: BK-17 1st render had NO Buck (silent skip)
+    _bt = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "..", "assets")
+    try:
+        import tarfile; os.makedirs(BUCK3D, exist_ok=True)
+        for _t in ("buck3d_v3.tar", "buck3d_v3_talk.tar"):
+            with tarfile.open(os.path.join(_bt, _t)) as _tf: _tf.extractall(BUCK3D)
+        print(f"NOTE: Buck library was missing - extracted assets/buck3d_v3*.tar to {BUCK3D}", file=sys.stderr)
+    except Exception as _e:
+        print(f"WARNING: Buck sprites not found in {BUCK3D} ({_e}) - Buck will NOT be drawn", file=sys.stderr)
 
 
 def buck(im, cx, feet_y, height, mood="happy", talk=0.0, t=0.0, flip=False, shadow=True):

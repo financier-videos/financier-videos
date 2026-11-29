@@ -19,8 +19,8 @@ shots = [
     {"kind": "kinetic", "line": 0, "from": 0, "y": 0.2, "words": [{"t": "$13,000,000,000+", "size": 120, "c": Y, "at": 0.0}], "bg": G + "b17_bills.mp4", "bg_start": 0.5, "dim": 35},
     {"kind": "kinetic", "line": 0, "from": 0.4, "y": 0.2, "words": [{"t": "IN ONE DAY", "size": 140, "c": GR, "at": 0.0}], "bg": G + "b17_cartphone.mp4", "bg_start": 1.0, "dim": 25, "buck": bk("shocked")},
     # 1: what it is
-    {"kind": "kinetic", "line": 1, "from": 0, "y": 0.22, "words": [{"t": "BLACK FRIDAY 2026", "size": 110}, {"t": "+11%", "size": 170, "c": GR}], "bg": G + "b17_laptop.mp4", "bg_start": 1.0, "dim": 30},
-    host(1, 0.6, "point", "b17_laptop.mp4", 6.0),
+    {"kind": "kinetic", "line": 1, "from": 0, "y": 0.22, "words": [{"t": "BLACK FRIDAY 2026", "size": 110}, {"t": "+11%", "size": 170, "c": GR}], "bg": G + "b17_boxes.mp4", "bg_start": 1.0, "dim": 30},
+    host(1, 0.6, "point", "b17_boxes.mp4", 0.2),
     # 2: the bill
     {"kind": "kinetic", "line": 2, "from": 0, "y": 0.22, "words": [{"t": "$1 BILL", "size": 130, "c": Y}, {"t": "6.14 INCHES", "size": 110}], "bg": G + "b17_bills.mp4", "bg_start": 5.0, "dim": 40, "buck": bk("sideeye")},
     {"kind": "kinetic", "line": 2, "from": 0.6, "y": 0.2, "words": [{"t": "END TO END", "size": 130, "c": WH}], "bg": G + "b17_road.mp4", "bg_start": 1.0, "dim": 20},
@@ -43,7 +43,7 @@ shots = [
     {"kind": "kinetic", "line": 8, "from": 0.72, "y": 0.2, "words": [{"t": "$13,000,000,000+", "size": 120, "c": Y, "at": 0.0}], "bg": G + "b17_bills.mp4", "bg_start": 0.5, "dim": 35}]
 spec = {"topline": [{"t": "BLACK FRIDAY 2026 · ONLINE · USA", "at": 0}], "id": "BK-17", "title": "Black Friday's $13 Billion Reaches the Moon 5 Times",
         "brand": ["FINANCIER", Y], "tail": 0.6, "speed": 1.2, "amb": "room", "grade": "cool",
-        "lines": lines, "pool": ["b17_highway", "b17_earth", "b17_bills", "b17_road", "b17_moon", "b17_laptop"], "hot": ["BILLION", "EARTH", "MOON", "COFFEE", "TAP"], "cap_y": 0.93,
+        "lines": lines, "pool": ["b17_highway", "b17_earth", "b17_bills", "b17_road", "b17_moon", "b17_boxes"], "hot": ["BILLION", "EARTH", "MOON", "COFFEE", "TAP"], "cap_y": 0.93,
         "sfx": [{"line": 0, "frac": 0.0, "name": "impact", "gain": 0.32}, {"line": 2, "frac": 0.6, "name": "whip", "gain": 0.25},
                 {"line": 3, "frac": 0.0, "name": "riser", "gain": 0.25}, {"line": 4, "frac": 0.0, "name": "subboom", "gain": 0.35},
                 {"line": 5, "frac": 0.4, "name": "whip", "gain": 0.3}, {"line": 7, "frac": 0.2, "name": "boing", "gain": 0.28}],
