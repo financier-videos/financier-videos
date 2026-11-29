@@ -156,10 +156,12 @@
    "by": "session 01MWGZtb7",
    "yt": {
     "postId": "55473278-970b-41df-be2f-9f179e9aaf5c",
-    "revision": "727caef2",
-    "publishAt": "2026-11-29T14:00:00Z",
-    "status": "standing permission; publish 29-noy 08:00Z (send_later)",
-    "scheduledFor_set": "2026-11-26T18:40Z"
+    "revision": "56cd98ee",
+    "publishAt": "2026-11-29T17:00:00Z",
+    "status": "completed (scheduledPublishAt to verify)",
+    "scheduledFor_set": "2026-11-26T18:40Z",
+    "videoId": "cqh8Lst_WAA",
+    "url": "https://www.youtube.com/watch?v=cqh8Lst_WAA"
    }
   }
  ],
