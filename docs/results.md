@@ -169,3 +169,19 @@ Adobe Black Friday 2026 HAQIQIY raqami 18:20Z da hali indekslanmagan (WebSearch)
 vidIQ: 236 → 226 kr (renewable 21-dek).
 Instagram financier424 (21–28-noy): 42 follower (−1), views 2,868, reach 2,240 (kecha 3,133 / 2,457). IG Reel: BK-11 DgS4vwhhwAX (financier424), SoL#4 DgS4zxIzy7J (redfrocco).
 XULOSA: (1) Financier "sovuq"dan birinchi chiqish — cancel_sub (skit + aniq $21 raqami, sarlavhada "It Begged" hazili) 24 soatda 414. Bu "skit TO'XTATILDI" qaroriga zid dalil: sabab format emas, "sarlavhada raqam + hissiyotli burilish" bo'lishi mumkin — 1 ta nuqta, isbot emas. (2) BK-11 4.4 soatda 1 — eski Mj7LU_swigY bilan BIR XIL sarlavha; YouTube dublikat deb bostirayotgan bo'lishi ehtimoli. 29-noy C da 24 soatlik raqam bilan tasdiqlash. (3) Rocco sekin, lekin barqaror o'sish.
+
+## 2026-11-29 23:25 Toshkent (18:25 UTC) — C ishi, vidiq_user_videos (Financier 5 + Rocco 5 kredit)
+| chiqqan (UTC) | video | 28-noy 18:25 | 29-noy 18:25 | farq |
+|---|---|---|---|---|
+| 11-27 18:00 | I Tried to Cancel a $21 Subscription. It Begged. (cancel_sub, skit) | 414 | **421** (48 soat) | +7 — to'xtadi |
+| 11-28 19:00 | $27 Billion Is Sitting in Junk Drawers (junk_drawer) | — | 50 (23 soat) | o'rta |
+| 11-27 13:00 | Black Friday Spends $149,306 Every Second (BK-12) | 23 | 27 | +4 |
+| 11-28 14:00 | How Long to Earn $1 Billion at Minimum Wage? (BK-11) | 1 | **4** (28 soat) | o'lik — dublikat gipotezasi 2-nuqta |
+| 11-29 14:00 | $275 Billion in $100 Bills Reaches Space (BK-16) | — | **1** (4.4 soat) | o'lik start (dublikat yo'q!) |
+| 11-26 12:00 | How a Fake '50% Off' Tag Is Made (U-5) | 10 | 11 | +1 |
+| 11-24 15:00 | The $10 Bill Dies First | 131 | 133 | +2 |
+Navbat: BK-17 wM4qEQe1APg 29-noy 19:00Z, BK-13 7LxvbZzReH4 30-noy 13:00Z (private-scheduled ✅). post_list 27-noy–5-dek: 11 completed, failed 0.
+Rocco YouTube: RC-24 Refund Trick 95 (10.4 soat), A1 163, P1#3 44, SoL#4 17, RC-23 15, D1 9, **RC-25 IcKDZit0blI 0 (4.4 soat)** — 3 soat keyin bir xil video cqh8Lst_WAA yuklangan (hozir private). "Hi Mom" 1,213.
+Instagram financier424 (22–29-noy): 42 follower (0), views 2,254, reach 1,815 (kecha 2,868 / 2,240 — pasaymoqda). Shu ishda IG Reel: BK-16, junk_drawer (financier424); RC-24, RC-25 (redfrocco).
+vidIQ: **91 kr** (41 renewable + 50 add-on), yangilanish 21-dek — B'dagi 186 dan −95 (studiya: 3 rasm 36 kr + boshqalar). 22 kunga kuniga ≤4 kr.
+XULOSA: (1) DUBLIKAT GIPOTEZASI kuchaydi: bir xil videoning ikkinchi nusxasi yuklangan ikkala holatda ham (BK-11 → 4/28 soat; RC-25 → 0/4.4 soat) asl video o'lik start oldi. Mj7LU_swigY va cqh8Lst_WAA ni Studio'da O'CHIRISH kerak (private qilish yetmayapti ko'rinadi) — Shohjahon. (2) BK-16 (dublikatsiz, masshtab yo'nalishi) ham 4.4 soatda 1 — Financier kanali hali sovuq; masshtab g'oliblari (22-noy) qaytmayapti. (3) cancel_sub 421 da to'xtadi; Rocco RC-24 "backfire" eng tez start — seriya to'g'ri.
