@@ -30,7 +30,7 @@
 | Rocco | RC-25 "Penny Gives a Scammer Her Password" (Penny Plays Dumb 3; hook qayta kesildi) | ✅ 29-noy 15:27 (10:27Z, B — draft yo'q edi) | 29-noy 19:00 | ✅ IcKDZit0blI (private, scheduledPublishAt 14:00Z ✅, 11 teg update_video bilan) |
 | Financier | BK-16 $275B in $100 Bills Reaches Space (Adobe prognozi, masshtab) | ✅ 28-noy 09:59 (04:59Z, A) | 29-noy 19:00 | ✅ EOHrJ-0o4Ic (private, scheduledPublishAt 29-noy 14:00Z + 11 teg tasdiqlandi) |
 | Financier | BK-17 Black Friday's $13 Billion Reaches the Moon 5 Times (Adobe HAQIQIY BF >$13B, +11%; masofa masshtabi) | ✅ 29-noy ~10:00 (05:00Z, A) | 30-noy 00:00 (29-noy 19:00Z) | ✅ wM4qEQe1APg (post completed; scheduledPublishAt B'da tekshiriladi) |
-| Financier | BK-13 Cyber Monday $15.1B at $100/day | 29-noy 21:00 | 30-noy 18:00 | rejada |
+| Financier | BK-13 Cyber Monday $15.1B at $100/day | ✅ 29-noy 21:10 | 30-noy 18:00 | ✅ 7LxvbZzReH4 |
 | Financier | BK-14 Rigged Coin Bet (Penney's game — YANGI format: matematik o'yin, teal grade, 100% yangi footage) | 1-dek 08:00 | 1-dek 18:00 | rejada (draft 017b2e5b, trig_01EiZkUJ…) |
 | Financier | BK-15 Spend $100K a Day, Never Run Out (strategiya №1, cool grade, yangi footage) | 1-dek 12:00 | 1-dek 22:00 | rejada (draft 4176b9e3, trig_01WDDaTA…) |
 | Rocco | RC-01 Scammer Calls a Detective (2D, Buffer'dan ko'chirildi) | 1-dek 13:00 | 1-dek 19:00 | rejada (draft e1eca323, trig_01Jtb6QD…) |
