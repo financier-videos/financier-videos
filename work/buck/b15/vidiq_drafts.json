@@ -1,10 +1,11 @@
 {
  "BK-15": {
-  "file": "buck_bk15_100k_a_day_forever.mp4",
-  "uploadId": "50120454-ec8c-432c-b924-b47dac7e0b88",
+  "file": "buck_bk15_100k_a_day_forever_hookfix.mp4",
+  "uploadId": "3fbbd354-0bb9-43da-bd8a-bc7a343de315",
   "postId": "4176b9e3-7114-4fcd-9c05-d5d65d65a021",
-  "revision": "3d502eb1",
+  "revision": "cb36ee8b",
   "publishAt": "2026-12-01T13:00:00Z",
-  "publish_trigger": "trig_01WDDaTAdKwUBwL1oPAvj6Ys"
+  "publish_trigger": "trig_01WDDaTAdKwUBwL1oPAvj6Ys",
+  "media_swapped": "2026-11-30 04:40Z (hook punch recut; teglar draftda)"
  }
 }

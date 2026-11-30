@@ -192,3 +192,8 @@ O'LCHOV: 30-noy C — BK-17 24 soatlik ko'rishi vs BK-16 (balandlik) va BK-12 (p
 O'RGANILDI: (1) RC-25 doskada 'rejada' turgan, lekin hech kim draft yaratmagan — trigger yo'q video jimgina o'tkazib yuboriladi. (2) draft_create'dagi teglar YouTube'ga tushmaydi (draft_update'dagilar tushadi). (3) Qotgan ochilishni qayta render qilmasdan 1.2 s ffmpeg punch-out + qizil alert bilan tuzatish mumkin: motion 0.06→0.174.
 O'ZGARTIRILDI: RC-25 hook qayta kesildi, sarlavha 90 ballik variantga; QC vositalari Rocco rc spec'larini o'qiydi.
 O'LCHOV: 30-noy C — RC-25 24 soatlik ko'rishi va swipe vs RC-23/RC-24 (hook re-cut ta'siri).
+
+## 2026-11-30 A (09:19 Toshkent)
+O'RGANILDI: navbatdagi Financier videolar (BK-13/14/15) hammasi hook_check FAIL bilan turgan; BK-13 shu holatda yuklangan. Hook recut faqat hook'ni tuzatadi — empty_panel (tekis kartochka) qayta renderni talab qiladi.
+O'ZGARTIRILDI: BK-15 hook recut (gamma ko'tarish + punch zoom) → draft media almashtirildi; BK-14 ushlandi.
+O'LCHOV: 1-dek C — BK-15 (hookfix) vs BK-13 (FAIL holatda) 24 soatlik ko'rish va swipe.

@@ -8,6 +8,12 @@
 - Hajm: Financier ≤2 chiqish/kun, oraliq ≥5 soat, bir vaqtda ≤1 yuklash (23–24-noy burst kanalni sovutdi). Sprint 'kuniga 8' — Shohjahon tasdig'iga.
 - BK-14 (Rigged Coin Bet) BK-15 dan keyinga; tiklanish o'lchovi: BK-11/BK-13/BK-15 24 soatda ≥100.
 
+## Haftalik qaror (2026-11-30, dushanba A; dalil: docs/results_2026-11-29.md)
+- TO'XTATILDI: Rocco D1 "firibgar tan olishi" (9 ko'rish); Buck "sekundiga raqam" skeleti (BK-12 27) — ulkan raqam faqat masofa/vaqt masshtabida.
+- KUCHAYTIRILDI: Financier "skit + aniq kundalik raqam" (cancel_sub 421) → 2 davomi (3-dek dan); Rocco A1 sirli odat hikoyasi (163) + "plan backfires" (RC-24 95/9 soat) → SERIYA.
+- YANGI SINOV: Financier skit #2 (masalan "The Free Trial That Charged Me $89", FTC negative option manbasi bilan) — 72 soatda cancel_sub bilan solishtirish.
+- Natija tekshiruvi: 2026-12-03 C.
+
 ## Haftalik qaror (2026-11-25)
 - TO'XTATILDI: Rocco 3D GPU epizodlar; Buck chalk/receipt/stamp/versus (trendsiz); burst yuklash.
 - KUCHAYTIRILDI: Buck Time Ladder / hypothetical (BK-03 887, BK-11 sinovda); Rocco Penny Plays Dumb seriyasi (RC-05 1,298 → RC-23), Scam or Legit (#1 345 → #2, #3).
@@ -34,8 +40,8 @@
 | Financier | BK-16 $275B in $100 Bills Reaches Space (Adobe prognozi, masshtab) | ✅ 28-noy 09:59 (04:59Z, A) | 29-noy 19:00 | ✅ EOHrJ-0o4Ic (private, scheduledPublishAt 29-noy 14:00Z + 11 teg tasdiqlandi) |
 | Financier | BK-17 Black Friday's $13 Billion Reaches the Moon 5 Times (Adobe HAQIQIY BF >$13B, +11%; masofa masshtabi) | ✅ 29-noy ~10:00 (05:00Z, A) | 30-noy 00:00 (29-noy 19:00Z) | ✅ wM4qEQe1APg (post completed; scheduledPublishAt B'da tekshiriladi) |
 | Financier | BK-13 Cyber Monday $15.1B at $100/day | ✅ 29-noy 21:10 | 30-noy 18:00 | ✅ 7LxvbZzReH4 |
-| Financier | BK-14 Rigged Coin Bet (Penney's game) | 2-dek 08:00 | 2-dek 18:00 | rejada (draft 017b2e5b, trig_01EiZkUJ… — QAROR 27-noy C bo'yicha BK-15 dan keyinga surildi) |
-| Financier | BK-15 Spend $100K a Day, Never Run Out | 1-dek 08:00 | 1-dek 18:00 | rejada (draft 4176b9e3, trig_01WDDaTA…) |
+| Financier | BK-14 Rigged Coin Bet (Penney's game) | 2-dek 08:00 | 2-dek 18:00 | rejada (draft 017b2e5b, trig_01EiZkUJ… — QAROR 27-noy C bo'yicha BK-15 dan keyinga surildi) — ❌ 30-noy A: hookfix tayyor (buck_bk14_rigged_coin_bet_hookfix.mp4, hook WARN), lekin 1.6–2.4 s tekis ko'k kartochka (empty_panel 42%) + craps stoli kadri (qimor tasviri) → draft media ALMASHTIRILMADI; 1-dek A/B da qayta render (pool) shart |
+| Financier | BK-15 Spend $100K a Day, Never Run Out | 1-dek 08:00 | 1-dek 18:00 | rejada (draft 4176b9e3, trig_01WDDaTA…) — 30-noy A: media hookfix bilan almashtirildi (upload 3fbbd354, revision cb36ee8b, publishAt 13:00Z, 11 teg draftda; hook FAIL→WARN) |
 | Rocco | A2 "He Visited Pump 7 Every Night" (sirli odat hikoyasi #2 — A1 g'olib formati; 3 AI-kadr + Pixabay) | ✅ 30-noy 01:02 | 30-noy 19:00 | ✅ 4UyApABjn0Y (private, scheduledPublishAt 14:00Z, teglar bor — tasdiqlandi) |
 | Rocco | RC-01 Scammer Calls a Detective (2D, Buffer'dan ko'chirildi) | 1-dek 13:00 | 1-dek 19:00 | rejada (draft e1eca323, trig_01Jtb6QD…) |
 | Rocco | RC-26 "POV: The Secret Santa Scam Backfires" (plan backfires #2 — RC-24 g'olib formati; 2 yangi 2D joy) | 2-dek 07:00 | 2-dek 13:00 | rejada (draft 488a693f, trig_014Erp1h…) |
@@ -62,6 +68,7 @@
 ## Nazoratchi jurnali
 | Sana | Ishga tushish | Slotlar | QC/bg | Publish | Tadqiqot | Izohlar | IG | Hisobot | Izoh |
 |---|---|---|---|---|---|---|---|---|---|
+| 2026-11-30 | A 09:19 (vazifa) | ✅ 30-noy: Financier BK-13 13:00Z (1/2; 2-slot ataylab bo'sh — 15_competitors benchmark eskirgan, kredit 81, skit #2 3-dek ga); Rocco A2 14:00Z | ✅ BK-15 hookfix (hook FAIL→WARN, qolgan FAIL: freshness/benchmark — protsedura; empty_panel 29% = osmon kadri, ko'z bilan ko'rildi); ❌ BK-14 empty_panel 42% | ✅ post_list 29-noy–5-dek: 5 completed, failed 0 | — (kredit tejaldi; WebSearch B da) | — (B/C) | ❌ BK-17/A2 Reel — B/C | — (C) | BK-13 13:00Z QC FAIL holatda (studiya yuklagan) — C da natija; vidIQ 81 kr |
 | 2026-11-29 | C 23:19 (vazifa) | ✅ Financier 29-noy 2/2 (BK-16 public 14:00Z, BK-17 19:00Z); 30-noy BK-13 13:00Z private-scheduled; Rocco RC-24 + RC-25 public | — (yangi render yo'q; studiya A2/RC-26 render qildi) | ✅ post_list 27-noy–5-dek: 11 completed, failed 0 | ✅ results.md 29-noy (10 kr), IG insights | — (kredit 91: izoh skani tejaldi; user_videos commentCount yangi 0) | ✅ Reel: BK-16 DgVdlHPPXQk, junk_drawer DgVdlI9syvi (financier424); RC-24 DgVdrrLq-Gl, RC-25 DgVdoXFoPLI (redfrocco), AI belgisi | ✅ push + xabar | ❌ DUBLIKAT=o'lik start 2-nuqta (RC-25 0/4.4 soat, BK-11 4/28 soat) — Studio'da o'chirish Shohjahonga; ❌ vidIQ 91 kr (≤4/kun) |
 | 2026-11-29 | B 15:19 (vazifa) | ✅ Financier 29-noy 2/2 (BK-16 14:00Z, BK-17 19:00Z); 30-noy BK-13 (trigger 16:00Z); Rocco: RC-24 08:00Z + RC-25 14:00Z (oraliq 6 soat) | ✅ RC-25 qc PASS (hook 0.174, title 90); bg — eski 2D joylar (yangi render yo'q) | ✅ RC-25 completed + scheduledPublishAt tasdiqlandi; post_list failed 0 | ✅ yangiliklar 2 WebSearch (Shorts originallik, Adobe Cyber Monday $15.1B prognozi); ❌ raqobatchi: youtube.com tarmoqda yopiq, vidIQ krediti tejaldi | ✅ Financier: yangi tashqi izoh yo'q (5 kr) | ❌ BK-16 Reel ≥16:00Z, BK-17 ≥21:00Z, RC-25 ≥16:00Z — C | — (C) | voice/prosody/script_check rc spec; vidIQ 201 → 186 kr |
 | 2026-11-29 | A 09:18 (vazifa) | ✅ 29-noy: BK-16 14:00Z + BK-17 19:00Z (2/2, oraliq 5 soat); 30-noy: BK-13 (trigger 16:00Z yuklaydi) | ✅ BK-17 qc PASS (1-render Buck'siz chiqdi → tuzatildi; empty_panel 40%→18%), bg_reuse 0% | ✅ BK-17 completed; post_list failed 0 | ✅ Adobe haqiqiy BF >$13B (+11%, Retail Dive), Thanksgiving $7.1B; Cyber Monday prognozi $15.1B | — (B/C) | ❌ BK-16 Reel ≥16:00Z, BK-17 Reel ≥21:00Z (B/C) | — (C) | qc_gate 7c_own_title_dup (backlog DUBLIKAT tepasi); rc_render Buck kutubxonasini o'zi ochadi; vidIQ 221 → 211 kr |
