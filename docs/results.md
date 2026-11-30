@@ -197,6 +197,6 @@ XULOSA: (1) DUBLIKAT GIPOTEZASI kuchaydi: bir xil videoning ikkinchi nusxasi yuk
 | 11-27 18:00 | I Tried to Cancel a $21 Subscription. It Begged. | 421 | 421 | 0 |
 | 11-27 13:00 | Black Friday Spends $149,306 Every Second (BK-12) | 27 | 27 | 0 |
 post_list 29-noy–5-dek: 5 completed, failed 0. Rocco raqamlari bu ishda olinmadi (RC-25 24 soatlik tasdig'i — 1-dek C). IG insights tejaldi (5 kr).
-IG Reel: A2 "Pump 7" (redfrocco, AI belgisi). BK-13 Reel QO'YILMADI — qc FAIL video (faqat PASS videolar Reel bo'ladi).
+IG Reel: A2 "Pump 7" DgYCnCxJXHX (redfrocco, AI belgisi). BK-13 Reel QO'YILMADI — qc FAIL video (faqat PASS videolar Reel bo'ladi).
 vidIQ: 81 → 76 kr.
 XULOSA: (1) Financier ketma-ket 4 yangi video (BK-11, BK-16, BK-17, BK-13) 0–6 ko'rish — qc PASS (BK-16/17) ham, FAIL (BK-13) ham bir xil o'lik: sifat emas, kanal darajasi (feed test berilmayapti). 25-noydan beri faqat cancel_sub (skit) va junk_drawer (50) "tirik". (2) "Ulkan raqam masshtabi" yo'nalishi (27-noy qarori) 4 videoda 0–6 → bu yo'nalish hozir ishlamayapti; skit #2 sinovi (3-dek) ustuvor. (3) BK-15 (1-dek) va BK-14 (2-dek) ham masshtab/hypothetical — yuklashdan oldin qayta ko'rib chiqish taklifi Shohjahonga.
