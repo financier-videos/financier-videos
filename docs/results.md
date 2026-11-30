@@ -185,3 +185,18 @@ Rocco YouTube: RC-24 Refund Trick 95 (10.4 soat), A1 163, P1#3 44, SoL#4 17, RC-
 Instagram financier424 (22–29-noy): 42 follower (0), views 2,254, reach 1,815 (kecha 2,868 / 2,240 — pasaymoqda). Shu ishda IG Reel: BK-16, junk_drawer (financier424); RC-24, RC-25 (redfrocco).
 vidIQ: **91 kr** (41 renewable + 50 add-on), yangilanish 21-dek — B'dagi 186 dan −95 (studiya: 3 rasm 36 kr + boshqalar). 22 kunga kuniga ≤4 kr.
 XULOSA: (1) DUBLIKAT GIPOTEZASI kuchaydi: bir xil videoning ikkinchi nusxasi yuklangan ikkala holatda ham (BK-11 → 4/28 soat; RC-25 → 0/4.4 soat) asl video o'lik start oldi. Mj7LU_swigY va cqh8Lst_WAA ni Studio'da O'CHIRISH kerak (private qilish yetmayapti ko'rinadi) — Shohjahon. (2) BK-16 (dublikatsiz, masshtab yo'nalishi) ham 4.4 soatda 1 — Financier kanali hali sovuq; masshtab g'oliblari (22-noy) qaytmayapti. (3) cancel_sub 421 da to'xtadi; Rocco RC-24 "backfire" eng tez start — seriya to'g'ri.
+
+## 2026-11-30 23:25 Toshkent (18:25 UTC) — C ishi, vidiq_user_videos (faqat Financier 5 kr; Rocco tejaldi — kredit 81)
+| chiqqan (UTC) | video | 29-noy 18:25 | 30-noy 18:25 | farq |
+|---|---|---|---|---|
+| 11-30 13:00 | Spend Cyber Monday's $15 Billion at $100 a Day (BK-13; QC FAIL holatda yuklangan) | — | **0** (5.4 soat) | o'lik start; teglar 6 ta (draftdagi 11 emas), sarlavhada #shorts |
+| 11-29 19:00 | Black Friday's $13 Billion Reaches the Moon 5 Times (BK-17, qc PASS) | — | **3** (23 soat) | o'lik |
+| 11-29 14:00 | $275 Billion in $100 Bills Reaches Space (BK-16, qc PASS) | 1 | **6** (28 soat) | o'lik |
+| 11-28 19:00 | $27 Billion Is Sitting in Junk Drawers | 50 | 56 | +6 |
+| 11-28 14:00 | How Long to Earn $1 Billion at Minimum Wage? (BK-11) | 4 | 6 | +2 |
+| 11-27 18:00 | I Tried to Cancel a $21 Subscription. It Begged. | 421 | 421 | 0 |
+| 11-27 13:00 | Black Friday Spends $149,306 Every Second (BK-12) | 27 | 27 | 0 |
+post_list 29-noy–5-dek: 5 completed, failed 0. Rocco raqamlari bu ishda olinmadi (RC-25 24 soatlik tasdig'i — 1-dek C). IG insights tejaldi (5 kr).
+IG Reel: A2 "Pump 7" (redfrocco, AI belgisi). BK-13 Reel QO'YILMADI — qc FAIL video (faqat PASS videolar Reel bo'ladi).
+vidIQ: 81 → 76 kr.
+XULOSA: (1) Financier ketma-ket 4 yangi video (BK-11, BK-16, BK-17, BK-13) 0–6 ko'rish — qc PASS (BK-16/17) ham, FAIL (BK-13) ham bir xil o'lik: sifat emas, kanal darajasi (feed test berilmayapti). 25-noydan beri faqat cancel_sub (skit) va junk_drawer (50) "tirik". (2) "Ulkan raqam masshtabi" yo'nalishi (27-noy qarori) 4 videoda 0–6 → bu yo'nalish hozir ishlamayapti; skit #2 sinovi (3-dek) ustuvor. (3) BK-15 (1-dek) va BK-14 (2-dek) ham masshtab/hypothetical — yuklashdan oldin qayta ko'rib chiqish taklifi Shohjahonga.
