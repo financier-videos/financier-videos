@@ -3,6 +3,9 @@
 ## QOIDA: PUBLISH EGASI (2026-11-29, RC-25 dublikati sabab)
 - Holat ustunida `trig_…` bo'lgan video — studiya sessiyasining plan publish'i. A/B/C sessiyalar uni O'ZI YUKLAMAYDI (draft null ko'rinsa ham): faqat board'ga izoh yozadi. Har yuklashdan oldin vidiq_user_videos (barcha statuslar) — shu sarlavha/mavzu bor bo'lsa, yuklama.
 
+## QAROR 2026-11-30 (Shohjahon: 'o'zing top va qil') — docs/analysis_2026-11-30.md
+- BK 'ulkan raqam' shabloni SK-2 natijasigacha (4-dek C) TO'XTATILDI; 1-dek slotida SK-2 gym skit. BK-14 (2-dek, o'yin formati) qoladi.
+
 ## QAROR 2026-11-27 C (docs/analysis_2026-11-27.md)
 - Financier yo'nalishi: ULKAN RAQAM MASSHTABI (trend + $ mlrd/trln → sekundiga/kuniga/qancha vaqt). G'oliblar 773–1,310; skit/sent/tarix/mystery ≤35 — TO'XTATILDI.
 - Hajm: Financier ≤2 chiqish/kun, oraliq ≥5 soat, bir vaqtda ≤1 yuklash (23–24-noy burst kanalni sovutdi). Sprint 'kuniga 8' — Shohjahon tasdig'iga.
@@ -41,7 +44,7 @@
 | Financier | BK-17 Black Friday's $13 Billion Reaches the Moon 5 Times (Adobe HAQIQIY BF >$13B, +11%; masofa masshtabi) | ✅ 29-noy ~10:00 (05:00Z, A) | 30-noy 00:00 (29-noy 19:00Z) | ✅ wM4qEQe1APg (post completed; scheduledPublishAt B'da tekshiriladi) |
 | Financier | BK-13 Cyber Monday $15.1B at $100/day | ✅ 29-noy 21:10 | 30-noy 18:00 | ✅ 7LxvbZzReH4 |
 | Financier | BK-14 Rigged Coin Bet (Penney's game) | 2-dek 08:00 | 2-dek 18:00 | rejada (draft 017b2e5b, trig_01EiZkUJ…) — ✅ 30-noy B: QAYTA RENDER v2 (buck_bk14_rigged_coin_bet_v2.mp4: yangi Pixabay pool — tanga/shaxmat/hamyon/karusel, ruletka/zar/craps YO'Q; hook PASS luma0 0.42; empty_panel 42%→24% (tangalar klipining gradient foni, ko'z bilan ko'rildi); voice/prosody/LUFS PASS); draft media almashtirildi (upload 0bab839f, rev df33d6b4, publishAt 2-dek 13:00Z, 11 teg draftda). Qolgan qc FAIL: 15_competitors (benchmark protsedurasi) — 1-dek A da |
-| Financier | BK-15 Spend $100K a Day, Never Run Out | 1-dek 08:00 | 1-dek 18:00 | rejada (draft 4176b9e3, trig_01WDDaTA…) — 30-noy A: media hookfix bilan almashtirildi (upload 3fbbd354, revision cb36ee8b, publishAt 13:00Z, 11 teg draftda; hook FAIL→WARN) |
+| Financier | SK-2 My Gym Costs Me $17 Per Visit. I Did the Math. (skit #2, cancel_sub formati; BK-15 o'rniga — docs/analysis_2026-11-30.md) | 1-dek 08:00 | 1-dek 18:00 | rejada (draft 4176b9e3 rev 349c4218, trig_01WDDaTA… — draft_get yangi revisionni oladi; qc: hook WARN, empty_panel 20% (real xona kadri), 15_competitors protsedura FAIL) · BK-15 navbatdan chiqarildi (upload 3fbbd354) |
 | Rocco | A2 "He Visited Pump 7 Every Night" (sirli odat hikoyasi #2 — A1 g'olib formati; 3 AI-kadr + Pixabay) | ✅ 30-noy 01:02 | 30-noy 19:00 | ✅ 4UyApABjn0Y (private, scheduledPublishAt 14:00Z, teglar bor — tasdiqlandi) |
 | Rocco | RC-01 Scammer Calls a Detective (2D, Buffer'dan ko'chirildi) | 1-dek 13:00 | 1-dek 19:00 | rejada (draft e1eca323, trig_01Jtb6QD…) |
 | Rocco | RC-26 "POV: The Secret Santa Scam Backfires" (plan backfires #2 — RC-24 g'olib formati; 2 yangi 2D joy) | 2-dek 07:00 | 2-dek 13:00 | rejada (draft 488a693f, trig_014Erp1h…) |

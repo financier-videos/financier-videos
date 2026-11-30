@@ -1,0 +1,11 @@
+{
+ "SK-2": {
+  "file": "buck_sk2_gym_17_per_visit.mp4",
+  "uploadId": "3a3dfa60-229e-4770-8687-63587490d6af",
+  "postId": "4176b9e3-7114-4fcd-9c05-d5d65d65a021",
+  "revision": "349c4218",
+  "publishAt": "2026-12-01T13:00:00Z",
+  "publish_trigger": "trig_01WDDaTAdKwUBwL1oPAvj6Ys (BK-15 trigger; draft media/title/text/tags replaced 2026-11-30 ~19:10Z)",
+  "note": "BK-15 draft reused for SK-2. BK-15 itself (upload 3fbbd354, file buck_bk15_100k_a_day_forever_hookfix.mp4) is unscheduled - needs a new draft_create later."
+ }
+}
