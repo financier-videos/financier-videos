@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    42.4 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.8 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.2 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.6 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 10.3 Mbit/s, 34.7s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 1.0,\n \"rechecked_ok\": [],\n \"missing\": [],\n \"extra\": [],\n \"heard\": \"Ten bucks a bet. Coin flips. You pick first. You pick heads, heads, tails. I pick tails, heads, heads. First one to show up wins. And I win three games out of four. Here's the trick. Your heads, heads, only wins if it lands first. Any later, a tails came right before it. That's my combo. I finish first. A hundred games. You win 25? I win 75. You're down $500 on a perfectly fair coin. So, ten bucks a bet. You pick first.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "nfident] First one to show up wins. And I win three games\n 4  11.29s range=14.9 st  gap=0.28  ok  | [deadpan] Here's the trick. Your heads-heads only wins if it\n 5  16.07s range=15.6 st  gap=0.51  ok  | [fast] Any later, a tails came right before it. That's my co\n 6  21.43s range=18.0 st  gap=0.2  ok  | [happy] A hundred games. You win twenty-five. I win seventy-\n 7  25.57s range=13.4 st  gap=0.33  ok  | [smug] You're down five hundred dollars. On a perfectly fair\n 8  29.68s range=26.5 st  gap=0.6  ok  | [whisper] So... ten bucks a bet. You pick first.\n{\"median_f0\": 200.7, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "buck_bk14_rigged_coin_bet_v2_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "SKIP",
+  "note": "no --prev videos given (pass the last 4 videos of this channel)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "23 hard cuts (ffmpeg scene>0.22) in 34.7 s = 1.5 s/cut (need >= 17); engine planned 22"
+ },
+ "12_script": {
+  "status": "SKIP",
+  "note": "no --prev-specs (pass the last 4 specs of this channel)"
+ },
+ "14_empty_panel": {
+  "status": "FAIL",
+  "note": "FAIL: largest one-colour flat area 24% of the frame (limit 20%); 1 frame(s) over: 1.4s=24%"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.42, \"motion1\": 0.113, \"title_block\": 0.05} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.167  hist 0.890  luma_jump 0.144  (34.7 s)"
+ },
+ "15_competitors": {
+  "status": "FAIL",
+  "note": "0 fresh benchmark(s) [] (need >= 2 analysed in docs/competitor_watch.md in the last 7 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.20 vs our 'The Penny Cost 4 Cents to Make' (83 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks, visual_hook/hook_check, hook_punch_recut, pixabay_bg + kadr ko'rigi, add_cutaways pool, voice_check, prosody, loop_seam; ishlatilmadi: vidIQ broll (kredit 81, \u22644/kun), image_generate (to'xtatilgan)"
+ },
+ "verdict": "FAIL"
+}

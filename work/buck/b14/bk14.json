@@ -65,10 +65,10 @@
  "cap_y": 0.93,
  "pool": [
   "b14_coin",
-  "b14_carnival",
-  "b14_piggy",
-  "b14_dice_cube",
-  "b14_carousel"
+  "b14_chess",
+  "b14_bench",
+  "b14_coins",
+  "b14_wallet"
  ],
  "sfx": [
   {
@@ -117,7 +117,7 @@
      "size": 110
     }
    ],
-   "bg": "/tmp/fin/bg/b14/coin.mp4",
+   "bg": "/tmp/fin/bg/b14/coins.mp4",
    "bg_start": 1.0
   },
   {
@@ -139,8 +139,8 @@
      "size": 100
     }
    ],
-   "bg": "/tmp/fin/bg/b14/dice_cube.mp4",
-   "bg_start": 0.5
+   "bg": "/tmp/fin/bg/b14/wallet.mp4",
+   "bg_start": 3.0
   },
   {
    "kind": "kinetic",
@@ -157,7 +157,7 @@
      ]
     }
    ],
-   "bg": "/tmp/fin/bg/b14/ludo.mp4",
+   "bg": "/tmp/fin/bg/b14/math.mp4",
    "bg_start": 1.0
   },
   {
@@ -175,7 +175,7 @@
      ]
     }
    ],
-   "bg": "/tmp/fin/bg/b14/roulette.mp4",
+   "bg": "/tmp/fin/bg/b14/coins.mp4",
    "bg_start": 1.0
   },
   {
@@ -203,27 +203,13 @@
   {
    "kind": "host",
    "line": 2,
-   "from": 0.202,
-   "buck": {
-    "mood": "happy",
-    "h": 1300,
-    "y": 1.04
-   },
-   "_auto": true,
-   "bg": "/tmp/fin/bg/bank/b14_piggy.mp4",
-   "bg_start": 0.5,
-   "dim": 20
-  },
-  {
-   "kind": "host",
-   "line": 2,
    "from": 0.45,
    "buck": {
     "mood": "sly",
     "h": 1300,
     "y": 1.04
    },
-   "bg": "/tmp/fin/bg/b14/carnival.mp4",
+   "bg": "/tmp/fin/bg/b14/carousel.mp4",
    "bg_start": 1.0,
    "dim": 20,
    "prop": "3 OUT OF 4"
@@ -247,47 +233,22 @@
      "size": 90
     }
    ],
-   "bg": "/tmp/fin/bg/b14/piggy.mp4",
+   "bg": "/tmp/fin/bg/b14/chess.mp4",
    "bg_start": 1.0
   },
   {
    "kind": "host",
    "line": 3,
-   "from": 0.239,
+   "from": 0.27,
    "buck": {
     "mood": "sideeye",
     "h": 1300,
     "y": 1.04
    },
    "_auto": true,
-   "bg": "/tmp/fin/bg/bank/b14_dice_cube.mp4",
-   "bg_start": 2.8,
+   "bg": "/tmp/fin/bg/bank/b14_bench.mp4",
+   "bg_start": 0.5,
    "dim": 20
-  },
-  {
-   "kind": "kinetic",
-   "line": 3,
-   "from": 0.442,
-   "words": [
-    {
-     "t": "H H",
-     "size": 160,
-     "c": [
-      255,
-      205,
-      60
-     ]
-    },
-    {
-     "t": "ONLY ON FLIPS 1-2",
-     "size": 90
-    }
-   ],
-   "bg": "/tmp/fin/bg/b14/piggy.mp4",
-   "bg_start": 1.0,
-   "cont": true,
-   "_auto": true,
-   "hook": null
   },
   {
    "kind": "host",
@@ -327,21 +288,21 @@
   {
    "kind": "host",
    "line": 4,
-   "from": 0.202,
+   "from": 0.243,
    "buck": {
     "mood": "happy",
     "h": 1300,
     "y": 1.04
    },
    "_auto": true,
-   "bg": "/tmp/fin/bg/bank/b14_carousel.mp4",
-   "bg_start": 5.1,
+   "bg": "/tmp/fin/bg/bank/b14_coins.mp4",
+   "bg_start": 2.8,
    "dim": 20
   },
   {
    "kind": "kinetic",
    "line": 4,
-   "from": 0.373,
+   "from": 0.448,
    "words": [
     {
      "t": "T  H H",
@@ -372,7 +333,7 @@
     "h": 1300,
     "y": 1.04
    },
-   "bg": "/tmp/fin/bg/b14/roulette.mp4",
+   "bg": "/tmp/fin/bg/b14/coins.mp4",
    "bg_start": 4.0,
    "dim": 20,
    "prop": "T + HH"
@@ -426,8 +387,8 @@
     "h": 1300,
     "y": 1.04
    },
-   "bg": "/tmp/fin/bg/b14/dice_cube.mp4",
-   "bg_start": 3.0,
+   "bg": "/tmp/fin/bg/b14/coins.mp4",
+   "bg_start": 6.0,
    "dim": 20
   },
   {
@@ -455,15 +416,15 @@
   {
    "kind": "host",
    "line": 6,
-   "from": 0.256,
+   "from": 0.27,
    "buck": {
     "mood": "smug",
     "h": 1300,
     "y": 1.04
    },
    "_auto": true,
-   "bg": "/tmp/fin/bg/bank/b14_coin.mp4",
-   "bg_start": 2.3999999999999995,
+   "bg": "/tmp/fin/bg/bank/b14_wallet.mp4",
+   "bg_start": 5.1,
    "dim": 20
   },
   {
@@ -475,7 +436,7 @@
     "h": 1300,
     "y": 1.04
    },
-   "bg": "/tmp/fin/bg/b14/carnival.mp4",
+   "bg": "/tmp/fin/bg/b14/bench.mp4",
    "bg_start": 6.0,
    "dim": 20,
    "prop": "FAIR COIN"
@@ -499,27 +460,27 @@
      "size": 100
     }
    ],
-   "bg": "/tmp/fin/bg/b14/coin.mp4",
+   "bg": "/tmp/fin/bg/b14/coins.mp4",
    "bg_start": 1.0
   },
   {
    "kind": "host",
    "line": 7,
-   "from": 0.289,
+   "from": 0.383,
    "buck": {
     "mood": "happy",
     "h": 1300,
     "y": 1.04
    },
    "_auto": true,
-   "bg": "/tmp/fin/bg/bank/b14_carnival.mp4",
-   "bg_start": 4.699999999999999,
+   "bg": "/tmp/fin/bg/bank/b14_coin.mp4",
+   "bg_start": 2.3999999999999995,
    "dim": 20
   },
   {
    "kind": "kinetic",
    "line": 7,
-   "from": 0.533,
+   "from": 0.708,
    "words": [
     {
      "t": "$10",
@@ -535,25 +496,11 @@
      "size": 100
     }
    ],
-   "bg": "/tmp/fin/bg/b14/coin.mp4",
+   "bg": "/tmp/fin/bg/b14/coins.mp4",
    "bg_start": 1.0,
    "cont": true,
    "_auto": true,
    "hook": null
-  },
-  {
-   "kind": "host",
-   "line": 7,
-   "from": 0.889,
-   "buck": {
-    "mood": "happy",
-    "h": 1300,
-    "y": 1.04
-   },
-   "_auto": true,
-   "bg": "/tmp/fin/bg/bank/b14_piggy.mp4",
-   "bg_start": 2.0,
-   "dim": 20
   }
  ]
 }
