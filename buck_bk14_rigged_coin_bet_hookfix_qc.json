@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "FAIL",
+  "note": "engine changed since render with re-render required: VIZUAL HOOK: 3 portlagan video birinchi 3 s tahlili (vidIQ, 40 kr), o'zimizning 15 video o'lchandi \u2014 Rocco ochilishlari qotgan (P1#4, RC-25 FAIL), Financier 1-kadrlari xira va rasm da'voni isbotlamaydi. Qoida + 8 tur + navbatdagi 9 videoga aniq hook: docs/visual_hook.md; engine/hook_check.py + qc_gate 16-qadam; night_order BUYURTMA 10"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "size    41.2 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 96000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  WARN sample rate  96000  (expected 44100 or 48000)  -> loudness.py --sample-rate 48000\n  PASS loudness     -14.5 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -2.6 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  13 checks, 0 failed, 2 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.4 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 8.9 Mbit/s, 38.9s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.986,\n \"rechecked_ok\": [],\n \"missing\": [\n  \"bet\"\n ],\n \"extra\": [\n  \"bat\"\n ],\n \"heard\": \"Ten bucks a bat, coin flips, you pick first, you pick heads, heads, tails, I pick tails, heads, heads. First one to show up wins, and I win three games out of four. Here's the trick. Your heads, heads, only wins if it lands first. Any later, a Tails came right before it. That's my combo. I finish first. A hundred games, you win 25, I win 75. You're down 500 dollars on a perfectly fair coin. So, ten bucks a bet, you pick first.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "fident] First one to show up wins. And I win three games\n 4  11.07s range=17.1 st  gap=0.73  ok  | [deadpan] Here's the trick. Your heads-heads only wins if it\n 5  16.50s range=15.7 st  gap=0.59  ok  | [fast] Any later, a tails came right before it. That's my co\n 6  22.93s range=20.4 st  gap=0.43  ok  | [happy] A hundred games. You win twenty-five. I win seventy-\n 7  27.71s range=18.5 st  gap=0.75  ok  | [smug] You're down five hundred dollars. On a perfectly fair\n 8  32.79s range=25.0 st  gap=0.6  ok  | [whisper] So... ten bucks a bet. You pick first.\n{\"median_f0\": 162.2, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "buck_bk14_rigged_coin_bet_hookfix_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "WARN",
+  "note": "dark/dull frames - brighten bg or less b-roll dimming"
+ },
+ "10_look": {
+  "status": "SKIP",
+  "note": "no --prev videos given (pass the last 4 videos of this channel)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "26 hard cuts (ffmpeg scene>0.22) in 38.9 s = 1.5 s/cut (need >= 19); engine planned 25"
+ },
+ "12_script": {
+  "status": "SKIP",
+  "note": "no --prev-specs (pass the last 4 specs of this channel)"
+ },
+ "14_empty_panel": {
+  "status": "FAIL",
+  "note": "FAIL: largest one-colour flat area 42% of the frame (limit 20%); 1 frame(s) over: 1.6s=42%"
+ },
+ "16_visual_hook": {
+  "status": "WARN",
+  "note": "{\"luma0\": 0.37, \"motion1\": 0.21, \"title_block\": 0.56} | WARN: WARN first frame dim; WARN a flat title block covers the centre of frame 1"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.263  hist 0.862  luma_jump 0.204  (38.9 s)"
+ },
+ "15_competitors": {
+  "status": "FAIL",
+  "note": "0 fresh benchmark(s) [] (need >= 2 analysed in docs/competitor_watch.md in the last 7 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.20 vs our 'The Penny Cost 4 Cents to Make' (83 own titles)"
+ },
+ "13_skills_line": {
+  "status": "FAIL",
+  "note": "no --skills \"Skillar: ...; ishlatilmadi: ... (sababi)\""
+ },
+ "verdict": "FAIL"
+}

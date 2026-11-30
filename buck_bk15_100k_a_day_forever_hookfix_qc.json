@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "FAIL",
+  "note": "engine changed since render with re-render required: VIZUAL HOOK: 3 portlagan video birinchi 3 s tahlili (vidIQ, 40 kr), o'zimizning 15 video o'lchandi \u2014 Rocco ochilishlari qotgan (P1#4, RC-25 FAIL), Financier 1-kadrlari xira va rasm da'voni isbotlamaydi. Qoida + 8 tur + navbatdagi 9 videoga aniq hook: docs/visual_hook.md; engine/hook_check.py + qc_gate 16-qadam; night_order BUYURTMA 10"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "size    32.0 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 96000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  WARN sample rate  96000  (expected 44100 or 48000)  -> loudness.py --sample-rate 48000\n  PASS loudness     -14.6 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -2.8 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  13 checks, 0 failed, 2 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.4 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 8.1 Mbit/s, 33.2s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 1.0,\n \"rechecked_ok\": [],\n \"missing\": [],\n \"extra\": [],\n \"heard\": \"$1 billion. Spend $100 grand a day. $100,000 every single day. Cars, jets, whatever. Spoiler, you never run out. Ever. Park the billion somewhere boring. 4% a year. That's 40 million a year. 109,000 a day. You spend 100, the billion makes 109. Every year you end up richer than you started. So, 1 billion, 100 grand a day.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "=0.69  ok  | [confident] Spoiler: you never run out. Ever.\n 4  11.57s range= 9.3 st  gap=0.56  ok  | [deadpan] Park the billion somewhere boring. Four percent a \n 5  15.43s range=15.5 st  gap=0.38  ok  | [shocked] That's forty million a year. A hundred and nine th\n 6  20.71s range=13.9 st  gap=0.36  ok  | [smug] You spend a hundred. The billion makes a hundred and \n 7  24.50s range=16.9 st  gap=0.24  ok  | [happy] Every year you end up richer than you started.\n 8  28.00s range=13.0 st  gap=0.65  ok  | [whisper] So... one billion. A hundred grand a day.\n{\"median_f0\": 175.0, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 100"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "buck_bk15_100k_a_day_forever_hookfix_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "SKIP",
+  "note": "no --prev videos given (pass the last 4 videos of this channel)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "22 hard cuts (ffmpeg scene>0.22) in 33.2 s = 1.5 s/cut (need >= 16); engine planned 24"
+ },
+ "12_script": {
+  "status": "SKIP",
+  "note": "no --prev-specs (pass the last 4 specs of this channel)"
+ },
+ "14_empty_panel": {
+  "status": "FAIL",
+  "note": "FAIL: largest one-colour flat area 29% of the frame (limit 20%); 3 frame(s) over: 9.7s=29%, 15.2s=29%, 26.3s=29%"
+ },
+ "16_visual_hook": {
+  "status": "WARN",
+  "note": "{\"luma0\": 0.39, \"motion1\": 0.123, \"title_block\": 0.59} | WARN: WARN first frame dim; WARN a flat title block covers the centre of frame 1"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "MIXED  seam 0.130  hist 0.484  luma_jump 0.056  (33.2 s)"
+ },
+ "15_competitors": {
+  "status": "FAIL",
+  "note": "0 fresh benchmark(s) [] (need >= 2 analysed in docs/competitor_watch.md in the last 7 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.17 vs our 'I Tried to Spend Elon Musk's $869 Billion' (83 own titles)"
+ },
+ "13_skills_line": {
+  "status": "FAIL",
+  "note": "no --skills \"Skillar: ...; ishlatilmadi: ... (sababi)\""
+ },
+ "verdict": "FAIL"
+}
