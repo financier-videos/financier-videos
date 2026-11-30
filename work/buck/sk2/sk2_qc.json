@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    61.0 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -13.9 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -1.3 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -13.8 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 12.4 Mbit/s, 41.2s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.947,\n \"rechecked_ok\": [],\n \"missing\": [\n  \"costs\",\n  \"that's workout\"\n ],\n \"extra\": [\n  \"cost\",\n  \"mmm\",\n  \"for\"\n ],\n \"heard\": \"My gym cost me $17 per visit. Welcome back. It's been nine days. I was busy. Ooh. Busy doing. What? Mmm. Thinking about you? That'll be $70. $70 a month. For visits. The ten visit pass is ten bucks a visit. Shh. Don't tell the others. A real study. Members paying over 70 a month went about four times. Over 17 a visit. See you in January. You'll see my money. Not me.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "h] Seventy a month. Four visits...\n 8  22.37s range= 7.5 st  gap=0.14  ok  | [excited] That's seventeen fifty a workout!\n 9  24.55s range= 8.9 st  gap=0.29  ok  | [flat] The ten-visit pass is ten bucks a visit.\n10  27.22s range=15.7 st  gap=0.66  ok  | [whispering] Shh. Don't tell the others.\n11  29.56s range=13.1 st  gap=0.27  ok  | [sighs] A real study: members paying over seventy a month we\n12  37.01s range=10.6 st  gap=0.05  ok  | [cheerful] See you in January!\n13  38.28s range= 7.1 st  gap=0.41  ok  | [pause] [deadpan] You'll see my money. Not me.\n{\"median_f0\": 222.6, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/buck/sk2/sk2_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "FAIL  0.87  (layout 0.93, palette 0.77, tone 0.90)  vs 2026-11-25_cancel_c02.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "20 hard cuts (ffmpeg scene>0.22) in 41.2 s = 2.1 s/cut (need >= 20); engine planned 28"
+ },
+ "12_script": {
+  "status": "SKIP",
+  "note": "no --prev-specs (pass the last 4 specs of this channel)"
+ },
+ "14_empty_panel": {
+  "status": "FAIL",
+  "note": "FAIL: largest one-colour flat area 20% of the frame (limit 20%); 1 frame(s) over: 8.6s=20%"
+ },
+ "16_visual_hook": {
+  "status": "WARN",
+  "note": "{\"luma0\": 0.44, \"motion1\": 0.115, \"title_block\": 0.57} | WARN: WARN a flat title block covers the centre of frame 1"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.244  hist 0.651  luma_jump 0.157  (41.2 s)"
+ },
+ "15_competitors": {
+  "status": "FAIL",
+  "note": "1 fresh benchmark(s) ['vcPnUMJNdkw'] (need >= 2 analysed in docs/competitor_watch.md in the last 7 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.25 vs our 'Guess What a 1% Fee Costs You' (83 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: results.md tahlili (cancel_sub g'olib formati), comedy.md, script_rules comedy_skit, eleven_v3 ikki ovoz, pixabay_bg + kadr ko'rigi, qc_gate; ishlatilmadi: vidIQ (kredit 71)"
+ },
+ "verdict": "FAIL"
+}

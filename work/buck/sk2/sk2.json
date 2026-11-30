@@ -1,0 +1,248 @@
+{
+ "format": "short",
+ "sfx": true,
+ "look": "fullbleed",
+ "grade": "warm",
+ "captions": "words",
+ "headline": "hook",
+ "auto_shots": 1.8,
+ "auto_pool": "scene",
+ "structure": "comedy_skit",
+ "source": "Source: DellaVigna & Malmendier, American Economic Review (2006)",
+ "sources": "DellaVigna, S. & Malmendier, U. (2006) 'Paying Not to Go to the Gym', American Economic Review 96(3): 694-719 - members choosing a flat monthly fee over $70 attend on average 4.3 times per month, paying over $17 per expected visit though a 10-visit pass cost $10 per visit. Skit dialogue is fictional.",
+ "buck_voice": {
+  "variant": "D",
+  "model": "eleven_v3",
+  "settings": {
+   "speed": 1.1
+  }
+ },
+ "voices": {
+  "guest": {
+   "voice_id": "cgSgspJ2msm6clMCkdW9",
+   "label": "Gym (Jessica, ElevenLabs premade)",
+   "model": "eleven_v3",
+   "settings": {
+    "speed": 1.05
+   }
+  }
+ },
+ "benchmarks": [
+  "Ay5tJcVRfuo - own winner cancel_sub (421/24h while channel cold): two voices, clingy service, absurd escalation, dry tag",
+  "vcPnUMJNdkw - absurd escalation, punch every ~3 s, cold open"
+ ],
+ "source_titles": [],
+ "scenes": [
+  {
+   "text": "My gym costs me $17. Per visit.",
+   "say": "[outraged] My gym costs me seventeen dollars. Per visit.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/cash.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner"
+   },
+   "head": "MY GYM: $17 PER VISIT",
+   "sfx": [
+    "impact@0.0"
+   ]
+  },
+  {
+   "text": "Welcome back! It's been... nine days!",
+   "say": "[cheerful] Welcome back! It's been... nine days!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/alarm.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest"
+  },
+  {
+   "text": "I was busy.",
+   "say": "[defensive] I was busy.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/snow.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "Busy doing what?",
+   "say": "[curious, rising] Ooh? Busy doing... WHAT?",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/kettle_forest.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "boing@0.2"
+   ]
+  },
+  {
+   "text": "Thinking about you.",
+   "say": "[mumbling] Thinking about you.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/pizza.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner",
+    "act": "shrug",
+    "act_at": 0.0
+   }
+  },
+  {
+   "text": "Aww! That'll be $70.",
+   "say": "[delighted] Aww! That'll be seventy dollars.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/wallet.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "cash@0.5"
+   ]
+  },
+  {
+   "text": "Seventy a month. Four visits...",
+   "say": "[slowly, doing math] Seventy a month. Four visits...",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/calc3.mp4",
+     "at": 0.0,
+     "start": 2
+    }
+   ],
+   "mascot": {
+    "mood": "confused",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "That's $17.50 a workout!",
+   "say": "[excited] That's seventeen fifty a workout!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/cash.mp4",
+     "at": 0.0,
+     "start": 2
+    }
+   ],
+   "voice": "guest",
+   "stat": "$17.50"
+  },
+  {
+   "text": "The 10-visit pass is $10 a visit.",
+   "say": "[flat] The ten-visit pass is ten bucks a visit.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/kettle_forest.mp4",
+     "at": 0.0,
+     "start": 6
+    }
+   ],
+   "mascot": {
+    "mood": "angry",
+    "pos": "corner",
+    "act": "doubletake",
+    "act_at": 0.0
+   }
+  },
+  {
+   "text": "Shh. Don't tell the others.",
+   "say": "[whispering] Shh. Don't tell the others.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/alarm.mp4",
+     "at": 0.0,
+     "start": 3
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "wahwah@0.9"
+   ]
+  },
+  {
+   "text": "A real study: members paying $70+ a month went about 4 times. Over $17 a visit.",
+   "say": "[sighs] A real study: members paying over seventy a month went about four times. Over seventeen a visit.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/wallet.mp4",
+     "at": 0.0,
+     "start": 3
+    },
+    {
+     "broll": "/tmp/fin/bg/gym/cash.mp4",
+     "at": 1.4,
+     "start": 4
+    }
+   ],
+   "mascot": {
+    "mood": "sad",
+    "pos": "corner",
+    "act": "sigh",
+    "act_at": 0.0
+   },
+   "stat": "$17+/VISIT",
+   "show_source": true
+  },
+  {
+   "text": "See you in January!",
+   "say": "[cheerful] See you in January!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/fireworks.mp4",
+     "at": 0.0,
+     "start": 2
+    }
+   ],
+   "voice": "guest"
+  },
+  {
+   "text": "You'll see my money. Not me.",
+   "say": "[pause] [deadpan] You'll see my money. Not me.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/gym/snow.mp4",
+     "at": 0.0,
+     "start": 2
+    },
+    {
+     "broll": "/tmp/fin/bg/gym/wallet.mp4",
+     "at": 1.4,
+     "start": 6
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner",
+    "act": "deadpan",
+    "act_at": 0.4
+   }
+  }
+ ]
+}
