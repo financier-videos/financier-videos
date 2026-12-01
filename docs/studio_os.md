@@ -14,6 +14,8 @@ Kanallar: Financier (UC3URYtuy-f6c1fTNhesFkGA, Buck) va Red Flag Rocco (UCUyPbjs
 ## 0a. 14 KUNLIK TO'G'RILASH (2026-12-01, docs/analysis_2026-12-01.md — §0 dan USTUN)
 - Har kanal kuniga 1 Short (eng ko'pi 2), oraliq ≥5 soat. Faqat g'olib formatlar: Rocco — sirli odat hikoyasi (story_film) + "reja teskari chiqdi" sketch; Financier — Buck skit (ikki ovoz) + faqat 24 soatlik real trend raqam.
 - To'xtatilgan: D1 tan olish, BK "ulkan raqam" shabloni (SK-2 natijasigacha), Scam or Legit haftada ≤1.
+- 0-KADR QOIDASI (2026-12-01, g'olib/yutqazgan 1-soniya solishtiruvi — docs/analysis_2026-12-01.md §7): 0.00 s kadrida videoning BUTUN va'dasi katta matnda o'qiladi (masalan "I TRIED TO CANCEL. IT BEGGED.", "I WIN 3 OUT OF 4"). Taqiqlangan 0-kadrlar: "$0"/bo'sh hisoblagich, faqat kichik topline, qorong'i kadr matnsiz, matnsiz stok kadr. Yuklashdan oldin `ffmpeg -ss 0 -frames:v 1` bilan 0-kadrni O'ZING ko'r.
+- DUBLIKAT = O'LIK START: bir xil videoni (yoki bir xil sarlavhani) kanalga ikkinchi marta yuklama — RC-25 dublikati 0 ko'rish, BK-11 (Mj7LU dublikati) 6 ko'rish.
 - Birinchi soniya: 0.0 s da harakat + personaj yuzi + 3–5 so'zli katta matn; sarlavha = 1-kadr va'dasi. KPI: Shorts engaged/views ≥45% (24 soatda vidiq_channel_analytics filters=video==ID, metrics views,engagedViews). <30% ikki marta = format to'xtatiladi.
 
 ## 1. STRATEG (har ishga tushishda, 5 daqiqa)
