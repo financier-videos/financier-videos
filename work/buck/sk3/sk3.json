@@ -1,0 +1,219 @@
+{
+ "format": "short",
+ "sfx": true,
+ "look": "fullbleed",
+ "grade": "cool",
+ "captions": "words",
+ "headline": "hook",
+ "auto_shots": 1.8,
+ "auto_pool": "scene",
+ "structure": "comedy_skit",
+ "source": "Source: CFPB, Data Point: Checking Account Overdraft (2014)",
+ "sources": "CFPB 'Data Point: Checking account overdraft' (July 2014): median debit card transaction that leads to an overdraft fee is $24; typical overdraft fee $34; most repaid within 3 days. Skit dialogue is fictional.",
+ "buck_voice": {
+  "variant": "D",
+  "model": "eleven_v3",
+  "settings": {
+   "speed": 1.1
+  }
+ },
+ "voices": {
+  "guest": {
+   "voice_id": "onwK4e9ZLuTAKqWW03F9",
+   "label": "Bank (Daniel, ElevenLabs premade)",
+   "model": "eleven_v3",
+   "settings": {
+    "speed": 1.05
+   }
+  }
+ },
+ "benchmarks": [
+  "Ay5tJcVRfuo - own winner cancel_sub (421/24h while channel cold): two voices, clingy service, absurd escalation, dry tag",
+  "SK-2 _CX7XVfgIsQ - same format, gym"
+ ],
+ "source_titles": [],
+ "scenes": [
+  {
+   "text": "My $5 coffee cost me $39.",
+   "say": "[outraged] My five-dollar coffee cost me thirty-nine dollars.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk3/latte.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner"
+   },
+   "head": "MY $5 COFFEE COST $39",
+   "sfx": [
+    "impact@0.0"
+   ]
+  },
+  {
+   "text": "Hello! Your balance was $4.95.",
+   "say": "[polite] Hello! Your balance was four ninety-five.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk3/notif.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest"
+  },
+  {
+   "text": "So... you declined it?",
+   "say": "[hopeful] So... you declined it?",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk3/barista.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "mascot": {
+    "mood": "confused",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "Oh no! We approved it. Then charged you $34.",
+   "say": "[cheerful] Oh no! We approved it. Then charged you thirty-four.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/bank/pay_terminal.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk3/cup.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "voice": "guest",
+   "stat": "+$34",
+   "sfx": [
+    "cash@0.6"
+   ]
+  },
+  {
+   "text": "For five cents?!",
+   "say": "[outraged] For five cents?!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk3/shop.mp4",
+     "at": 0.0,
+     "start": 1
+    }
+   ],
+   "mascot": {
+    "mood": "angry",
+    "pos": "corner",
+    "act": "doubletake",
+    "act_at": 0.0
+   }
+  },
+  {
+   "text": "For your convenience!",
+   "say": "[warmly] For your convenience!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/bank/phone_scroll.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "boing@0.2"
+   ]
+  },
+  {
+   "text": "Can I return the coffee?",
+   "say": "[pleading] Can I return the coffee?",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk3/cup.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "mascot": {
+    "mood": "sad",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "You drank it. Want another one?",
+   "say": "[sweetly] You drank it. Want another one?",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk3/barista.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "wahwah@0.8"
+   ]
+  },
+  {
+   "text": "A real CFPB study: the typical overdraft fee was $34, often on a purchase of $24 or less.",
+   "say": "[sighs] A real C F P B study: the typical overdraft fee was thirty-four dollars, often on a purchase of twenty-four or less.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/bank/wallet_empty.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/bank/cash_count.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "mascot": {
+    "mood": "sad",
+    "pos": "corner",
+    "act": "sigh",
+    "act_at": 0.0
+   },
+   "stat": "$34 FEE",
+   "show_source": true
+  },
+  {
+   "text": "Enjoy your $39 coffee!",
+   "say": "[cheerful] Enjoy your thirty-nine dollar coffee!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk3/latte.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "voice": "guest"
+  },
+  {
+   "text": "It wasn't even a large.",
+   "say": "[pause] [deadpan] It wasn't even a large.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk3/cup.mp4",
+     "at": 0.0,
+     "start": 6
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner",
+    "act": "deadpan",
+    "act_at": 0.4
+   }
+  }
+ ]
+}
