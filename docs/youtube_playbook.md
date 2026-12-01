@@ -1,5 +1,5 @@
 # YOUTUBE PLAYBOOK — FINANCIER (moliya, AQSh auditoriyasi)
-Yangilangan: 2026-11-30 09:45 Toshkent (A ishi, vazifa sessiyasi). Bu hujjatni har bir YouTube agent ishga tushganda o'qiydi va yangilaydi. 200 qatordan oshmasin. Personaj qoidalari: `docs/youtube_character_buck.md`. Vazifa ko'rsatmasi: `docs/producer_task.md`.
+Yangilangan: 2026-12-01 15:55 Toshkent (B ishi, vazifa sessiyasi). Bu hujjatni har bir YouTube agent ishga tushganda o'qiydi va yangilaydi. 200 qatordan oshmasin. Personaj qoidalari: `docs/youtube_character_buck.md`. Vazifa ko'rsatmasi: `docs/producer_task.md`.
 
 ## 0. MAQSAD VA VAKOLAT
 - SHOHJAHON KO'RSATMASI (2026-11-18): kontentni Claude o'zi reja qiladi va o'zi chiqaradi, "ha"sini kutmaydi. Kuniga 2 Shorts + har 3 kunda 1 uzun video. Raqobatchilarni o'rganib eng zo'r bo'lish. Tomoshabin fikrini o'zi yig'adi. PROFESSIONAL MONTAJCHI darajasi.
@@ -183,6 +183,7 @@ Yangilangan: 2026-11-30 09:45 Toshkent (A ishi, vazifa sessiyasi). Bu hujjatni h
 - 2026-11-26 17:00 Toshkent (07:00 ET, vidIQ draft 1a8e0b9a; yuklash ≥26-noy 01:30 UTC) — "How a Fake '50% Off' Tag Is Made" (U-5, TREND) — 56 s, 11 sahna, 37 kesim — how_made 'Step 1/2/3' / kulgi ('price hits the gym', 'wearing a costume') + adolatsizlik / fullbleed cool / ochilish 'tag was born' + 50% OFF. FTC 16 CFR 233.1, MA 940 CMR 6.05, WalletHub 2025 (36%). voice_check raqamlar mos. Skillar: script_rules, hookscore 50.6, title.py 100, footage_bank+pixabay, competitor_watch, comedy, qc_gate; ishlatilmadi: find_broll, insert, beats.py.
 
 ## 10. O'RGANILGANLAR JURNALI (14 kundan eskisi xulosaga)
+- 2026-12-01 B (vazifa): 0-kadr ko'rigi — RC-26 kichik topline → katta va'da matni (TTS'siz), draft rev c3241768; dvigatel v6.19 (yo'q klip → exit 3); YPP 2027 (1-fev): yangi kanal Shorts yo'li 20M/90 kun — bizga 8,000 soat uzun video yo'li realroq; vidIQ 32 kr.
 - 2026-11-30 A (vazifa): BK-15 hook recut (FAIL→WARN) + draft media almashtirildi; BK-14 empty_panel 42% → qayta render (2-dek gacha); haftalik qaror: D1 va 'per second' to'xtatildi, skit + A1 hikoya + backfire kuchaytirildi; Financier 30-noy 2-slot bo'sh (benchmark eskirgan, kredit 81). Skillar: hook_punch_recut, hook_check, qc_gate, visual_hook; ishlatilmadi: viral-hooks/ssenariy (yangi ssenariy yo'q), graphify (o'zgarish faqat media).
 - 2026-11-29 B: RC-25 draftsiz qolgan edi → hook qayta kesildi (PASS), 'Penny Gives a Scammer Her Password', IcKDZit0blI 14:00Z. draft_create teglari yo'qoladi → update_video. QC vositalari rc spec'ni o'qiydi. Yangilik: Adobe Cyber Monday prognozi $15.1B (30-noy), Shorts originallik yangilanishi (okt-2026).
 - 2026-11-29 A: Adobe haqiqiy BF 2026 chiqdi (>$13B, +11%; Thanksgiving $7.1B) → BK-17 (29-noy 19:00Z). Saboq: yangi konteynerda /tmp/buck3d yo'q bo'lsa rc_render Buck'ni JIMGINA tashlab ketardi (1-render Buck'siz) — endi assets/buck3d_v3*.tar avtomatik ochiladi. Oq fonli klip (laptop) empty_panel 40% → konveyer klipi. qc_gate 7c_own_title_dup qo'shildi.

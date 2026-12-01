@@ -44,3 +44,9 @@ ERTAGA SINAYMIZ: Buck "you build it" zanjiri — 'How a gift card makes money' (
 Qo'shimcha raqamlar (27-noy 10:30Z): Yonside 'Black Friday Then Vs Now' qh-n-KXM6XU 11.4K / 14 soat, ER 14.9%; lifemem 'Grocery App Price Scam' xpSVELloBYc 183.7K, 6 s, 74 izoh.
 
 ## 2026-11-28 (B) — QILINMADI: Begofox (navbatdagi masshtab kanali) — youtube.com va skills.sh bu sessiya tarmog'ida yopiq, WebSearch kanalni topmadi; vidIQ kunlik byudjeti (≤13 kr) izohlarga sarflandi (10 kr). 29-noy B da vidIQ get_videos (5 kr) bilan.
+
+## 2026-12-01 B — brend moliya-komediya seriyalari (WebSearch; ko'rish raqami tasdiqlanmagan — youtube.com tarmoqda yopiq, vidIQ 32 kr)
+Wise "Don T. Overpay" (yashirin o'tkazma to'lovi — odam qiyofasidagi personaj, komediya ijodkori) va Acorns "Money Therapy" (mockumentary, haftalik epizod, IG/TikTok/YouTube).
+KUCHLI: abstrakt to'lov ko'rinadigan personajga aylanadi — gag vizual; seriya formati (qaytib keladigan qahramon).
+KUCHSIZ: reklama (brend ko'rinadi), raqam/manba kam; epizodlar uzun.
+ERTAGA SINAYMIZ: SK-4 da to'lov — alohida ovozli personaj ("THE FEE"), Buck reaksiya beradi (skill notes/2026-12-01_personified_fee_skit.md); 72 soatda SK-2/SK-3 bilan solishtirish.

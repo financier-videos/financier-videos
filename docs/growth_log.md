@@ -202,3 +202,8 @@ O'LCHOV: 1-dek C — BK-15 (hookfix) vs BK-13 (FAIL holatda) 24 soatlik ko'rish 
 O'RGANILDI: BK-13/14 dagi tekis kartochka sababi — yangi konteynerda /tmp fon kliplari yo'q, rc_render jim o'tkazib yuborgan; xato faqat render+TTS'dan keyin qc'da ko'ringan.
 O'ZGARTIRILDI: rc_render.py yetishmagan bg/bg2 klipni TTS'dan oldin aniqlaydi va exit 3 beradi (BK-14 spec bilan sinaldi: 7 klip, rc=3).
 O'LCHOV: keyingi Buck/Rocco rc_render'larida empty_panel FAIL soni (maqsad 0) va bekor TTS chaqiruvlari yo'qligi.
+
+## 2026-12-01 B (vazifa sessiyasi)
+O'RGANILDI: navbatdagi 3 videoning 0-kadri ko'rildi — RC-26 da faqat kichik topline (studio_os §0a taqiq); make_video.py ham yetishmagan klipni jim o'tkazardi.
+O'ZGARTIRILDI: RC-26 ga 0–1.7 s katta va'da matni (TTS'siz, drawtext), draft media almashtirildi (rev c3241768); dvigatel v6.19 — make_video yo'q klipda TTS'dan oldin exit 3.
+O'LCHOV: RC-26 24 soatlik ko'rish va engaged % (3-dek C) vs RC-24 (bir xil format, 0-kadrsiz) — 95/9 soat; maqsad engaged ≥45%.
