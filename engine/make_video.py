@@ -962,7 +962,7 @@ def caption_chunks_timed(text, words, maxn=4):
     return out
 
 
-ENGINE_VERSION = "6.18"  # bump on every engine change and add a line to docs/changes.md
+ENGINE_VERSION = "6.19"  # bump on every engine change and add a line to docs/changes.md
 
 THEMES = {  # v6.1: per-video look so videos don't all share one background. Spec "theme": name | "auto" (default: from the first line).
     "vault": ([((9, 14, 28), (19, 30, 54)), ((12, 10, 30), (32, 20, 58)), ((6, 20, 24), (14, 42, 48))], "grid"),
@@ -2589,6 +2589,24 @@ def main():
     ap.add_argument("--model", required=True); ap.add_argument("--voices", required=True)
     args = ap.parse_args()
     spec = json.load(open(args.spec))
+    # v6.19 (backlog 2026-12-01 A, mirrors rc_render): a "bg"/"broll"/"pool"/"shots" clip missing in a fresh container
+    # used to be skipped silently -> flat theme cards (empty_panel FAIL) after paid ElevenLabs TTS. Stop BEFORE TTS.
+    # Override only on purpose: FIN_ALLOW_MISSING_BG=1.
+    _miss = []
+    _MEDIA = (".mp4", ".mov", ".webm", ".mkv", ".jpg", ".jpeg", ".png", ".webp")
+    def _walk(o, key=None):
+        if isinstance(o, dict):
+            for k_, v_ in o.items(): _walk(v_, k_)
+        elif isinstance(o, list):
+            for v_ in o: _walk(v_, key)
+        elif isinstance(o, str) and key in ("bg", "broll", "pool") and o.lower().endswith(_MEDIA) and not os.path.exists(o):
+            _miss.append(o)
+    _walk(spec)
+    if _miss and os.environ.get("FIN_ALLOW_MISSING_BG") != "1":
+        print(f"ERROR: {len(set(_miss))} footage file(s) missing - render would show flat cards:", file=sys.stderr)
+        for m_ in sorted(set(_miss)): print("  " + m_, file=sys.stderr)
+        print("Fetch them first (engine/pixabay_bg.py / fetch_bg.sh) or set FIN_ALLOW_MISSING_BG=1.", file=sys.stderr)
+        sys.exit(3)
     import hashlib, datetime as _dt
     _sha = hashlib.sha1(open(os.path.abspath(__file__), "rb").read()).hexdigest()[:12]  # v6.14: stamp the engine as it was at START (edits during a render no longer fake freshness)
     workdir = tempfile.mkdtemp(prefix="fin_")
