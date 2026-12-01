@@ -11,6 +11,11 @@ Kanallar: Financier (UC3URYtuy-f6c1fTNhesFkGA, Buck) va Red Flag Rocco (UCUyPbjs
 - Hech qachon bir zumda 2 tadan ko'p publish qilma. Kech qolgan videoni keyingi bo'sh slotga sur (vaqt o'tgan bo'lsa draft_update).
 - Haftasiga 1 uzun video (5–8 daqiqa) har kanalga — yakshanba (Financier), chorshanba (Rocco), sprintdan keyin (2026-12-01 dan).
 
+## 0a. 14 KUNLIK TO'G'RILASH (2026-12-01, docs/analysis_2026-12-01.md — §0 dan USTUN)
+- Har kanal kuniga 1 Short (eng ko'pi 2), oraliq ≥5 soat. Faqat g'olib formatlar: Rocco — sirli odat hikoyasi (story_film) + "reja teskari chiqdi" sketch; Financier — Buck skit (ikki ovoz) + faqat 24 soatlik real trend raqam.
+- To'xtatilgan: D1 tan olish, BK "ulkan raqam" shabloni (SK-2 natijasigacha), Scam or Legit haftada ≤1.
+- Birinchi soniya: 0.0 s da harakat + personaj yuzi + 3–5 so'zli katta matn; sarlavha = 1-kadr va'dasi. KPI: Shorts engaged/views ≥45% (24 soatda vidiq_channel_analytics filters=video==ID, metrics views,engagedViews). <30% ikki marta = format to'xtatiladi.
+
 ## 1. STRATEG (har ishga tushishda, 5 daqiqa)
 - `docs/studio_board.md` ni och: bugungi slotlar, kim/nima, holat. Bo'sh slot bo'lsa — to'ldir.
 - Qaror qoidasi (raqam bilan): 72 soatda ≥1,000 ko'rish → format SERIYA (keyingi 3 kunda 2 davomi). <100 ko'rish ikki marta → format to'xtatiladi.

@@ -1,5 +1,8 @@
 # STUDIYA DOSKASI (har ishga tushishda yangilanadi — docs/studio_os.md §9)
 
+## QAROR 2026-12-01 (docs/analysis_2026-12-01.md)
+- Nisha to'g'ri, ishlab chiqarish uslubi noto'g'ri (Financier 71% birinchi soniyada surib o'tadi). 14 kun: har kanal kuniga 1 Short, faqat g'olib formatlar, birinchi soniya qoidasi, KPI engaged ≥45%. Nazorat: 4-dek C, 8-dek, 15-dek.
+
 ## QOIDA: PUBLISH EGASI (2026-11-29, RC-25 dublikati sabab)
 - Holat ustunida `trig_…` bo'lgan video — studiya sessiyasining plan publish'i. A/B/C sessiyalar uni O'ZI YUKLAMAYDI (draft null ko'rinsa ham): faqat board'ga izoh yozadi. Har yuklashdan oldin vidiq_user_videos (barcha statuslar) — shu sarlavha/mavzu bor bo'lsa, yuklama.
 
