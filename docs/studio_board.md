@@ -51,8 +51,8 @@
 | Rocco | A2 "He Visited Pump 7 Every Night" (sirli odat hikoyasi #2 — A1 g'olib formati; 3 AI-kadr + Pixabay) | ✅ 30-noy 01:02 | 30-noy 19:00 | ✅ 4UyApABjn0Y (private, scheduledPublishAt 14:00Z, teglar bor — tasdiqlandi) |
 | Rocco | RC-01 Scammer Calls a Detective (2D, Buffer'dan ko'chirildi) | ✅ 1-dek 13:05 | 1-dek 19:00 | ✅ C16Rksb_S8c (draft e1eca323, trig_01Jtb6QD…) |
 | Rocco | RC-26 "POV: The Secret Santa Scam Backfires" (plan backfires #2 — RC-24 g'olib formati; 2 yangi 2D joy) | 2-dek 07:00 | 2-dek 13:00 | rejada (draft 488a693f, trig_014Erp1h…) |
-| Rocco | RC-02 $1,000 by Mistake (2D, Buffer'dan) | 2-dek 13:00 | 2-dek 19:00 | rejada (draft 7cbe2135, trig_01LGeJMK…) |
-| Rocco | RC-03 QR Code in a Box (2D, Buffer'dan) | 3-dek 13:00 | 3-dek 19:00 | rejada (draft 3c8ab42e, trig_011ZJGT4…) |
+| Rocco | RC-02 $1,000 by Mistake (2D, Buffer'dan) | 3-dek 13:00 | 3-dek 19:00 (§0a: 1/kun) | rejada (draft 7cbe2135, trig_01LGeJMK…) |
+| Rocco | RC-03 QR Code in a Box (2D, Buffer'dan) | 4-dek 13:00 | 4-dek 19:00 (§0a: 1/kun) | rejada (draft 3c8ab42e, trig_011ZJGT4…) |
 
 ## G'oyalar (tadqiqotchi + izohlar) — docs/growth_research_2026-11-25.md dan
 - Buck: "1 cent per second until you match a $869B fortune" (Time Ladder); "Black Friday spends $149,306 every second" (Adobe $12.9B); "Let's bet on a coin — you go first" (Penney's game, Rigged Bet); "Guess the Number: $15.1B Cyber Monday".
