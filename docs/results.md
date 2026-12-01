@@ -200,3 +200,10 @@ post_list 29-noy–5-dek: 5 completed, failed 0. Rocco raqamlari bu ishda olinma
 IG Reel: A2 "Pump 7" DgYCnCxJXHX (redfrocco, AI belgisi). BK-13 Reel QO'YILMADI — qc FAIL video (faqat PASS videolar Reel bo'ladi).
 vidIQ: 81 → 76 kr.
 XULOSA: (1) Financier ketma-ket 4 yangi video (BK-11, BK-16, BK-17, BK-13) 0–6 ko'rish — qc PASS (BK-16/17) ham, FAIL (BK-13) ham bir xil o'lik: sifat emas, kanal darajasi (feed test berilmayapti). 25-noydan beri faqat cancel_sub (skit) va junk_drawer (50) "tirik". (2) "Ulkan raqam masshtabi" yo'nalishi (27-noy qarori) 4 videoda 0–6 → bu yo'nalish hozir ishlamayapti; skit #2 sinovi (3-dek) ustuvor. (3) BK-15 (1-dek) va BK-14 (2-dek) ham masshtab/hypothetical — yuklashdan oldin qayta ko'rib chiqish taklifi Shohjahonga.
+
+## 2026-12-01 23:40 Toshkent (18:40 UTC) — C ishi (vidIQ raqam chaqiruvi YO'Q — backlog kredit qoidasi: 32 kr, 21-dek gacha faqat 0-kreditli; user_videos 4-dek C da)
+| chiqqan (UTC) | video | 24 soat | holat |
+|---|---|---|---|
+| 12-01 13:00 | SK-2 "My Gym Costs Me $17 Per Visit" _CX7XVfgIsQ (Financier skit #2) | ma'lumot yo'q (5.7 soat; o'lchov 2-dek / 4-dek C) | post completed |
+| 12-01 14:00 | RC-01 "Scammer Calls a Detective" C16Rksb_S8c (Rocco 2D) | ma'lumot yo'q (4.7 soat) | post completed |
+post_list 30-noy–6-dek: 2 completed, failed 0. IG Reel: SK-2 Dgan7ccBBUt (financier424), RC-01 Dgan4cdB7SR (redfrocco), AI belgisi. Retention (≥48 soatlik videolar) — kredit qoidasi bilan 4-dek C ga.

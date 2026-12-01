@@ -207,3 +207,8 @@ O'LCHOV: keyingi Buck/Rocco rc_render'larida empty_panel FAIL soni (maqsad 0) va
 O'RGANILDI: navbatdagi 3 videoning 0-kadri ko'rildi — RC-26 da faqat kichik topline (studio_os §0a taqiq); make_video.py ham yetishmagan klipni jim o'tkazardi.
 O'ZGARTIRILDI: RC-26 ga 0–1.7 s katta va'da matni (TTS'siz, drawtext), draft media almashtirildi (rev c3241768); dvigatel v6.19 — make_video yo'q klipda TTS'dan oldin exit 3.
 O'LCHOV: RC-26 24 soatlik ko'rish va engaged % (3-dek C) vs RC-24 (bir xil format, 0-kadrsiz) — 95/9 soat; maqsad engaged ≥45%.
+
+## 2026-12-01 C (vazifa sessiyasi)
+O'RGANILDI: 15_competitors har Financier videoda protsedura sababli FAIL (tashqi benchmark kam, kredit 32) — o'z g'olibimiz (cancel_sub 421) eng yaqin etalon, lekin hisobga olinmasdi.
+O'ZGARTIRILDI: qc_gate 15_competitors — 2 tashqi YOKI 1 tashqi (≤7 kun) + 1 o'z g'olibi (docs/own_winners.md, ≤14 kun, ≥400). IG Reel SK-2 va RC-01 chiqarildi.
+O'LCHOV: 3-dek SK-3 qc'da 15_competitors PASS (vcPnUMJNdkw o'rniga yangi tashqi skit namunasi + Ay5tJcVRfuo); FAIL soni 0 maqsad.

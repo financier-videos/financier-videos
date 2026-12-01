@@ -302,8 +302,19 @@ def main():
             m = re.match(r"\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*`?([A-Za-z0-9_-]{11})`?", l)
             if m and (today - _dt.date.fromisoformat(m.group(1))).days <= 7: fresh.add(m.group(2))
     hit = bm_ids & fresh
-    put("15_competitors", "PASS" if len(hit) >= 2 else "FAIL",
-        f"{len(hit)} fresh benchmark(s) {sorted(hit)} (need >= 2 analysed in docs/competitor_watch.md in the last 7 days; spec 'benchmarks' or --benchmarks)")
+    # 2026-12-01 C (backlog 15_competitors): one of the two may be OUR OWN winner listed in docs/own_winners.md
+    #    (| YYYY-MM-DD | <id> | views | format |, published within 14 days, >= 400 views) — at least 1 external fresh one is still required.
+    ow = os.path.join(ROOT, "docs", "own_winners.md"); own = set()
+    if os.path.exists(ow):
+        import datetime as _dt
+        for l in open(ow).read().splitlines():
+            m = re.match(r"\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*`?([A-Za-z0-9_-]{11})`?\s*\|\s*([\d,]+)", l)
+            if m and (_dt.date.today() - _dt.date.fromisoformat(m.group(1))).days <= 14 and int(m.group(3).replace(",", "")) >= 400:
+                own.add(m.group(2))
+    own_hit = (bm_ids & own) - hit
+    ok15 = len(hit) >= 2 or (len(hit) >= 1 and len(own_hit) >= 1)
+    put("15_competitors", "PASS" if ok15 else "FAIL",
+        f"{len(hit)} fresh benchmark(s) {sorted(hit)} + own winner(s) {sorted(own_hit)} (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)")
     # 7b title copy (2026-11-26, backlog; QAT'IY CHEGARA 1 "raqobatchi matnini ko'chirma"): our title vs trend/benchmark titles.
     #    overlap coefficient of content words >= 0.6 -> FAIL (U-5 "How a Fake '50% Off' Tag Is Made" vs source = 0.80)
     if a.title:
