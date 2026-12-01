@@ -624,6 +624,23 @@ def caption(im, chunk, active):
 
 def main():
     spec = json.load(open(sys.argv[1])); out = sys.argv[2]
+    # 2026-12-01 (backlog "FON KLIPLARI /tmp DA YO'QOLADI"): a shot bg/bg2 file missing in a fresh container used to be
+    # skipped silently -> flat card frames (BK-13 empty_panel 59%, BK-14 42%). Now: stop before TTS/render.
+    # Override only on purpose: FIN_ALLOW_MISSING_BG=1.
+    _miss = []
+    def _walk(o):
+        if isinstance(o, dict):
+            for k_, v_ in o.items():
+                if k_ in ("bg", "bg2") and isinstance(v_, str) and v_ and not os.path.exists(v_): _miss.append(v_)
+                else: _walk(v_)
+        elif isinstance(o, list):
+            for v_ in o: _walk(v_)
+    _walk(spec)
+    if _miss and not PLAN_OUT and os.environ.get("FIN_ALLOW_MISSING_BG") != "1":
+        print(f"ERROR: {len(set(_miss))} background clip(s) missing - render would show flat cards:", file=sys.stderr)
+        for m_ in sorted(set(_miss)): print("  " + m_, file=sys.stderr)
+        print("Fetch them first (fetch_bg.sh next to build.py / engine/pixabay_bg.py) or set FIN_ALLOW_MISSING_BG=1.", file=sys.stderr)
+        sys.exit(3)
     import datetime as _dt
     _sha = hashlib.sha1(open(os.path.abspath(__file__), "rb").read()).hexdigest()[:12]  # stamp at START (qc_gate step 0)
     cache = os.environ.get("FIN_TTS_CACHE", os.path.join(tempfile.gettempdir(), "fin_tts_cache")); os.makedirs(cache, exist_ok=True)

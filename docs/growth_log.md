@@ -197,3 +197,8 @@ O'LCHOV: 30-noy C — RC-25 24 soatlik ko'rishi va swipe vs RC-23/RC-24 (hook re
 O'RGANILDI: navbatdagi Financier videolar (BK-13/14/15) hammasi hook_check FAIL bilan turgan; BK-13 shu holatda yuklangan. Hook recut faqat hook'ni tuzatadi — empty_panel (tekis kartochka) qayta renderni talab qiladi.
 O'ZGARTIRILDI: BK-15 hook recut (gamma ko'tarish + punch zoom) → draft media almashtirildi; BK-14 ushlandi.
 O'LCHOV: 1-dek C — BK-15 (hookfix) vs BK-13 (FAIL holatda) 24 soatlik ko'rish va swipe.
+
+## 2026-12-01 A (09:22 Toshkent)
+O'RGANILDI: BK-13/14 dagi tekis kartochka sababi — yangi konteynerda /tmp fon kliplari yo'q, rc_render jim o'tkazib yuborgan; xato faqat render+TTS'dan keyin qc'da ko'ringan.
+O'ZGARTIRILDI: rc_render.py yetishmagan bg/bg2 klipni TTS'dan oldin aniqlaydi va exit 3 beradi (BK-14 spec bilan sinaldi: 7 klip, rc=3).
+O'LCHOV: keyingi Buck/Rocco rc_render'larida empty_panel FAIL soni (maqsad 0) va bekor TTS chaqiruvlari yo'qligi.
