@@ -1,6 +1,6 @@
 # STUDIYA DOSKASI (har ishga tushishda yangilanadi — docs/studio_os.md §9)
 
-## QAROR 2026-12-01 (docs/analysis_2026-12-01.md)
+## QAROR 2026-12-01 (docs/analysis_2026-12-01.md) — Shohjahon dublikatlarni (Mj7LU_swigY, cqh8Lst_WAA) Studio'da o'chirdi ✅
 - Nisha to'g'ri, ishlab chiqarish uslubi noto'g'ri (Financier 71% birinchi soniyada surib o'tadi). 14 kun: har kanal kuniga 1 Short, faqat g'olib formatlar, birinchi soniya qoidasi, KPI engaged ≥45%. Nazorat: 4-dek C, 8-dek, 15-dek.
 
 ## QOIDA: PUBLISH EGASI (2026-11-29, RC-25 dublikati sabab)
@@ -51,6 +51,7 @@
 | Rocco | A2 "He Visited Pump 7 Every Night" (sirli odat hikoyasi #2 — A1 g'olib formati; 3 AI-kadr + Pixabay) | ✅ 30-noy 01:02 | 30-noy 19:00 | ✅ 4UyApABjn0Y (private, scheduledPublishAt 14:00Z, teglar bor — tasdiqlandi) |
 | Rocco | RC-01 Scammer Calls a Detective (2D, Buffer'dan ko'chirildi) | ✅ 1-dek 13:05 | 1-dek 19:00 | ✅ C16Rksb_S8c (draft e1eca323, trig_01Jtb6QD…) |
 | Rocco | RC-26 "POV: The Secret Santa Scam Backfires" (plan backfires #2 — RC-24 g'olib formati; 2 yangi 2D joy) | 2-dek 07:00 | 2-dek 13:00 | rejada (draft 488a693f, trig_014Erp1h…) |
+| Financier | SK-3 "My $5 Coffee Cost Me $39. Thanks, Bank." (skit #3, overdraft — CFPB 2014; 0-kadr qoidasi ✅) | 3-dek 08:00 | 3-dek 18:00 | rejada (draft 2fc8a2c0, trig_01Es67HE…) |
 | Rocco | RC-02 $1,000 by Mistake (2D, Buffer'dan) | 3-dek 13:00 | 3-dek 19:00 (§0a: 1/kun) | rejada (draft 7cbe2135, trig_01LGeJMK…) |
 | Rocco | RC-03 QR Code in a Box (2D, Buffer'dan) | 4-dek 13:00 | 4-dek 19:00 (§0a: 1/kun) | rejada (draft 3c8ab42e, trig_011ZJGT4…) |
 
