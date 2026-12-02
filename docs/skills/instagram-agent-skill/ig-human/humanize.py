@@ -199,8 +199,17 @@ def restore_capitals(original, text):
     starts = re.findall(r"(?:^|[.!?]\s+|\n)\s*([A-Za-z])", original)
     if not starts or sum(1 for c in starts if c.isupper()) * 2 < len(starts):
         return text
-    return re.sub(r"(?:^|(?<=[.!?] )|(?<=[.!?]\n)|(?<=\n))\s*([a-z])",
-                  lambda m: m.group(0)[:-1] + m.group(1).upper(), text)
+    def fix(m):
+        # 2026-12-02: no capital after a dotted abbreviation ("U.S. gyms", "Dr. who", "vs. cash")
+        before = text[:m.start()].rstrip()
+        last = before.split()[-1].lower() if before.split() else ""
+        if last in ABBREV or re.fullmatch(r"(?:[a-z]\.){2,}", last):
+            return m.group(0)
+        return m.group(0)[:-1] + m.group(1).upper()
+    return re.sub(r"(?:^|(?<=[.!?] )|(?<=[.!?]\n)|(?<=\n))\s*([a-z])", fix, text)
+
+
+ABBREV = {"dr.", "mr.", "mrs.", "ms.", "st.", "vs.", "etc.", "inc.", "jr.", "sr.", "approx.", "no.", "e.g.", "i.e.", "a.m.", "p.m."}
 
 
 def humanize(text, lex):

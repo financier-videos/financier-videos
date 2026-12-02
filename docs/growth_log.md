@@ -212,3 +212,8 @@ O'LCHOV: RC-26 24 soatlik ko'rish va engaged % (3-dek C) vs RC-24 (bir xil forma
 O'RGANILDI: 15_competitors har Financier videoda protsedura sababli FAIL (tashqi benchmark kam, kredit 32) — o'z g'olibimiz (cancel_sub 421) eng yaqin etalon, lekin hisobga olinmasdi.
 O'ZGARTIRILDI: qc_gate 15_competitors — 2 tashqi YOKI 1 tashqi (≤7 kun) + 1 o'z g'olibi (docs/own_winners.md, ≤14 kun, ≥400). IG Reel SK-2 va RC-01 chiqarildi.
 O'LCHOV: 3-dek SK-3 qc'da 15_competitors PASS (vcPnUMJNdkw o'rniga yangi tashqi skit namunasi + Ay5tJcVRfuo); FAIL soni 0 maqsad.
+
+## 2026-12-02 A (vazifa sessiyasi)
+O'RGANILDI: script_check SK-4 ni SK-3 bilan bir xil skelet deb topdi (sahna turi ketma-ketligi va 2-qator ohang tegi) — skit seriyasi ichida ham skelet o'zgarishi kerak.
+O'ZGARTIRILDI: SK-4 da 2-qator tegi 'warmly', 8-sahnaga '+$10' stat (to'lovlar yig'ilishi gagi) → PASS. humanize.py qisqartma tuzatildi.
+O'LCHOV: SK-4 chiqsa — 72 soatda SK-2/SK-3 bilan solishtirish (engaged ≥45%).
