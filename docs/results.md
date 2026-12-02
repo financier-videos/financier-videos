@@ -207,3 +207,4 @@ XULOSA: (1) Financier ketma-ket 4 yangi video (BK-11, BK-16, BK-17, BK-13) 0–6
 | 12-01 13:00 | SK-2 "My Gym Costs Me $17 Per Visit" _CX7XVfgIsQ (Financier skit #2) | ma'lumot yo'q (5.7 soat; o'lchov 2-dek / 4-dek C) | post completed |
 | 12-01 14:00 | RC-01 "Scammer Calls a Detective" C16Rksb_S8c (Rocco 2D) | ma'lumot yo'q (4.7 soat) | post completed |
 post_list 30-noy–6-dek: 2 completed, failed 0. IG Reel: SK-2 Dgan7ccBBUt (financier424), RC-01 Dgan4cdB7SR (redfrocco), AI belgisi. Retention (≥48 soatlik videolar) — kredit qoidasi bilan 4-dek C ga.
+2-dek B: IG Reel RC-26 DgcVok4gcK4 (redfrocco, AI belgisi). post_list 1–8-dek: 3 completed, failed 0; BK-14 -0RKsTFRnnY (studiya, post_list'da yo'q).

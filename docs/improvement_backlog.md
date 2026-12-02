@@ -2,6 +2,8 @@
 Har ishga tushishda: tepadagi OCHIQ bandni ol → bajar → sina → natija bilan "BAJARILDI <sana>: ..." yoki "QAYTARILDI: sabab". Yangi muammo topilsa (qc_gate WARN/FAIL, past ko'rsatkich, skill sinalmagan, Shohjahon shikoyati) — shu yerga qo'sh. Kamida 5 ta OCHIQ band doim bo'lsin.
 
 ## OCHIQ
+- (2026-12-02 B, yangi) AUDIO 96 kHz: RC-26 rc26.mp4 va _f0 96 kHz audio bilan yuklangan (rc_render 762-qator -ar 48000 beradi → keyingi post-render qadami (hook recut/reaksiya?) -ar siz loudnorm). BAJARILDI qisman: qc_gate 4_export endi FAIL beradi. Qolgan: studiya post-render skriptlarini topib -ar 48000 qo'shish.
+- BAJARILDI 2026-12-02 B: RC-26 IG Reel (redfrocco DgcVok4gcK4) — raw GitHub URL rad etildi, YouTube havolasi ishladi (notes/2026-12-02_ig_reel_from_youtube.md).
 - (2026-12-02 A, SHOSHILINCH) BK-14 TRIGGER YUKLAMADI: trig_01EiZkUJ 03:00Z da ishlamagan (SK-2 da 1-dek ham xuddi shunday — studiya 08:10Z da qo'lda yuklagan). publishAt 13:00Z. B (10:17Z) da: hali yuklanmagan bo'lsa slot o'tgan → keyingi bo'sh kunga (5-dek) sur, dublikat tekshiruvi bilan. Triggerlar 'tasdiq kutib' to'xtashi — tizimli muammo, studiya sessiyasi tuzatsin.
 - (2026-12-02 A, YUQORI) vidIQ 2 KREDIT (renewable 0, add-on 2; yangilanish 21-dek). 15_competitors tashqi benchmark talab qiladi → 21-dek gacha har yangi Financier video FAIL. Taklif: qc_gate'da kredit <5 bo'lsa 2 o'z g'olibi (own_winners.md) yetarli deb hisoblash — Shohjahon/studiya qarori; yoki WebSearch bilan ID topish. SK-4 draft shu sababli publish qilinmadi.
 - BAJARILDI 2026-12-02 A: humanize.py restore_capitals — nuqtali qisqartmalardan (U.S., Dr., vs., e.g., a.m. va h.k.) keyin bosh harf qo'ymaydi; sinov: 'A study of U.S. gyms found. members' → 'U.S. gyms', 'Members'.

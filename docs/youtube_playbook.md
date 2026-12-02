@@ -1,5 +1,5 @@
 # YOUTUBE PLAYBOOK — FINANCIER (moliya, AQSh auditoriyasi)
-Yangilangan: 2026-12-02 10:15 Toshkent (A ishi, vazifa sessiyasi). Bu hujjatni har bir YouTube agent ishga tushganda o'qiydi va yangilaydi. 200 qatordan oshmasin. Personaj qoidalari: `docs/youtube_character_buck.md`. Vazifa ko'rsatmasi: `docs/producer_task.md`.
+Yangilangan: 2026-12-02 15:45 Toshkent (B ishi, vazifa sessiyasi). Bu hujjatni har bir YouTube agent ishga tushganda o'qiydi va yangilaydi. 200 qatordan oshmasin. Personaj qoidalari: `docs/youtube_character_buck.md`. Vazifa ko'rsatmasi: `docs/producer_task.md`.
 
 ## 0. MAQSAD VA VAKOLAT
 - SHOHJAHON KO'RSATMASI (2026-11-18): kontentni Claude o'zi reja qiladi va o'zi chiqaradi, "ha"sini kutmaydi. Kuniga 2 Shorts + har 3 kunda 1 uzun video. Raqobatchilarni o'rganib eng zo'r bo'lish. Tomoshabin fikrini o'zi yig'adi. PROFESSIONAL MONTAJCHI darajasi.
@@ -185,6 +185,7 @@ Yangilangan: 2026-12-02 10:15 Toshkent (A ishi, vazifa sessiyasi). Bu hujjatni h
 
 ## 10. O'RGANILGANLAR JURNALI (14 kundan eskisi xulosaga)
 - 2026-12-01 C (vazifa): IG Reel SK-2 Dgan7ccBBUt (financier424), RC-01 Dgan4cdB7SR (redfrocco), AI belgisi; qc_gate 15_competitors: 1 tashqi + 1 o'z g'olibi (docs/own_winners.md) yetarli; raqamlar 4-dek C ga (kredit 32); Adobe Cyber Monday haqiqiy raqami hali yo'q.
+- 2026-12-02 B (vazifa): BK-14 studiya yukladi -0RKsTFRnnY (post_list'da ko'rinmaydi); RC-26 IG Reel DgcVok4gcK4; qc_gate 4_export audio 44.1/48 kHz tekshiruvi (RC-26 96 kHz edi); skill +2; vidIQ 2 kr.
 - 2026-12-01 B (vazifa): 0-kadr ko'rigi — RC-26 kichik topline → katta va'da matni (TTS'siz), draft rev c3241768; dvigatel v6.19 (yo'q klip → exit 3); YPP 2027 (1-fev): yangi kanal Shorts yo'li 20M/90 kun — bizga 8,000 soat uzun video yo'li realroq; vidIQ 32 kr.
 - 2026-11-30 A (vazifa): BK-15 hook recut (FAIL→WARN) + draft media almashtirildi; BK-14 empty_panel 42% → qayta render (2-dek gacha); haftalik qaror: D1 va 'per second' to'xtatildi, skit + A1 hikoya + backfire kuchaytirildi; Financier 30-noy 2-slot bo'sh (benchmark eskirgan, kredit 81). Skillar: hook_punch_recut, hook_check, qc_gate, visual_hook; ishlatilmadi: viral-hooks/ssenariy (yangi ssenariy yo'q), graphify (o'zgarish faqat media).
 - 2026-11-29 B: RC-25 draftsiz qolgan edi → hook qayta kesildi (PASS), 'Penny Gives a Scammer Her Password', IcKDZit0blI 14:00Z. draft_create teglari yo'qoladi → update_video. QC vositalari rc spec'ni o'qiydi. Yangilik: Adobe Cyber Monday prognozi $15.1B (30-noy), Shorts originallik yangilanishi (okt-2026).

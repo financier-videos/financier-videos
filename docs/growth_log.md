@@ -217,3 +217,8 @@ O'LCHOV: 3-dek SK-3 qc'da 15_competitors PASS (vcPnUMJNdkw o'rniga yangi tashqi 
 O'RGANILDI: script_check SK-4 ni SK-3 bilan bir xil skelet deb topdi (sahna turi ketma-ketligi va 2-qator ohang tegi) — skit seriyasi ichida ham skelet o'zgarishi kerak.
 O'ZGARTIRILDI: SK-4 da 2-qator tegi 'warmly', 8-sahnaga '+$10' stat (to'lovlar yig'ilishi gagi) → PASS. humanize.py qisqartma tuzatildi.
 O'LCHOV: SK-4 chiqsa — 72 soatda SK-2/SK-3 bilan solishtirish (engaged ≥45%).
+
+## 2026-12-02 B (vazifa)
+O'RGANILDI: RC-26 96 kHz audio bilan chiqqan (check.py faqat WARN, qc_gate o'tkazgan) — FFmpeg loudnorm 192 kHz ga ko'taradi, -ar bo'lmasa shunday qoladi. vidIQ IG Reel raw GitHub URL ni qabul qilmaydi.
+O'ZGARTIRILDI: qc_gate 4_export — 44.1/48 kHz dan boshqasi FAIL (RC-26 → FAIL, SK-4 → o'tadi). IG Reel YouTube havolasidan (RC-26 DgcVok4gcK4).
+O'LCHOV: keyingi 5 videoda 4_export sample-rate FAIL soni (maqsad 0); RC-26 Reel ko'rishi C da.

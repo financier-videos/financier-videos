@@ -165,6 +165,9 @@ def main():
     if a.platform in ("shorts", "reels") and br < 5_000_000: probs.append(f"bitrate {br/1e6:.1f} Mbit/s < 5")
     if a.platform in ("shorts", "reels") and dur > 60: probs.append(f"duration {dur:.1f}s")
     if not au or au[0].get("channels") != 2: probs.append("audio not stereo")
+    # 2026-12-02 B: RC-26 (rc26.mp4 and _f0) shipped with 96 kHz audio (a post-render step without -ar 48000); platforms expect 44.1/48 kHz
+    if au and str(au[0].get("sample_rate")) not in ("44100", "48000"):
+        probs.append(f"audio {au[0].get('sample_rate')} Hz (fix: -ar 48000)")
     put("4_export", "PASS" if not probs else "FAIL", "; ".join(probs) or f"h264 {v.get('profile')}, {br/1e6:.1f} Mbit/s, {dur:.1f}s, stereo")
 
     # 5 voice check
