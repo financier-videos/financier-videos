@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    54.1 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.1 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -1.6 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.1 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 12.4 Mbit/s, 36.6s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.977,\n \"rechecked_ok\": [],\n \"missing\": [\n  \"up front\"\n ],\n \"extra\": [\n  \"upfront\"\n ],\n \"heard\": \"My hotel charged me $39 a night for the pool. It's December! Welcome. Your room is $199. Great. Just the room. Plus our resort fee. $39 a night. Resort! Your lobby has one vending machine. It includes the pool. The pool is frozen. It also includes towels. Towels are $10. Real rule, since May 2025, the FTC says hotels must show the total price mandatory fees included upfront. Enjoy your swim. I'll bring a shovel.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "k  | [confused] Resort? Your lobby has one vending machine.\n 6  17.26s range=12.4 st  gap=0.04  ok  | [proudly] It includes the pool!\n 7  18.84s range=11.8 st  gap=0.17  ok  | [deadpan] The pool is frozen.\n 8  20.40s range=15.1 st  gap=0.4  ok  | [sweetly] It also includes towels! Towels are ten dollars.\n 9  23.75s range=12.9 st  gap=0.5  ok  | [sighs] Real rule: since May twenty twenty-five, the F T C s\n10  33.83s range= 5.1 st  gap=0.17  ok  | [cheerful] Enjoy your swim!\n11  35.12s range= 8.9 st  gap=0.13  ok  | [pause] [deadpan] I'll bring a shovel.\n{\"median_f0\": 263.4, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "buck_sk4_resort_fee_39_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "FAIL  0.80  (layout 0.95, palette 0.55, tone 0.89)  vs buck_sk3_coffee_39.mp4\nFAIL  0.76  (layout 0.92, palette 0.46, tone 0.93)  vs buck_sk2_gym_17_per_visit.mp4\nok  0.52  (layout 0.44, palette 0.42, tone 0.87)  vs buck_bk14_rigged_coin_bet_v3.mp4\nok  0.52  (layout 0.42, palette 0.47, tone 0.85)  vs buck_bk17_black_friday_13b_moon.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "26 hard cuts (ffmpeg scene>0.22) in 36.6 s = 1.4 s/cut (need >= 18); engine planned 23"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "sk4.json                           words  95 scenes 11 broll 11 look fullbleed line2 \"warmly\" end \"shovel\"\nsk3.json                           words  87 scenes 11 broll 11 look fullbleed line2 \"polite\" end \"large\"\nsk2.json                           words  96 scenes 13 broll 13 look fullbleed line2 \"cheerful\" end \"me\"\nbk14.json                          words  85 scenes 22 broll 22 look rc2d      line2 \"you\" end \"first\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 15% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "WARN",
+  "note": "{\"luma0\": 0.34, \"motion1\": 0.158, \"title_block\": 0.34} | WARN: WARN first frame dim"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "MIXED  seam 0.230  hist 0.595  luma_jump 0.073  (36.6 s)"
+ },
+ "15_competitors": {
+  "status": "FAIL",
+  "note": "0 fresh benchmark(s) [] + own winner(s) ['Ay5tJcVRfuo'] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.25 vs our 'Guess What a 1% Fee Costs You' (84 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks (3 hook varianti, 0-kadr va'da), comedy.md/viral-cartoon-playbook (ikki ovoz, eskalatsiya, deadpan tag), pixabay_bg + LAVHA keng o'ylash (to'g'ridan/metafora/his), voice_check+prosody, qc_gate, script_check, bg_reuse_check; ishlatilmadi: vidiq outliers/benchmark (kredit 2), hookscore.py (skit formati \u2014 0-kadr qoidasi ustun), graphify (kerak bo'lmadi)"
+ },
+ "verdict": "FAIL"
+}

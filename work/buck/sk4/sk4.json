@@ -1,0 +1,225 @@
+{
+ "format": "short",
+ "sfx": true,
+ "look": "fullbleed",
+ "grade": "warm",
+ "captions": "words",
+ "headline": "hook",
+ "auto_shots": 1.8,
+ "auto_pool": "scene",
+ "structure": "comedy_skit",
+ "source": "Source: FTC Rule on Unfair or Deceptive Fees (in effect May 12, 2025)",
+ "sources": "FTC Rule on Unfair or Deceptive Fees, 16 CFR Part 464, effective May 12, 2025: hotels/short-term lodging and live-event tickets must show the total price including all mandatory fees (e.g. resort fees) up front; it does not ban or cap fees. FTC FAQ example: $199 nightly rate + $39 mandatory resort fee. Skit dialogue is fictional.",
+ "buck_voice": {
+  "variant": "D",
+  "model": "eleven_v3",
+  "settings": {
+   "speed": 1.1
+  }
+ },
+ "voices": {
+  "guest": {
+   "voice_id": "hpp4J3VqNfWAUOO0d1Us",
+   "label": "Hotel (Bella, ElevenLabs premade)",
+   "model": "eleven_v3",
+   "settings": {
+    "speed": 1.05
+   }
+  }
+ },
+ "benchmarks": [
+  "Ay5tJcVRfuo - own winner cancel_sub (421/24h while channel cold): two voices, clingy service, absurd escalation, dry tag",
+  "SK-2 _CX7XVfgIsQ - same format, gym; SK-3 coffee/overdraft (3-dek)"
+ ],
+ "source_titles": [],
+ "scenes": [
+  {
+   "text": "My hotel charged me $39 a night for the pool. It's December.",
+   "say": "[outraged] My hotel charged me thirty-nine dollars a night for the pool. It's December.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/pool.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk4/snow.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner"
+   },
+   "head": "$39 POOL FEE. IN DECEMBER.",
+   "sfx": [
+    "impact@0.0"
+   ]
+  },
+  {
+   "text": "Welcome! Your room is $199.",
+   "say": "[warmly] Welcome! Your room is one ninety-nine.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/lobby.mp4",
+     "at": 0.0,
+     "start": 6
+    }
+   ],
+   "voice": "guest"
+  },
+  {
+   "text": "Great. Just the room.",
+   "say": "[relieved] Great. Just the room.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/room.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "Plus our resort fee! $39 a night!",
+   "say": "[delighted] Plus our resort fee! Thirty-nine dollars a night!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/card.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk4/calc.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "voice": "guest",
+   "stat": "+$39",
+   "sfx": [
+    "cash@0.6"
+   ]
+  },
+  {
+   "text": "Resort? Your lobby has one vending machine.",
+   "say": "[confused] Resort? Your lobby has one vending machine.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/elevator.mp4",
+     "at": 0.0,
+     "start": 2
+    }
+   ],
+   "mascot": {
+    "mood": "confused",
+    "pos": "corner",
+    "act": "doubletake",
+    "act_at": 0.0
+   }
+  },
+  {
+   "text": "It includes the pool!",
+   "say": "[proudly] It includes the pool!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/pool.mp4",
+     "at": 0.0,
+     "start": 6
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "boing@0.2"
+   ]
+  },
+  {
+   "text": "The pool is frozen.",
+   "say": "[deadpan] The pool is frozen.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/snow.mp4",
+     "at": 0.0,
+     "start": 6
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "It also includes towels! Towels are $10.",
+   "say": "[sweetly] It also includes towels! Towels are ten dollars.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/room2.mp4",
+     "at": 0.0,
+     "start": 3
+    }
+   ],
+   "voice": "guest",
+   "stat": "+$10",
+   "sfx": [
+    "wahwah@0.9"
+   ]
+  },
+  {
+   "text": "Real rule: since May 2025, the FTC says hotels must show the total price, mandatory fees included, up front.",
+   "say": "[sighs] Real rule: since May twenty twenty-five, the F T C says hotels must show the total price, mandatory fees included, up front.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/suitcase.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk4/calc.mp4",
+     "at": 1.4,
+     "start": 5
+    }
+   ],
+   "mascot": {
+    "mood": "sad",
+    "pos": "corner",
+    "act": "sigh",
+    "act_at": 0.0
+   },
+   "stat": "TOTAL PRICE FIRST",
+   "show_source": true
+  },
+  {
+   "text": "Enjoy your swim!",
+   "say": "[cheerful] Enjoy your swim!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/winter.mp4",
+     "at": 0.0,
+     "start": 2
+    }
+   ],
+   "voice": "guest"
+  },
+  {
+   "text": "I'll bring a shovel.",
+   "say": "[pause] [deadpan] I'll bring a shovel.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk4/snow.mp4",
+     "at": 0.0,
+     "start": 9
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner",
+    "act": "deadpan",
+    "act_at": 0.4
+   }
+  }
+ ]
+}
