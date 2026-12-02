@@ -1,5 +1,5 @@
 # YOUTUBE PLAYBOOK — FINANCIER (moliya, AQSh auditoriyasi)
-Yangilangan: 2026-12-02 15:45 Toshkent (B ishi, vazifa sessiyasi). Bu hujjatni har bir YouTube agent ishga tushganda o'qiydi va yangilaydi. 200 qatordan oshmasin. Personaj qoidalari: `docs/youtube_character_buck.md`. Vazifa ko'rsatmasi: `docs/producer_task.md`.
+Yangilangan: 2026-12-02 23:40 Toshkent (C ishi, vazifa sessiyasi). Bu hujjatni har bir YouTube agent ishga tushganda o'qiydi va yangilaydi. 200 qatordan oshmasin. Personaj qoidalari: `docs/youtube_character_buck.md`. Vazifa ko'rsatmasi: `docs/producer_task.md`.
 
 ## 0. MAQSAD VA VAKOLAT
 - SHOHJAHON KO'RSATMASI (2026-11-18): kontentni Claude o'zi reja qiladi va o'zi chiqaradi, "ha"sini kutmaydi. Kuniga 2 Shorts + har 3 kunda 1 uzun video. Raqobatchilarni o'rganib eng zo'r bo'lish. Tomoshabin fikrini o'zi yig'adi. PROFESSIONAL MONTAJCHI darajasi.
@@ -184,6 +184,7 @@ Yangilangan: 2026-12-02 15:45 Toshkent (B ishi, vazifa sessiyasi). Bu hujjatni h
 - 2026-11-26 17:00 Toshkent (07:00 ET, vidIQ draft 1a8e0b9a; yuklash ≥26-noy 01:30 UTC) — "How a Fake '50% Off' Tag Is Made" (U-5, TREND) — 56 s, 11 sahna, 37 kesim — how_made 'Step 1/2/3' / kulgi ('price hits the gym', 'wearing a costume') + adolatsizlik / fullbleed cool / ochilish 'tag was born' + 50% OFF. FTC 16 CFR 233.1, MA 940 CMR 6.05, WalletHub 2025 (36%). voice_check raqamlar mos. Skillar: script_rules, hookscore 50.6, title.py 100, footage_bank+pixabay, competitor_watch, comedy, qc_gate; ishlatilmadi: find_broll, insert, beats.py.
 
 ## 10. O'RGANILGANLAR JURNALI (14 kundan eskisi xulosaga)
+- 2026-12-02 C: BK-14 completed tasdiqlandi, IG Reel DgdMskDSXou; ko'rish raqamlari yo'q (vidIQ 2 kr). SK-4 15_competitors FAIL hali hal qilinmagan.
 - 2026-12-01 C (vazifa): IG Reel SK-2 Dgan7ccBBUt (financier424), RC-01 Dgan4cdB7SR (redfrocco), AI belgisi; qc_gate 15_competitors: 1 tashqi + 1 o'z g'olibi (docs/own_winners.md) yetarli; raqamlar 4-dek C ga (kredit 32); Adobe Cyber Monday haqiqiy raqami hali yo'q.
 - 2026-12-02 B (vazifa): BK-14 studiya yukladi -0RKsTFRnnY (post_list'da ko'rinmaydi); RC-26 IG Reel DgcVok4gcK4; qc_gate 4_export audio 44.1/48 kHz tekshiruvi (RC-26 96 kHz edi); skill +2; vidIQ 2 kr.
 - 2026-12-01 B (vazifa): 0-kadr ko'rigi — RC-26 kichik topline → katta va'da matni (TTS'siz), draft rev c3241768; dvigatel v6.19 (yo'q klip → exit 3); YPP 2027 (1-fev): yangi kanal Shorts yo'li 20M/90 kun — bizga 8,000 soat uzun video yo'li realroq; vidIQ 32 kr.

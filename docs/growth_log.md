@@ -222,3 +222,8 @@ O'LCHOV: SK-4 chiqsa — 72 soatda SK-2/SK-3 bilan solishtirish (engaged ≥45%)
 O'RGANILDI: RC-26 96 kHz audio bilan chiqqan (check.py faqat WARN, qc_gate o'tkazgan) — FFmpeg loudnorm 192 kHz ga ko'taradi, -ar bo'lmasa shunday qoladi. vidIQ IG Reel raw GitHub URL ni qabul qilmaydi.
 O'ZGARTIRILDI: qc_gate 4_export — 44.1/48 kHz dan boshqasi FAIL (RC-26 → FAIL, SK-4 → o'tadi). IG Reel YouTube havolasidan (RC-26 DgcVok4gcK4).
 O'LCHOV: keyingi 5 videoda 4_export sample-rate FAIL soni (maqsad 0); RC-26 Reel ko'rishi C da.
+
+## 2026-12-02 C (vazifa)
+O'RGANILDI: vidIQ post_list studiya yuklagan postni ham ko'rsatadi, lekin bir necha soat kechikib (B 10:40Z da yo'q, C 18:30Z da completed 10:26Z). Barcha hozirgi render skriptlari 48 kHz beradi.
+O'ZGARTIRILDI: IG Reel YouTube havolasi usuli 2-marta ishladi (BK-14 DgdMskDSXou) — usul tasdiqlandi.
+O'LCHOV: 4-dek C — SK-2 72 soat, BK-14/RC-26 48 soat (kredit 21-dek gacha yo'q bo'lsa — Shohjahondan Studio skrinshoti).
