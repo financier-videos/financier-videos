@@ -105,3 +105,4 @@ QOIDA (har chat, har vazifa sessiyasi, Financier ham, Rocco ham):
 | Shohjahon ideyalari (inbox) | `docs/idea_inbox.md` — faqat saqlash, so'raganda qaytarish | repo |
 | Vizual hook (1-kadr, birinchi 1 s) | `docs/visual_hook.md` + `engine/hook_check.py` (qc_gate 16) | HAR video: spec `visual_hook`, hook_check PASS |
 | Qotgan ochilishni tuzatish (TTS'siz) | `docs/skills/notes/2026-11-29_hook_punch_recut.md` | hook_check FAIL bo'lganda |
+| Top Certified Idiots (yangi kanal: tarixiy xatolar reytingi) | `docs/certified_idiots.md`, `docs/format_history_blunders.md` | repo |
