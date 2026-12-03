@@ -227,3 +227,8 @@ O'LCHOV: keyingi 5 videoda 4_export sample-rate FAIL soni (maqsad 0); RC-26 Reel
 O'RGANILDI: vidIQ post_list studiya yuklagan postni ham ko'rsatadi, lekin bir necha soat kechikib (B 10:40Z da yo'q, C 18:30Z da completed 10:26Z). Barcha hozirgi render skriptlari 48 kHz beradi.
 O'ZGARTIRILDI: IG Reel YouTube havolasi usuli 2-marta ishladi (BK-14 DgdMskDSXou) — usul tasdiqlandi.
 O'LCHOV: 4-dek C — SK-2 72 soat, BK-14/RC-26 48 soat (kredit 21-dek gacha yo'q bo'lsa — Shohjahondan Studio skrinshoti).
+
+## 2026-12-03 A (vazifa)
+O'RGANILDI: studiya publish trigger'lari 3 kun ketma-ket 03:00Z da ishlamadi (SK-2, BK-14, SK-3) — bir martalik emas, tizimli.
+O'ZGARTIRILDI: setup_env.sh Buck sprite kutubxonasini /tmp/buck3d ga ochadi (yangi konteynerda Buck'siz render xavfi yopildi).
+O'LCHOV: SK-3 13:00Z gacha yuklanadimi (B 10:17Z tekshiradi); keyingi render sessiyasida setup_env'dan keyin rc_render 'NOTE: Buck library was missing' chiqarmasligi.

@@ -20,4 +20,10 @@ K=https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0
 fetch $K/kokoro-v1.0.int8.onnx /tmp/kokoro/kokoro-v1.0.int8.onnx
 fetch $K/voices-v1.0.bin /tmp/kokoro/voices-v1.0.bin
 mkdir -p /tmp/fin/bg/bank /tmp/fin/tts
+# 2026-12-03 (backlog 2026-11-29 A): Buck sprite library for rc_render / add_cutaways / other /tmp/buck3d readers
+ROOT="$(cd "$(dirname "$0")/.." && pwd)"
+if [ ! -s /tmp/buck3d/happy_00.webp ] && [ -s "$ROOT/assets/buck3d_v3.tar" ]; then
+  mkdir -p /tmp/buck3d && for t in buck3d_v3.tar buck3d_v3_talk.tar; do [ -s "$ROOT/assets/$t" ] && tar -xf "$ROOT/assets/$t" -C /tmp/buck3d; done
+fi
+[ -s /tmp/buck3d/happy_00.webp ] && echo "setup_env: /tmp/buck3d OK ($(ls /tmp/buck3d | wc -l) files)" || echo "setup_env: WARNING /tmp/buck3d missing happy_00.webp"
 $PY -I -c "import numpy, PIL, soundfile, kokoro_onnx; from PIL import ImageFont; ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf', 20); print('setup_env: OK')"
