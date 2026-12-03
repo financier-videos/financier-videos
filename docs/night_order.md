@@ -305,3 +305,15 @@ To'liq: `docs/visual_hook.md`. Qisqasi:
 3. qc_gate 16-qadam `16_visual_hook` qo'shildi (engine/hook_check.py). FAIL = chiqmaydi.
 4. Hali ochilmagan videolar: Rocco P1 #4 (FAIL), RC-25 (FAIL), RC-24, RC-23, RC-01, RC-02; Financier BK-13, BK-14, BK-15 — 7-jadvaldagi hook bilan ochilishi (birinchi 2 s) qayta kesilsin, hook_check PASS, 5 kadrlik varaq docs/looks_samples/ ga.
 5. Natija: har video uchun "Viewed vs Swiped Away" foizi docs/results ga; haftasiga 3 juftlik sinov.
+
+
+## BUYURTMA 11 — ROCCO: 3 XATO VA TUZATISH (2026-12-04, Shohjahon YouTube tahlilini yubordi; chat raqamlar bilan tekshirdi)
+Tashxis: tomoshabin oxirigacha ko'radi — muammo sifatda emas, BIRINCHI 2 SONIYADA (Shorts lentasi ko'rishlarning ~93%); eng yaxshi videolar o'rtachadan ~6 baravar ko'p.
+Bizning raqamlar (docs/results.md): "Free GTA 6" 1,315 · "Penny Plays Dumb" 1,302 · "Hi Mom" 1,213 — uchalasi ANIQ, taniqli sxema. Qolganlari 0–163 (Scam or Legit #2–#4: 47/44/17, D1: 9, "90% Off… Red Flags": 9).
+1. OCHILISH: 1-kadrda firibgarning aniq gapi yoki pul summasi yirik matn bilan (docs/visual_hook.md → ROCCO 2026-12-04 qoidasi). Tanishtiruv, sarlavha kartochkasi, xira fon — yo'q.
+2. FORMAT: kuniga 1 ta video, faqat formula: 1 REAL SXEMA + 1 QIZIL BAYROQ + 1 ODDIY HIMOYA QADAMI (rasmiy manbadan). Sxema sarlavhada va 1-kadrda aynan nomlanadi.
+   TO'XTATILADI: umumiy ruknlar — "Scam or Legit?" (P1), D1 tan olish, "N red flags" ro'yxatlari, aniq sxemasi yo'q har qanday video. Navbatda turganlari olib tashlansin (o'chirilmaydi — draftda qoladi).
+3. DAVOM: "Penny Plays Dumb" — yagona izoh yig'gan video (4 izoh). Part davomlari yasaladi, LEKIN: har qism o'zining ANIQ sxemasi bilan (1-kadrda firibgar gapi), oxirida savol: "What will he say next?".
+   OGOHLANTIRISH (chat): Part 2 (RC-23) 15 ta, Part 3 (RC-25) 0 ko'rish olgan — ular qotgan kadr bilan ochilgan (hook_check FAIL/WARN), RC-25 da dublikat yuklash ham bo'lgan. Shuning uchun keyingi qism = SINOV:
+   yangi ochilish bilan 48 soatda < 100 ko'rish bo'lsa, davom to'xtatiladi va formula (2-band) bilan mustaqil videolarga qaytiladi.
+4. O'lchov: har Rocco videosi uchun 24/48 soatlik ko'rish + "Viewed vs Swiped Away" docs/results ga; 7 kundan keyin chat xulosa qiladi.

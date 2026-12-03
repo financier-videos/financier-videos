@@ -56,7 +56,10 @@ Spec'da yangi majburiy maydon: `"visual_hook": {"type": "...", "frame1": "...", 
 ## 6. Kanal bo'yicha retsept
 **Financier (Buck):** 0.0 s — to'liq ekran YORUG' lavha, markazda bitta buyum, harakat ketyapti (bankdan: `coffee_pour`, `coins_fall`, `wallet_empty`, `cash_count`, `calendar_flip`; yo'q bo'lsa `find_broll` → ko'rib → bankka).
 Sarlavha — yuqorida 2 qator, fon blokisiz (kontur bilan). 0.3–0.6 s — raqam kartochkasi "urilib" kiradi (scale 1.3→1.0). ≤1.0 s — Buck reaksiya bilan kiradi (kadrning ≥1/4).
-**Rocco (3D/2D):** 0.0 s — to'qnashuv yoki natija kadrida boshlanadi (docs/viral_cartoon_study.md: "first frame = conflict already happening"), personaj allaqachon harakatda
+**ROCCO — 2026-12-04 QOIDASI (YouTube tahlili + Shohjahon; pastdagi umumiy retseptdan USTUN):**
+1-kadr = FIRIBGARNING ANIQ GAPI (qo'shtirnoqda: "Hi Mom, this is my new number", "Free GTA 6 key — click here") YOKI PUL SUMMASI ("$500 in gift cards") — yirik matn, xabar pufagi/telefon bildirishnomasi ko'rinishida kadr markazida (bu yerda matnning o'zi — buyum).
+Tanishtiruv yo'q ("Hi, I'm Rocco" va sarlavha kartochkasi TAQIQ). 0.0 s dan pufak "urilib" kiradi, ≤1.0 s da Penny/Rocco reaksiyasi.
+**Rocco (3D/2D), umumiy:** 0.0 s — to'qnashuv yoki natija kadrida boshlanadi (docs/viral_cartoon_study.md: "first frame = conflict already happening"), personaj allaqachon harakatda
 (qo'l cho'zilgan, og'iz ochiq, sakrash o'rtasida). Sarlavha tepada kichik. Birinchi so'z ≤0.65 s. Qo'ng'iroq/telefon ekrani bilan boshlash faqat ekran allaqachon jiringlayotgan/titrayotgan bo'lsa.
 "Scam or Legit": xira fon o'rniga 0.0 s dan uchta xabar kartochkasi uchib kiradi, Rocco lupa bilan ustida.
 
