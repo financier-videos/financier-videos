@@ -49,7 +49,7 @@
  },
  "12_script": {
   "status": "PASS",
-  "note": "sk4.json                           words  95 scenes 11 broll 11 look fullbleed line2 \"warmly\" end \"shovel\"\nsk3.json                           words  87 scenes 11 broll 11 look fullbleed line2 \"polite\" end \"large\"\nsk2.json                           words  96 scenes 13 broll 13 look fullbleed line2 \"cheerful\" end \"me\"\nbk14.json                          words  85 scenes 22 broll 22 look rc2d      line2 \"you\" end \"first\"\nSCRIPT_CHECK: PASS"
+  "note": "son                           words  95 scenes 11 broll 11 look fullbleed line2 \"warmly\" end \"shovel\"\nsk3.json                           words  87 scenes 11 broll 11 look fullbleed line2 \"polite\" end \"large\"\nsk2.json                           words  96 scenes 13 broll 13 look fullbleed line2 \"cheerful\" end \"me\"\nbk17.json                          words 103 scenes 28 broll 28 look rc2d      line2 \"black\" end \"to\"\nbk16.json                          words  92 scenes 31 broll 31 look rc2d      line2 \"that's\" end \"cart\"\nWARN: word count within 10% of all previous - vary the length\nSCRIPT_CHECK: PASS"
  },
  "14_empty_panel": {
   "status": "PASS",
@@ -64,8 +64,8 @@
   "note": "MIXED  seam 0.230  hist 0.595  luma_jump 0.073  (36.6 s)"
  },
  "15_competitors": {
-  "status": "FAIL",
-  "note": "0 fresh benchmark(s) [] + own winner(s) ['Ay5tJcVRfuo'] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+  "status": "PASS",
+  "note": "1 fresh benchmark(s) ['xpSVELloBYc'] + own winner(s) ['Ay5tJcVRfuo'] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
  },
  "7b_title_copy": {
   "status": "SKIP",
@@ -77,7 +77,7 @@
  },
  "13_skills_line": {
   "status": "PASS",
-  "note": "Skillar: viral-hooks (3 hook varianti, 0-kadr va'da), comedy.md/viral-cartoon-playbook (ikki ovoz, eskalatsiya, deadpan tag), pixabay_bg + LAVHA keng o'ylash (to'g'ridan/metafora/his), voice_check+prosody, qc_gate, script_check, bg_reuse_check; ishlatilmadi: vidiq outliers/benchmark (kredit 2), hookscore.py (skit formati \u2014 0-kadr qoidasi ustun), graphify (kerak bo'lmadi)"
+  "note": "Skillar: viral-hooks, comedy.md, pixabay_bg + keng lavha, voice/prosody/script/qc_gate, competitor_watch (lifemem xpSVELloBYc); ishlatilmadi: vidIQ benchmark (kredit 2), hookscore (skit \u2014 0-kadr qoidasi ustun), graphify (kerak bo'lmadi)"
  },
- "verdict": "FAIL"
+ "verdict": "PASS"
 }

@@ -232,3 +232,8 @@ O'LCHOV: 4-dek C — SK-2 72 soat, BK-14/RC-26 48 soat (kredit 21-dek gacha yo'q
 O'RGANILDI: studiya publish trigger'lari 3 kun ketma-ket 03:00Z da ishlamadi (SK-2, BK-14, SK-3) — bir martalik emas, tizimli.
 O'ZGARTIRILDI: setup_env.sh Buck sprite kutubxonasini /tmp/buck3d ga ochadi (yangi konteynerda Buck'siz render xavfi yopildi).
 O'LCHOV: SK-3 13:00Z gacha yuklanadimi (B 10:17Z tekshiradi); keyingi render sessiyasida setup_env'dan keyin rc_render 'NOTE: Buck library was missing' chiqarmasligi.
+
+## 2026-12-03 B (vazifa)
+O'RGANILDI: SK-4 ikki "protsedura FAIL"i yolg'on yoki hal qilinadigan edi — 7c o'zining oldindan yozilgan draft sarlavhasiga mos tushgan; 15_competitors uchun competitor_watch'da 6 kunlik mos tashqi namuna (lifemem 'app price vs real price') bor edi. Draft postId qisqa yozilgani uchun yo'qoldi.
+O'ZGARTIRILDI: qc_gate own_titles() shu spec teg + 'draft' qatorini o'tkazib yuboradi; SK-4 qc PASS; yangi draft to'liq UUID bilan vidiq_drafts.json da.
+O'LCHOV: C da SK-4 publish completed + 4-dek 13:00Z scheduledPublishAt; 72 soatda SK-4 vs SK-2/SK-3 (raqam — vidIQ yangilanishi 21-dek yoki Studio skrinshoti).

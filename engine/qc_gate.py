@@ -80,7 +80,18 @@ def own_titles(exclude=None):
         except Exception: t = None
         if t: out.append(t)
     tf = os.path.join(ROOT, "docs", "own_titles.txt")
-    if os.path.exists(tf): out += [l.split("|")[0].strip() for l in open(tf) if l.strip() and not l.startswith("#")]
+    # 2026-12-03 B: a line pre-registered for THIS video while still a draft ("<title> | SK-4 draft <id> ...") is not
+    #    an earlier upload -> skip it (SK-4 failed 7c against its own line). Tag = spec basename, e.g. sk4 -> SK-4.
+    tag = None
+    if exclude:
+        m = re.match(r"([a-z]+)(\d+)", os.path.basename(exclude).split(".")[0].lower())
+        if m: tag = f"{m.group(1).upper()}-{m.group(2)}"
+    if os.path.exists(tf):
+        for l in open(tf):
+            if not l.strip() or l.startswith("#"): continue
+            note = l.split("|", 1)[1] if "|" in l else ""
+            if tag and re.search(rf"\b{re.escape(tag)}\b", note) and "draft" in note.lower(): continue
+            out.append(l.split("|")[0].strip())
     return out
 
 def own_title_dup(title, olds):
