@@ -21,3 +21,4 @@ Sabab: 2026-11-21 23:17 C ishida (1) parallel sessiyaning yangi Buffer posti "es
 ## OXIRIDA
 - playbook: "Yangilangan" + jurnal qatori (≤200 qator); growth_log; changes.md; graphify update; push.
 - Hisobotda "Skillar: … ; ishlatilmadi: … (sababi)" va shu cheklistning bajarilmagan bandlari.
+- (2026-12-03 C) vidIQ YouTube PUBLISH oldidan: `vidiq_social_post_draft_get` → destination `scheduledFor` null bo'lsa (draft_update/media almashtirgandan keyin tez-tez yo'qoladi: 26-noy 13 draft, 2-dek BK-14/RC-26, 3-dek SK-4) — AVVAL `draft_update(postId, publishAt)` → yangi revision bilan publish. Aks holda video darhol public bo'ladi.

@@ -6,6 +6,9 @@ Vazifa: A/B ishlarida avval shu yerdagi [TAYYOR] ssenariylarni ishlat (har biri 
 - G-2 (Gift Cards): "Gift Card Scams: $217 Million Lost" — RAQAMNI FTC Consumer Sentinel'dan aniq olish shart (yo'q bo'lsa mavzu Rocco'ga). Rocco formatida — Financier emas.
 - H-1 (How Big Is $3.79B → 1,109): "How Big Is $1 Trillion in $100 Bills?" — masshtab narvoni (taxlam balandligi, futbol maydoni, yuk mashinalari); hisob "our math", BEP banknot o'lchami/og'irligi (1 g). Savat 6.
 - H-2 (How Big): "How Long to Spend $1 Billion at $1,000 a Day?" — ~2,740 yil (our math). Mikro 10–12 s (IG'da mikro 71% ko'rish). Savat 6.
+## [SHOSHILINCH 2026-12-03 C] (manbani render oldidan qayta och)
+- Adobe HAQIQIY (dekabr 2026): Cyber Monday 2026 onlayn $15.6 mlrd (+9.5% YoY) — tarixdagi eng katta onlayn xarid kuni, birinchi $15 mlrd+ kun (prognoz $15.1 mlrd edi; 2025: $14.25 mlrd). Cyber Week (5 kun) $48.6 mlrd (+9.9%); BNPL $1.10 mlrd bir kunda; elektronika $4.2 mlrd. Manba: news.adobe.com/news/2026/12/us-cyber-monday-hits-record. Hook (skit formati, §0a): "I SPENT $0 ON CYBER MONDAY. AMERICA SPENT $15.6 BILLION." — Buck vs savat; BK 'ulkan raqam' shabloni 4-dek C qarorigacha to'xtatilgan → faqat skit burchagi.
+
 ## [SHOSHILINCH 2026-11-25 C] (manbani render oldidan qayta och)
 - ICSC 2026 Thanksgiving Weekend survey (18-noy): 5 kunlik dam olishda (26–30-noy) $124 mlrd sarflanadi (2025 prognozi $127 mlrd — KAMAYDI); ~237 mln kattalar (88%) xarid qiladi. Hook: "$124 Billion in 5 Days — and It's LESS Than Last Year". Gipotetik burchak (g'olib format): "$124B — how many seconds per dollar?" (our math).
 - NRF (19-noy): 183 mln odam Thanksgiving dam olishida xarid qiladi.
