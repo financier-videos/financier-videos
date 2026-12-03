@@ -182,10 +182,13 @@
    "id": "RC-02",
    "file": "rocco_rc02_wrong_person.mp4",
    "postId": "7cbe2135-144f-4b69-9b75-9db80b4ab970",
-   "publishAt": "2026-12-02T14:00:00Z",
+   "publishAt": "2026-12-03T14:00:00Z",
    "publish_trigger": "trig_01LGeJMKpTosyuqK8rNW69gK",
-   "revision": "bbf7c021",
-   "scheduledFor_set": "2026-11-26T18:40Z"
+   "revision": "12f3115d",
+   "scheduledFor_set": "2026-11-26T18:40Z",
+   "status": "completed",
+   "videoId": "2s8bVonQ8iU",
+   "url": "https://www.youtube.com/watch?v=2s8bVonQ8iU"
   },
   {
    "id": "RC-03",
