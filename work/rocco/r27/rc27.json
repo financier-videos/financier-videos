@@ -1,0 +1,363 @@
+{
+ "topline": [
+  {
+   "t": "POV: THE CHARITY SCAM BACKFIRES",
+   "at": 0
+  }
+ ],
+ "speed": 1.05,
+ "id": "RC-27",
+ "title": "The Gift Card Charity Scam Backfires",
+ "tail": 2.2,
+ "grade": "warm",
+ "hot": [
+  "GIFT",
+  "CARDS",
+  "CODES",
+  "KITTENS",
+  "WEBSITE",
+  "CHARITY"
+ ],
+ "lines": [
+  [
+   "S",
+   "[sly] [fast] Holiday puppy charity! Donate five hundred dollars... in gift cards. Right now!"
+  ],
+  [
+   "P",
+   "[happy] Puppies? Aww! Gift cards are perfect."
+  ],
+  [
+   "S",
+   "[excited] Great! Read me the codes!"
+  ],
+  [
+   "P",
+   "[sweetly] Oh, not mine. I'm a charity too. Kittens! You send ME five hundred in gift cards first."
+  ],
+  [
+   "S",
+   "[confused] Wait... charities don't ask for gift cards."
+  ],
+  [
+   "P",
+   "[innocent] Exactly. Real ones take a card or a check, on their own website."
+  ],
+  [
+   "S",
+   "[nervous] So... you're not a charity?"
+  ],
+  [
+   "P",
+   "[happy] Neither are you! Kittens say thank you. Codes, please!"
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "gift",
+   "name": "impact",
+   "gain": 0.3
+  },
+  {
+   "line": 2,
+   "frac": 0.0,
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 3,
+   "word": "Kittens",
+   "name": "boing",
+   "gain": 0.3
+  },
+  {
+   "line": 4,
+   "word": "Wait",
+   "name": "scratch",
+   "gain": 0.3
+  },
+  {
+   "line": 6,
+   "frac": 0.5,
+   "name": "wahwah",
+   "gain": 0.35
+  },
+  {
+   "line": 7,
+   "frac": 0.3,
+   "name": "ding",
+   "gain": 0.25
+  }
+ ],
+ "sources": "FTC consumer alert 'Tis the season for taking scammers' (Dec 2024): only scammers ask you to donate with cash, gift cards, wire transfer or cryptocurrency; FTC 'Donating safely and avoiding scams': donate by credit card or check",
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "call",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug",
+   "bg2": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "bright2": 1.15,
+   "hook": null,
+   "caller": "CALLER: \"PUPPY CHARITY\"",
+   "p": "happy"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.28,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 0,
+   "from": 0.55,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "sideeye",
+   "msg": "\"DONATE IN GIFT CARDS\"",
+   "msg_at": 0.1
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.78,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "point",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "angry",
+   "r": "smug"
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "happy",
+   "r": "laugh",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.25,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 3,
+   "from": 0.5,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "panic",
+   "r": "laugh",
+   "msg": "\"KITTENS?!\"",
+   "msg_at": 0.1,
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.75,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "panic",
+   "r": "smug"
+  },
+  {
+   "line": 4,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.33,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "happy",
+   "r": "point",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.66,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 6,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 6,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 7,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.38,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 7,
+   "from": 0.76,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "angry",
+   "r": "laugh",
+   "_auto": true
+  }
+ ],
+ "benchmarks": [
+  "aFXIynmjweI",
+  "Ay5tJcVRfuo"
+ ]
+}

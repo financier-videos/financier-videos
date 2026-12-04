@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    25.6 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.4 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -3.1 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.4 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 6.3 Mbit/s, 34.0s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.968,\n \"rechecked_ok\": [],\n \"missing\": [\n  \"charity\",\n  \"kittens\"\n ],\n \"extra\": [\n  \"terity\",\n  \"kitten\"\n ],\n \"heard\": \"Holiday Puppy Terity, donate $500 in gift cards right now! Puppies? Aww! Gift cards are perfect! Great! Read me the codes! Oh, not mine. I'm a charity too. Kittens! You send me 500 in gift cards first. Wait, charities don't ask for gift cards? Exactly! Real ones take a card or a check on their own website. So, you're not a charity. Neither are you. Kitten say thank you. Codes please.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": " 8.53s range=12.1 st  gap=0.11  ok  | [excited] Great! Read me the codes!\n 4  10.36s range=11.0 st  gap=0.51  ok  | [sweetly] Oh, not mine. I'm a charity too. Kittens! You send\n 5  16.99s range=19.5 st  gap=0.32  ok  | [confused] Wait... charities don't ask for gift cards.\n 6  20.19s range=10.2 st  gap=0.4  ok  | [innocent] Exactly. Real ones take a card or a check, on the\n 7  24.84s range= 7.0 st  gap=0.22  ok  | [nervous] So... you're not a charity?\n 8  27.58s range=11.4 st  gap=0.53  ok  | [happy] Neither are you! Kittens say thank you. Codes, pleas\n{\"median_f0\": 304.9, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 90"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/rocco/r27/rc27_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "SKIP",
+  "note": "no --prev videos given (pass the last 4 videos of this channel)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "19 hard cuts (ffmpeg scene>0.22) in 34.0 s = 1.8 s/cut (need >= 17); engine planned 21"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "NOTE: rc_render 2D dialogue - footage share not applicable (drawn sets)\nrc27.json                          words  74 scenes 21 broll 21 look rc2d      line2 \"puppies\" end \"please\"\nrc26.json                          words  56 scenes 18 broll 18 look rc2d      line2 \"thirty\" end \"please\"\nrc25.json                          words  74 scenes 22 broll 22 look rc2d      line2 \"okay\" end \"password\"\nrc24.json                          words  55 scenes 14 broll 14 look rc2d      line2 \"my\" end \"said\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 16% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "WARN",
+  "note": "{\"luma0\": 0.51, \"motion1\": 0.064, \"title_block\": 0.07} | WARN: WARN weak motion in the first second"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "MIXED  seam 0.187  hist 0.393  luma_jump 0.003  (34.0 s)"
+ },
+ "15_competitors": {
+  "status": "PASS",
+  "note": "1 fresh benchmark(s) ['aFXIynmjweI'] + own winner(s) ['Ay5tJcVRfuo'] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.20 vs our '$1,000 on a Credit Card Costs You $833 Extra' (87 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks (3 hook: 0-kadr firibgar gapi tanlandi), visual_hook Rocco 2026-12-04, frame0 overlay note, studio_os 8 rol, bg_reuse_check, add_reactions, qc_gate; ishlatilmadi: vidiq_image_generate (14 kr < 22), vidiq_find_broll (2D sahna, lavha kerak emas)"
+ },
+ "verdict": "PASS"
+}
