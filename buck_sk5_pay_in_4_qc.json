@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    53.2 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.4 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -2.0 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.3 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 12.5 Mbit/s, 35.8s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.983,\n \"rechecked_ok\": [],\n \"missing\": [],\n \"extra\": [\n  \"buzzer buzzes\"\n ],\n \"heard\": \"I bought a $400 TV for a hundred bucks. Four easy payments, just a hundred today. And the other 300? That's a problem for future you. Future me sounds rich. Add the speakers. Four easy payments. And a fridge. Four payments, four payments, four payments. Real number. This Cyber Monday, Americans... spent $1.1 billion on buy now, pay later plans in one day. - Payment due and in two weeks and in two weeks. - I need a payment plan for my payment plans. (buzzer buzzes)\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "d the speakers.\n 6  14.59s range=11.9 st  gap=0.1  ok  | [sing-song] Four easy payments!\n 7  16.53s range= 8.2 st  gap=0.09  ok  | [casually] And a fridge.\n 8  17.78s range=17.9 st  gap=0.17  ok  | [rapid] Four payments! Four payments! Four payments!\n 9  19.90s range=14.6 st  gap=0.49  ok  | [stunned] Real number: this Cyber Monday, Americans spent on\n10  29.46s range=12.4 st  gap=0.42  ok  | [cheerful] Payment due! And in two weeks! And in two weeks!\n11  32.92s range=13.7 st  gap=0.19  ok  | [pause] [deadpan] I need a payment plan for my payment plans\n{\"median_f0\": 220.6, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 100"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "buck_sk5_pay_in_4_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "SKIP",
+  "note": "no --prev videos given (pass the last 4 videos of this channel)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "24 hard cuts (ffmpeg scene>0.22) in 35.8 s = 1.5 s/cut (need >= 17); engine planned 24"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "sk5.json                           words  97 scenes 11 broll 11 look fullbleed line2 \"upbeat\" end \"plans\"\nsk4.json                           words  95 scenes 11 broll 11 look fullbleed line2 \"warmly\" end \"shovel\"\nsk3.json                           words  87 scenes 11 broll 11 look fullbleed line2 \"polite\" end \"large\"\nsk2.json                           words  96 scenes 13 broll 13 look fullbleed line2 \"cheerful\" end \"me\"\nbk14.json                          words  85 scenes 22 broll 22 look rc2d      line2 \"you\" end \"first\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 12% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "WARN",
+  "note": "{\"luma0\": 0.36, \"motion1\": 0.104, \"title_block\": 0.48} | WARN: WARN first frame dim"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.285  hist 0.658  luma_jump 0.218  (35.8 s)"
+ },
+ "15_competitors": {
+  "status": "PASS",
+  "note": "1 fresh benchmark(s) ['xpSVELloBYc'] + own winner(s) ['Ay5tJcVRfuo'] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.20 vs our '$40 Trillion in $100 Bills Reaches Past the Satellites' (86 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks (3 hook varianti, 0-kadr va'dasi), comedy.md (ikki ovoz, eskalatsiya, deadpan tag), pixabay_bg + footage_bank (keng lavha, yo'l 1/2/3), script_check, voice/prosody, qc_gate, viral-captions-and-ctas; ishlatilmadi: vidIQ benchmark/keyword (kredit 24 \u2014 tejaldi), hookscore (skit \u2014 0-kadr qoidasi ustun), graphify (kerak bo'lmadi)"
+ },
+ "verdict": "PASS"
+}

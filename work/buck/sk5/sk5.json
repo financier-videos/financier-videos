@@ -1,0 +1,227 @@
+{
+ "format": "short",
+ "sfx": true,
+ "look": "fullbleed",
+ "grade": "cool",
+ "captions": "words",
+ "headline": "hook",
+ "auto_shots": 1.8,
+ "auto_pool": "scene",
+ "structure": "comedy_skit",
+ "source": "Source: Adobe Digital Economy Index, Cyber Monday 2026 (Dec 1, 2026)",
+ "sources": "Adobe, 'U.S. Cyber Monday hits record' (Dec 1, 2026): Cyber Monday 2026 online spend $15.6B (+9.5% YoY); buy now pay later spend on Cyber Monday $1.10B (+6.0% YoY). Skit dialogue is fictional.",
+ "buck_voice": {
+  "variant": "D",
+  "model": "eleven_v3",
+  "settings": {
+   "speed": 1.1
+  }
+ },
+ "voices": {
+  "guest": {
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "label": "Checkout button (Liam, ElevenLabs premade)",
+   "model": "eleven_v3",
+   "settings": {
+    "speed": 1.08
+   }
+  }
+ },
+ "benchmarks": [
+  "Ay5tJcVRfuo - own winner cancel_sub (421/24h while channel cold): two voices, clingy service, absurd escalation, dry tag",
+  "xpSVELloBYc - lifemem micro-skit 'app price vs real price' (163K, competitor_watch 2026-11-27): advertised price vs real price, one punch",
+  "SK-4 gRIFoc9Holk / SK-3 QKCXVaXBtpM - same skit series; SK-5 changes: helper is a checkout button, escalation is stacking purchases (not fees), Buck is the willing victim"
+ ],
+ "source_titles": [],
+ "scenes": [
+  {
+   "text": "I bought a $400 TV for $100.",
+   "say": "[excited] I bought a four hundred dollar TV for a hundred bucks!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/bank/tv_remote.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/bank/online_card.mp4",
+     "at": 1.4,
+     "start": 1
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   },
+   "head": "$400 TV FOR $100... FOR NOW",
+   "sfx": [
+    "impact@0.0"
+   ]
+  },
+  {
+   "text": "4 easy payments! Just $100 today!",
+   "say": "[upbeat] Four easy payments! Just a hundred today!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/bank/laptop_phone.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest",
+   "stat": "$100 TODAY",
+   "sfx": [
+    "cash@0.5"
+   ]
+  },
+  {
+   "text": "And the other $300?",
+   "say": "[suspicious] And the other three hundred?",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/bank/online_card.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "mascot": {
+    "mood": "confused",
+    "pos": "corner",
+    "act": "doubletake",
+    "act_at": 0.0
+   }
+  },
+  {
+   "text": "That's a problem for future you!",
+   "say": "[delighted] That's a problem for future you!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/bank/phone_scroll.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "boing@0.2"
+   ]
+  },
+  {
+   "text": "Future me sounds rich. Add the speakers.",
+   "say": "[smug] Future me sounds rich. Add the speakers.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/bank/tv_remote.mp4",
+     "at": 0.0,
+     "start": 5
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "4 easy payments!",
+   "say": "[sing-song] Four easy payments!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk5/cart.mp4",
+     "at": 0.0,
+     "start": 2
+    }
+   ],
+   "voice": "guest",
+   "stat": "PLAN #2"
+  },
+  {
+   "text": "And a fridge.",
+   "say": "[casually] And a fridge.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk5/fridge.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "4 payments! 4 payments! 4 payments!",
+   "say": "[rapid] Four payments! Four payments! Four payments!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk5/boxes.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk5/impulse.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "voice": "guest",
+   "stat": "6 PLANS",
+   "sfx": [
+    "wahwah@1.0"
+   ]
+  },
+  {
+   "text": "Real number: this Cyber Monday, Americans spent $1.1 billion on 'buy now, pay later' plans. In one day.",
+   "say": "[stunned] Real number: this Cyber Monday, Americans spent one point one billion dollars on buy-now-pay-later plans. In one day.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk5/city.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk5/laptop.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner",
+    "act": "jawdrop",
+    "act_at": 0.2
+   },
+   "stat": "$1.1B IN 1 DAY",
+   "show_source": true
+  },
+  {
+   "text": "Payment due! And in two weeks! And in two weeks!",
+   "say": "[cheerful] Payment due! And in two weeks! And in two weeks!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/bank/laptop_phone.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "voice": "guest"
+  },
+  {
+   "text": "I need a plan for my plans.",
+   "say": "[pause] [deadpan] I need a payment plan for my payment plans.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk5/piggy.mp4",
+     "at": 0.0,
+     "start": 3
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner",
+    "act": "deadpan",
+    "act_at": 0.4
+   }
+  }
+ ]
+}
