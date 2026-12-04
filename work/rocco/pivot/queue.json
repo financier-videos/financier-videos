@@ -194,10 +194,13 @@
    "id": "RC-03",
    "file": "rocco_rc03_qr_box.mp4",
    "postId": "3c8ab42e-6355-4890-b36b-efa01f87d6ad",
-   "publishAt": "2026-12-03T14:00:00Z",
+   "publishAt": "2026-12-04T14:00:00Z",
    "publish_trigger": "trig_011ZJGT4tNaAaBDkBmryuRtD",
-   "revision": "cb47e29f",
-   "scheduledFor_set": "2026-11-26T18:40Z"
+   "revision": "fc5e43c1",
+   "scheduledFor_set": "2026-11-26T18:40Z",
+   "status": "completed",
+   "videoId": "wSR0vqcjhOI",
+   "url": "https://www.youtube.com/watch?v=wSR0vqcjhOI"
   }
  ],
  "published": [

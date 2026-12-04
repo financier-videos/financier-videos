@@ -57,7 +57,7 @@
 | Financier | SK-4 "My $199 Hotel Had a $39 Pool Fee. It's December." (skit #4, FTC junk-fee rule) | ✅ 3-dek 23:27 (18:27Z, C) | 4-dek 18:00 | ✅ gRIFoc9Holk (post completed 18:27Z; draft 49d7f220 rev 63045699 — scheduledFor yana null edi → publishAt 4-dek 13:00Z qayta qo'yildi; 4-dek A user_videos: UNLISTED, scheduledPublishAt null edi (13:00Z da ochilmasdi!) → update_video private + publishAt 4-dek 13:00Z ✅) |
 | Rocco | RC-02 $1,000 by Mistake (2D, Buffer'dan) | ✅ 3-dek 13:05 | 3-dek 19:00 | ✅ 2s8bVonQ8iU · IG ✅ Dgfxh92AM-R (3-dek C) (draft 7cbe2135, trig_01LGeJMK…) |
 | Financier | SK-5 "I Bought a $400 TV for $100. For Now." (skit #5, Cyber Monday BNPL $1.10B — Adobe 1-dek-2026; 0-kadr '$400 TV FOR $100... FOR NOW') | ✅ 4-dek 09:58 (04:58Z, A) | 5-dek 18:00 | ✅ _9056AyxUCg (user_videos: private, scheduledPublishAt 5-dek 13:00Z ✅, 11 teg) · draft 5f12a7f3-37f8-4d1a-9ea0-273246f2daa4 |
-| Rocco | RC-03 QR Code in a Box (2D, Buffer'dan) | 4-dek 13:00 | 4-dek 19:00 (§0a: 1/kun) | rejada (draft 3c8ab42e, trig_011ZJGT4…) |
+| Rocco | RC-03 QR Code in a Box (2D, Buffer'dan) | ✅ 4-dek 13:02 | 4-dek 19:00 | ✅ wSR0vqcjhOI (draft 3c8ab42e, trig_011ZJGT4…) |
 | Rocco | 5-dek — BO'SH (BUYURTMA 11 formulasi: 1 sxema + 1 qizil bayroq + 1 himoya qadami, 1-kadrda firibgar gapi) | B 4-dek (15:17) yasaydi | 5-dek 19:00 | ⏳ |
 
 ## G'oyalar (tadqiqotchi + izohlar) — docs/growth_research_2026-11-25.md dan
