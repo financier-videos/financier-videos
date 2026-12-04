@@ -237,3 +237,8 @@ O'LCHOV: SK-3 13:00Z gacha yuklanadimi (B 10:17Z tekshiradi); keyingi render ses
 O'RGANILDI: SK-4 ikki "protsedura FAIL"i yolg'on yoki hal qilinadigan edi — 7c o'zining oldindan yozilgan draft sarlavhasiga mos tushgan; 15_competitors uchun competitor_watch'da 6 kunlik mos tashqi namuna (lifemem 'app price vs real price') bor edi. Draft postId qisqa yozilgani uchun yo'qoldi.
 O'ZGARTIRILDI: qc_gate own_titles() shu spec teg + 'draft' qatorini o'tkazib yuboradi; SK-4 qc PASS; yangi draft to'liq UUID bilan vidiq_drafts.json da.
 O'LCHOV: C da SK-4 publish completed + 4-dek 13:00Z scheduledPublishAt; 72 soatda SK-4 vs SK-2/SK-3 (raqam — vidIQ yangilanishi 21-dek yoki Studio skrinshoti).
+
+## 2026-12-04 A (vazifa)
+O'RGANILDI: vidIQ publish 'completed' YouTube'dagi holatni kafolatlamaydi — SK-4 unlisted + scheduledPublishAt null bo'lib qolgan (13:00Z da ochilmasdi). Whisper 'pay in four' ni 'payin for' deb eshitadi.
+O'ZGARTIRILDI: SK-4 update_video bilan private + 13:00Z; qoida — publish'dan keyin user_videos tekshiruvi (changes, backlog). SK-5 da TTS iborasi 'four easy payments' ga almashtirildi.
+O'LCHOV: SK-4 13:00Z da public bo'ladimi (B tekshiradi); SK-5 24 soatda SK-3 (40/16 soat) bilan solishtirish.
