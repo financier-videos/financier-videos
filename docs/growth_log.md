@@ -242,3 +242,8 @@ O'LCHOV: C da SK-4 publish completed + 4-dek 13:00Z scheduledPublishAt; 72 soatd
 O'RGANILDI: vidIQ publish 'completed' YouTube'dagi holatni kafolatlamaydi — SK-4 unlisted + scheduledPublishAt null bo'lib qolgan (13:00Z da ochilmasdi). Whisper 'pay in four' ni 'payin for' deb eshitadi.
 O'ZGARTIRILDI: SK-4 update_video bilan private + 13:00Z; qoida — publish'dan keyin user_videos tekshiruvi (changes, backlog). SK-5 da TTS iborasi 'four easy payments' ga almashtirildi.
 O'LCHOV: SK-4 13:00Z da public bo'ladimi (B tekshiradi); SK-5 24 soatda SK-3 (40/16 soat) bilan solishtirish.
+
+## 2026-12-04 C (vazifa)
+O'RGANILDI: SK-4 (mehmonxona resort fee skiti) 5.3 soatda 667 — cancel_sub (423/7 kun) dan tez; bir xil formatdagi SK-2 (17) va SK-3 (40) o'lik. Farq formatda emas, sarlavha/1-kadr va'dasida: aniq narx + kutilmagan burilish ("It's December.", "It Begged.") vs kutilgan yakun ("I Did the Math.", "Thanks, Bank.").
+O'ZGARTIRILDI: own_winners.md += SK-4 (15_competitors o'z benchmarki 18-dek gacha); setup_env.sh 'rocco' argumenti /tmp/fin_rocco_lib ni quradi (backlog tepasi); keyingi skit sarlavhasi qoidasi: "$X narsa + burilish bo'lagi" (kutilgan xulosa emas).
+O'LCHOV: SK-4 72 soatda (7-dek C) ≥1,000 → seriya; SK-5 (5-dek) 24 soatda SK-4 bilan solishtirish — "For Now." burilishli sarlavha.

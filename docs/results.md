@@ -210,3 +210,17 @@ post_list 30-noy–6-dek: 2 completed, failed 0. IG Reel: SK-2 Dgan7ccBBUt (fina
 2-dek B: IG Reel RC-26 DgcVok4gcK4 (redfrocco, AI belgisi). post_list 1–8-dek: 3 completed, failed 0; BK-14 -0RKsTFRnnY (studiya, post_list'da yo'q).
 2-dek C: BK-14 -0RKsTFRnnY post_list'da COMPLETED (10:26Z, studiya yo'li ham ko'rinadi — B'dagi 'yo'q' kechikish edi). IG Reel BK-14 DgdMskDSXou (financier424, AI belgisi). 24 soatlik ko'rishlar: ma'lumot yo'q (vidIQ 2 kr; video_stats/user_videos 5 kr; youtube.com proksida yopiq).
 3-dek C: SK-4 gRIFoc9Holk yuklandi (18:27Z, publishAt 4-dek 13:00Z). IG Reel: SK-3 Dgfxhy0TmyD (financier424), RC-02 Dgfxh92AM-R (redfrocco), AI belgisi. post_list 2–10-dek: 5 completed, failed 0. 24/72 soatlik ko'rishlar: ma'lumot yo'q (vidIQ 2 kr; video_stats 5 kr; youtube.com proksida yopiq) — 30-noy haftalik qaror tekshiruvi (3-dek C) bajarilmadi.
+
+## 2026-12-04 23:30 Toshkent (18:30 UTC) — C ishi (vidiq_user_videos Financier, 5 kr)
+| chiqqan (UTC) | video | ko'rish (4-dek 18:20Z) | yosh | izoh |
+|---|---|---|---|---|
+| 12-04 13:00 | SK-4 "My $199 Hotel Had a $39 Pool Fee. It's December." gRIFoc9Holk (skit #4) | **667** (8 layk) | 5.3 soat | kanalning 22-noydan beri eng tez starti |
+| 12-03 13:00 | SK-3 "My $5 Coffee Cost Me $39. Thanks, Bank. #shorts" QKCXVaXBtpM | 40 | 29 soat | |
+| 12-02 13:00 | BK-14 "I Win 3 Out of 4 Coin Flips" -0RKsTFRnnY | 20 | 53 soat | |
+| 12-01 13:00 | SK-2 "My Gym Costs Me $17 Per Visit" _CX7XVfgIsQ | 17 | 77 soat (72 soat ≈17) | |
+| 11-30 13:00 | BK-13 Cyber Monday $15B at $100/day 7LxvbZzReH4 | 4 | 5 kun | |
+| 11-27 18:00 | cancel_sub Ay5tJcVRfuo | 423 | 7 kun | |
+| 11-28 19:00 | junk_drawer MdiVhPxkke0 | 63 | 6 kun | |
+SK-5 _9056AyxUCg private, scheduledPublishAt 5-dek 13:00Z ✅. Mj7LU_swigY (dublikat) hali private turibdi (ochilmaydi — zarar yo'q).
+IG Reel: SK-4 DgiVV0VTi77 (financier424), RC-03 DgiVV50R_13 (redfrocco), AI belgisi. post_list 3–10-dek: 6 completed, failed 0. Rocco raqamlari — B (4-dek): RC-01 245, RC-26 217, RC-02 120.
+XULOSA (4-dek C nazorat, analysis_2026-12-01): skit formati 5 ta: 2 tasi tirik (cancel_sub 423, SK-4 667/5 soat), 3 tasi o'lik (SK-2 17, SK-3 40, SK-5 hali yo'q). Farq: g'oliblarda sarlavha = aniq vaziyat + kutilmagan burilish ("It Begged.", "It's December."), "#shorts" yo'q, umumiy og'riq (obuna, mehmonxona to'lovi); yutqazganlarda "I Did the Math." / "Thanks, Bank." — kutilgan yakun. SK-4 72 soatda ≥1,000 bo'lsa — studio_os §1 bo'yicha SERIYA (yashirin to'lov skitlari: avia bagaj, chipta xizmat haqi, restoran 'service fee').

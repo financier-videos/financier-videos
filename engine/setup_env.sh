@@ -26,4 +26,10 @@ if [ ! -s /tmp/buck3d/happy_00.webp ] && [ -s "$ROOT/assets/buck3d_v3.tar" ]; th
   mkdir -p /tmp/buck3d && for t in buck3d_v3.tar buck3d_v3_talk.tar; do [ -s "$ROOT/assets/$t" ] && tar -xf "$ROOT/assets/$t" -C /tmp/buck3d; done
 fi
 [ -s /tmp/buck3d/happy_00.webp ] && echo "setup_env: /tmp/buck3d OK ($(ls /tmp/buck3d | wc -l) files)" || echo "setup_env: WARNING /tmp/buck3d missing happy_00.webp"
+# 2026-12-04 C (backlog 2026-12-04 B): Rocco sprite library for rc_render (/tmp/fin_rocco_lib). ~6 min, so opt-in:
+#   bash engine/setup_env.sh rocco
+if [ "$1" = "rocco" ] && [ ! -s /tmp/fin_rocco_lib/happy_00.webp ]; then
+  $PY -I "$ROOT/work/rocco/rocco_sprites.py" /tmp/fin_rocco_lib --size 800 >/dev/null && echo "setup_env: /tmp/fin_rocco_lib built ($(ls /tmp/fin_rocco_lib | wc -l) files)"
+fi
+[ "$1" = "rocco" ] && { [ -s /tmp/fin_rocco_lib/happy_00.webp ] && echo "setup_env: /tmp/fin_rocco_lib OK" || echo "setup_env: WARNING /tmp/fin_rocco_lib missing"; }
 $PY -I -c "import numpy, PIL, soundfile, kokoro_onnx; from PIL import ImageFont; ImageFont.truetype('/usr/share/fonts/truetype/google-fonts/ofl/anton/Anton-Regular.ttf', 20); print('setup_env: OK')"

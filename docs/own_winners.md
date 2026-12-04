@@ -5,3 +5,4 @@ Ustunlar: chiqqan sana | id | ko'rish | format. Raqam faqat results*.md dan (tax
 | sana | id | ko'rish | kanal / format |
 |---|---|---|---|
 | 2026-11-27 | `Ay5tJcVRfuo` | 421 | Financier — Buck skit "I Tried to Cancel a $21 Subscription. It Begged." (results_2026-11-29) |
+| 2026-12-04 | `gRIFoc9Holk` | 667 (5.3 soat) | Financier — Buck skit SK-4 "My $199 Hotel Had a $39 Pool Fee. It's December." (results.md 4-dek C) |
