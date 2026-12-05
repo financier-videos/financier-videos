@@ -1,0 +1,257 @@
+{
+ "format": "short",
+ "sfx": true,
+ "look": "fullbleed",
+ "grade": "teal",
+ "captions": "words",
+ "headline": "hook",
+ "auto_shots": 1.8,
+ "auto_pool": "scene",
+ "structure": "comedy_skit",
+ "source": "Source: U.S. DOT Bureau of Transportation Statistics, 2024 airline baggage fees",
+ "sources": "BTS (U.S. DOT), 2024 annual airline financial data (May 2025): U.S. airlines collected $7.27B in baggage fees in 2024. Our math: $7.27B / 366 = ~$19.9M per day. Fares and fees in the skit are fictional examples.",
+ "buck_voice": {
+  "variant": "D",
+  "model": "eleven_v3",
+  "settings": {
+   "speed": 1.1
+  }
+ },
+ "voices": {
+  "guest": {
+   "voice_id": "TX3LPaxmHKxFdv7VOQHJ",
+   "label": "Gate agent (Liam, ElevenLabs premade)",
+   "model": "eleven_v3",
+   "settings": {
+    "speed": 1.08
+   }
+  }
+ },
+ "benchmarks": [
+  "gRIFoc9Holk - own winner SK-4 (667/5.3h, own_winners): exact price + twist title, hidden travel fee, two voices",
+  "Ay5tJcVRfuo - own winner cancel_sub: clingy helper, absurd escalation, dry tag",
+  "SK-6 changes vs SK-4/SK-5: travel season (Dec), helper is a gate agent, the object (bag) becomes a passenger, Buck's tag flips the joke onto himself"
+ ],
+ "source_titles": [],
+ "scenes": [
+  {
+   "text": "I flew home for the holidays for $49.",
+   "say": "[proud] I flew home for the holidays for forty-nine bucks!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/takeoff.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk6/window.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   },
+   "head": "MY BAG PAID $80. I PAID $49.",
+   "sfx": [
+    "impact@0.0"
+   ]
+  },
+  {
+   "text": "Welcome aboard! Ooh. That's a bag.",
+   "say": "[sweetly] Welcome aboard! Ooh. That's a bag.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/packing.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest",
+   "stat": "A BAG?"
+  },
+  {
+   "text": "It's my clothes.",
+   "say": "[nervous] It's... my clothes.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/terminal.mp4",
+     "at": 0.0,
+     "start": 1
+    }
+   ],
+   "mascot": {
+    "mood": "confused",
+    "pos": "corner",
+    "act": "doubletake",
+    "act_at": 0.0
+   }
+  },
+  {
+   "text": "Your clothes need a ticket! $40!",
+   "say": "[delighted] Your clothes need a ticket! Forty dollars!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/claim.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest",
+   "stat": "$40",
+   "sfx": [
+    "cash@0.4"
+   ]
+  },
+  {
+   "text": "Fine. They can sit next to me.",
+   "say": "[smug] Fine. They can sit next to me.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/window.mp4",
+     "at": 0.0,
+     "start": 6
+    },
+    {
+     "broll": "/tmp/fin/bg/sk6/terminal.mp4",
+     "at": 1.4,
+     "start": 3
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "Oh no. They fly downstairs.",
+   "say": "[cheerful] Oh no. They fly downstairs.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/carousel.mp4",
+     "at": 0.0,
+     "start": 2
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "boing@0.2"
+   ]
+  },
+  {
+   "text": "And the flight back is free.",
+   "say": "[hopeful] And the flight back is free.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/xmas.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "mascot": {
+    "mood": "confused",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "Another $40! Round trip!",
+   "say": "[sing-song] Another forty! Round trip!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/claim.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "voice": "guest",
+   "stat": "$80 ROUND TRIP",
+   "sfx": [
+    "wahwah@0.8"
+   ]
+  },
+  {
+   "text": "Real number: in 2024, U.S. airlines collected $7.27 billion in bag fees. That's about $20 million a day.",
+   "say": "[stunned] Real number: in twenty twenty-four, U.S. airlines collected seven point two seven billion dollars in bag fees. That's about twenty million dollars a day.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/sky.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk6/cash.mp4",
+     "at": 1.4,
+     "start": 1
+    },
+    {
+     "broll": "/tmp/fin/bg/sk6/carousel.mp4",
+     "at": 2.8,
+     "start": 5
+    },
+    {
+     "broll": "/tmp/fin/bg/sk6/takeoff.mp4",
+     "at": 4.2,
+     "start": 6
+    },
+    {
+     "broll": "/tmp/fin/bg/sk6/terminal.mp4",
+     "at": 5.6,
+     "start": 6
+    },
+    {
+     "broll": "/tmp/fin/bg/sk6/claim.mp4",
+     "at": 7.0,
+     "start": 8
+    },
+    {
+     "broll": "/tmp/fin/bg/sk6/cash.mp4",
+     "at": 8.4,
+     "start": 6
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner",
+    "act": "jawdrop",
+    "act_at": 0.2
+   },
+   "stat": "$7.27B IN BAG FEES",
+   "show_source": true
+  },
+  {
+   "text": "Would your bag like a window seat? $30!",
+   "say": "[eagerly] Would your bag like a window seat? Thirty dollars!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/window.mp4",
+     "at": 0.0,
+     "start": 9
+    },
+    {
+     "broll": "/tmp/fin/bg/sk6/xmas.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "voice": "guest"
+  },
+  {
+   "text": "Next year, I'm going as the bag.",
+   "say": "[pause] [deadpan] Next year, I'm going as the bag.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk6/xmas.mp4",
+     "at": 0.0,
+     "start": 5
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner",
+    "act": "deadpan",
+    "act_at": 0.4
+   }
+  }
+ ]
+}

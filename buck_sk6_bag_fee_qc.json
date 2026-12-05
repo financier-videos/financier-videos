@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    59.7 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.1 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -1.5 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.2 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 12.4 Mbit/s, 40.3s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.984,\n \"rechecked_ok\": [],\n \"missing\": [\n  \"your\"\n ],\n \"extra\": [\n  \"you\"\n ],\n \"heard\": \"I flew home for the holidays for 49 bucks. Welcome aboard. Ooh, that's a bag. It's my clothes. Your clothes need a ticket. $40. Fine. They can sit next to me. Oh no. They fly downstairs. And the flight back is free. Another 40. Round trip. Real number. In 2024, US airlines collected $7.27 billion in bag fees. That's about $20 million a day. Would you bag like a window seat? $30. Next year, I'm going as the bag.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": " sit next to me.\n 6  15.52s range=21.7 st  gap=0.25  ok  | [cheerful] Oh no. They fly downstairs.\n 7  17.98s range=14.9 st  gap=0.25  ok  | [hopeful] And the flight back is free.\n 8  20.24s range=17.7 st  gap=0.22  ok  | [sing-song] Another forty! Round trip!\n 9  22.49s range=15.7 st  gap=0.61  ok  | [stunned] Real number: in twenty twenty-four, U.S. airlines \n10  34.59s range=15.1 st  gap=0.52  ok  | [eagerly] Would your bag like a window seat? Thirty dollars!\n11  37.90s range=19.4 st  gap=0.13  ok  | [pause] [deadpan] Next year, I'm going as the bag.\n{\"median_f0\": 202.1, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 100"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "buck_sk6_bag_fee_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "FAIL  0.84  (layout 0.97, palette 0.68, tone 0.85)  vs buck_sk5_pay_in_4.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "25 hard cuts (ffmpeg scene>0.22) in 40.3 s = 1.6 s/cut (need >= 20); engine planned 29"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "sk6.json                           words  99 scenes 11 broll 11 look fullbleed line2 \"sweetly\" end \"bag\"\nsk5.json                           words  97 scenes 11 broll 11 look fullbleed line2 \"upbeat\" end \"plans\"\nsk4.json                           words  95 scenes 11 broll 11 look fullbleed line2 \"warmly\" end \"shovel\"\nsk3.json                           words  87 scenes 11 broll 11 look fullbleed line2 \"polite\" end \"large\"\nsk2.json                           words  96 scenes 13 broll 13 look fullbleed line2 \"cheerful\" end \"me\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 18% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "WARN",
+  "note": "{\"luma0\": 0.36, \"motion1\": 0.09, \"title_block\": 0.26} | WARN: WARN first frame dim; WARN weak motion in the first second"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "MIXED  seam 0.200  hist 0.542  luma_jump 0.027  (40.3 s)"
+ },
+ "15_competitors": {
+  "status": "FAIL",
+  "note": "0 fresh benchmark(s) [] + own winner(s) ['Ay5tJcVRfuo', 'gRIFoc9Holk'] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.20 vs our '32.5 Million People Paid Before GTA 6 Even Existed' (87 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks, viral-captions-and-ctas, comedy.md, pixabay_bg + kadr ko'rigi, script_check, voice_check, prosody, qc_gate; ishlatilmadi: vidIQ benchmark (kredit 4), hookscore (skit - 0-kadr qoidasi), graphify (kerak bo'lmadi)"
+ },
+ "verdict": "FAIL"
+}
