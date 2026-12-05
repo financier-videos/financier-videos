@@ -247,3 +247,8 @@ O'LCHOV: SK-4 13:00Z da public bo'ladimi (B tekshiradi); SK-5 24 soatda SK-3 (40
 O'RGANILDI: SK-4 (mehmonxona resort fee skiti) 5.3 soatda 667 — cancel_sub (423/7 kun) dan tez; bir xil formatdagi SK-2 (17) va SK-3 (40) o'lik. Farq formatda emas, sarlavha/1-kadr va'dasida: aniq narx + kutilmagan burilish ("It's December.", "It Begged.") vs kutilgan yakun ("I Did the Math.", "Thanks, Bank.").
 O'ZGARTIRILDI: own_winners.md += SK-4 (15_competitors o'z benchmarki 18-dek gacha); setup_env.sh 'rocco' argumenti /tmp/fin_rocco_lib ni quradi (backlog tepasi); keyingi skit sarlavhasi qoidasi: "$X narsa + burilish bo'lagi" (kutilgan xulosa emas).
 O'LCHOV: SK-4 72 soatda (7-dek C) ≥1,000 → seriya; SK-5 (5-dek) 24 soatda SK-4 bilan solishtirish — "For Now." burilishli sarlavha.
+
+## 2026-12-05 A (vazifa)
+O'RGANILDI: prosody_check FLAT_Q savol qatorlarini (Is that a bag? / And the flight back?) ushlaydi — skitda savolni darak gapga aylantirish ("That's a bag.", "And the flight back is free.") ham hazilni saqlaydi; 12 s fakt sahnasida 2 ta klip temp FAILga olib keladi (18 kesim) — 7 klip bilan 25. Ko'k studiya fonli chamadon klipi empty_panel 23% beradi.
+O'ZGARTIRILDI: SK-6 (bagaj skiti, sarlavha SK-4 g'olib qoidasi: aniq narx + burilish) — teal grade, 9 yangi Pixabay klip, savolsiz dialog.
+O'LCHOV: SK-6 qc 15_competitors dan boshqa hammasi PASS; publish benchmark/qaror kelgach. 24 soatda SK-4 (667/5.3 soat) bilan solishtirish.
