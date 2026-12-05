@@ -788,6 +788,7 @@ def main():
         im = compose(sh, lt, t, e if w_ == "R" else 0.0, e if w_ == "P" else 0.0, None, e if w_ == "S" else 0.0, fimg, fimg2)
         cam = sh.get("cam", {})  # per-shot framing (benchmarks: wide -> low/OTS -> MCU -> ECU micro-zoom on the shock line)
         z = cam.get("z", 1.0) + cam.get("push", 0.035) * min(1.0, lt / max(0.5, sh["_t1"] - sh["_t0"])) + (0.06 * max(0.0, 1 - lt / 0.12))  # slow push + punch on the cut
+        z += spec.get("open_punch", 0.16) * max(0.0, 1 - t / 0.9) ** 2  # 2026-12-05: opening punch-out 1.16->1.0 in 0.9 s (hook_check motion1: RC-27 0.064 WARN, RC-28 0.058 FAIL); spec "open_punch": 0 = off
         if z > 1.001:
             bw, bh = int(W * z), int(H * z); fx_, fy_ = cam.get("fx", 0.5), cam.get("fy", 0.5)
             x0 = int(min(bw - W, max(0, fx_ * bw - W / 2))); y0 = int(min(bh - H, max(0, fy_ * bh - H / 2)))

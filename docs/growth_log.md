@@ -252,3 +252,8 @@ O'LCHOV: SK-4 72 soatda (7-dek C) ≥1,000 → seriya; SK-5 (5-dek) 24 soatda SK
 O'RGANILDI: prosody_check FLAT_Q savol qatorlarini (Is that a bag? / And the flight back?) ushlaydi — skitda savolni darak gapga aylantirish ("That's a bag.", "And the flight back is free.") ham hazilni saqlaydi; 12 s fakt sahnasida 2 ta klip temp FAILga olib keladi (18 kesim) — 7 klip bilan 25. Ko'k studiya fonli chamadon klipi empty_panel 23% beradi.
 O'ZGARTIRILDI: SK-6 (bagaj skiti, sarlavha SK-4 g'olib qoidasi: aniq narx + burilish) — teal grade, 9 yangi Pixabay klip, savolsiz dialog.
 O'LCHOV: SK-6 qc 15_competitors dan boshqa hammasi PASS; publish benchmark/qaror kelgach. 24 soatda SK-4 (667/5.3 soat) bilan solishtirish.
+
+## 2026-12-05 B (vazifa)
+O'RGANILDI: ElevenLabs text-to-dialogue butun dialogni qayta generatsiya qiladi — 1 so'zni tuzatish uchun matnni o'zgartirish boshqa jumlalarni buzdi (0.965 → 0.953 + prosody FAIL → 0.953). Kesh tufayli eng yaxshi take'ga matnni qaytarish bepul.
+O'ZGARTIRILDI: rc_render.py ochilish punch-out (spec "open_punch") — 2D qo'ng'iroq ochilishi endi 1-soniyada harakatlanadi.
+O'LCHOV: RC-28 hook_check motion1 0.058 → 0.12 (PASS). Ko'rish natijasi — publish bo'lgach (benchmark blokeri).

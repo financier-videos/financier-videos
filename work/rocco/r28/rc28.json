@@ -1,0 +1,374 @@
+{
+ "topline": [
+  {
+   "t": "POV: THE BANK SCAM BACKFIRES",
+   "at": 0
+  }
+ ],
+ "speed": 1.05,
+ "id": "RC-28",
+ "title": "The 'Safe Account' Bank Scam Backfires",
+ "tail": 2.2,
+ "grade": "cool",
+ "hot": [
+  "SAFE",
+  "ACCOUNT",
+  "BANK",
+  "STATEMENT",
+  "FRAUD",
+  "MONEY"
+ ],
+ "lines": [
+  [
+   "S",
+   "[urgent] [fast] Fraud department! Your account is hacked. Move all your money to a safe account. Now!"
+  ],
+  [
+   "P",
+   "[worried] Oh no! Which safe account?"
+  ],
+  [
+   "S",
+   "[sly] Mine. I mean... the bank's."
+  ],
+  [
+   "P",
+   "[sweetly] Okay! Hold on. I'll just ask the bank first."
+  ],
+  [
+   "S",
+   "[confused] Wait... I am the bank."
+  ],
+  [
+   "P",
+   "[innocent] Then you won't mind. I'm calling the number on my bank statement."
+  ],
+  [
+   "S",
+   "[nervous] No no no. That line is... very busy."
+  ],
+  [
+   "P",
+   "[happy] It picked up! They say real banks never tell you to move your money to protect it."
+  ],
+  [
+   "S",
+   "[panic] Wrong number!"
+  ],
+  [
+   "P",
+   "[cheerful] They want to talk to you. Hello? Fraud department!"
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "hacked",
+   "name": "impact",
+   "gain": 0.3
+  },
+  {
+   "line": 2,
+   "word": "Mine",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 4,
+   "word": "Wait",
+   "name": "scratch",
+   "gain": 0.3
+  },
+  {
+   "line": 6,
+   "frac": 0.5,
+   "name": "wahwah",
+   "gain": 0.35
+  },
+  {
+   "line": 7,
+   "frac": 0.1,
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 8,
+   "frac": 0.0,
+   "name": "boing",
+   "gain": 0.3
+  }
+ ],
+ "sources": "FTC consumer alert 'Never move your money to protect it. That's a scam' (Mar 2024); FTC 'Got a call about fraud activity on your bank account? It could be a scammer' (Jun 2024): call your bank at the number on your statement, never the number the caller gives",
+ "benchmarks": [],
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "call",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug",
+   "bg2": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "bright2": 1.15,
+   "hook": null,
+   "caller": "CALLER: \"BANK FRAUD DEPT\"",
+   "p": "shock",
+   "msg": "\"MOVE YOUR MONEY. NOW!\"",
+   "msg_at": 0.0
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.28,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 0,
+   "from": 0.55,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "sideeye",
+   "msg": "\"TO A SAFE ACCOUNT\"",
+   "msg_at": 0.1
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.78,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "angry",
+   "r": "smug"
+  },
+  {
+   "line": 2,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_rooftop.jpg",
+   "blur": 1,
+   "r": "sideeye"
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "panic",
+   "r": "smug"
+  },
+  {
+   "line": 4,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_rooftop.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 6,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 6,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 7,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.33,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_rooftop.jpg",
+   "p": "shock",
+   "r": "smug",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.67,
+   "blur": 1,
+   "amb": "room"
+  },
+  {
+   "line": 8,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "panic",
+   "r": "smug",
+   "msg": "\"WRONG NUMBER!\"",
+   "msg_at": 0.0
+  },
+  {
+   "line": 9,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 9,
+   "from": 0.53,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  }
+ ]
+}
