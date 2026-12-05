@@ -257,3 +257,8 @@ O'LCHOV: SK-6 qc 15_competitors dan boshqa hammasi PASS; publish benchmark/qaror
 O'RGANILDI: ElevenLabs text-to-dialogue butun dialogni qayta generatsiya qiladi — 1 so'zni tuzatish uchun matnni o'zgartirish boshqa jumlalarni buzdi (0.965 → 0.953 + prosody FAIL → 0.953). Kesh tufayli eng yaxshi take'ga matnni qaytarish bepul.
 O'ZGARTIRILDI: rc_render.py ochilish punch-out (spec "open_punch") — 2D qo'ng'iroq ochilishi endi 1-soniyada harakatlanadi.
 O'LCHOV: RC-28 hook_check motion1 0.058 → 0.12 (PASS). Ko'rish natijasi — publish bo'lgach (benchmark blokeri).
+
+## 2026-12-05 C (vazifa)
+O'RGANILDI: NRF 2026 bayram prognozi $1.013 trln (+4.2%), Experian — 43% bayram xaridida BNPL rejalashtiradi; USPS 24-noy: haqiqiy USPS SMS'da havola yo'q. → script_bank SHOSHILINCH 5-dek.
+O'ZGARTIRILDI: IG Reel caption'lariga 'The dialogue is a comedy skit; the numbers are real' / 'Dramatized cartoon' ochiq yozildi (fakt tekshiruvchi §4 dramatizatsiya qoidasi IG'ga ham).
+O'LCHOV: raqam yo'q (vidIQ 4 kr). 15_competitors blokeri 3-sessiya ketma-ket 2 videoni ushlab turibdi — Shohjahonga bildirishnoma yuborildi.

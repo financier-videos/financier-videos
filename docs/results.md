@@ -224,3 +224,7 @@ post_list 30-noy–6-dek: 2 completed, failed 0. IG Reel: SK-2 Dgan7ccBBUt (fina
 SK-5 _9056AyxUCg private, scheduledPublishAt 5-dek 13:00Z ✅. Mj7LU_swigY (dublikat) hali private turibdi (ochilmaydi — zarar yo'q).
 IG Reel: SK-4 DgiVV0VTi77 (financier424), RC-03 DgiVV50R_13 (redfrocco), AI belgisi. post_list 3–10-dek: 6 completed, failed 0. Rocco raqamlari — B (4-dek): RC-01 245, RC-26 217, RC-02 120.
 XULOSA (4-dek C nazorat, analysis_2026-12-01): skit formati 5 ta: 2 tasi tirik (cancel_sub 423, SK-4 667/5 soat), 3 tasi o'lik (SK-2 17, SK-3 40, SK-5 hali yo'q). Farq: g'oliblarda sarlavha = aniq vaziyat + kutilmagan burilish ("It Begged.", "It's December."), "#shorts" yo'q, umumiy og'riq (obuna, mehmonxona to'lovi); yutqazganlarda "I Did the Math." / "Thanks, Bank." — kutilgan yakun. SK-4 72 soatda ≥1,000 bo'lsa — studio_os §1 bo'yicha SERIYA (yashirin to'lov skitlari: avia bagaj, chipta xizmat haqi, restoran 'service fee').
+
+### 2026-12-05 C (vazifa, 18:2xZ)
+KO'RISH: ma'lumot yo'q — vidIQ 4 kr (video_stats/user_videos 5 kr; renewal 21-dek), www.youtube.com sessiya proksida 403. Taxmin yozilmadi. SK-4 72 soatlik (7-dek C) va SK-5/RC-27 24 soatlik raqamlar ham shu sababli ochiq — Shohjahon Studio skrinshoti yoki kredit.
+IG Reel: SK-5 Dgk6EKEBonG (financier424), RC-27 Dgk6FKVPVFP (redfrocco), AI belgisi. post_list 3–10-dek: 6 completed, failed 0.

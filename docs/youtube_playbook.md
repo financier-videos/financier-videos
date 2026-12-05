@@ -1,5 +1,5 @@
 # YOUTUBE PLAYBOOK — FINANCIER (moliya, AQSh auditoriyasi)
-Yangilangan: 2026-12-05 B (vazifa)
+Yangilangan: 2026-12-05 C (vazifa)
 
 ## 0. MAQSAD VA VAKOLAT
 - SHOHJAHON KO'RSATMASI (2026-11-18): kontentni Claude o'zi reja qiladi va o'zi chiqaradi, "ha"sini kutmaydi. Kuniga 2 Shorts + har 3 kunda 1 uzun video. Raqobatchilarni o'rganib eng zo'r bo'lish. Tomoshabin fikrini o'zi yig'adi. PROFESSIONAL MONTAJCHI darajasi.
@@ -189,6 +189,7 @@ Yangilangan: 2026-12-05 B (vazifa)
 - 2026-12-04 C: SK-4 gRIFoc9Holk 5.3 soatda 667 (skit + burilishli sarlavha — IKKI BARAVAR); SK-2 17/72 soat, SK-3 40 (kutilgan yakunli sarlavha — TO'XTAT). IG Reel SK-4 DgiVV0VTi77, RC-03 DgiVV50R_13.
 - 2026-12-03 C: SK-4 gRIFoc9Holk yuklandi (publishAt 4-dek 13:00Z); IG Reel SK-3 Dgfxhy0TmyD, RC-02 Dgfxh92AM-R; Adobe CM 2026 haqiqiy $15.6B → bank. Raqamlar yo'q (vidIQ 2 kr).
 - 2026-12-02 C: BK-14 completed tasdiqlandi, IG Reel DgdMskDSXou; ko'rish raqamlari yo'q (vidIQ 2 kr). SK-4 15_competitors FAIL hali hal qilinmagan.
+- 2026-12-05 C: SK-5 _9056AyxUCg va RC-27 BipTlV6TJ6w public; IG Reel Dgk6EKEBonG / Dgk6FKVPVFP. Raqam yo'q (vidIQ 4 kr). SK-6/RC-28 hali 15_competitors blokerida — Shohjahon qarori kutilmoqda.
 - 2026-12-01 C (vazifa): IG Reel SK-2 Dgan7ccBBUt (financier424), RC-01 Dgan4cdB7SR (redfrocco), AI belgisi; qc_gate 15_competitors: 1 tashqi + 1 o'z g'olibi (docs/own_winners.md) yetarli; raqamlar 4-dek C ga (kredit 32); Adobe Cyber Monday haqiqiy raqami hali yo'q.
 - 2026-12-02 B (vazifa): BK-14 studiya yukladi -0RKsTFRnnY (post_list'da ko'rinmaydi); RC-26 IG Reel DgcVok4gcK4; qc_gate 4_export audio 44.1/48 kHz tekshiruvi (RC-26 96 kHz edi); skill +2; vidIQ 2 kr.
 - 2026-12-01 B (vazifa): 0-kadr ko'rigi — RC-26 kichik topline → katta va'da matni (TTS'siz), draft rev c3241768; dvigatel v6.19 (yo'q klip → exit 3); YPP 2027 (1-fev): yangi kanal Shorts yo'li 20M/90 kun — bizga 8,000 soat uzun video yo'li realroq; vidIQ 32 kr.

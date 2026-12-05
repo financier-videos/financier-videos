@@ -6,6 +6,11 @@ Vazifa: A/B ishlarida avval shu yerdagi [TAYYOR] ssenariylarni ishlat (har biri 
 - G-2 (Gift Cards): "Gift Card Scams: $217 Million Lost" — RAQAMNI FTC Consumer Sentinel'dan aniq olish shart (yo'q bo'lsa mavzu Rocco'ga). Rocco formatida — Financier emas.
 - H-1 (How Big Is $3.79B → 1,109): "How Big Is $1 Trillion in $100 Bills?" — masshtab narvoni (taxlam balandligi, futbol maydoni, yuk mashinalari); hisob "our math", BEP banknot o'lchami/og'irligi (1 g). Savat 6.
 - H-2 (How Big): "How Long to Spend $1 Billion at $1,000 a Day?" — ~2,740 yil (our math). Mikro 10–12 s (IG'da mikro 71% ko'rish). Savat 6.
+## [SHOSHILINCH 2026-12-05 C] (manbani render oldidan qayta och)
+- Financier: NRF 2026 bayram prognozi — noyabr+dekabr savdosi ≈ $1.013 trillion (+4.2%); Adobe onlayn 1-noy–31-dek prognozi $275.1B (+6.7%). Masshtab burchagi: "$1 trln ÷ 61 kun ≈ $16.6 mlrd/kun" (our math). Manba: NRF press release, Adobe DEI.
+- Financier skit: Experian so'rovi — 43% bayram xaridini BNPL bilan qilishni rejalashtirgan (2023 dan +20%); Accredited Debt Relief — 45% bayram qarzi (Gen Z 67%). SK-5 davomi uchun burilish: "yanvar to'lovlari".
+- Rocco: USPS 24-noy-2026 "Don't Get Hit by Holiday Crime" — haqiqiy USPS SMS'da havola bo'lmaydi; soxta yetkazish SMS — 2024 eng ko'p xabar qilingan SMS firibgarlik (FTC). Himoya: 7726 ga yo'naltir, manzilni o'zing ter.
+
 ## [SHOSHILINCH 2026-12-03 C] (manbani render oldidan qayta och)
 - Adobe HAQIQIY (dekabr 2026): Cyber Monday 2026 onlayn $15.6 mlrd (+9.5% YoY) — tarixdagi eng katta onlayn xarid kuni, birinchi $15 mlrd+ kun (prognoz $15.1 mlrd edi; 2025: $14.25 mlrd). Cyber Week (5 kun) $48.6 mlrd (+9.9%); BNPL $1.10 mlrd bir kunda; elektronika $4.2 mlrd. Manba: news.adobe.com/news/2026/12/us-cyber-monday-hits-record. Hook (skit formati, §0a): "I SPENT $0 ON CYBER MONDAY. AMERICA SPENT $15.6 BILLION." — Buck vs savat; BK 'ulkan raqam' shabloni 4-dek C qarorigacha to'xtatilgan → faqat skit burchagi.
 
