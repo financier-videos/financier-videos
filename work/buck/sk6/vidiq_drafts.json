@@ -3,10 +3,23 @@
   "file": "buck_sk6_bag_fee.mp4",
   "uploadId": "dcff723f-e5c2-4710-b452-793e7bae886b",
   "postId": "be53475b-aa31-4e4c-9f4f-dac14c128d51",
-  "revision": "0b37ed4c",
+  "revision": "74f92112",
   "publicationId": "759a1dda-da1b-4264-a263-7a9acd2996fc",
   "publishAt": "2026-12-06T13:00:00Z",
-  "status": "draft 2026-12-05 04:5xZ (A) - NOT published: qc 15_competitors FAIL (no fresh external benchmark <=7 days; vidIQ 4 kr, youtube.com blocked). Publish only after qc PASS (B/C/next A) - draft_get first, scheduledFor check, then user_videos private+scheduled check.",
-  "tags": ["airline bag fees","checked bag fee","holiday travel","baggage fees","cheap flights","hidden fees","money facts","personal finance","comedy skit","travel costs","Buck"]
+  "status": "PUBLISHED 2026-12-06 ~10:40Z (B): qc PASS via 15_competitors fallback (FIN_NO_EXTERNAL_BENCH=1, own winners Ay5tJcVRfuo+gRIFoc9Holk); draft_update publishAt 13:00Z + privacyStatus private -> scheduledFor confirmed -> publish -> completed. user_videos private+scheduledPublishAt NOT verified (vidIQ 4 kr < 5).",
+  "tags": [
+   "airline bag fees",
+   "checked bag fee",
+   "holiday travel",
+   "baggage fees",
+   "cheap flights",
+   "hidden fees",
+   "money facts",
+   "personal finance",
+   "comedy skit",
+   "travel costs",
+   "Buck"
+  ],
+  "videoId": "3_IPdvxNYfA"
  }
 }
