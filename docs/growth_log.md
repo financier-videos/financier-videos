@@ -262,3 +262,8 @@ O'LCHOV: RC-28 hook_check motion1 0.058 → 0.12 (PASS). Ko'rish natijasi — pu
 O'RGANILDI: NRF 2026 bayram prognozi $1.013 trln (+4.2%), Experian — 43% bayram xaridida BNPL rejalashtiradi; USPS 24-noy: haqiqiy USPS SMS'da havola yo'q. → script_bank SHOSHILINCH 5-dek.
 O'ZGARTIRILDI: IG Reel caption'lariga 'The dialogue is a comedy skit; the numbers are real' / 'Dramatized cartoon' ochiq yozildi (fakt tekshiruvchi §4 dramatizatsiya qoidasi IG'ga ham).
 O'LCHOV: raqam yo'q (vidIQ 4 kr). 15_competitors blokeri 3-sessiya ketma-ket 2 videoni ushlab turibdi — Shohjahonga bildirishnoma yuborildi.
+
+### 2026-12-06 C (vazifa)
+O'RGANILDI: NY Fed — kredit karta balansi ≈ $1.29 trln (rekord), Fed 3Q-2026 karta foizi 22.36%, BEA jamg'arma 4.1%; Treasury OCCIP 2026 bayram firibgarlik advisory. → script_bank SHOSHILINCH 6-dek (SK 'yanvar hisobi' burilishi, Rocco SMS/do'kon/xayriya).
+O'ZGARTIRILDI: SK-6 IG caption'da skit dramatizatsiyasi ochiq yozildi (narxlar namunaviy) — 5-dek qoidasining davomi; YouTube havolasi orqali Reel (raw URL rad etiladi) 4-marta barqaror ishladi.
+O'LCHOV: raqam yo'q (vidIQ 4 kr). Ertaga (7-dek A): SK-6 vs SK-4 solishtirish uchun raqam manbasi kerak — Shohjahon skrinshoti yoki 21-dek.

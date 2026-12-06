@@ -228,3 +228,7 @@ XULOSA (4-dek C nazorat, analysis_2026-12-01): skit formati 5 ta: 2 tasi tirik (
 ### 2026-12-05 C (vazifa, 18:2xZ)
 KO'RISH: ma'lumot yo'q — vidIQ 4 kr (video_stats/user_videos 5 kr; renewal 21-dek), www.youtube.com sessiya proksida 403. Taxmin yozilmadi. SK-4 72 soatlik (7-dek C) va SK-5/RC-27 24 soatlik raqamlar ham shu sababli ochiq — Shohjahon Studio skrinshoti yoki kredit.
 IG Reel: SK-5 Dgk6EKEBonG (financier424), RC-27 Dgk6FKVPVFP (redfrocco), AI belgisi. post_list 3–10-dek: 6 completed, failed 0.
+
+### 2026-12-06 C (vazifa, 18:3xZ)
+KO'RISH: ma'lumot yo'q — vidIQ 4 kr (video_stats/user_videos 5 kr; renewal 21-dek). SK-6 3_IPdvxNYfA 13:00Z public (post_list completed). SK-4 72 soatlik va SK-5/RC-27/SK-6 24 soatlik raqamlar ochiq — Shohjahon Studio skrinshoti yoki kredit kerak.
+IG Reel: SK-6 Dgne6LVgc09 (financier424, AI belgisi). post_list 5–13-dek: 1 completed, failed 0.

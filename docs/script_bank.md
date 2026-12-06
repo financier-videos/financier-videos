@@ -6,6 +6,10 @@ Vazifa: A/B ishlarida avval shu yerdagi [TAYYOR] ssenariylarni ishlat (har biri 
 - G-2 (Gift Cards): "Gift Card Scams: $217 Million Lost" — RAQAMNI FTC Consumer Sentinel'dan aniq olish shart (yo'q bo'lsa mavzu Rocco'ga). Rocco formatida — Financier emas.
 - H-1 (How Big Is $3.79B → 1,109): "How Big Is $1 Trillion in $100 Bills?" — masshtab narvoni (taxlam balandligi, futbol maydoni, yuk mashinalari); hisob "our math", BEP banknot o'lchami/og'irligi (1 g). Savat 6.
 - H-2 (How Big): "How Long to Spend $1 Billion at $1,000 a Day?" — ~2,740 yil (our math). Mikro 10–12 s (IG'da mikro 71% ko'rish). Savat 6.
+## [SHOSHILINCH 2026-12-06 C] (manbani render oldidan qayta och)
+- Financier skit (SK davomi, "yanvar hisobi"): NY Fed — kredit karta balanslari rekord ≈ $1.29 trln bayram oldidan; jamg'arma darajasi 3-chorak 2026 da 4.1% (BEA); foiz olinadigan kartalarda o'rtacha 22.36% (Fed G.19, 3-chorak 2026). Burilish: "$1,223 gift debt × 22% = …" (LendingTree $1,223 — 2025 mavsumi, shunday ayt). Manba: 247wallst 21-noy-2026 (NY Fed/BEA iqtibosi) — asl NY Fed/Fed G.19 ni och.
+- Rocco: Treasury OCCIP 2026 Seasonal Scam Advisory (rasmiy PDF) — soxta yetkazish SMS, soxta do'kon, soxta xayriya; FTC "Pass It On". FTC dekabr-2026 alerti topilmadi (consumer.ftc.gov proksida yopiq).
+
 ## [SHOSHILINCH 2026-12-05 C] (manbani render oldidan qayta och)
 - Financier: NRF 2026 bayram prognozi — noyabr+dekabr savdosi ≈ $1.013 trillion (+4.2%); Adobe onlayn 1-noy–31-dek prognozi $275.1B (+6.7%). Masshtab burchagi: "$1 trln ÷ 61 kun ≈ $16.6 mlrd/kun" (our math). Manba: NRF press release, Adobe DEI.
 - Financier skit: Experian so'rovi — 43% bayram xaridini BNPL bilan qilishni rejalashtirgan (2023 dan +20%); Accredited Debt Relief — 45% bayram qarzi (Gen Z 67%). SK-5 davomi uchun burilish: "yanvar to'lovlari".
