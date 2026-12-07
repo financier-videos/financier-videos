@@ -99,7 +99,10 @@
   }
  ],
  "sources": "FTC consumer alert 'Never move your money to protect it. That's a scam' (Mar 2024); FTC 'Got a call about fraud activity on your bank account? It could be a scammer' (Jun 2024): call your bank at the number on your statement, never the number the caller gives",
- "benchmarks": [],
+ "benchmarks": [
+  "lFYpbLSIqa4 — Rocco own winner 'Hi Mom' text-scam explainer (24-noy, 1,213; results_2026-11-29): scammer's exact line as frame-0 hook",
+  "gRIFoc9Holk — studio own winner SK-4 two-voice skit (4-dek, 667/5.3 h): twist title + deadpan second voice"
+ ],
  "shots": [
   {
    "line": 0,

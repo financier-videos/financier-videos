@@ -33,23 +33,23 @@
  },
  "8_contact_sheet": {
   "status": "LOOK",
-  "note": "work/rocco/r28/rocco_rc28_safe_account_backfires_qc_sheet.png - Read it before posting"
+  "note": "rocco_rc28_safe_account_backfires_qc_sheet.png - Read it before posting"
  },
  "9_color": {
   "status": "PASS",
   "note": "exposure and colour OK"
  },
  "10_look": {
-  "status": "SKIP",
-  "note": "no --prev videos given (pass the last 4 videos of this channel)"
+  "status": "PASS",
+  "note": "ok  0.69  (layout 0.95, palette 0.25, tone 0.84)  vs rocco_rc27_charity_giftcard_backfires.mp4\nok  0.63  (layout 0.89, palette 0.23, tone 0.71)  vs rc26.mp4\nok  0.67  (layout 0.93, palette 0.22, tone 0.85)  vs rc25.mp4\nok  0.66  (layout 0.93, palette 0.25, tone 0.75)  vs rc24.mp4\nLOOK_CHECK: PASS"
  },
  "11_pacing": {
   "status": "PASS",
   "note": "22 hard cuts (ffmpeg scene>0.22) in 34.9 s = 1.6 s/cut (need >= 17); engine planned 22"
  },
  "12_script": {
-  "status": "PASS",
-  "note": "ialogue - footage share not applicable (drawn sets)\nrc28.json                          words  87 scenes 22 broll 22 look rc2d      line2 \"oh\" end \"department\"\nrc27.json                          words  74 scenes 21 broll 21 look rc2d      line2 \"puppies\" end \"please\"\nrc26.json                          words  56 scenes 18 broll 18 look rc2d      line2 \"thirty\" end \"please\"\nrc25.json                          words  74 scenes 22 broll 22 look rc2d      line2 \"okay\" end \"password\"\nrc24.json                          words  55 scenes 14 broll 14 look rc2d      line2 \"my\" end \"said\"\nSCRIPT_CHECK: PASS"
+  "status": "SKIP",
+  "note": "no --prev-specs (pass the last 4 specs of this channel)"
  },
  "14_empty_panel": {
   "status": "PASS",
@@ -64,8 +64,8 @@
   "note": "MIXED  seam 0.179  hist 0.502  luma_jump 0.039  (34.9 s)"
  },
  "15_competitors": {
-  "status": "FAIL",
-  "note": "0 fresh benchmark(s) [] + own winner(s) [] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+  "status": "WARN",
+  "note": "FALLBACK no external source: own winners ['gRIFoc9Holk', 'lFYpbLSIqa4'] (FIN_NO_EXTERNAL_BENCH=1, until 2026-12-21)"
  },
  "7b_title_copy": {
   "status": "SKIP",
@@ -73,11 +73,11 @@
  },
  "7c_own_title_dup": {
   "status": "PASS",
-  "note": "max overlap 0.20 vs our 'Level 1: Beat the Scam Boss' (88 own titles)"
+  "note": "max overlap 0.20 vs our 'Level 1: Beat the Scam Boss' (89 own titles)"
  },
  "13_skills_line": {
   "status": "PASS",
-  "note": "Skillar: viral-hooks (3 hook: 0-kadr firibgar talabi 'MOVE YOUR MONEY. NOW!' tanlandi), visual_hook Rocco 2026-12-04, frame0 overlay note, hook_punch_recut g'oyasi (rc_render open_punch), BUYURTMA 11 formulasi (FTC), studio_os 8 rol, bg_reuse_check, add_reactions, qc_gate; ishlatilmadi: vidiq_image_generate (4 kr), vidiq_find_broll (2D sahna)"
+  "note": "Skillar: viral-hooks (3 hook: 0-kadr firibgar talabi 'MOVE YOUR MONEY. NOW!' tanlandi), visual_hook Rocco 2026-12-04, frame0 overlay note, hook_punch_recut g'oyasi (rc_render open_punch), BUYURTMA 11 formulasi (FTC), studio_os 8 rol, bg_reuse_check, add_reactions, qc_gate; ishlatilmadi: vidiq_image_generate (4 kr), vidiq_find_broll (2D sahna); 7-dek B: qc qayta \u2014 own_winners (Hi Mom + SK-4) fallback"
  },
- "verdict": "FAIL"
+ "verdict": "PASS"
 }

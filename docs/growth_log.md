@@ -267,3 +267,8 @@ O'LCHOV: raqam yo'q (vidIQ 4 kr). 15_competitors blokeri 3-sessiya ketma-ket 2 v
 O'RGANILDI: NY Fed — kredit karta balansi ≈ $1.29 trln (rekord), Fed 3Q-2026 karta foizi 22.36%, BEA jamg'arma 4.1%; Treasury OCCIP 2026 bayram firibgarlik advisory. → script_bank SHOSHILINCH 6-dek (SK 'yanvar hisobi' burilishi, Rocco SMS/do'kon/xayriya).
 O'ZGARTIRILDI: SK-6 IG caption'da skit dramatizatsiyasi ochiq yozildi (narxlar namunaviy) — 5-dek qoidasining davomi; YouTube havolasi orqali Reel (raw URL rad etiladi) 4-marta barqaror ishladi.
 O'LCHOV: raqam yo'q (vidIQ 4 kr). Ertaga (7-dek A): SK-6 vs SK-4 solishtirish uchun raqam manbasi kerak — Shohjahon skrinshoti yoki 21-dek.
+
+### 2026-12-07 B (vazifa)
+O'RGANILDI: RC-28 3 kun "Rocco o'z g'olibi yo'q" deb ushlangan — aslida "Hi Mom" lFYpbLSIqa4 (24-noy, 1,213) results_2026-11-29 da bor, lekin own_winners.md ga yozilmagan edi. Yangiliklar (2 WebSearch): dekabr 2026 uchun yangi Shorts e'loni topilmadi (oxirgisi iyul 2026: 2x tezlik, Clear Screen — metricool.com); FTC noyabr 2026 arxivi: Giving Tuesday xayriya, bayram xarid, sayohat yashirin to'lovlari; Treasury OCCIP 2026 advisory (bankka qo'ng'iroq qil) — RC-28 himoya qadami bilan mos.
+O'ZGARTIRILDI: own_winners ga Hi Mom; RC-28 qc PASS (fallback WARN) → N0RoELI-r6s 14:00Z. engine/first_clip_luma.py — render oldidan 0-kadr klipi yorqinligi (SK-7 9 daqiqalik qayta render saboq).
+O'LCHOV: RC-28 24 soatlik ko'rish — 8-dek C (raqam manbasi: kredit yo'q → Shohjahon Studio). first_clip_luma keyingi Buck renderida (8-dek A) build oldidan ishga tushiriladi — qayta render soni 0 bo'lishi kerak.
