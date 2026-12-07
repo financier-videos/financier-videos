@@ -6,6 +6,11 @@ Vazifa: A/B ishlarida avval shu yerdagi [TAYYOR] ssenariylarni ishlat (har biri 
 - G-2 (Gift Cards): "Gift Card Scams: $217 Million Lost" — RAQAMNI FTC Consumer Sentinel'dan aniq olish shart (yo'q bo'lsa mavzu Rocco'ga). Rocco formatida — Financier emas.
 - H-1 (How Big Is $3.79B → 1,109): "How Big Is $1 Trillion in $100 Bills?" — masshtab narvoni (taxlam balandligi, futbol maydoni, yuk mashinalari); hisob "our math", BEP banknot o'lchami/og'irligi (1 g). Savat 6.
 - H-2 (How Big): "How Long to Spend $1 Billion at $1,000 a Day?" — ~2,740 yil (our math). Mikro 10–12 s (IG'da mikro 71% ko'rish). Savat 6.
+## [SHOSHILINCH 2026-12-07 C] (manbani render oldidan qayta och)
+- Deloitte (15-okt-2026, 4,000 AQSh iste'molchisi): uy xo'jaligi bayram xarajati o'rtacha $1,654 (+4%); tovarlar $988 (+10%), tadbirlar $666 (−4%). Burchak: skit "Mening $1,654 lik dekabrim" — sekundiga/kuniga masshtab.
+- PwC (19-noy-2026): bayram xarajati +5.4% (inflatsiyadan keyin +2.8%), rejadagi sovg'a xarajati iyundan beri −10%. QuestionPro (sent-2026, 1,000): 53.9% "moliyaviy tarang".
+- Treasury OCCIP 2026 Seasonal Scam Advisory: IC3 2025 — 1M+ shikoyat, $20.877B zarar; FBI 4-dek-2026 "Operation Black Out" (29 firibgarlik markazi yopilgan) → Rocco: "$20.9 mlrd = sekundiga ~$662" (our math: 20.877e9/31.536e6).
+
 ## [SHOSHILINCH 2026-12-06 C] (manbani render oldidan qayta och)
 - Financier skit (SK davomi, "yanvar hisobi"): NY Fed — kredit karta balanslari rekord ≈ $1.29 trln bayram oldidan; jamg'arma darajasi 3-chorak 2026 da 4.1% (BEA); foiz olinadigan kartalarda o'rtacha 22.36% (Fed G.19, 3-chorak 2026). Burilish: "$1,223 gift debt × 22% = …" (LendingTree $1,223 — 2025 mavsumi, shunday ayt). Manba: 247wallst 21-noy-2026 (NY Fed/BEA iqtibosi) — asl NY Fed/Fed G.19 ni och.
 - Rocco: Treasury OCCIP 2026 Seasonal Scam Advisory (rasmiy PDF) — soxta yetkazish SMS, soxta do'kon, soxta xayriya; FTC "Pass It On". FTC dekabr-2026 alerti topilmadi (consumer.ftc.gov proksida yopiq).

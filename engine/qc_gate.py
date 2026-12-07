@@ -331,9 +331,17 @@ def main():
     #    (vidIQ <5 kr until 21-dek, youtube.com blocked) -> FIN_NO_EXTERNAL_BENCH=1 lets 2 OWN winners (same rules) pass as WARN.
     #    Must be set explicitly per run and logged in changes.md; expires 2026-12-21 (vidIQ renewal).
     import datetime as _dt
+    # 2026-12-07 C (backlog YUQORI, Rocco): in fallback mode own winners may be <=30 days old (not 14) — with no views
+    #    data until 21-dek no NEW winner can be measured, so the 14-day list empties (Rocco from 9-dek) and production stops.
+    own30 = set()
+    if os.path.exists(ow):
+        for l in open(ow).read().splitlines():
+            m = re.match(r"\|\s*(\d{4}-\d{2}-\d{2})\s*\|\s*`?([A-Za-z0-9_-]{11})`?\s*\|\s*([\d,]+)", l)
+            if m and (_dt.date.today() - _dt.date.fromisoformat(m.group(1))).days <= 30 and int(m.group(3).replace(",", "")) >= 400:
+                own30.add(m.group(2))
     if (not ok15 and os.environ.get("FIN_NO_EXTERNAL_BENCH") == "1" and _dt.date.today() <= _dt.date(2026, 12, 21)
-            and len(bm_ids & own) >= 2):
-        put("15_competitors", "WARN", f"FALLBACK no external source: own winners {sorted(bm_ids & own)} (FIN_NO_EXTERNAL_BENCH=1, until 2026-12-21)")
+            and len(bm_ids & own30) >= 2):
+        put("15_competitors", "WARN", f"FALLBACK no external source: own winners <=30d {sorted(bm_ids & own30)} (FIN_NO_EXTERNAL_BENCH=1, until 2026-12-21)")
     else:
       put("15_competitors", "PASS" if ok15 else "FAIL",
         f"{len(hit)} fresh benchmark(s) {sorted(hit)} + own winner(s) {sorted(own_hit)} (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)")

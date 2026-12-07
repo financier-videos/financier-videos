@@ -1,5 +1,5 @@
 # YOUTUBE PLAYBOOK — FINANCIER (moliya, AQSh auditoriyasi)
-Yangilangan: 2026-12-07 B (vazifa)
+Yangilangan: 2026-12-07 C (vazifa)
 
 ## 0. MAQSAD VA VAKOLAT
 - SHOHJAHON KO'RSATMASI (2026-11-18): kontentni Claude o'zi reja qiladi va o'zi chiqaradi, "ha"sini kutmaydi. Kuniga 2 Shorts + har 3 kunda 1 uzun video. Raqobatchilarni o'rganib eng zo'r bo'lish. Tomoshabin fikrini o'zi yig'adi. PROFESSIONAL MONTAJCHI darajasi.
@@ -188,6 +188,7 @@ Yangilangan: 2026-12-07 B (vazifa)
 - 2026-11-26 17:00 Toshkent (07:00 ET, vidIQ draft 1a8e0b9a; yuklash ≥26-noy 01:30 UTC) — "How a Fake '50% Off' Tag Is Made" (U-5, TREND) — 56 s, 11 sahna, 37 kesim — how_made 'Step 1/2/3' / kulgi ('price hits the gym', 'wearing a costume') + adolatsizlik / fullbleed cool / ochilish 'tag was born' + 50% OFF. FTC 16 CFR 233.1, MA 940 CMR 6.05, WalletHub 2025 (36%). voice_check raqamlar mos. Skillar: script_rules, hookscore 50.6, title.py 100, footage_bank+pixabay, competitor_watch, comedy, qc_gate; ishlatilmadi: find_broll, insert, beats.py.
 
 ## 10. O'RGANILGANLAR JURNALI (14 kundan eskisi xulosaga)
+- 2026-12-07 C: SK-7 m-Qd8PT_6Jg va RC-28 N0RoELI-r6s completed; IG Reel DgqDx7sgkCZ / DgqDr5-vkBU. qc_gate fallback o'z g'oliblari ≤30 kun. Raqam yo'q (vidIQ 4 kr). Bank: Deloitte $1,654, IC3 2025 $20.877B.
 - 2026-12-06 C: SK-6 3_IPdvxNYfA public (15_competitors fallback bilan); IG Reel Dgne6LVgc09. RC-28 hali draft (7-dek 14:00Z, Rocco o'z g'olibi yo'q). Raqam yo'q (vidIQ 4 kr). Bank: NY Fed $1.29T karta balansi, 22.36% foiz.
 - 2026-12-04 C: SK-4 gRIFoc9Holk 5.3 soatda 667 (skit + burilishli sarlavha — IKKI BARAVAR); SK-2 17/72 soat, SK-3 40 (kutilgan yakunli sarlavha — TO'XTAT). IG Reel SK-4 DgiVV0VTi77, RC-03 DgiVV50R_13.
 - 2026-12-03 C: SK-4 gRIFoc9Holk yuklandi (publishAt 4-dek 13:00Z); IG Reel SK-3 Dgfxhy0TmyD, RC-02 Dgfxh92AM-R; Adobe CM 2026 haqiqiy $15.6B → bank. Raqamlar yo'q (vidIQ 2 kr).
