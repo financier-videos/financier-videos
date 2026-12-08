@@ -6,6 +6,11 @@ Vazifa: A/B ishlarida avval shu yerdagi [TAYYOR] ssenariylarni ishlat (har biri 
 - G-2 (Gift Cards): "Gift Card Scams: $217 Million Lost" — RAQAMNI FTC Consumer Sentinel'dan aniq olish shart (yo'q bo'lsa mavzu Rocco'ga). Rocco formatida — Financier emas.
 - H-1 (How Big Is $3.79B → 1,109): "How Big Is $1 Trillion in $100 Bills?" — masshtab narvoni (taxlam balandligi, futbol maydoni, yuk mashinalari); hisob "our math", BEP banknot o'lchami/og'irligi (1 g). Savat 6.
 - H-2 (How Big): "How Long to Spend $1 Billion at $1,000 a Day?" — ~2,740 yil (our math). Mikro 10–12 s (IG'da mikro 71% ko'rish). Savat 6.
+## [SHOSHILINCH 2026-12-08 C] (manbani render oldidan qayta och)
+- Adobe: bayram mavsumining birinchi 22 kunida onlayn $82.5B (+9.1%) (Deseret 25-noy-2026 iqtibosi — asl Adobe DEI ni och). Masshtab: "$82.5B ÷ 22 kun ≈ $3.75B/kun ≈ $43,400/sekund" (our math). Circana: o'rtacha rejalangan bayram xarajati $779 (2025: $796) — skit burilishi "kamroq rejalab, ko'proq sarfladik".
+- PwC (noy-2026): 36% xaridorlar bayram xaridida AI ishlatadi (iyunda 29%) → Buck skit "AI yordamchim savatni to'ldirdi".
+- Rocco: FBI IC3 PSA I-091726 (17-sent-2026): huquq-tartibot/davlat xodimi niqobidagi firibgarlik — 2025-yan…2026-iyul ~61,000 shikoyat, >$1.6B zarar; FTC (noy-2026): 'FTC xodimi' qo'ng'irog'i ("telefoningiz chet eldagi firibgarlikda ishlatilmoqda"). Formula: sxema = soxta agent, qizil bayroq = agent pul so'raydi, himoya = raqamni o'zing topib qo'ng'iroq qil. Dekabr-2026 FTC/FBI alerti topilmadi.
+
 ## [SHOSHILINCH 2026-12-07 C] (manbani render oldidan qayta och)
 - Deloitte (15-okt-2026, 4,000 AQSh iste'molchisi): uy xo'jaligi bayram xarajati o'rtacha $1,654 (+4%); tovarlar $988 (+10%), tadbirlar $666 (−4%). Burchak: skit "Mening $1,654 lik dekabrim" — sekundiga/kuniga masshtab.
 - PwC (19-noy-2026): bayram xarajati +5.4% (inflatsiyadan keyin +2.8%), rejadagi sovg'a xarajati iyundan beri −10%. QuestionPro (sent-2026, 1,000): 53.9% "moliyaviy tarang".

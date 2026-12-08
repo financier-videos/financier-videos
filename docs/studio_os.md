@@ -65,7 +65,7 @@ Kanallar: Financier (UC3URYtuy-f6c1fTNhesFkGA, Buck) va Red Flag Rocco (UCUyPbjs
 - Har videoning grade/rangi oldingisidan farq qiladi (look_check).
 
 ## 7. MONTAJCHI (render + QC)
-- Rocco 2D: `rc_render.py` → `add_reactions.py --redo --max 2.0` → qayta render. Buck: rc_render → `work/buck/b10/add_cutaways.py` → qayta render.
+- Rocco 2D: render OLDIDAN `python3 -I engine/rocco_precheck.py rcNN.json` (script_check + bg_reuse, rc 1 = render qilma) → `rc_render.py` → `add_reactions.py --redo --max 2.0` → qayta render. Buck: rc_render → `work/buck/b10/add_cutaways.py` → qayta render.
 - O'yin: `work/rocco/pivot/chat_game.py`; hikoya/kino: `work/rocco/pivot/story_film.py`; ovoz: `work/rocco/pivot/tools/vo.py`.
 - QC: cartoon_metrics PASS (ASL ≤2.3 s, max kadr ≤6 s, birinchi so'z 0 s), -14±1 LUFS, qora kadr 0, kontakt varag'ini O'ZING KO'R (grafik xatolar: "$0", kesilgan matn, eski matn qolgani).
 - Fayl: repo ildizida `<kanal>_<id>_<slug>.mp4`, commit + push media.
