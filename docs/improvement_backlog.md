@@ -2,6 +2,9 @@
 Har ishga tushishda: tepadagi OCHIQ bandni ol → bajar → sina → natija bilan "BAJARILDI <sana>: ..." yoki "QAYTARILDI: sabab". Yangi muammo topilsa (qc_gate WARN/FAIL, past ko'rsatkich, skill sinalmagan, Shohjahon shikoyati) — shu yerga qo'sh. Kamida 5 ta OCHIQ band doim bo'lsin.
 
 ## OCHIQ
+- BAJARILDI 2026-12-08 B: Rocco 8-dek RC-29 BUx3v91E1z8 (14:00Z, qc PASS).
+- (2026-12-08 B, O'RTA) Rocco build.py shabloni: script_check line2 takror xatosi render'dan KEYIN chiqadi (5 daqiqa + ElevenLabs ~500 belgi yo'qotildi) — rc_render'dan OLDIN `script_check` ni spec ustida yurgizadigan 1 qatorli pre-check (build.py oxirida) qo'shilsin.
+- (2026-12-08 B, YUQORI — 9-dek A) 9-dek ikkala kanal bo'sh: Financier 1 skit, Rocco 1 (BUYURTMA 11 formulasi; g'oya: soxta do'kon / 'Operation Black Out' — manbani avval tekshir).
 - BAJARILDI 2026-12-08 A: voice_check.py soxta FAIL — Whisper 24 s bo'lakni uzun pauzadan keyin erta tugatib nutqni tashlardi (SK-8 0.857). Tuzatish: ≤12 s bo'laklar + bir necha qisqa sahnaga yoyilgan yo'qolgan ibora o'sha oraliqni alohida tinglab qayta tekshiriladi. Sinov: SK-8 PASS 0.879, SK-7 PASS 0.911 (oldin ham PASS).
 - (2026-12-08 A, O'RTA) first_clip_luma.py hali build.py dan avtomatik chaqirilmaydi; SK-8 da luma0 0.30 (chegarada WARN) — 0-kadr klipi uchun ≥0.40 tanlash qoidasi + make_video ichida ogohlantirish.
 - BAJARILDI 2026-12-07 C: qc_gate 15_competitors FALLBACK (FIN_NO_EXTERNAL_BENCH=1, 21-dek gacha) endi o'z g'oliblarini ≤30 kun qabul qiladi (14 emas) — raqamsiz davrda yangi g'olib o'lchab bo'lmaydi; sinov: 12-dek 14 kunlik ro'yxat 1 ta (gRIF), 30 kunlik 3 ta (Ay5t, gRIF, lFYp) → Rocco ham 2 benchmark topadi. Rocco spec: benchmarks [lFYpbLSIqa4, gRIFoc9Holk]. 21-dek dan keyin oddiy qoida qaytadi.

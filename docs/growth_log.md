@@ -277,3 +277,6 @@ O'LCHOV: RC-28 24 soatlik ko'rish — 8-dek C (raqam manbasi: kredit yo'q → Sh
 O'RGANILDI: voice_check 36 s videoda 'I just get... smaller.' pauzasidan keyin 12 s nutqni 'eshitmadi' — audio joyida edi (alohida tinglandi). Soxta FAIL = vaqt yo'qotish va xavfli 'qo'lda o'tkazish' odati.
 O'ZGARTIRILDI: voice_check ≤12 s bo'laklar + ko'p sahnali qayta tekshiruv. SK-8 — birinchi marta 'yordamchi' sarflashga emas, SARFLAMASLIKKA undaydi (teskari burilish), ayol mehmon ovozi (Laura).
 O'LCHOV: SK-8 24/72 soatlik ko'rish vs SK-7 (raqam: vidIQ 4 kr → Shohjahon Studio yoki 21-dek). voice_check keyingi 3 videoda soxta FAIL soni (maqsad 0).
+
+### 2026-12-08 B (vazifa)
+O'RGANILDI: script_check (12) faqat qc_gate ichida ishlaydi — RC-29 1-renderi Penny 2-qatori 'Oh no!' (RC-28 bilan bir xil) sababli FAIL. → O'ZGARTIRILDI: ochilish 'My package! The one from Grandma?'; backlog'ga render oldi pre-check. → O'LCHOV: RC-29 BUx3v91E1z8 24/48 soatlik ko'rish (Rocco yetkazish SMS sxemasi vs RC-28 bank) — C/9-dek (vidIQ 4 kr bo'lsa Studio).
