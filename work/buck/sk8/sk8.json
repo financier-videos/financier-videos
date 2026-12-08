@@ -1,0 +1,292 @@
+{
+ "format": "short",
+ "sfx": true,
+ "look": "fullbleed",
+ "grade": "cool",
+ "captions": "words",
+ "headline": "hook",
+ "auto_shots": 1.8,
+ "auto_pool": "scene",
+ "structure": "comedy_skit",
+ "source": "Source: Bankrate gift card survey (Sep 2024); CARD Act / Reg E",
+ "sources": "Bankrate gift card survey, conducted by YouGov Aug 19-21, 2024 (2,373 U.S. adults), published Sep 23, 2024: 43% of Americans have at least one unused gift card, voucher or store credit; average unused value $244. Federal law (Credit CARD Act of 2009; CFPB Regulation E, 12 CFR 1005.20): gift card money can't expire for at least 5 years, and inactivity fees are allowed only after 12 months of no use, at most one per month, and only if disclosed. The dialogue is a comedy skit.",
+ "buck_voice": {
+  "variant": "D",
+  "model": "eleven_v3",
+  "settings": {
+   "speed": 1.1
+  }
+ },
+ "voices": {
+  "guest": {
+   "voice_id": "FGY2WhTYpPnrIDTdsKH5",
+   "label": "Gift card (Laura, ElevenLabs premade)",
+   "model": "eleven_v3",
+   "settings": {
+    "speed": 1.08
+   }
+  }
+ },
+ "benchmarks": [
+  "gRIFoc9Holk - own winner SK-4 (667/5.3h, own_winners): exact price + twist title, hidden fee, two voices",
+  "Ay5tJcVRfuo - own winner cancel_sub: clingy helper, absurd escalation, dry tag",
+  "SK-8 changes vs SK-6/SK-7: helper is a gift card that refuses to be spent (reverse of every earlier helper, which pushed spending); female guest voice (Laura) instead of Liam; cost grows by doing NOTHING; tag repeats the setup (new card) so the loop restarts"
+ ],
+ "source_titles": [],
+ "scenes": [
+  {
+   "text": "Grandma gave me a $50 gift card!",
+   "say": "[excited] Grandma gave me a fifty-dollar gift card!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/greeting.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk8/grandma.mp4",
+     "at": 1.4,
+     "start": 1
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   },
+   "head": "MY $50 GIFT CARD SAID 'SAVE ME'",
+   "sfx": [
+    "impact@0.0"
+   ]
+  },
+  {
+   "text": "Don't spend me yet! Save me for something special!",
+   "say": "[gushing] Don't spend me yet! Save me for something special!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/stocking.mp4",
+     "at": 0.0,
+     "start": 1
+    }
+   ],
+   "voice": "guest",
+   "stat": "SAVE ME!",
+   "sfx": [
+    "shimmer@0.3"
+   ]
+  },
+  {
+   "text": "Pizza?",
+   "say": "[hopeful] Pizza?",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/pizza.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "Not special enough!",
+   "say": "[gasps] Not special enough!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/pizza.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "boing@0.1"
+   ]
+  },
+  {
+   "text": "Shopping bags, then!",
+   "say": "[hopeful] Shopping bags, then!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/bags.mp4",
+     "at": 0.0,
+     "start": 1
+    }
+   ],
+   "mascot": {
+    "mood": "confused",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "Ew! Keep me in the drawer!",
+   "say": "[dramatic] Ew! Keep me in the drawer!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/envelope.mp4",
+     "at": 0.0,
+     "start": 2
+    }
+   ],
+   "voice": "guest",
+   "stat": "DRAWER: DAY 1"
+  },
+  {
+   "text": "One year later.",
+   "say": "[deadpan] One year later.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/calendar.mp4",
+     "at": 0.0,
+     "start": 1
+    },
+    {
+     "broll": "/tmp/fin/bg/sk8/hourglass.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner"
+   },
+   "stat": "12 MONTHS"
+  },
+  {
+   "text": "Good news! Now I'm allowed a fee. Every month!",
+   "say": "[cheerfully] Good news! Now I'm allowed a fee. Every month!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/melt.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk8/coins.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "voice": "guest",
+   "stat": "INACTIVITY FEE",
+   "sfx": [
+    "wahwah@0.8"
+   ]
+  },
+  {
+   "text": "You're shrinking?!",
+   "say": "[shocked] You're shrinking?!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/melt.mp4",
+     "at": 0.0,
+     "start": 5
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner",
+    "act": "doubletake",
+    "act_at": 0.0
+   }
+  },
+  {
+   "text": "Relax! I can't expire for five years. I just get smaller.",
+   "say": "[soothing] Relax! I can't expire for five years. I just get... smaller.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/hourglass.mp4",
+     "at": 0.0,
+     "start": 6
+    },
+    {
+     "broll": "/tmp/fin/bg/sk8/snow.mp4",
+     "at": 1.4,
+     "start": 0
+    }
+   ],
+   "voice": "guest",
+   "stat": "5 YEARS \u00b7 FEDERAL LAW"
+  },
+  {
+   "text": "Real number: 43% of Americans have an unused gift card. Average: $244 each.",
+   "say": "[stunned] Real number: forty-three percent of Americans have an unused gift card. Average: two hundred forty-four dollars each.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/coins.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk8/envelope.mp4",
+     "at": 1.4,
+     "start": 5
+    },
+    {
+     "broll": "/tmp/fin/bg/sk8/stocking.mp4",
+     "at": 2.8,
+     "start": 6
+    },
+    {
+     "broll": "/tmp/fin/bg/sk8/grandma.mp4",
+     "at": 4.2,
+     "start": 6
+    },
+    {
+     "broll": "/tmp/fin/bg/sk8/bags.mp4",
+     "at": 5.6,
+     "start": 5
+    },
+    {
+     "broll": "/tmp/fin/bg/sk8/snow.mp4",
+     "at": 7.0,
+     "start": 6
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner",
+    "act": "jawdrop",
+    "act_at": 0.2
+   },
+   "stat": "$244 IN A DRAWER",
+   "show_source": true
+  },
+  {
+   "text": "Pizza. Today.",
+   "say": "[firmly] Pizza. Today.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/pizza.mp4",
+     "at": 0.0,
+     "start": 7
+    }
+   ],
+   "mascot": {
+    "mood": "smug",
+    "pos": "corner"
+   },
+   "sfx": [
+    "cash@0.3"
+   ]
+  },
+  {
+   "text": "Grandma sent another one.",
+   "say": "[pause] [deadpan] Grandma sent another one.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk8/greeting.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner",
+    "act": "deadpan",
+    "act_at": 0.4
+   }
+  }
+ ]
+}

@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    54.2 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.3 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -1.5 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.3 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 12.5 Mbit/s, 36.5s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.879,\n \"rechecked_ok\": [\n  \"real number of americans have an unused gift card\",\n  \"pizza today grandma sent another\"\n ],\n \"missing\": [],\n \"extra\": [],\n \"heard\": \"Grandma gave me a $50 gift card! Don't spend me yet! Save me for something special! Pizza? Not special enough! Shopping bags then! Ew, keep me in the drawer. One year later. Good news. Now I'm allowed a fee every month. You're shrinking? Relax. I can't expire for five years. I just get... smaller. average $244 each.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": " | [deadpan] One year later.\n 8  13.96s range= 8.7 st  gap=0.46  ok  | [cheerfully] Good news! Now I'm allowed a fee. Every month!\n 9  17.26s range= 9.5 st  gap=0.19  ok  | [shocked] You're shrinking?!\n10  18.48s range=11.3 st  gap=0.89  ok  | [soothing] Relax! I can't expire for five years. I just get.\n11  24.00s range=12.9 st  gap=0.38  ok  | [stunned] Real number: forty-three percent of Americans have\n12  33.16s range=19.5 st  gap=0.18  ok  | [firmly] Pizza. Today.\n13  34.82s range= 9.2 st  gap=0.17  ok  | [pause] [deadpan] Grandma sent another one.\n{\"median_f0\": 257.9, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "buck_sk8_gift_card_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "FAIL  0.88  (layout 0.96, palette 0.77, tone 0.90)  vs buck_sk7_minimum_payment.mp4\nFAIL  0.86  (layout 0.94, palette 0.73, tone 0.89)  vs buck_sk6_bag_fee.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "24 hard cuts (ffmpeg scene>0.22) in 36.5 s = 1.5 s/cut (need >= 18); engine planned 25"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "sk8.json                           words  91 scenes 13 broll 13 look fullbleed line2 \"gushing\" end \"one\"\nsk4.json                           words  95 scenes 11 broll 11 look fullbleed line2 \"warmly\" end \"shovel\"\nsk5.json                           words  97 scenes 11 broll 11 look fullbleed line2 \"upbeat\" end \"plans\"\nsk6.json                           words  99 scenes 11 broll 11 look fullbleed line2 \"sweetly\" end \"bag\"\nsk7.json                           words 102 scenes 11 broll 11 look fullbleed line2 \"jolly\" end \"nine\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 12% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "WARN",
+  "note": "{\"luma0\": 0.3, \"motion1\": 0.159, \"title_block\": 0.23} | WARN: WARN first frame dim"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "MIXED  seam 0.200  hist 0.135  luma_jump 0.001  (36.5 s)"
+ },
+ "15_competitors": {
+  "status": "WARN",
+  "note": "FALLBACK no external source: own winners <=30d ['Ay5tJcVRfuo', 'gRIFoc9Holk'] (FIN_NO_EXTERNAL_BENCH=1, until 2026-12-21)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.20 vs our 'The Bank Charged Me $4.86\u2026' (89 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks, viral-captions-and-ctas, comedy.md, script_check, title.py (94), pixabay_bg + kadr ko'rigi, voice/prosody, qc_gate; ishlatilmadi: vidIQ benchmark (kredit 4), hookscore (skit \u2014 0-kadr qoidasi), graphify (kerak bo'lmadi)"
+ },
+ "verdict": "PASS"
+}

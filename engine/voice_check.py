@@ -104,6 +104,18 @@ def main():
                     if difflib.SequenceMatcher(None, sw, h, autojunk=False).ratio() >= 0.8:
                         rechecked.append(m); missing.remove(m)
                     break
+            else:
+                # 2026-12-08: the phrase spans several short scenes ("Pizza. Today." + "Grandma sent another one.") — listen to that span alone
+                hit = [i for i, sc in enumerate(scs[:len(tim)]) if (lambda sw: sw and sum(w in mw for w in sw) >= max(1, len(sw) // 2))(norm(spoken({"scenes": [sc]})))]
+                if hit and m in missing:
+                    i0, i1 = min(hit), max(hit); t0 = tim[i0][0]; t1 = tim[i1][0] + tim[i1][1]
+                    sw = norm(spoken({"scenes": scs[i0:i1 + 1]}))
+                    seg = tempfile.mktemp(suffix=".mp4")
+                    subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", f"{max(0, t0 - 0.15):.2f}", "-t", f"{t1 - t0 + 0.4:.2f}", "-i", a.video, "-vn", "-c:a", "aac", seg])
+                    try: h = norm(transcribe(seg, a.model))
+                    finally: os.path.exists(seg) and os.remove(seg)
+                    if all(w in h for w in mw) or difflib.SequenceMatcher(None, sw, h, autojunk=False).ratio() >= 0.8:
+                        rechecked.append(m); missing.remove(m)
     ratio = round(sm.ratio(), 3); bad = (ratio < a.min and not rechecked) or any(len(m.split()) >= 3 for m in missing)
     print(json.dumps({"rc": int(bad), "match": ratio, "rechecked_ok": rechecked, "missing": missing, "extra": extra, "heard": heard}, ensure_ascii=False, indent=1))
     sys.exit(int(bad))
