@@ -60,10 +60,11 @@ def transcribe(video, model):
     p = lambda n: os.path.join(model, [f for f in os.listdir(model) if f.endswith(n)][0])
     rec = sherpa_onnx.OfflineRecognizer.from_whisper(encoder=p("encoder.int8.onnx"), decoder=p("decoder.int8.onnx"),
                                                      tokens=p("tokens.txt"), language="en", task="transcribe", num_threads=2)
-    # split into <= 24 s pieces at the quietest 50 ms near each boundary (Whisper window is 30 s)
+    # split into <= 12 s pieces at the quietest 50 ms near each boundary (Whisper window is 30 s).
+    # 2026-12-08: was 24 s — Whisper ended a piece early after a long dramatic pause ("I just get... smaller.") and dropped 12 s of speech (SK-8)
     cuts, pos, n = [0], 0, len(a)
-    while n - pos > 24 * sr:
-        lo, hi = pos + 16 * sr, pos + 24 * sr; win = sr // 20
+    while n - pos > 12 * sr:
+        lo, hi = pos + 8 * sr, pos + 12 * sr; win = sr // 20
         e = [float(np.abs(a[i:i + win]).mean()) for i in range(lo, hi, win)]
         pos = lo + int(np.argmin(e)) * win + win // 2; cuts.append(pos)
     cuts.append(n); txt = []
