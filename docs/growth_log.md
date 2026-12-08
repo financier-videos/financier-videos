@@ -272,3 +272,8 @@ O'LCHOV: raqam yo'q (vidIQ 4 kr). Ertaga (7-dek A): SK-6 vs SK-4 solishtirish uc
 O'RGANILDI: RC-28 3 kun "Rocco o'z g'olibi yo'q" deb ushlangan — aslida "Hi Mom" lFYpbLSIqa4 (24-noy, 1,213) results_2026-11-29 da bor, lekin own_winners.md ga yozilmagan edi. Yangiliklar (2 WebSearch): dekabr 2026 uchun yangi Shorts e'loni topilmadi (oxirgisi iyul 2026: 2x tezlik, Clear Screen — metricool.com); FTC noyabr 2026 arxivi: Giving Tuesday xayriya, bayram xarid, sayohat yashirin to'lovlari; Treasury OCCIP 2026 advisory (bankka qo'ng'iroq qil) — RC-28 himoya qadami bilan mos.
 O'ZGARTIRILDI: own_winners ga Hi Mom; RC-28 qc PASS (fallback WARN) → N0RoELI-r6s 14:00Z. engine/first_clip_luma.py — render oldidan 0-kadr klipi yorqinligi (SK-7 9 daqiqalik qayta render saboq).
 O'LCHOV: RC-28 24 soatlik ko'rish — 8-dek C (raqam manbasi: kredit yo'q → Shohjahon Studio). first_clip_luma keyingi Buck renderida (8-dek A) build oldidan ishga tushiriladi — qayta render soni 0 bo'lishi kerak.
+
+### 2026-12-08 A (vazifa)
+O'RGANILDI: voice_check 36 s videoda 'I just get... smaller.' pauzasidan keyin 12 s nutqni 'eshitmadi' — audio joyida edi (alohida tinglandi). Soxta FAIL = vaqt yo'qotish va xavfli 'qo'lda o'tkazish' odati.
+O'ZGARTIRILDI: voice_check ≤12 s bo'laklar + ko'p sahnali qayta tekshiruv. SK-8 — birinchi marta 'yordamchi' sarflashga emas, SARFLAMASLIKKA undaydi (teskari burilish), ayol mehmon ovozi (Laura).
+O'LCHOV: SK-8 24/72 soatlik ko'rish vs SK-7 (raqam: vidIQ 4 kr → Shohjahon Studio yoki 21-dek). voice_check keyingi 3 videoda soxta FAIL soni (maqsad 0).
