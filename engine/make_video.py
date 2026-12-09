@@ -962,7 +962,7 @@ def caption_chunks_timed(text, words, maxn=4):
     return out
 
 
-ENGINE_VERSION = "6.19"  # bump on every engine change and add a line to docs/changes.md
+ENGINE_VERSION = "6.20"  # bump on every engine change and add a line to docs/changes.md
 
 THEMES = {  # v6.1: per-video look so videos don't all share one background. Spec "theme": name | "auto" (default: from the first line).
     "vault": ([((9, 14, 28), (19, 30, 54)), ((12, 10, 30), (32, 20, 58)), ((6, 20, 24), (14, 42, 48))], "grid"),
@@ -1904,6 +1904,8 @@ def render(spec, wav, total, out, workdir):
     LOOK = spec.get("look", "vault")  # v6.14: "fullbleed" (bright full-screen footage, text in the lower third); docs/looks.md
     FB = LOOK == "fullbleed"
     global GRADE; GRADE = spec.get("grade", "")  # v6.16 footage colour grade
+    if GRADE not in GRADES:  # v6.20: unknown grade name (e.g. "neutral") used to pass silently as no grade
+        print(f"WARNING: spec grade {GRADE!r} unknown (known: {sorted(k for k in GRADES if k)}) -> no grade", file=sys.stderr); GRADE = ""
     PAPER = LOOK == "paper" and not ROC; SPLIT = LOOK == "split" and not ROC  # v6.14 (docs/looks.md)
     INK = (34, 30, 26); PAPER_RED = (196, 38, 38); HILITE = (255, 226, 70)
     SPL_A = hex2rgb(spec.get("split_colors", ["#1F6FEB", "#FF8A00"])[0]); SPL_B = hex2rgb(spec.get("split_colors", ["#1F6FEB", "#FF8A00"])[1])

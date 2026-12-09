@@ -285,3 +285,8 @@ O'RGANILDI: script_check (12) faqat qc_gate ichida ishlaydi — RC-29 1-renderi 
 O'RGANILDI: voice_check yana qisqa baqiriq ibora ('I said thirty!', 1.6 s) ni o'tkazib yubordi — oraliqni alohida ASR qilganda aniq eshitildi; soxta 'missing' 3-marta (SK-8 pauza, SK-9 baqiriq). Green-screen multfilm kliplari (kuryer, to'lov) Pixabay'da tez-tez chiqadi — kadr ko'rigida tashlandi (empty_panel xavfi).
 O'ZGARTIRILDI: SK-9 — eskalatsiya to'lovlar emas, 'mantiq zanjiri' (bo'yin → qo'l → shapka → palto → etik); yangi mehmon ovozi Alice; tag'da Buck o'zi '7%' ichida ekanini tan oladi; oxirgi gap boshlanishga ulanadi ('Now Dad. Under thirty?'). Render oldidan first_clip_luma (0.52) — qayta render 0.
 O'LCHOV: SK-9 i-RQR4uJz80 24/72 soatlik ko'rish vs SK-8 (raqam: vidIQ 4 kr → Shohjahon Studio yoki 21-dek). first_clip_luma oldindan ishlatilganda qayta render soni: 0 (maqsadga yetdi).
+
+### 2026-12-09 B (vazifa)
+O'RGANILDI: add_reactions --max 2.0 bilan 40 s dialogda rejali 26 kesimdan ffmpeg faqat 19 tasini qattiq kesim deb ko'rdi (cu_p→cu_p bir xil fon) — 11_pacing FAIL. 0-kadr overlay standart joyi (y 150–480) split 'call' kadrda tulki ko'zlarini yopdi.
+O'ZGARTIRILDI: RC-30 da --max 1.6 (30 rejali → 20 qattiq, PASS); overlay Penny yarmiga (y 1040–1310). make_video v6.20: noma'lum grade → ogohlantirish.
+O'LCHOV: RC-30 Q_Ek9iLvhJ4 (soxta agent, IC3 $1.6B) 24/48 soatlik ko'rish vs RC-29 (yetkazish SMS) — C/10-dek (raqam: 4 kr → Studio yoki 21-dek).
