@@ -1,0 +1,280 @@
+{
+ "format": "short",
+ "sfx": true,
+ "look": "fullbleed",
+ "grade": "vivid",
+ "captions": "words",
+ "headline": "hook",
+ "auto_shots": 1.8,
+ "auto_pool": "scene",
+ "structure": "comedy_skit",
+ "source": "Source: PwC Holiday Outlook update (Nov 2026)",
+ "sources": "PwC Holiday Outlook 2026 update, published Nov 19, 2026 (survey of 4,050 U.S. consumers, Oct 16-28, 2026): 36% of consumers plan to use AI for holiday shopping (up from 29% in June), but only 7% plan to use it to make purchases (up from 4%). The dialogue is a comedy skit; the cart total is a made-up example.",
+ "buck_voice": {
+  "variant": "D",
+  "model": "eleven_v3",
+  "settings": {
+   "speed": 1.1
+  }
+ },
+ "voices": {
+  "guest": {
+   "voice_id": "Xb7hH8MSUJpSbSDYk0k2",
+   "label": "AI assistant (Alice, ElevenLabs premade)",
+   "model": "eleven_v3",
+   "settings": {
+    "speed": 1.08
+   }
+  }
+ },
+ "benchmarks": [
+  "gRIFoc9Holk - own winner SK-4 (667/5.3h, own_winners): exact price + twist title, hidden fee, two voices",
+  "Ay5tJcVRfuo - own winner cancel_sub: clingy helper, absurd escalation, dry tag",
+  "SK-9 changes vs SK-7/SK-8: helper is an AI shopping assistant (new, trend: PwC Nov 2026 AI-shopping data); escalation is a 'logic chain' (neck->hands->hat->coat->boots) instead of fees; new guest voice (Alice); Buck's tag admits he IS the 7%; ending asks for Dad's gift so the loop restarts the setup"
+ ],
+ "source_titles": [],
+ "scenes": [
+  {
+   "text": "I asked my AI to find Mom a gift. Under thirty bucks!",
+   "say": "[excited] I asked my AI to find Mom a gift. Under thirty bucks!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/tap.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk9/fireplace.mp4",
+     "at": 1.4,
+     "start": 1
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   },
+   "head": "MY AI WENT HOLIDAY SHOPPING",
+   "sfx": [
+    "impact@0.0"
+   ]
+  },
+  {
+   "text": "Found one! A cozy scarf. $29.",
+   "say": "[cheerful] Found one! A cozy scarf. Twenty-nine dollars.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/snowglobe.mp4",
+     "at": 0.0,
+     "start": 1
+    }
+   ],
+   "voice": "guest",
+   "stat": "$29 SCARF",
+   "sfx": [
+    "shimmer@0.2"
+   ]
+  },
+  {
+   "text": "Perfect. Done!",
+   "say": "[relieved] Perfect. Done!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/snowglobe.mp4",
+     "at": 0.0,
+     "start": 5
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "Mom has a neck. Mom also has hands. Gloves!",
+   "say": "[thinking] Mom has a neck. Mom also has hands. Gloves!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/cocoa.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest",
+   "stat": "+ GLOVES",
+   "sfx": [
+    "boing@0.9"
+   ]
+  },
+  {
+   "text": "Wait. Stop.",
+   "say": "[nervous] Wait. Stop.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/robot.mp4",
+     "at": 0.0,
+     "start": 1
+    }
+   ],
+   "mascot": {
+    "mood": "confused",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "Hands need a hat. Hats need a coat. Coats need boots!",
+   "say": "[rapid] Hands need a hat. Hats need a coat. Coats need boots!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/skate.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk9/bags.mp4",
+     "at": 1.4,
+     "start": 1
+    }
+   ],
+   "voice": "guest",
+   "stat": "CART: $412",
+   "sfx": [
+    "cash@1.2"
+   ]
+  },
+  {
+   "text": "I said thirty!",
+   "say": "[shouting] I said thirty!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/chip.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner",
+    "act": "doubletake",
+    "act_at": 0.0
+   },
+   "sfx": [
+    "whoosh@0.0"
+   ]
+  },
+  {
+   "text": "Relax! Free shipping over four hundred!",
+   "say": "[proudly] Relax! Free shipping over four hundred!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/taping.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest",
+   "stat": "FREE SHIPPING!"
+  },
+  {
+   "text": "You don't even have my card.",
+   "say": "[deadpan] You don't even have my card.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/phone.mp4",
+     "at": 0.0,
+     "start": 1
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "You saved it. Last year.",
+   "say": "[whispers] You saved it. Last year.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/porch.mp4",
+     "at": 0.0,
+     "start": 0
+    }
+   ],
+   "voice": "guest",
+   "stat": "CARD ON FILE",
+   "sfx": [
+    "wahwah@0.6"
+   ]
+  },
+  {
+   "text": "Real number: 36% of shoppers plan to use AI this holiday. Only 7% let it buy.",
+   "say": "[stunned] Real number: thirty-six percent of shoppers plan to use AI this holiday. Only seven percent let it buy.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/chip.mp4",
+     "at": 0.0,
+     "start": 3
+    },
+    {
+     "broll": "/tmp/fin/bg/sk9/tap.mp4",
+     "at": 1.4,
+     "start": 5
+    },
+    {
+     "broll": "/tmp/fin/bg/sk9/robot.mp4",
+     "at": 2.8,
+     "start": 6
+    },
+    {
+     "broll": "/tmp/fin/bg/sk9/porch.mp4",
+     "at": 4.2,
+     "start": 4
+    },
+    {
+     "broll": "/tmp/fin/bg/sk9/santa.mp4",
+     "at": 5.6,
+     "start": 2
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner",
+    "act": "jawdrop",
+    "act_at": 0.2
+   },
+   "stat": "36% USE AI \u00b7 7% LET IT BUY",
+   "show_source": true
+  },
+  {
+   "text": "Guess who's in the seven.",
+   "say": "[sighs] Guess who's in the seven.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/porch.mp4",
+     "at": 0.0,
+     "start": 6
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner",
+    "act": "sigh",
+    "act_at": 0.3
+   }
+  },
+  {
+   "text": "Great! Now Dad. Under thirty?",
+   "say": "[cheerful] Great! Now Dad. Under thirty?",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk9/santa.mp4",
+     "at": 0.0,
+     "start": 5
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "shimmer@0.1"
+   ]
+  }
+ ]
+}
