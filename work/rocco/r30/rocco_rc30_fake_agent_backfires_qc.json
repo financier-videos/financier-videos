@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    27.3 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.7 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.4 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.8 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 5.7 Mbit/s, 40.2s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "xtra\": [\n  \"lean\",\n  \"relegence\",\n  \"asked\",\n  \"road\",\n  \"buzzing\"\n ],\n \"heard\": \"Federal agent, your phone number was used in a crime. Pay a $2,000 fine in gift cards today! A crime? I only text my cat sitter! Exactly what a criminal would say. Okay, Agent, I'll lean up and call your office. I'll look up the number myself. Wait, no! Stay on my line! It's more official. The real office says there's no Agent Fox. I'm undercover. Very...under. Also... Relegence never asked for gift cards. Reported! You reported a federal agent? Road! Fake agent scams took over $1.6 billion! Bye-bye! [buzzing]\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "e=16.9 st  gap=0.46  ok  | [confused] Wait... no. Stay on my line. It's... more officia\n 6  20.95s range= 8.1 st  gap=0.12  ok  | [innocent] The real office says there's no Agent Fox.\n 7  23.77s range=11.4 st  gap=0.35  ok  | [nervous] I'm undercover. Very... under.\n 8  26.74s range= 9.0 st  gap=0.47  ok  | [happy] Also, real agents never ask for gift cards. Reported\n 9  30.55s range=13.4 st  gap=0.28  ok  | [panic] You reported a federal agent? Rude!\n10  33.14s range= 7.9 st  gap=0.39  ok  | [cheerful] Fake agent scams took over one point six billion \n{\"median_f0\": 289.2, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 90"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/rocco/r30/rocco_rc30_fake_agent_backfires_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "FAIL  0.77  (layout 0.95, palette 0.64, tone 0.60)  vs rocco_rc27_charity_giftcard_backfires.mp4\nok  0.68  (layout 0.94, palette 0.34, tone 0.69)  vs rocco_rc28_safe_account_backfires.mp4\nFAIL  0.78  (layout 0.93, palette 0.69, tone 0.64)  vs rocco_rc29_delivery_text_backfires.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "20 hard cuts (ffmpeg scene>0.22) in 40.2 s = 2.0 s/cut (need >= 20); engine planned 30"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "nder 2D dialogue - footage share not applicable (drawn sets)\nrc30.json                          words  96 scenes 30 broll 30 look rc2d      line2 \"a\" end \"bye\"\nrc26.json                          words  56 scenes 18 broll 18 look rc2d      line2 \"thirty\" end \"please\"\nrc27.json                          words  74 scenes 21 broll 21 look rc2d      line2 \"puppies\" end \"please\"\nrc28.json                          words  87 scenes 22 broll 22 look rc2d      line2 \"oh\" end \"department\"\nrc29.json                          words  81 scenes 23 broll 23 look rc2d      line2 \"my\" end \"bye\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 8% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.48, \"motion1\": 0.134, \"title_block\": 0.16} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.291  hist 0.575  luma_jump 0.233  (40.2 s)"
+ },
+ "15_competitors": {
+  "status": "WARN",
+  "note": "FALLBACK no external source: own winners <=30d ['gRIFoc9Holk', 'lFYpbLSIqa4'] (FIN_NO_EXTERNAL_BENCH=1, until 2026-12-21)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.40 vs our 'Fake IRS Agent Picked the Wrong Grandpa' (91 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks (3 hook: 'Federal agent! ... gift cards' tanlandi), viral-cartoon-playbook (status inversion, pauza oldidan zarba), rocco_precheck, frame0 overlay, add_reactions, voice_check, prosody; ishlatilmadi: vidIQ outliers/watch (4 kr), image_generate (kredit) - mavjud 2D joylar bg_reuse 0%"
+ },
+ "verdict": "PASS"
+}

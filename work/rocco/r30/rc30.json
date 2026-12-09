@@ -1,0 +1,505 @@
+{
+ "topline": [
+  {
+   "t": "POV: THE FAKE AGENT SCAM BACKFIRES",
+   "at": 0
+  }
+ ],
+ "speed": 1.05,
+ "id": "RC-30",
+ "title": "The Fake Federal Agent Scam Backfires",
+ "tail": 2.2,
+ "grade": "cool",
+ "hot": [
+  "AGENT",
+  "CRIME",
+  "GIFT",
+  "CARDS",
+  "OFFICE",
+  "NUMBER",
+  "REPORTED",
+  "FINE"
+ ],
+ "lines": [
+  [
+   "S",
+   "[serious] [fast] Federal agent! Your phone number was used in a crime. Pay a two thousand dollar fine in gift cards. Today!"
+  ],
+  [
+   "P",
+   "[gasp] A crime? I only text my cat sitter!"
+  ],
+  [
+   "S",
+   "[sly] Exactly what a criminal would say."
+  ],
+  [
+   "P",
+   "[sweetly] Okay, Agent! I'll hang up and call your office. I'll look up the number myself."
+  ],
+  [
+   "S",
+   "[confused] Wait... no. Stay on my line. It's... more official."
+  ],
+  [
+   "P",
+   "[innocent] The real office says there's no Agent Fox."
+  ],
+  [
+   "S",
+   "[nervous] I'm undercover. Very... under."
+  ],
+  [
+   "P",
+   "[happy] Also, real agents never ask for gift cards. Reported!"
+  ],
+  [
+   "S",
+   "[panic] You reported a federal agent? Rude!"
+  ],
+  [
+   "P",
+   "[cheerful] Fake agent scams took over one point six billion dollars. Bye-bye!"
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "crime",
+   "name": "impact",
+   "gain": 0.3
+  },
+  {
+   "line": 2,
+   "word": "criminal",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 4,
+   "word": "Wait",
+   "name": "scratch",
+   "gain": 0.3
+  },
+  {
+   "line": 6,
+   "frac": 0.5,
+   "name": "wahwah",
+   "gain": 0.35
+  },
+  {
+   "line": 7,
+   "word": "Reported",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 8,
+   "frac": 0.0,
+   "name": "boing",
+   "gain": 0.3
+  }
+ ],
+ "sources": "FBI IC3 PSA I-091726-PSA (Sep 17, 2026): Jan 2025-Jul 2026 nearly 61,000 complaints of law enforcement / government impersonation scams, losses over $1.6 billion; law enforcement will not call and demand payment. FTC (consumer.ftc.gov, gift card scams): no real government agency asks you to pay with gift cards; hang up and contact the agency using a number you look up yourself.",
+ "benchmarks": [
+  "lFYpbLSIqa4 \u2014 Rocco own winner 'Hi Mom' text-scam explainer (24-noy, 1,213; results_2026-11-29): scammer's exact line as frame-0 hook",
+  "gRIFoc9Holk \u2014 studio own winner SK-4 two-voice skit (4-dek, 667/5.3 h): twist title + deadpan second voice"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "call",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug",
+   "bg2": "/home/user/financier-videos/assets/toon2d/slick_techdesk.jpg",
+   "bright2": 1.15,
+   "hook": null,
+   "caller": "CALL FROM: \"FEDERAL AGENT\"",
+   "p": "shock",
+   "msg": "\"PAY $2,000 IN GIFT CARDS!\"",
+   "msg_at": 0.0
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.18,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_attic.jpg",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.3,
+    "push": 0.1,
+    "fy": 0.47
+   },
+   "line": 0,
+   "from": 0.37,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 0,
+   "from": 0.55,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_techdesk.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "angry",
+   "r": "sideeye",
+   "msg": "\"OR GET ARRESTED\"",
+   "msg_at": 0.1
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.78,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.33,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.67,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_techdesk.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "angry",
+   "r": "smug"
+  },
+  {
+   "line": 2,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_attic.jpg",
+   "blur": 1,
+   "r": "sideeye"
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.33,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.67,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_techdesk.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "panic",
+   "r": "smug"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 4,
+   "from": 0.25,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 4,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_attic.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 4,
+   "from": 0.75,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 6,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_techdesk.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug",
+   "msg": "\"UNDERCOVER\"",
+   "msg_at": 0.3
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 6,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 7,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.33,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.67,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 8,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_techdesk.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "angry",
+   "r": "smug",
+   "msg": "\"RUDE!\"",
+   "msg_at": 0.3
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 8,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 9,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 9,
+   "from": 0.29,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 9,
+   "from": 0.58,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 9,
+   "from": 0.87,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  }
+ ]
+}
