@@ -1,5 +1,5 @@
 # YOUTUBE PLAYBOOK — FINANCIER (moliya, AQSh auditoriyasi)
-Yangilangan: 2026-12-09 B (vazifa)
+Yangilangan: 2026-12-09 C (vazifa)
 
 ## 0. MAQSAD VA VAKOLAT
 - SHOHJAHON KO'RSATMASI (2026-11-18): kontentni Claude o'zi reja qiladi va o'zi chiqaradi, "ha"sini kutmaydi. Kuniga 2 Shorts + har 3 kunda 1 uzun video. Raqobatchilarni o'rganib eng zo'r bo'lish. Tomoshabin fikrini o'zi yig'adi. PROFESSIONAL MONTAJCHI darajasi.
@@ -193,6 +193,7 @@ Yangilangan: 2026-12-09 B (vazifa)
 
 ## 10. O'RGANILGANLAR JURNALI (14 kundan eskisi xulosaga)
 - 2026-12-07 C: SK-7 m-Qd8PT_6Jg va RC-28 N0RoELI-r6s completed; IG Reel DgqDx7sgkCZ / DgqDr5-vkBU. qc_gate fallback o'z g'oliblari ≤30 kun. Raqam yo'q (vidIQ 4 kr). Bank: Deloitte $1,654, IC3 2025 $20.877B.
+- 2026-12-09 C: IG Reel SK-9 DgvOVL7AQQu, RC-30 DgvORdcBMsH. engine/ig_caption.py (desc → IG caption). SHOSHILINCH 9-dek (Mastercard +5.5%, NRF 87%, FTC recovery scam). Raqam yo'q (4 kr).
 - 2026-12-08 C: IG Reel SK-8 DgsohjUqgte, RC-29 DgsojmrA2Zw. engine/rocco_precheck.py (render oldidan script_check + bg_reuse). Raqam yo'q (4 kr).
 - 2026-12-09 A: SK-9 i-RQR4uJz80 (13:00Z, AI xarid skiti, PwC 36%/7%). first_clip_luma render oldidan — qayta render 0. Rocco → B.
 - 2026-12-09 B: RC-30 Q_Ek9iLvhJ4 (Rocco 14:00Z) completed; 11_pacing 19 kesim → add_reactions --max 1.6. Dvigatel v6.20 (noma'lum grade ogohlantirish). Yangilik: dekabr Shorts rasmiy yangilanishi yo'q.

@@ -290,3 +290,8 @@ O'LCHOV: SK-9 i-RQR4uJz80 24/72 soatlik ko'rish vs SK-8 (raqam: vidIQ 4 kr → S
 O'RGANILDI: add_reactions --max 2.0 bilan 40 s dialogda rejali 26 kesimdan ffmpeg faqat 19 tasini qattiq kesim deb ko'rdi (cu_p→cu_p bir xil fon) — 11_pacing FAIL. 0-kadr overlay standart joyi (y 150–480) split 'call' kadrda tulki ko'zlarini yopdi.
 O'ZGARTIRILDI: RC-30 da --max 1.6 (30 rejali → 20 qattiq, PASS); overlay Penny yarmiga (y 1040–1310). make_video v6.20: noma'lum grade → ogohlantirish.
 O'LCHOV: RC-30 Q_Ek9iLvhJ4 (soxta agent, IC3 $1.6B) 24/48 soatlik ko'rish vs RC-29 (yetkazish SMS) — C/10-dek (raqam: 4 kr → Studio yoki 21-dek).
+
+## 2026-12-09 C (vazifa)
+O'RGANILDI: IG caption har C da qo'lda yozilardi; desc'dagi 'U.S.' kabi qisqartma oddiy jumla bo'luvchida faktni kesib qo'yadi.
+O'ZGARTIRILDI: engine/ig_caption.py (qisqartmani o'tkazib yuboradi); sk8/sk9 desc'da sinaldi.
+O'LCHOV: keyingi C da caption ig_caption.py dan olinsa — qo'lda tahrir kerak bo'ldimi (ha/yo'q).

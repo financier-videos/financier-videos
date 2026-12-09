@@ -6,6 +6,11 @@ Vazifa: A/B ishlarida avval shu yerdagi [TAYYOR] ssenariylarni ishlat (har biri 
 - G-2 (Gift Cards): "Gift Card Scams: $217 Million Lost" — RAQAMNI FTC Consumer Sentinel'dan aniq olish shart (yo'q bo'lsa mavzu Rocco'ga). Rocco formatida — Financier emas.
 - H-1 (How Big Is $3.79B → 1,109): "How Big Is $1 Trillion in $100 Bills?" — masshtab narvoni (taxlam balandligi, futbol maydoni, yuk mashinalari); hisob "our math", BEP banknot o'lchami/og'irligi (1 g). Savat 6.
 - H-2 (How Big): "How Long to Spend $1 Billion at $1,000 a Day?" — ~2,740 yil (our math). Mikro 10–12 s (IG'da mikro 71% ko'rish). Savat 6.
+## [SHOSHILINCH 2026-12-09 C] (manbani render oldidan qayta och)
+- Mastercard SpendingPulse prognozi: 1-noy…24-dek chakana savdo (avto/benzinsiz) +5.5% (2022 dan beri eng kuchli), onlayn +11%; o'sishning ~yarmi narx oshishidan. Buck skit burilishi: "Men 5.5% ko'p xarid qildim... yo'q, xuddi o'sha narsalar, faqat qimmatroq" (manba: mastercard.com 2026-holiday-shopping-forecast).
+- NRF: rekord 87% xaridor Thanksgiving dam olishigacha boshlagan; Nov–Dec $1.013T (+4.2%) — "trillion" masshtabi BK uchun (shablon to'xtatilgan — faqat skit ichida raqam).
+- Rocco: FTC xodimi niqobidagi qo'ng'iroq yangi varianti (Bitdefender 2-noy-2026) + "pulni qaytarib beramiz" recovery firibgarligi (firibgarlar jabrlanuvchilar ro'yxatini sotib oladi — FTC ogohlantirishi, Money.com). Formula: sxema = "yo'qotgan pulingni qaytaraman, oldin to'lov"; qizil bayroq = FTC pul so'ramaydi; himoya = ReportFraud.ftc.gov ga o'zing kir. FTC rasmiy sahifasini render oldidan och.
+
 ## [SHOSHILINCH 2026-12-08 C] (manbani render oldidan qayta och)
 - Adobe: bayram mavsumining birinchi 22 kunida onlayn $82.5B (+9.1%) (Deseret 25-noy-2026 iqtibosi — asl Adobe DEI ni och). Masshtab: "$82.5B ÷ 22 kun ≈ $3.75B/kun ≈ $43,400/sekund" (our math). Circana: o'rtacha rejalangan bayram xarajati $779 (2025: $796) — skit burilishi "kamroq rejalab, ko'proq sarfladik".
 - PwC (noy-2026): 36% xaridorlar bayram xaridida AI ishlatadi (iyunda 29%) → Buck skit "AI yordamchim savatni to'ldirdi".
