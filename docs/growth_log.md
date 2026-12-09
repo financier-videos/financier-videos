@@ -295,3 +295,6 @@ O'LCHOV: RC-30 Q_Ek9iLvhJ4 (soxta agent, IC3 $1.6B) 24/48 soatlik ko'rish vs RC-
 O'RGANILDI: IG caption har C da qo'lda yozilardi; desc'dagi 'U.S.' kabi qisqartma oddiy jumla bo'luvchida faktni kesib qo'yadi.
 O'ZGARTIRILDI: engine/ig_caption.py (qisqartmani o'tkazib yuboradi); sk8/sk9 desc'da sinaldi.
 O'LCHOV: keyingi C da caption ig_caption.py dan olinsa — qo'lda tahrir kerak bo'ldimi (ha/yo'q).
+O'RGANILDI (Shohjahon: 'rivojlanmading'): voice_check raqamlarni umuman tekshirmas edi (fakt kanali uchun eng katta xavf), 2 so'zli tushib qolgan iboralar tekshirilmasdi.
+O'ZGARTIRILDI: voice_check numbers_missing + ≥2 so'z qayta tinglash; 3 eski videoda soxta ogohlantirish 0, ataylab buzilgan raqam ushlandi.
+O'LCHOV: 10–16-dek renderlarida numbers_missing soxta ogohlantirish soni (maqsad 0 → rc 1).

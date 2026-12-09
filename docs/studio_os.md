@@ -69,6 +69,8 @@ Kanallar: Financier (UC3URYtuy-f6c1fTNhesFkGA, Buck) va Red Flag Rocco (UCUyPbjs
 - O'yin: `work/rocco/pivot/chat_game.py`; hikoya/kino: `work/rocco/pivot/story_film.py`; ovoz: `work/rocco/pivot/tools/vo.py`.
 - QC: cartoon_metrics PASS (ASL ≤2.3 s, max kadr ≤6 s, birinchi so'z 0 s), -14±1 LUFS, qora kadr 0, kontakt varag'ini O'ZING KO'R (grafik xatolar: "$0", kesilgan matn, eski matn qolgani).
 - Fayl: repo ildizida `<kanal>_<id>_<slug>.mp4`, commit + push media.
+- (2026-12-09 C) YouTube tavsifini HAR video papkasiga `<id>_desc.txt` qilib yoz (Buck sk9_desc.txt kabi; Rocco build.py ham) → IG caption: `python3 -I engine/ig_caption.py <id>_desc.txt --out <id>_ig.txt`.
+- (2026-12-09 C) voice_check endi RAQAMLARNI ham tekshiradi: natijadagi `numbers_missing` bo'sh bo'lmasa — o'sha jumlani tingla; raqam noto'g'ri aytilgan bo'lsa TTS keshini o'chirib qayta render (hozircha WARN, 16-dek dan rc 1).
 
 ## 8. COMMUNITY MENEJER (B va C da, 15 daqiqa)
 - vidiq_video_comments: oxirgi 48 soatdagi videolar izohlari. Har yangi izohga kanal ovozida qisqa javob (vidiq_reply_to_comment, tasdiq kutilmaydi; `verification_required` bo'lsa — havolani Shohjahonga 1 qator, keyin qayta urin). Trol bilan bahslashma.
