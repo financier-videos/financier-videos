@@ -280,3 +280,8 @@ O'LCHOV: SK-8 24/72 soatlik ko'rish vs SK-7 (raqam: vidIQ 4 kr → Shohjahon Stu
 
 ### 2026-12-08 B (vazifa)
 O'RGANILDI: script_check (12) faqat qc_gate ichida ishlaydi — RC-29 1-renderi Penny 2-qatori 'Oh no!' (RC-28 bilan bir xil) sababli FAIL. → O'ZGARTIRILDI: ochilish 'My package! The one from Grandma?'; backlog'ga render oldi pre-check. → O'LCHOV: RC-29 BUx3v91E1z8 24/48 soatlik ko'rish (Rocco yetkazish SMS sxemasi vs RC-28 bank) — C/9-dek (vidIQ 4 kr bo'lsa Studio).
+
+### 2026-12-09 A (vazifa)
+O'RGANILDI: voice_check yana qisqa baqiriq ibora ('I said thirty!', 1.6 s) ni o'tkazib yubordi — oraliqni alohida ASR qilganda aniq eshitildi; soxta 'missing' 3-marta (SK-8 pauza, SK-9 baqiriq). Green-screen multfilm kliplari (kuryer, to'lov) Pixabay'da tez-tez chiqadi — kadr ko'rigida tashlandi (empty_panel xavfi).
+O'ZGARTIRILDI: SK-9 — eskalatsiya to'lovlar emas, 'mantiq zanjiri' (bo'yin → qo'l → shapka → palto → etik); yangi mehmon ovozi Alice; tag'da Buck o'zi '7%' ichida ekanini tan oladi; oxirgi gap boshlanishga ulanadi ('Now Dad. Under thirty?'). Render oldidan first_clip_luma (0.52) — qayta render 0.
+O'LCHOV: SK-9 i-RQR4uJz80 24/72 soatlik ko'rish vs SK-8 (raqam: vidIQ 4 kr → Shohjahon Studio yoki 21-dek). first_clip_luma oldindan ishlatilganda qayta render soni: 0 (maqsadga yetdi).

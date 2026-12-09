@@ -2,6 +2,9 @@
 Har ishga tushishda: tepadagi OCHIQ bandni ol → bajar → sina → natija bilan "BAJARILDI <sana>: ..." yoki "QAYTARILDI: sabab". Yangi muammo topilsa (qc_gate WARN/FAIL, past ko'rsatkich, skill sinalmagan, Shohjahon shikoyati) — shu yerga qo'sh. Kamida 5 ta OCHIQ band doim bo'lsin.
 
 ## OCHIQ
+- BAJARILDI 2026-12-09 A: Financier 9-dek SK-9 i-RQR4uJz80 (13:00Z, qc PASS). Rocco 9-dek 14:00Z → B (15:17), BUYURTMA 11 formulasi; g'oya: FBI IC3 PSA I-091726 'soxta agent' (script_bank SHOSHILINCH 8-dek), rocco_precheck.py bilan.
+- (2026-12-09 A, O'RTA) voice_check: qisqa (≤2 s) baqiriq/yuqori ovozli ibora bo'lak chegarasida tushib qoladi (SK-9 'I said thirty!') — 'missing' iborani o'z sahna vaqti ±0.3 s bilan alohida qayta tinglash (hozir faqat ko'p sahnali iboralar uchun) har qanday missing ≥2 so'zga kengaytirilsin.
+- (2026-12-09 A, PAST) make_video GRADES: noma'lum grade nomi (masalan 'neutral') jim o'tadimi yoki KeyError — tekshirib, noma'lum nomda ogohlantirish + '' ga qaytish.
 - BAJARILDI 2026-12-08 B: Rocco 8-dek RC-29 BUx3v91E1z8 (14:00Z, qc PASS).
 - (2026-12-08 C, O'RTA) IG Reel captionlari qo'lda yoziladi — work/<kanal>/<id>/ ichida `<id>_ig.txt` qolipi (desc'dan avtomatik: 1-qator savol, 1 jumla fakt, manba, ≤6 hashtag) yo'q; keyingi C da kichik generator.
 - BAJARILDI 2026-12-08 C: engine/rocco_precheck.py — oxirgi 4 Rocco spec'ini o'zi topib script_check + bg_reuse_check ni render OLDIDAN yurgizadi (rc 1 = render qilma). Sinov: RC-29 PASS; RC-28 2-qatori qo'yilgan nusxa FAIL. Keyingi build.py oxiriga `subprocess.run([... 'engine/rocco_precheck.py','rcNN.json'], check=True)`. Eski band: (2026-12-08 B, O'RTA) Rocco build.py shabloni: script_check line2 takror xatosi render'dan KEYIN chiqadi (5 daqiqa + ElevenLabs ~500 belgi yo'qotildi) — rc_render'dan OLDIN `script_check` ni spec ustida yurgizadigan 1 qatorli pre-check (build.py oxirida) qo'shilsin.
