@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    77.0 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.1 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -1.5 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.1 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 12.4 Mbit/s, 52.2s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "that is just higher prices so my big christmas\"\n ],\n \"missing\": [],\n \"numbers_missing\": [],\n \"unverified_2word\": [],\n \"extra\": [],\n \"heard\": \"This Christmas, I'm spending 5.5% more. Biggest haul ever! Let's see the haul. Toaster! Socks! Candle! Same toaster as last year, same socks, same candle. Wait, so where did the extra go? Toaster plus four bucks, socks. plus a dollar, paper plus 90 cents. I paid extra for paper! You paid extra for everything. Merry Christmas. is last year's. With a markup, keep me for returns. I'm the only thing that got longer. Fine. Next year, I'm going even bigger.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": ".5 st  gap=0.18  ok  | [shouting] I paid extra for paper!\n 8  28.23s range=15.5 st  gap=0.38  ok  | [dryly] You paid extra for everything. Merry Christmas.\n 9  31.81s range=16.2 st  gap=0.44  ok  | [stunned] Real forecast: holiday sales up five point five pe\n10  39.35s range=13.7 st  gap=0.82  ok  | [sighs] So half my big Christmas is last year's. With a mark\n11  44.49s range=13.8 st  gap=0.56  ok  | [smug] Keep me for returns. I'm the only thing that got long\n12  48.55s range=17.4 st  gap=0.28  ok  | [determined] Fine. Next year I'm going even bigger.\n{\"median_f0\": 184.3, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "buck_sk10_same_stuff_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "FAIL  0.81  (layout 0.92, palette 0.62, tone 0.86)  vs buck_sk9_ai_shopper.mp4\nFAIL  0.89  (layout 0.96, palette 0.78, tone 0.92)  vs buck_sk8_gift_card.mp4\nFAIL  0.88  (layout 0.97, palette 0.77, tone 0.89)  vs buck_sk7_minimum_payment.mp4\nFAIL  0.87  (layout 0.95, palette 0.75, tone 0.90)  vs buck_sk6_bag_fee.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "29 hard cuts (ffmpeg scene>0.22) in 52.2 s = 1.8 s/cut (need >= 26); engine planned 35"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "sk10.json                          words 119 scenes 12 broll 12 look fullbleed line2 \"dry\" end \"bigger\"\nsk9.json                           words 104 scenes 13 broll 13 look fullbleed line2 \"cheerful\" end \"thirty\"\nsk8.json                           words  91 scenes 13 broll 13 look fullbleed line2 \"gushing\" end \"one\"\nsk7.json                           words 102 scenes 11 broll 11 look fullbleed line2 \"jolly\" end \"nine\"\nsk6.json                           words  99 scenes 11 broll 11 look fullbleed line2 \"sweetly\" end \"bag\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 15% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "WARN",
+  "note": "{\"luma0\": 0.29, \"motion1\": 0.158, \"title_block\": 0.15} | WARN: WARN first frame dim"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.251  hist 0.529  luma_jump 0.039  (52.2 s)"
+ },
+ "15_competitors": {
+  "status": "WARN",
+  "note": "FALLBACK no external source: own winners <=30d ['Ay5tJcVRfuo', 'gRIFoc9Holk'] (FIN_NO_EXTERNAL_BENCH=1, until 2026-12-21)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.25 vs our '81.5 Million Americans' (92 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks (3 hook varianti), viral-captions-and-ctas (savol 1-qator), viral-youtube-shorts, comedy.md, yt-package/title.py (94), ffmpeg-skill check.py, voice_check, prosody, script_check, first_clip_luma, bg_reuse_check, pixabay_bg + kadr ko'rigi, look_check; ishlatilmadi: vidIQ keyword/outliers (kredit 4), mastercard.com WebFetch (sandboxda yopiq), hookscore (skit - 0-kadr qoidasi)"
+ },
+ "verdict": "PASS"
+}

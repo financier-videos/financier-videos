@@ -1,0 +1,283 @@
+{
+ "format": "short",
+ "sfx": true,
+ "look": "fullbleed",
+ "grade": "warm",
+ "captions": "words",
+ "headline": "hook",
+ "auto_shots": 1.8,
+ "auto_pool": "scene",
+ "structure": "comedy_skit",
+ "source": "Source: Mastercard SpendingPulse holiday forecast (2026)",
+ "sources": "Mastercard Economics Institute, SpendingPulse 2026 U.S. holiday forecast (Sept 23, 2026): holiday retail sales excluding autos and gas, Nov 1 - Dec 24, 2026, forecast +5.5% year over year; 2.8 percentage points of that growth reflect inflation; online +11%, in-store +3.6%. Our math: 2.8 / 5.5 = about half. The dialogue is a comedy skit; item price increases and receipt length are made-up examples.",
+ "buck_voice": {
+  "variant": "D",
+  "model": "eleven_v3",
+  "settings": {
+   "speed": 1.1
+  }
+ },
+ "voices": {
+  "guest": {
+   "voice_id": "pqHfZKP75CvOlQylNhV4",
+   "label": "Receipt (Bill, ElevenLabs premade)",
+   "model": "eleven_v3",
+   "settings": {
+    "speed": 1.05
+   }
+  }
+ },
+ "benchmarks": [
+  "gRIFoc9Holk - own winner SK-4 (667/5.3h, own_winners): exact price + twist title, hidden fee, two voices",
+  "Ay5tJcVRfuo - own winner cancel_sub: clingy helper, absurd escalation, dry tag",
+  "SK-10 changes vs SK-8/SK-9: the guest is Buck's own RECEIPT (new: old, dry voice Bill, never used), escalation is a 'same item, new price' audit instead of a cart pile-up; warm grade (SK-9 vivid); fact is about inflation share of spending, not a survey %; the receipt's tag 'the only thing that got longer' is a visual gag; ending 'next year even bigger' restarts the opening brag"
+ ],
+ "source_titles": [],
+ "scenes": [
+  {
+   "text": "This Christmas I'm spending 5.5% more. Biggest haul ever!",
+   "say": "[excited] This Christmas I'm spending five point five percent more. Biggest haul ever!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/giftglitter.mp4",
+     "at": 0.0,
+     "start": 0
+    },
+    {
+     "broll": "/tmp/fin/bg/sk10/xmasmood.mp4",
+     "at": 1.4,
+     "start": 1
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   },
+   "head": "I SPENT 5.5% MORE. SAME STUFF.",
+   "sfx": [
+    "impact@0.0"
+   ]
+  },
+  {
+   "text": "Let's see the haul.",
+   "say": "[dry, old man] Let's see the haul.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/calcroll.mp4",
+     "at": 0.0,
+     "start": 1
+    }
+   ],
+   "voice": "guest",
+   "stat": "THE RECEIPT",
+   "sfx": [
+    "whoosh@0.1"
+   ]
+  },
+  {
+   "text": "Toaster! Socks! Candle!",
+   "say": "[proudly] Toaster! Socks! Candle!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/toaster.mp4",
+     "at": 0.0,
+     "start": 1
+    },
+    {
+     "broll": "/tmp/fin/bg/sk10/stockings.mp4",
+     "at": 1.4,
+     "start": 2
+    }
+   ],
+   "mascot": {
+    "mood": "happy",
+    "pos": "corner"
+   },
+   "sfx": [
+    "shimmer@0.2"
+   ]
+  },
+  {
+   "text": "Same toaster as last year. Same socks. Same candle.",
+   "say": "[deadpan] Same toaster as last year. Same socks. Same candle.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/candle2.mp4",
+     "at": 0.0,
+     "start": 1
+    },
+    {
+     "broll": "/tmp/fin/bg/sk10/stockings.mp4",
+     "at": 1.4,
+     "start": 5
+    }
+   ],
+   "voice": "guest",
+   "stat": "SAME \u00b7 SAME \u00b7 SAME",
+   "sfx": [
+    "boing@1.6"
+   ]
+  },
+  {
+   "text": "Wait. So where did the extra go?",
+   "say": "[confused] Wait. So where did the extra go.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/cash.mp4",
+     "at": 0.0,
+     "start": 3
+    }
+   ],
+   "mascot": {
+    "mood": "confused",
+    "pos": "corner"
+   }
+  },
+  {
+   "text": "Toaster, plus four bucks. Socks, plus a dollar. Paper, plus ninety cents.",
+   "say": "[matter-of-fact] Toaster, plus four bucks. Socks, plus a dollar. Paper, plus ninety cents.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/aisle.mp4",
+     "at": 0.0,
+     "start": 1
+    },
+    {
+     "broll": "/tmp/fin/bg/sk10/giftglitter.mp4",
+     "at": 1.4,
+     "start": 1
+    }
+   ],
+   "voice": "guest",
+   "stat": "+$4 \u00b7 +$1 \u00b7 +$0.90",
+   "sfx": [
+    "cash@0.5"
+   ]
+  },
+  {
+   "text": "I paid extra for PAPER!",
+   "say": "[shouting] I paid extra for paper!",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/giftglitter.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner",
+    "act": "doubletake",
+    "act_at": 0.0
+   },
+   "sfx": [
+    "whoosh@0.0"
+   ]
+  },
+  {
+   "text": "You paid extra for everything. Merry Christmas.",
+   "say": "[dryly] You paid extra for everything. Merry Christmas.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/tree.mp4",
+     "at": 0.0,
+     "start": 1
+    }
+   ],
+   "voice": "guest",
+   "sfx": [
+    "wahwah@1.4"
+   ]
+  },
+  {
+   "text": "Real forecast: holiday sales up 5.5%. About half of that is just higher prices.",
+   "say": "[stunned] Real forecast: holiday sales up five point five percent. About half of that is just higher prices.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/arcade.mp4",
+     "at": 0.0,
+     "start": 3
+    },
+    {
+     "broll": "/tmp/fin/bg/sk10/cart.mp4",
+     "at": 1.4,
+     "start": 5
+    },
+    {
+     "broll": "/tmp/fin/bg/sk10/aisle.mp4",
+     "at": 2.8,
+     "start": 6
+    },
+    {
+     "broll": "/tmp/fin/bg/sk10/mall2.mp4",
+     "at": 4.2,
+     "start": 2
+    },
+    {
+     "broll": "/tmp/fin/bg/sk10/cash.mp4",
+     "at": 5.6,
+     "start": 3
+    }
+   ],
+   "mascot": {
+    "mood": "shocked",
+    "pos": "corner",
+    "act": "jawdrop",
+    "act_at": 0.2
+   },
+   "stat": "+5.5% SALES \u00b7 2.8 PTS = PRICES",
+   "show_source": true
+  },
+  {
+   "text": "So half my big Christmas is last year's. With a markup.",
+   "say": "[sighs] So half my big Christmas is last year's. With a markup.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/market.mp4",
+     "at": 0.0,
+     "start": 2
+    }
+   ],
+   "mascot": {
+    "mood": "sideeye",
+    "pos": "corner",
+    "act": "sigh",
+    "act_at": 0.3
+   }
+  },
+  {
+   "text": "Keep me for returns. I'm the only thing that got longer.",
+   "say": "[smug] Keep me for returns. I'm the only thing that got longer.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/calcroll.mp4",
+     "at": 0.0,
+     "start": 5
+    }
+   ],
+   "voice": "guest",
+   "stat": "RECEIPT: +11 INCHES",
+   "sfx": [
+    "boing@0.8"
+   ]
+  },
+  {
+   "text": "Fine. Next year I'm going even bigger.",
+   "say": "[determined] Fine. Next year I'm going even bigger.",
+   "shots": [
+    {
+     "broll": "/tmp/fin/bg/sk10/xmasmood.mp4",
+     "at": 0.0,
+     "start": 4
+    }
+   ],
+   "mascot": {
+    "mood": "smug",
+    "pos": "corner"
+   },
+   "sfx": [
+    "shimmer@0.1"
+   ]
+  }
+ ]
+}
