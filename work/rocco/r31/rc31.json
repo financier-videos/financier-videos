@@ -1,0 +1,244 @@
+{
+ "topline": [
+  {
+   "t": "POV: THE 'GET YOUR MONEY BACK' SCAM BACKFIRES",
+   "at": 0
+  }
+ ],
+ "speed": 1.05,
+ "id": "RC-31",
+ "title": "The 'Get Your Money Back' Scam Backfires",
+ "tail": 2.2,
+ "grade": "warm",
+ "hot": [
+  "FEE",
+  "BACK",
+  "LIST",
+  "FTC",
+  "REPORTED",
+  "SCAMMED",
+  "GIFT",
+  "CARDS"
+ ],
+ "lines": [
+  [
+   "S",
+   "[excited] [fast] Good news! I can get back the five hundred dollars you lost. Just pay a ninety-nine dollar fee first!"
+  ],
+  [
+   "P",
+   "[delighted] Ooh! The money from the fake puppy website!"
+  ],
+  [
+   "S",
+   "[sly] That one. Your name is on a special list."
+  ],
+  [
+   "P",
+   "[sweetly] A list of people who already got scammed. How thoughtful."
+  ],
+  [
+   "S",
+   "[smug] Exactly. Now, the fee. Gift cards are fine."
+  ],
+  [
+   "P",
+   "[innocent] Real helpers never charge a fee to get your money back. The FTC said so."
+  ],
+  [
+   "S",
+   "[confused] Wait... I'm a different kind of helper."
+  ],
+  [
+   "P",
+   "[happy] The kind who buys victim lists. Reported at ReportFraud dot FTC dot gov!"
+  ],
+  [
+   "S",
+   "[panic] You reported me? I was on your side!"
+  ],
+  [
+   "P",
+   "[cheerful] And I'm on the side that keeps my ninety-nine dollars. Happy holidays!"
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "fee",
+   "name": "impact",
+   "gain": 0.3
+  },
+  {
+   "line": 2,
+   "word": "list",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 6,
+   "word": "Wait",
+   "name": "scratch",
+   "gain": 0.3
+  },
+  {
+   "line": 6,
+   "frac": 0.6,
+   "name": "wahwah",
+   "gain": 0.35
+  },
+  {
+   "line": 7,
+   "word": "Reported",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 8,
+   "frac": 0.0,
+   "name": "boing",
+   "gain": 0.3
+  }
+ ],
+ "sources": "FTC consumer alert (Aug 2026), 'Have you lost money? Scam watch: scammers who say they can help' and FTC 'Refund and Recovery Scams': scammers buy lists of people who already lost money and call pretending to be a government agency, law firm or consumer group; they ask for an upfront 'fee'. Government agencies and legitimate organizations never ask for money to help you get a refund. Report at ReportFraud.ftc.gov. Dramatization: the puppy-site loss and the caller are fictional.",
+ "benchmarks": [
+  "lFYpbLSIqa4 \u2014 Rocco own winner 'Hi Mom' text-scam explainer (24-noy, 1,213; results_2026-11-29): scammer's exact line as frame-0 hook",
+  "gRIFoc9Holk \u2014 studio own winner SK-4 two-voice skit (4-dek, 667/5.3 h): twist title + deadpan second voice"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "call",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug",
+   "bg2": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright2": 1.15,
+   "hook": null,
+   "caller": "CALL FROM: \"REFUND RECOVERY\"",
+   "p": "shock",
+   "msg": "\"PAY $99 TO GET YOUR $500 BACK!\"",
+   "msg_at": 0.0
+  },
+  {
+   "line": 0,
+   "from": 0.55,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "sideeye",
+   "msg": "\"FEE FIRST!\"",
+   "msg_at": 0.1
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "angry",
+   "r": "smug",
+   "msg": "\"VICTIM LIST\"",
+   "msg_at": 0.3
+  },
+  {
+   "line": 2,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/rocco_office.jpg",
+   "blur": 1,
+   "r": "sideeye"
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "panic",
+   "r": "smug"
+  },
+  {
+   "line": 4,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/rocco_office.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "line": 6,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug"
+  },
+  {
+   "line": 7,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "line": 8,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "angry",
+   "r": "smug",
+   "msg": "\"I'M ON YOUR SIDE!\"",
+   "msg_at": 0.3
+  },
+  {
+   "line": 9,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  }
+ ]
+}

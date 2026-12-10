@@ -105,4 +105,5 @@ QOIDA (har chat, har vazifa sessiyasi, Financier ham, Rocco ham):
 | Shohjahon ideyalari (inbox) | `docs/idea_inbox.md` — faqat saqlash, so'raganda qaytarish | repo |
 | Vizual hook (1-kadr, birinchi 1 s) | `docs/visual_hook.md` + `engine/hook_check.py` (qc_gate 16) | HAR video: spec `visual_hook`, hook_check PASS |
 | Qotgan ochilishni tuzatish (TTS'siz) | `docs/skills/notes/2026-11-29_hook_punch_recut.md` | hook_check FAIL bo'lganda |
+| Ovozdagi uzun pauzalarni qisqartirish (≤22 s Financier, BUYURTMA 12) | `docs/skills/notes/2026-12-10_pause_tighten_22s.md` | TTS 22 s dan uzun chiqsa, render OLDIDAN (SINALMAGAN) |
 | Top Certified Idiots (yangi kanal: tarixiy xatolar reytingi) | `docs/certified_idiots.md`, `docs/format_history_blunders.md` | repo |
