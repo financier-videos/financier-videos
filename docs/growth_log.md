@@ -298,3 +298,8 @@ O'LCHOV: keyingi C da caption ig_caption.py dan olinsa — qo'lda tahrir kerak b
 O'RGANILDI (Shohjahon: 'rivojlanmading'): voice_check raqamlarni umuman tekshirmas edi (fakt kanali uchun eng katta xavf), 2 so'zli tushib qolgan iboralar tekshirilmasdi.
 O'ZGARTIRILDI: voice_check numbers_missing + ≥2 so'z qayta tinglash; 3 eski videoda soxta ogohlantirish 0, ataylab buzilgan raqam ushlandi.
 O'LCHOV: 10–16-dek renderlarida numbers_missing soxta ogohlantirish soni (maqsad 0 → rc 1).
+
+## 2026-12-10 A (vazifa)
+O'RGANILDI: first_clip_luma va script_check render oldidan PASS bo'lsa ham, qora fonli 'mahsulot' kliplari (sham qora studiyada) va tungi ko'cha 14_empty_panel ni FAIL qiladi (32%) — kadr ko'rigida faqat odobni emas, qora maydon ulushini ham ko'rish kerak. ElevenLabs v3 '[listing slowly]' tegi sahnani 9 s ga cho'zdi.
+O'ZGARTIRILDI: SK-10 — mehmon personaj Buck'ning cheki (yangi ovoz Bill, keksa quruq ovoz); eskalatsiya 'savat to'ldi' emas, 'o'sha narsa, yangi narx' auditi; warm grade; qora kliplar yorug'iga almashtirildi (2-render empty 15%).
+O'LCHOV: SK-10 Rm2_in8zodE 24/72 soatlik ko'rish vs SK-9 (raqam: vidIQ 4 kr → 21-dek yoki Shohjahon Studio); 52 s uzunlik SK-9 40 s dan uzun — retention farqi kuzatiladi. voice_check numbers_missing soxta ogohlantirish: 0 (SK-10).

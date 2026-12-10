@@ -2,6 +2,8 @@
 Har ishga tushishda: tepadagi OCHIQ bandni ol → bajar → sina → natija bilan "BAJARILDI <sana>: ..." yoki "QAYTARILDI: sabab". Yangi muammo topilsa (qc_gate WARN/FAIL, past ko'rsatkich, skill sinalmagan, Shohjahon shikoyati) — shu yerga qo'sh. Kamida 5 ta OCHIQ band doim bo'lsin.
 
 ## OCHIQ
+- (2026-12-10 A, O'RTA) bg kadr ko'rigi avtomatlashtirish: pixabay klipini olishda 3 kadrda qora/bir xil rang maydoni ulushi >25% bo'lsa ogohlantirish (SK-10 sham/tungi ko'cha → 14_empty_panel FAIL, 1 qayta render ~10 daqiqa). Joy: engine/pixabay_bg.py --check yoki build.py dan oldin first_clip_luma kabi skript.
+- BAJARILDI 2026-12-10 A: Financier 10-dek SK-10 Rm2_in8zodE (13:00Z, qc PASS). Rocco 10-dek 14:00Z → B (15:17); g'oya: FTC 'pulni qaytarib beramiz' recovery firibgarligi (script_bank SHOSHILINCH 9-dek), rocco_precheck.py bilan.
 - (2026-12-09 C, YUQORI — Shohjahon qarori) BEPUL RAQAMLAR: googleapis.com sandboxdan ochiq (403 = kalit yo'q). Shohjahon Google Cloud'da bepul YouTube Data API v3 kaliti yaratib, uni muhit sozlamasida googleapis.com uchun proksi-kalit qilib qo'shsa → o'z va raqobatchi videolar ko'rishi kreditsiz (10 000 birlik/kun). Kalit repoga YOZILMAYDI.
 - (2026-12-09 C, O'RTA) voice_check numbers_missing: 16-dek gacha har render natijasini growth_log ga (soxta ogohlantirish bormi) → yo'q bo'lsa rc 1 ga o'tkazish.
 - (2026-12-09 C, O'RTA) skill qo'shish 3+ kun 0: keyingi B da kamida 2 ta (ovoz/raqam aniqligi, Shorts retention) — vaqt video bilan band bo'lsa ham.
