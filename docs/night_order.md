@@ -317,3 +317,10 @@ Bizning raqamlar (docs/results.md): "Free GTA 6" 1,315 · "Penny Plays Dumb" 1,3
    OGOHLANTIRISH (chat): Part 2 (RC-23) 15 ta, Part 3 (RC-25) 0 ko'rish olgan — ular qotgan kadr bilan ochilgan (hook_check FAIL/WARN), RC-25 da dublikat yuklash ham bo'lgan. Shuning uchun keyingi qism = SINOV:
    yangi ochilish bilan 48 soatda < 100 ko'rish bo'lsa, davom to'xtatiladi va formula (2-band) bilan mustaqil videolarga qaytiladi.
 4. O'lchov: har Rocco videosi uchun 24/48 soatlik ko'rish + "Viewed vs Swiped Away" docs/results ga; 7 kundan keyin chat xulosa qiladi.
+
+
+## BUYURTMA 12 — FINANCIER: STUDIO TASHXISI (2026-12-10, chat → kod/vazifa; ENG USTUVOR)
+To'liq: `docs/analysis_2026-12-10_studio.md`. Eng yaxshi videoda ham lentada 43% o'tkazib yuboradi, o'rtacha 54% ko'riladi, ulashish 0 → ~1,000 da to'xtaydi.
+1. Financier Short ≤ 22 s, ≤ 50 so'z (qc: Financier uchun dur > 25 s = FAIL). 2. Burilish/natija 0.0–1.5 s da, keyin izoh, oxiri = boshi (loop).
+3. Har videoda `visual_hook` to'liq (docs/visual_hook.md). 4. Kuniga 1 ta. 5. O'lchov: "qoldi %" ≥65, "o'rtacha ko'rilgan %" ≥80 — chat Studio'dan o'qib results.md ga yozadi.
+6. Navbatdagi 35+ s videolar (SK-11…) shu qoidaga qisqartirilsin yoki chiqarilmasin.
