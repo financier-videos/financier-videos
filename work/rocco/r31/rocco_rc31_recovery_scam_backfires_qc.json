@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    36.5 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.6 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.4 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.6 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 7.2 Mbit/s, 42.6s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": " \"feet\",\n  \"s\",\n  \"wheel\",\n  \"tim\",\n  \"report fraud\"\n ],\n \"heard\": \"Good news! I can get back the $500 you lost! Just pay a $99 fee first! Ooh, the money from the feet puppy website! That one! Your name is on a s-- Special list! A list of people who already got scammed. How thoughtful! Exactly! Now the fee! Gift cards are fine! Wheel helpers never charge a fee to get your money back. The FTC said so. Wait, I'm a different kind of helper. The kind who buys-- Tim lists reported at report fraud dot FTC dot gov you reported me I was on your side and I'm on the side Keeps my $99. Happy Holidays!\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "st  gap=0.38  ok  | [smug] Exactly. Now, the fee. Gift cards are fine.\n 6  19.81s range= 9.8 st  gap=0.41  ok  | [innocent] Real helpers never charge a fee to get your money\n 7  24.61s range=12.5 st  gap=0.53  ok  | [confused] Wait... I'm a different kind of helper.\n 8  27.35s range=10.5 st  gap=0.3  ok  | [happy] The kind who buys victim lists. Reported at ReportFr\n 9  32.84s range=12.1 st  gap=0.39  ok  | [panic] You reported me? I was on your side!\n10  35.89s range= 9.7 st  gap=0.43  ok  | [cheerful] And I'm on the side that keeps my ninety-nine dol\n{\"median_f0\": 305.2, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 90"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/rocco/r31/rocco_rc31_recovery_scam_backfires_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "ok  0.63  (layout 0.89, palette 0.22, tone 0.76)  vs rocco_rc28_safe_account_backfires.mp4\nFAIL  0.79  (layout 0.90, palette 0.61, tone 0.86)  vs rocco_rc29_delivery_text_backfires.mp4\nFAIL  0.71  (layout 0.89, palette 0.56, tone 0.56)  vs rocco_rc30_fake_agent_backfires.mp4\nFAIL  0.79  (layout 0.92, palette 0.69, tone 0.70)  vs rocco_rc27_charity_giftcard_backfires.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "25 hard cuts (ffmpeg scene>0.22) in 42.6 s = 1.7 s/cut (need >= 21); engine planned 31"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "ender 2D dialogue - footage share not applicable (drawn sets)\nrc31.json                          words 109 scenes 31 broll 31 look rc2d      line2 \"ooh\" end \"holidays\"\nrc27.json                          words  74 scenes 21 broll 21 look rc2d      line2 \"puppies\" end \"please\"\nrc28.json                          words  87 scenes 22 broll 22 look rc2d      line2 \"oh\" end \"department\"\nrc29.json                          words  81 scenes 23 broll 23 look rc2d      line2 \"my\" end \"bye\"\nrc30.json                          words  96 scenes 30 broll 30 look rc2d      line2 \"a\" end \"bye\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 7% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.43, \"motion1\": 0.14, \"title_block\": 0.14} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "MIXED  seam 0.192  hist 0.416  luma_jump 0.041  (42.6 s)"
+ },
+ "15_competitors": {
+  "status": "WARN",
+  "note": "FALLBACK no external source: own winners <=30d ['gRIFoc9Holk', 'lFYpbLSIqa4'] (FIN_NO_EXTERNAL_BENCH=1, until 2026-12-21)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.40 vs our 'The Fake Federal Agent Scam Backfires' (93 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks (3 hook: 'Pay $99 to get your $500 back' tanlandi), viral-cartoon-playbook (status inversion: firibgar 'helper' -> Penny 'victim list' ni fosh qiladi), rocco_precheck, frame0 overlay, add_reactions --max 1.6, voice_check, prosody, ig_caption; ishlatilmadi: vidIQ outliers/watch (4 kr), image_generate (kredit) - eski 2D joylar bg_reuse 0%"
+ },
+ "verdict": "PASS"
+}

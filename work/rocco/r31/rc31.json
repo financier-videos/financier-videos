@@ -124,6 +124,22 @@
    "msg_at": 0.0
   },
   {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.28,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
    "line": 0,
    "from": 0.55,
    "kind": "slick",
@@ -136,6 +152,22 @@
    "msg_at": 0.1
   },
   {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.78,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
    "line": 1,
    "from": 0,
    "kind": "cu_p",
@@ -143,6 +175,21 @@
    "blur": 1,
    "p": "shock",
    "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
   },
   {
    "line": 2,
@@ -174,6 +221,36 @@
    "r": "sideeye"
   },
   {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.33,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.67,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
    "line": 4,
    "from": 0,
    "kind": "slick",
@@ -184,12 +261,44 @@
    "r": "smug"
   },
   {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 4,
+   "from": 0.25,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
    "line": 4,
    "from": 0.5,
    "kind": "cu_r",
    "bg": "/home/user/financier-videos/assets/toon/rocco_office.jpg",
    "blur": 1,
    "r": "smug"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 4,
+   "from": 0.75,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
   },
   {
    "line": 5,
@@ -199,6 +308,51 @@
    "blur": 1,
    "p": "happy",
    "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.25,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.75,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
   },
   {
    "line": 6,
@@ -211,6 +365,22 @@
    "r": "smug"
   },
   {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 6,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
    "line": 7,
    "from": 0,
    "kind": "cu_p",
@@ -218,6 +388,51 @@
    "blur": 1,
    "p": "shock",
    "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.25,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.75,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
   },
   {
    "line": 8,
@@ -232,6 +447,22 @@
    "msg_at": 0.3
   },
   {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 8,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
    "line": 9,
    "from": 0,
    "kind": "cu_p",
@@ -239,6 +470,51 @@
    "blur": 1,
    "p": "happy",
    "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 9,
+   "from": 0.3,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 9,
+   "from": 0.59,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 9,
+   "from": 0.89,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
   }
  ]
 }
