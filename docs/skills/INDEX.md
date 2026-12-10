@@ -107,3 +107,4 @@ QOIDA (har chat, har vazifa sessiyasi, Financier ham, Rocco ham):
 | Qotgan ochilishni tuzatish (TTS'siz) | `docs/skills/notes/2026-11-29_hook_punch_recut.md` | hook_check FAIL bo'lganda |
 | Ovozdagi uzun pauzalarni qisqartirish (≤22 s Financier, BUYURTMA 12) | `docs/skills/notes/2026-12-10_pause_tighten_22s.md` | TTS 22 s dan uzun chiqsa, render OLDIDAN (SINALMAGAN) |
 | Top Certified Idiots (yangi kanal: tarixiy xatolar reytingi) | `docs/certified_idiots.md`, `docs/format_history_blunders.md` | repo |
+| Kichik xona dizayni (arxitektor + dizayner + mebelchi + quruvchi) va build-up video | `docs/skills/small-space-architect.md` (akkaunt skilli: small-space-architect); namuna `docs/interiors_ep01.md` | HAR interyer epizodi: brief → o'lchamli spec (JSON) → clearance tekshiruvi → storyboard |
