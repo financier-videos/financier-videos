@@ -6,6 +6,11 @@ Vazifa: A/B ishlarida avval shu yerdagi [TAYYOR] ssenariylarni ishlat (har biri 
 - G-2 (Gift Cards): "Gift Card Scams: $217 Million Lost" — RAQAMNI FTC Consumer Sentinel'dan aniq olish shart (yo'q bo'lsa mavzu Rocco'ga). Rocco formatida — Financier emas.
 - H-1 (How Big Is $3.79B → 1,109): "How Big Is $1 Trillion in $100 Bills?" — masshtab narvoni (taxlam balandligi, futbol maydoni, yuk mashinalari); hisob "our math", BEP banknot o'lchami/og'irligi (1 g). Savat 6.
 - H-2 (How Big): "How Long to Spend $1 Billion at $1,000 a Day?" — ~2,740 yil (our math). Mikro 10–12 s (IG'da mikro 71% ko'rish). Savat 6.
+## [SHOSHILINCH 2026-12-10 C] (manbani render oldidan qayta och; BUYURTMA 12: Financier ≤22 s, ≤50 so'z)
+- 11-dek Financier g'oyasi (≤22 s, burilish 0.0 s da): NRF Nov–Dec 2026 $1.013 TRILLION (+4.2%, birinchi marta $1T dan oshadi) → our math: 61 kunga bo'lsak ≈ $16.6 mlrd/kun ≈ $192,000/sekund. 0-kadr: "$192,000 EVERY SECOND". Burilish: o'sishning ~yarmi narx (NRF/Mastercard). Loop: "...every second" → boshi. Manba: NRF holiday forecast (okt-2026), Bain $1,016B.
+- Adobe: 1-22 kun onlayn $82.5B (+9.1%) — zaxira raqam.
+- Rocco: 4-dek "holiday scam reports stay steady while financial losses climb" (sindikat maqola; faqat sarlavha ko'rildi — manbani ochmasdan ishlatilmaydi); Bitdefender 2-noy: FTC xodimi niqobi (RC-30 ga yaqin — takrorlamaslik). FTC dekabr-2026 alerti hali topilmadi.
+
 ## [SHOSHILINCH 2026-12-09 C] (manbani render oldidan qayta och)
 - Mastercard SpendingPulse prognozi: 1-noy…24-dek chakana savdo (avto/benzinsiz) +5.5% (2022 dan beri eng kuchli), onlayn +11%; o'sishning ~yarmi narx oshishidan. Buck skit burilishi: "Men 5.5% ko'p xarid qildim... yo'q, xuddi o'sha narsalar, faqat qimmatroq" (manba: mastercard.com 2026-holiday-shopping-forecast).
 - NRF: rekord 87% xaridor Thanksgiving dam olishigacha boshlagan; Nov–Dec $1.013T (+4.2%) — "trillion" masshtabi BK uchun (shablon to'xtatilgan — faqat skit ichida raqam).

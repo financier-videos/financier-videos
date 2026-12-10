@@ -308,3 +308,8 @@ O'LCHOV: SK-10 Rm2_in8zodE 24/72 soatlik ko'rish vs SK-9 (raqam: vidIQ 4 kr → 
 O'RGANILDI: rocco_precheck render OLDIDAN line2 ('my') va yakun ('bye') takrorini ushladi — 0 render yo'qotildi (RC-29 da 1 render yo'qolgan edi). add_reactions --max 1.6 birinchi urinishda 11_pacing PASS (25 kesim) — 2.0/2.3 standarti eskirgan edi.
 O'ZGARTIRILDI: add_reactions.py standarti 1.6; RC-31 da yangi joylar to'plami (penny_xmas + slick_refunds + rocco_office); yakun 'Bye-bye' o'rniga 'Happy holidays!'.
 O'LCHOV: RC-31 0gVIC6Uykj0 24/48 soat ko'rish vs RC-30 (BUYURTMA 11 sinovi; raqam — vidIQ 21-dek yoki Shohjahon Studio). Rocco 42.6 s — Financier BUYURTMA 12 (≤22 s) Rocco'ga ham kerakmi, Studio 'qoldi %' bilan tekshirish.
+
+## 2026-12-10 C (vazifa)
+O'RGANILDI: BUYURTMA 12 (≤22 s) faqat matnda edi — qc_gate uni tekshirmasdi; 11-dek A da 35+ s video yana chiqib ketishi mumkin edi. changes.md ga konflikt belgilari (<<<<<<< / >>>>>>>) commit qilingan edi.
+O'ZGARTIRILDI: qc_gate 18_fin_length (Financier >25 s FAIL); changes.md tozalandi; IG caption'da kesilgan 'Sources: … 2.8 percentage...' qatori qo'lda tuzatildi (ig_caption.py uzun manba qatorini '...' bilan kesadi — backlog).
+O'LCHOV: 11-dek SK-11 qc_gate 18_fin_length PASS (≤22 s) bo'lishi; 72 soatda SK-11 vs SK-10 ko'rish/qoldi % (Studio yoki vidIQ 21-dek).

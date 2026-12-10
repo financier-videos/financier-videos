@@ -353,6 +353,17 @@ def main():
             src += json.load(open(a.spec)).get("source_titles", [])
         put("7b_title_copy", *title_copy(a.title, src))
         put("7c_own_title_dup", *own_title_dup(a.title, own_titles(a.spec)))
+    # 18 Financier length (2026-12-10 C, night_order BUYURTMA 12 / docs/analysis_2026-12-10_studio.md): Financier Short <= 22 s,
+    #    > 25 s = FAIL (best video still lost 43% in the feed, 54% avg viewed). Financier = spec has "buck_voice" or lives in work/buck/.
+    #    Rocco specs are not affected. FIN_LONG_OK=1 overrides for a deliberate exception (log it in changes.md).
+    _is_fin = False
+    if a.spec and os.path.exists(a.spec):
+        _is_fin = "buck_voice" in json.load(open(a.spec)) or "/work/buck/" in os.path.abspath(a.spec)
+    if _is_fin and a.platform in ("shorts", "reels") and dur > 0:
+        if dur > 25 and os.environ.get("FIN_LONG_OK") != "1":
+            put("18_fin_length", "FAIL", f"Financier Short {dur:.1f} s > 25 s (BUYURTMA 12: target <= 22 s, <= 50 words)")
+        else:
+            put("18_fin_length", "WARN" if dur > 22 else "PASS", f"{dur:.1f} s (target <= 22 s)" + (" FIN_LONG_OK=1" if dur > 25 else ""))
     # 13 skills line (docs/skills/INDEX.md: missing = FAIL)
     put("13_skills_line", "PASS" if re.search(r"Skillar:.+;\s*ishlatilmadi:", a.skills) else "FAIL",
         a.skills or 'no --skills "Skillar: ...; ishlatilmadi: ... (sababi)"')

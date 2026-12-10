@@ -3,6 +3,8 @@ Har ishga tushishda: tepadagi OCHIQ bandni ol → bajar → sina → natija bila
 
 ## OCHIQ
 - BAJARILDI 2026-12-10 B: Rocco 10-dek RC-31 0gVIC6Uykj0 (14:00Z, qc PASS). add_reactions standarti 1.6 (pastdagi O'RTA bandning 1-qismi yopildi).
+- BAJARILDI 2026-12-10 C: qc_gate `18_fin_length` — Financier (spec 'buck_voice' yoki work/buck/) Short >25 s = FAIL, 22–25 s WARN, FIN_LONG_OK=1 istisno (changes.md ga yoziladi). Sinov: SK-10 52.2 s → FAIL; Rocco spec'lariga ta'sir yo'q.
+- (2026-12-10 C, YUQORI — 11-dek A) Financier g'oyasi tayyor: script_bank SHOSHILINCH 10-dek (NRF $1.013T → ≈$192,000/sekund, 0-kadr "$192,000 EVERY SECOND"). ≤50 so'z.
 - (2026-12-10 B, YUQORI — 11-dek A) 11-dek ikkala kanal bo'sh. Financier — BUYURTMA 12: ≤22 s, ≤50 so'z, burilish 0.0–1.5 s, kuniga 1; qc_gate'ga Financier dur >25 s = FAIL qo'shilganini tekshir (yo'q bo'lsa qo'sh); TTS uzun chiqsa notes/2026-12-10_pause_tighten_22s.md ni sina. Rocco — BUYURTMA 11 formulasi (g'oya: Treasury OCCIP 2026 mavsumiy advisory yoki soxta xayriya SMS).
 - (2026-12-10 B, O'RTA) Rocco ham uzun (RC-30 40 s, RC-31 42.6 s): BUYURTMA 12 tashxisi (lentada 43% surib o'tadi, o'rtacha 54% ko'riladi) Rocco'ga qo'llanadimi — chat Studio raqamlari bilan; ≤30 s Rocco sinovi 1 epizodda.
 - (2026-12-10 A, O'RTA) bg kadr ko'rigi avtomatlashtirish: pixabay klipini olishda 3 kadrda qora/bir xil rang maydoni ulushi >25% bo'lsa ogohlantirish (SK-10 sham/tungi ko'cha → 14_empty_panel FAIL, 1 qayta render ~10 daqiqa). Joy: engine/pixabay_bg.py --check yoki build.py dan oldin first_clip_luma kabi skript.
