@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Insert reaction cut-ins into an rc_render spec so no shot runs longer than MAX seconds (qc_gate 11_pacing: a new picture every <= 2 s).
-usage: add_reactions.py spec.json rendered.json [--max 2.3]
+usage: add_reactions.py spec.json rendered.json [--max 1.6]
 A long scammer shot gets a victim/detective reaction (cu_p shock or cu_r sideeye); a long victim/detective shot gets the other one."""
 import json, sys
-sp_p, rj_p = sys.argv[1], sys.argv[2]; MAX = float(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 2.3
+sp_p, rj_p = sys.argv[1], sys.argv[2]; MAX = float(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 1.6  # 2026-12-10 B: 2.3 -> 1.6 (RC-30 11_pacing FAIL at 2.0; RC-30/31 PASS at 1.6)
 CONT = {"chalk", "stamp", "kinetic", "grid", "flagvote", "pixel", "phone", "quiz", "counter", "scale", "bars", "receipt", "spend", "versus", "line", "store", "flags", "box"}
 sp = json.load(open(sp_p)); rj = json.load(open(rj_p))
 if "--redo" in sys.argv: sp["shots"] = [x for x in sp["shots"] if not x.get("_auto")]

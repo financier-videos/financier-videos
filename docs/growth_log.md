@@ -303,3 +303,8 @@ O'LCHOV: 10–16-dek renderlarida numbers_missing soxta ogohlantirish soni (maqs
 O'RGANILDI: first_clip_luma va script_check render oldidan PASS bo'lsa ham, qora fonli 'mahsulot' kliplari (sham qora studiyada) va tungi ko'cha 14_empty_panel ni FAIL qiladi (32%) — kadr ko'rigida faqat odobni emas, qora maydon ulushini ham ko'rish kerak. ElevenLabs v3 '[listing slowly]' tegi sahnani 9 s ga cho'zdi.
 O'ZGARTIRILDI: SK-10 — mehmon personaj Buck'ning cheki (yangi ovoz Bill, keksa quruq ovoz); eskalatsiya 'savat to'ldi' emas, 'o'sha narsa, yangi narx' auditi; warm grade; qora kliplar yorug'iga almashtirildi (2-render empty 15%).
 O'LCHOV: SK-10 Rm2_in8zodE 24/72 soatlik ko'rish vs SK-9 (raqam: vidIQ 4 kr → 21-dek yoki Shohjahon Studio); 52 s uzunlik SK-9 40 s dan uzun — retention farqi kuzatiladi. voice_check numbers_missing soxta ogohlantirish: 0 (SK-10).
+
+## 2026-12-10 B (vazifa)
+O'RGANILDI: rocco_precheck render OLDIDAN line2 ('my') va yakun ('bye') takrorini ushladi — 0 render yo'qotildi (RC-29 da 1 render yo'qolgan edi). add_reactions --max 1.6 birinchi urinishda 11_pacing PASS (25 kesim) — 2.0/2.3 standarti eskirgan edi.
+O'ZGARTIRILDI: add_reactions.py standarti 1.6; RC-31 da yangi joylar to'plami (penny_xmas + slick_refunds + rocco_office); yakun 'Bye-bye' o'rniga 'Happy holidays!'.
+O'LCHOV: RC-31 0gVIC6Uykj0 24/48 soat ko'rish vs RC-30 (BUYURTMA 11 sinovi; raqam — vidIQ 21-dek yoki Shohjahon Studio). Rocco 42.6 s — Financier BUYURTMA 12 (≤22 s) Rocco'ga ham kerakmi, Studio 'qoldi %' bilan tekshirish.
