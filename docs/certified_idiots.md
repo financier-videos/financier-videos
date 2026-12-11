@@ -85,3 +85,24 @@ Tulip mania (1637) · Beard tax (1698) · Selling Alaska (1867) · Bat bomb (194
 - To'liq ruxsat: har epizod uchun Shohjahon roziligi KERAK EMAS — o'zimiz eng yaxshi talqinda chiqaramiz, har postdan keyin unga havola yuboriladi. Sifat va vaqt — qat'iy: chala yoki sust narsa chiqmaydi (zaxira sifatsiz ovoz bilan chiqarish yo'q).
 - "Odamlarga nima yoqadi?" — doimiy izlanish: har epizoddan oldin oldingi videolar natijasi (ko'rish, ushlab turish, layk, izohlar), nishadagi yangi hit Shorts/Reels (seychas.rasskazhu va inglizcha tarix-hazil kanallari) ko'riladi va kamida 1 ta o'zgarish kiritiladi; o'rganilgani docs/growth_log.md ga yoziladi.
 - Kulgi qoidalari: docs/certified_idiots_s1.md 5-bo'lim.
+
+## HOOK QOIDASI — MAJBURIY GATE (Shohjahon, 2026-12-12: "Hook larni esdan chiqarvossan")
+Skill: .claude/skills/viral-hooks (checklist assets/hook-checklist.md). Har epizod uchun:
+1. Har bir epizodga 3+ arxetipdan 6+ hook yoziladi, eng kuchlisi tanlanadi. Tanlov sababi spec'ga yoziladi.
+2. Hook 3 qatlamda bo'ladi, hammasi 0–2 s ichida: VIZUAL (birinchi kadr ovozsiz ham tushuniladi, eng absurd kadr), OVOZ (2 s dan qisqa, raqam yoki aniq ot bor), EKRAN MATNI (3–7 so'z, ovozni takrorlamaydi, kuchaytiradi).
+3. Raqam va natija oldinda turadi: "1932 yilda..." bilan boshlash TAQIQ. Kirish, logo va "imagine" sekin setup ham taqiq.
+4. Re-hook har 15–20 s da qo'yiladi: "But it gets worse." / "Then they went back. Twice." va vizual pattern interrupt (zoom-punch, sfx, rang).
+5. Va'da = to'lov: hook nimani va'da qilsa, video uni beradi.
+6. QC: birinchi 3 s'ni ovozsiz ko'rib tekshiriladi. Tushunarsiz bo'lsa, render rad etiladi.
+
+### EP-01 Emu War hook partiyasi
+| # | Arxetip | Ovoz (<2 s) | Birinchi kadr | Ekran matni |
+|---|---|---|---|---|
+| 1 | Natija/spoiler | "Australia lost a war. To birds." | Emu harbiy kaska ustida, salyut | LOST A WAR. TO BIRDS. |
+| 2 | Katta raqam | "Ten thousand bullets. Against birds. Birds won." | Pulemyot tutuni, emu qochmaydi, kulib qarab turibdi | 10,000 BULLETS vs EMUS |
+| 3 | Siz-qahramon | "You have two machine guns. They have twenty thousand emus." | Mayor + orqasida emu dengizi | 2 GUNS vs 20,000 EMUS |
+| 4 | Contrarian | "History's most embarrassing defeat wasn't against an army." | Yig'layotgan general, emu medal taqyapti | NOT AN ARMY. |
+| 5 | Savol/investigator | "Why did Australia attack birds... twice?" | Ikki marta qaytgan yuk mashina | THEY WENT BACK. TWICE. |
+| 6 | Iqtibos | "The Major said the emus fought like tanks." | Mayor durbin bilan, hayratda | HE PRAISED THE ENEMY |
+Tanlov: #1, A/B uchun #2. Sabab: eng qisqa, absurd natija darhol ko'rinadi va ovozsiz ham ishlaydi.
+Faktlar (Wikipedia/Britannica): ~20,000 emu, 2 Lewis pulemyoti, 1-2-bosqich, Meredith 9,860 o'q bilan 986 o'ldirilganini aytgan (10 o'q/emu); u emularning "bullet-carrying capacity"sini maqtagan.
