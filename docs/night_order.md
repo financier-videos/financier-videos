@@ -1,4 +1,4 @@
-# BUYURTMA 16 (2026-12-11 20:35Z / 12-dek 01:35 Toshkent) — CERTIFIED IDIOTS OVOZLARI — HOLAT: OCHIQ
+# BUYURTMA 16 (2026-12-11 20:35Z / 12-dek 01:35 Toshkent) — CERTIFIED IDIOTS OVOZLARI — HOLAT: BAJARILDI 2026-12-11 21:45Z (12-dek 02:45 Toshkent)
 Shohjahon (2026-12-11): "ovoz matnlarini repoga docs/night_order.md ga buyurtma qilib yoz: har epizod uchun matn, ovoz tavsifi va fayl nomi. Ovozni Code sessiyasi yasab, repoga qo'yadi."
 Kim bajaradi (producer_task v4: "chatlar yozgan yangi buyurtma ustun" — 12-dek 04:17Z yoki 10:17Z yurishida): ElevenLabs kaliti bor Code/vazifa sessiyasi (Default muhit). Kanal: "Top Certified Idiots" (@CertifiedIdiots40), inglizcha.
 SHOSHILINCH: EP-01 birinchi. U 12-dek 10:00 ET (15:00Z) ga rejalashtirilgan — ovoz `media` da **12-dek 11:00Z dan kechikmasin** (render + yuklashga vaqt kerak). Qolganlari shoshilinch emas.
@@ -157,6 +157,14 @@ Who's the bigger idiot: Dexter, or everyone who laughed at him and stayed poor? 
 The Hall of Idiots is full. Season two is coming. Subscribe.
 ```
 
+
+## NATIJA (16) — vazifa sessiyasi, 2026-12-11 21:20–21:45Z
+- Ovoz: **Brian** `nPczCjzI2devNBz1zQrb` (premade; erkak, amerikacha, o'rta yosh, chuqur) — hamma epizodda shu. eleven_multilingual_v2, stability 0.40, similarity 0.80, style 0.35, speaker boost; mp3 44.1 kHz 128 kbps, `/with-timestamps` → `<nom>.timestamps.json` (so'z vaqtlari `words` + xom `alignment`). Matn o'zgartirilmagan.
+- Davomiylik (oxirgi so'z timestamps'da bor — kesilmagan): EP-01 93.9 s (speed 1.1; 1.0 da 101.9 s edi), EP-02 72.0 s, EP-03 73.0 s, EP-04 71.7 s, EP-06 70.0 s (speed 1.1); EP-05 76.7 s, EP-08 72.9 s, EP-10 72.2 s (speed 1.0; 1.1 da 66–68 s edi).
+- Balandlik xom ovozda ≈ −24 LUFS — render/mux'da −14 LUFS ga ko'tarilsin. ElevenLabs qoldig'i ≈ 66K / 131K belgi.
+- Buffer CI: org `6b1c648efb7c609491309750` ("My organization"; `--org auto` ishladi), kanal `6b1c651d5ead0a865d9cb047` "Top Certified Idiots" (youtube).
+- Gemini: modellar ro'yxati 200 (70 model; rasm: gemini-2.5-flash-image, gemini-3-pro-image(-preview), gemini-3.1-flash-image(-preview), gemini-3.1-flash-lite-image). Rasm sinovi YIQILDI: 429 "generate_content_free_tier_requests, limit: 0" (gemini-3.1-flash-image va 2.5-flash-image) — Free tier'da rasm modeli kvotasi 0; billing yoqilishi kerak. gemini_test.png yo'q.
+- EP-07, EP-09 qilinmadi (buyurtma bo'yicha).
 
 # BUYURTMA 4 (2026-11-21 03:30) — HOLAT: BAJARILDI 2026-11-21 10:05 Toshkent
 Shohjahon (03:28): "hali joylanmagan hamma videolarni boshqattan YANGI BUCK bilan qilib chiqasan; boshqa chatda yangi Buck yasalyapti."
