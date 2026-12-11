@@ -115,3 +115,7 @@ Har epizodda (upload checklistda alohida qator bo'ladi):
 4. Har epizoddan oldin mavzu heshteglari YouTube qidiruvida tekshiriladi: faol va tegishli bo'lishi kerak. Natija spec'ga yoziladi.
 5. Teglar (keywords) maydoni ham to'ldiriladi: mavzu, sinonimlar, xato yozilishlar.
 EP-01: sarlavha "... #shorts"; tavsif "#certifiedidiots #funnyhistory #emuwar #historyfails #australia".
+
+## OVOZ TANLASH MEZONI (2026-12-12)
+Mezon Shohjahonning didi emas, amerikalik tomoshabinning reaksiyasi. Stok ovozlar (Brian/Adam/Liam) Shorts'da AI deb tanilgan, shuning uchun ular chiqarildi. Ovoz inson-narratorga o'xshashi kerak: suhbatdosh, kinoyali, tez, pauzali.
+Birinchi 2–4 epizodda 2 ta finalist ovoz navbatma-navbat ishlatiladi. YouTube Analytics'da birinchi 3 s retention, o'rtacha ko'rish % va izoh/like nisbati solishtiriladi, g'olib ovoz doimiy qilinadi. Natija docs/growth_log.md ga yoziladi.
