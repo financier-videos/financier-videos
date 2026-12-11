@@ -80,3 +80,8 @@ Manbalar: U.S. National Park Service, San Juan Island NHP "The Pig War" (15 June
 
 ## Keyingi mavzular (tekshirilmagan — ssenariydan oldin manba)
 Tulip mania (1637) · Beard tax (1698) · Selling Alaska (1867) · Bat bomb (1940s) · The "unsinkable" ad (1912) · Trojan Horse · Leaning Tower foundation (1173) · London Beer Flood (1814).
+
+## DOIMIY QOIDALAR (Shohjahon, 2026-12-11)
+- To'liq ruxsat: har epizod uchun Shohjahon roziligi KERAK EMAS — o'zimiz eng yaxshi talqinda chiqaramiz, har postdan keyin unga havola yuboriladi. Sifat va vaqt — qat'iy: chala yoki sust narsa chiqmaydi (zaxira sifatsiz ovoz bilan chiqarish yo'q).
+- "Odamlarga nima yoqadi?" — doimiy izlanish: har epizoddan oldin oldingi videolar natijasi (ko'rish, ushlab turish, layk, izohlar), nishadagi yangi hit Shorts/Reels (seychas.rasskazhu va inglizcha tarix-hazil kanallari) ko'riladi va kamida 1 ta o'zgarish kiritiladi; o'rganilgani docs/growth_log.md ga yoziladi.
+- Kulgi qoidalari: docs/certified_idiots_s1.md 5-bo'lim.
