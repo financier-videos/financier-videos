@@ -1,3 +1,15 @@
+# BUYURTMA 19 — ROCCO VA SMALL ROOM MATH KUNIGA 1 TA + RAQOBATCHI QO'LLANMASI (2026-12-12 03:25 Toshkent; Shohjahon "Ikkalasiga ham ha" — kunlik yuklashga ruxsat; 3-kanal ipi)
+Qo'llanma: `docs/playbook_2026-12-12.md` (raqobatchilar, raqamlar, shablonlar). Shohjahon: "Man nima xohlashim emas, odamlarga nima yoqishi muhim" — har qaror tomoshabin dalili bilan. BUYURTMA 14 ning Rocco "haftasiga 2" qismini BEKOR qiladi; qolgani kuchda.
+1. ROCCO — KUNIGA 1 TA (B ishi, ~15:17 Toshkent; oldingi Rocco videosidan ≥20 soat; bir kunda 2 ta EMAS). Shakl oilasi o'sha: "firibgar yozadi → Rocco/Penny anqovlik qiladi → FIRIBGAR YUTQAZADI". 7 kunlik navbat:
+   - A "oq tasma meme" 10–15 s (3 ta): kadrning tepa ~25% oq, qora qalin 2 qator (firibgarning aniq gapi yoki natija) + 1–2 emoji; pastda Rocco/Penny yuzi; loop.
+   - B hozirgi shakl 25–30 s (2 ta): 0-kadr = firibgar jumlasi (visual_hook.md).
+   - C "Penny/keksa odam firibgarni aldaydi" ~20 s (2 ta).
+   Navbat: A, B, A, C, B, A, C. Sarlavhada natija: "Scammer Gets Scammed by…", "…and It Backfired", aniq summa/narsa; ≤50 belgi. rocco.md xavfsizlik qoidalari va qc_gate o'zgarmaydi.
+2. SMALL ROOM MATH — kuniga 1 ta, render tayyor bo'lsa (oraliq ≥24 soat; tayyor bo'lmasa o'tkazib yuboriladi, ikkitasi birga chiqmaydi). EP-03 dan: 0-kadr = tartibsiz "OLDIN" holati + odam siluetlari + muammo ("3 kids, 1 tiny room"); sarlavha odam/hikoya bilan ("He Was Tired of His Tiny Room, So…"); uzunlik navbat bilan 30 s va 55–60 s; oxirida OLDIN/KEYIN. Chat (Trade) tasdiqlashi kuchda.
+3. Did qoidalari sinovga: "musiqa yo'q" — har shaklda 1 ta musiqali variant (YouTube Audio Library, toza litsenziya); ovoz A/B. G'olib — "qoldi %" bo'yicha.
+4. O'lchov: har video 48 soatda Studio "qoldi %" + ko'rish → docs/results.md. 2026-12-19 da yakun: g'olib shakl qoladi, qolganlari to'xtaydi.
+5. Certified Idiots — bu buyurtma tegmaydi (o'z loyihasi).
+
 # BUYURTMA 17 — Certified Idiots: JONLI amerikalik ovoz sinovi (2026-12-12, eng ustuvor) — HOLAT: BAJARILDI 2026-12-11 22:15Z (vazifa sessiyasi)
 
 Shohjahon EP-01 ovozini rad etdi: "AI ekanligi bilinmasin, haqiqiy odamdek, hazilkash amerikalik, amerikaliklarga yoqimli ovoz".
