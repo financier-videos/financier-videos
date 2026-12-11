@@ -4,7 +4,7 @@ Qo'llanma: `docs/playbook_2026-12-12.md` (raqobatchilar, raqamlar, shablonlar). 
    - A "oq tasma meme" 10–15 s (3 ta): kadrning tepa ~25% oq, qora qalin 2 qator (firibgarning aniq gapi yoki natija) + 1–2 emoji; pastda Rocco/Penny yuzi; loop.
    - B hozirgi shakl 25–30 s (2 ta): 0-kadr = firibgar jumlasi (visual_hook.md).
    - C "Penny/keksa odam firibgarni aldaydi" ~20 s (2 ta).
-   Navbat: A, B, A, C, B, A, C. Sarlavhada natija: "Scammer Gets Scammed by…", "…and It Backfired", aniq summa/narsa; ≤50 belgi. rocco.md xavfsizlik qoidalari va qc_gate o'zgarmaydi.
+   Navbat: A, B, A, C, B, A, C. Tayyor ssenariylar: `docs/rocco_week_2026-12-12.md` (1-kundan boshlab shu tartibda). Sarlavhada natija: "Scammer Gets Scammed by…", "…and It Backfired", aniq summa/narsa; ≤50 belgi. rocco.md xavfsizlik qoidalari va qc_gate o'zgarmaydi.
 2. SMALL ROOM MATH — kuniga 1 ta, render tayyor bo'lsa (oraliq ≥24 soat; tayyor bo'lmasa o'tkazib yuboriladi, ikkitasi birga chiqmaydi). EP-03 dan: 0-kadr = tartibsiz "OLDIN" holati + odam siluetlari + muammo ("3 kids, 1 tiny room"); sarlavha odam/hikoya bilan ("He Was Tired of His Tiny Room, So…"); uzunlik navbat bilan 30 s va 55–60 s; oxirida OLDIN/KEYIN. Chat (Trade) tasdiqlashi kuchda.
 3. Did qoidalari sinovga: "musiqa yo'q" — har shaklda 1 ta musiqali variant (YouTube Audio Library, toza litsenziya); ovoz A/B. G'olib — "qoldi %" bo'yicha.
 4. O'lchov: har video 48 soatda Studio "qoldi %" + ko'rish → docs/results.md. 2026-12-19 da yakun: g'olib shakl qoladi, qolganlari to'xtaydi.
