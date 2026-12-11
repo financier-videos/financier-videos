@@ -318,3 +318,8 @@ O'LCHOV: 11-dek SK-11 qc_gate 18_fin_length PASS (≤22 s) bo'lishi; 72 soatda S
 O'RGANILDI: 7 sahna/40 so'z ham ElevenLabs v3 da 23.5 s beradi — gap-ichidagi pauzalar va sahna chetlari. Dvigatelda 2026-11-20 dan beri `tempo`/`max_pause` bor edi (ishlatilmagan).
 O'ZGARTIRILDI: SK-11 — birinchi ≤22 s Financier (20.8 s), natija (raqam) 0-kadrda, mehmon = hamyon (Charlie), tempo 1.07 + max_pause 0.3 (Buck va mehmon).
 O'LCHOV: SK-11 l7r7PO2ENN0 'qoldi %' (≥65) va 'o'rtacha ko'rilgan %' (≥80) — chat Studio'dan; SK-10 (52 s) bilan solishtirish.
+
+## 2026-12-11 B (vazifa)
+O'RGANILDI: YouTube YPP o'zgarishi (tubefilter/emarketer, avg-2026 e'lon, fev-2027 dan): yangi kanallar 8 000 soat yoki 20M Shorts ko'rish/90 kun; Shorts daromadini saqlash uchun 10M malakali ko'rish/90 kun (mavjud a'zolarga ta'sir qilmaydi). Dekabr Shorts algoritm yangiligi topilmadi.
+O'ZGARTIRILDI: Rocco ≤30 s sinovi — RC-32 70 so'z, speed 1.1, 31.0 s (RC-31 42.6 s); 0-kadr va'da overlay saqlandi.
+O'LCHOV: RC-32 FQAmCAmmnv8 vs RC-31 0gVIC6Uykj0 — 'qoldi %' va 'o'rtacha ko'rilgan %' (chat Studio'dan); yutsa Rocco ham ≤30 s standart.

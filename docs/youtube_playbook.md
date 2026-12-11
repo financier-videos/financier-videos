@@ -1,5 +1,5 @@
 # YOUTUBE PLAYBOOK — FINANCIER (moliya, AQSh auditoriyasi)
-Yangilangan: 2026-12-11 A (vazifa)
+Yangilangan: 2026-12-11 B (vazifa)
 
 ## 0. MAQSAD VA VAKOLAT
 - SHOHJAHON KO'RSATMASI (2026-11-18): kontentni Claude o'zi reja qiladi va o'zi chiqaradi, "ha"sini kutmaydi. Kuniga 2 Shorts + har 3 kunda 1 uzun video. Raqobatchilarni o'rganib eng zo'r bo'lish. Tomoshabin fikrini o'zi yig'adi. PROFESSIONAL MONTAJCHI darajasi.
@@ -248,3 +248,4 @@ Yangilangan: 2026-12-11 A (vazifa)
 Endi: har Rocco epizodiga mavzuga mos YANGI 2D joylar (assets/toon2d, vidIQ image_generate, ~12 kredit/rasm);
 Buck — har videoga alohida footage to'plami. Render oldidan: `python3 engine/bg_reuse_check.py NEW.json OLD1.json ...` (oxirgi 5–10 video) — 30% dan ko'p takror = FAIL.
 - 2026-12-11 A: SK-11 l7r7PO2ENN0 (13:00Z) — birinchi ≤22 s (20.8 s; tempo 1.07/max_pause 0.3 bilan 23.5 → 20.8). Upload localFile (raw 404). Rocco → B.
+- 2026-12-11 B: RC-32 FQAmCAmmnv8 (Rocco 14:00Z, 31.0 s — ≤30 s sinovi; soxta xayriya SMS, FTC nov-2026). Yangilik: YPP fev-2027 (20M Shorts/90 kun yangi kanallar uchun).

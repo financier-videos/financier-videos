@@ -2,6 +2,10 @@
 Har ishga tushishda: tepadagi OCHIQ bandni ol → bajar → sina → natija bilan "BAJARILDI <sana>: ..." yoki "QAYTARILDI: sabab". Yangi muammo topilsa (qc_gate WARN/FAIL, past ko'rsatkich, skill sinalmagan, Shohjahon shikoyati) — shu yerga qo'sh. Kamida 5 ta OCHIQ band doim bo'lsin.
 
 ## OCHIQ
+- BAJARILDI 2026-12-11 B: Rocco 11-dek RC-32 FQAmCAmmnv8 (14:00Z, qc PASS). ≤30 s sinovi: 70 so'z + speed 1.1 → 31.0 s (tempo/max_pause rc_render'da yo'q — faqat 'speed' atempo). O'lchov: RC-32 vs RC-31 'qoldi %' / 'o'rtacha ko'rilgan %' — chat Studio'dan.
+- (2026-12-11 B, O'RTA) rc_render.py: Buck dvigatelidagi `max_pause` (ElevenLabs dialog ichidagi uzun pauzalarni qisqartirish) Rocco'da yo'q — 70 so'zli dialog ham 31 s; ≤25 s uchun rc_render'ga max_pause qo'shish (word timing saqlansin).
+- (2026-12-11 B, PAST) add_reactions 'two' kadrini oxirgi sahnaga qo'ysa pol tekis maydoni 20–23% (14_empty_panel chegarasi) — oxirgi 2 s da 'two' o'rniga cu_p/cu_r tanlash.
+- (2026-12-11 B, PAST) Rocco mavzu takrori tekshiruvi: rocco_precheck oxirgi 10 epizod sarlavha/mavzu kalit so'zlarini solishtirsin (RC-32 xayriya ≈ RC-27 xayriya, 6 kun oraliq).
 - BAJARILDI 2026-12-11 A: Financier 11-dek SK-11 l7r7PO2ENN0 (13:00Z, 20.8 s, qc PASS). pause_tighten_22s: dvigatelning o'z `tempo`/`max_pause` maydoni (buck_voice va voices[guest]) bilan 23.5 → 20.8 s, ovoz 0.967 — skill ISHLADI (ffmpeg silenceremove kerak emas: word timing saqlanadi).
 - (2026-12-11 A, YUQORI — 11-dek B) Rocco 11-dek 14:00Z bo'sh: BUYURTMA 11 formulasi + ≤30 s sinovi (O'RTA band) — tempo 1.07/max_pause 0.3 Rocco ovozlariga ham.
 - (2026-12-11 A, O'RTA) raw.githubusercontent.com/.../media/<yangi>.mp4 push'dan keyin 404 (repo private yoki kesh) — vidIQ upload localFile bilan ishladi; studio_os §7/producer_task 'url' yo'lini localFile ga yangilash.
