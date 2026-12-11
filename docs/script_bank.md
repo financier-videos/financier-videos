@@ -6,7 +6,7 @@ Vazifa: A/B ishlarida avval shu yerdagi [TAYYOR] ssenariylarni ishlat (har biri 
 - G-2 (Gift Cards): "Gift Card Scams: $217 Million Lost" — RAQAMNI FTC Consumer Sentinel'dan aniq olish shart (yo'q bo'lsa mavzu Rocco'ga). Rocco formatida — Financier emas.
 - H-1 (How Big Is $3.79B → 1,109): "How Big Is $1 Trillion in $100 Bills?" — masshtab narvoni (taxlam balandligi, futbol maydoni, yuk mashinalari); hisob "our math", BEP banknot o'lchami/og'irligi (1 g). Savat 6.
 - H-2 (How Big): "How Long to Spend $1 Billion at $1,000 a Day?" — ~2,740 yil (our math). Mikro 10–12 s (IG'da mikro 71% ko'rish). Savat 6.
-## [SHOSHILINCH 2026-12-11 C] (manbani render oldidan qayta och; Financier ≤22 s)
+## [SHOSHILINCH 2026-12-11 C] (ARXIV — BUYURTMA 15: Financier kanali endi Small Room Math, Buck videolari yuklanmaydi)
 - PwC Holiday update (19-noy-2026, Numerator): mavsum xarajati ≈ +5.4%; okt-2026 so'rovida rejalashtirilgan SOVG'A xarajati iyundan beri −10%; 47% bayram xaridining ko'pini KARTAGA qo'ymoqchi. Buck skit g'oyasi: 'Men sovg'aga 10% kam sarfladim... lekin hammasi kartada' → Fed G.19 22.36% bilan yanvar hisobi (our math). 0-kadr: '47% PUT CHRISTMAS ON A CARD'.
 - BEA: AQSh iste'mol xarajati 2026 yil boshidan sentyabrgacha ≈ +6% (PwC iqtibosi) — zaxira.
 - Rocco: FTC dekabr-2026 alerti hali topilmadi; FTC-xodimi niqobi (22-okt) RC-30 ga yaqin — takrorlamaslik. Treasury OCCIP 2026 mavsumiy advisory hali ishlatilmagan.
