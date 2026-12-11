@@ -106,3 +106,12 @@ Skill: .claude/skills/viral-hooks (checklist assets/hook-checklist.md). Har epiz
 | 6 | Iqtibos | "The Major said the emus fought like tanks." | Mayor durbin bilan, hayratda | HE PRAISED THE ENEMY |
 Tanlov: #1, A/B uchun #2. Sabab: eng qisqa, absurd natija darhol ko'rinadi va ovozsiz ham ishlaydi.
 Faktlar (Wikipedia/Britannica): ~20,000 emu, 2 Lewis pulemyoti, 1-2-bosqich, Meredith 9,860 o'q bilan 986 o'ldirilganini aytgan (10 o'q/emu); u emularning "bullet-carrying capacity"sini maqtagan.
+
+## HESHTEG QOIDASI — MAJBURIY (Shohjahon, 2026-12-12: "Heshteglar esdan chiqmasin")
+Har epizodda (upload checklistda alohida qator bo'ladi):
+1. Sarlavhada 1 ta heshteg bo'ladi: #shorts.
+2. Tavsif oxirida 3–5 ta heshteg bo'ladi. Birinchi 3 tasi sarlavha ustida ko'rinadi, shuning uchun eng kuchlilari boshiga qo'yiladi. 15 tadan oshsa, YouTube hammasini e'tiborsiz qoldiradi.
+3. Tarkibi: 1 ta kanal brendi (#certifiedidiots), 1–2 ta niche (#funnyhistory #historyfails), 1–2 ta mavzu (#emuwar #australia).
+4. Har epizoddan oldin mavzu heshteglari YouTube qidiruvida tekshiriladi: faol va tegishli bo'lishi kerak. Natija spec'ga yoziladi.
+5. Teglar (keywords) maydoni ham to'ldiriladi: mavzu, sinonimlar, xato yozilishlar.
+EP-01: sarlavha "... #shorts"; tavsif "#certifiedidiots #funnyhistory #emuwar #historyfails #australia".
