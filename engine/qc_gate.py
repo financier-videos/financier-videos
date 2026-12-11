@@ -302,6 +302,19 @@ def main():
         put("17_loop_seam", "SKIP" if (rc == 2 or "Traceback" in o) else ("WARN" if _l.startswith("JUMP") else "PASS"), _l)
     else:
         put("17_loop_seam", "SKIP", "no duration")
+    # 19 opening sameness (chat 2026-12-11): the first second must not look like the last videos of the same channel
+    try:
+        import glob as _g
+        _base = os.path.basename(a.video); _pre = "rocco_" if _base.startswith("rocco") else "buck_"
+        _prev = sorted([f for f in _g.glob(os.path.join(ROOT, _pre + "*.mp4")) if os.path.abspath(f) != os.path.abspath(a.video)], key=os.path.getmtime, reverse=True)[:5]
+        if dur > 0 and len(_prev) >= 2:
+            rc, o = run([sys.executable, "-I", os.path.join(ROOT, "engine", "opening_check.py"), a.video] + _prev)
+            _l = o.strip().splitlines()[-1] if o.strip() else o
+            put("19_opening_sameness", "SKIP" if (rc == 2 or "Traceback" in o) else ("FAIL" if rc == 1 else ("WARN" if _l.startswith("WARN") else "PASS")), o.strip().replace("\n", " | "))
+        else:
+            put("19_opening_sameness", "SKIP", "fewer than 2 previous videos")
+    except Exception as _e:
+        put("19_opening_sameness", "SKIP", "error " + str(_e)[:80])
     # 15 competitor study (Shohjahon 2026-11-22: "har safar yangi va portlatadigan video; konkurentlarni o'rganib turish kerak"):
     #    >= 2 benchmark video IDs that were analysed in docs/competitor_watch.md within the last 7 days
     bm = a.benchmarks

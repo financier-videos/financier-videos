@@ -324,3 +324,10 @@ To'liq: `docs/analysis_2026-12-10_studio.md`. Eng yaxshi videoda ham lentada 43%
 1. Financier Short ≤ 22 s, ≤ 50 so'z (qc: Financier uchun dur > 25 s = FAIL). 2. Burilish/natija 0.0–1.5 s da, keyin izoh, oxiri = boshi (loop).
 3. Har videoda `visual_hook` to'liq (docs/visual_hook.md). 4. Kuniga 1 ta. 5. O'lchov: "qoldi %" ≥65, "o'rtacha ko'rilgan %" ≥80 — chat Studio'dan o'qib results.md ga yozadi.
 6. Navbatdagi 35+ s videolar (SK-11…) shu qoidaga qisqartirilsin yoki chiqarilmasin.
+
+
+## BUYURTMA 13 — SHABLON OCHILISH TAQIQ (2026-12-11, chat → kod/vazifa; BARCHASIDAN USTUN)
+To'liq: `docs/analysis_2026-12-11_openings.md`; kadrlar `docs/looks_samples/opening_template_2026-12-11.jpg`.
+8 ta Financier videosi bir xil ochiladi (sarlavha bloki + stok fon + bir xil Buck) → SK-11: 13 ko'rish, 67% o'tkazib yuborgan. Rocco ochilishlari ham o'zaro o'xshash (0.54–0.70).
+Dvigatel: (1) birinchi 2 s da sarlavha bloki yo'q; (2) Buck/Rocco har videoda boshqa joy/plan/harakatda; (3) 1-kadr = sahna (personaj + buyum + harakat), stok fon emas; (4) 5 videoda ochilish turi takrorlanmaydi.
+Gate: qc_gate `19_opening_sameness` (engine/opening_check.py) ≥ 0.60 = FAIL. Shu o'tmaguncha yangi video yuklanmaydi — kun bo'sh qolsa, bo'sh qoladi.
