@@ -2,7 +2,7 @@
 
 YouTube: **Top Certified Idiots**, @CertifiedIdiots40 (Shohjahon ochdi, 4-dek 03:12 Toshkent). Instagram: hali yo'q.
 Format manbasi va chegaralar: `docs/format_history_blunders.md` (1:1 ko'chirish yo'q; tirik odamlar yo'q; nom/sarlavha/muqovada so'kinish yo'q; har fakt manbali).
-HOLAT: ssenariylar tayyor; VIZUAL YO'Q — AI rasm (va rasm→video) generatori ulanmagan, pul qarori Shohjahonda. Usiz render boshlanmaydi.
+HOLAT (2026-12-11): QAYTA ISHGA TUSHDI — Shohjahon kanalni yurgizishni buyurdi, generator = Higgsfield (o'zi obuna bo'ladi). 1-mavsum 10 epizod: docs/certified_idiots_s1.md.
 
 ## Kanal matnlari (Shohjahon qo'yadi yoki chat brauzer orqali — ruxsat bilan)
 **Description:**
