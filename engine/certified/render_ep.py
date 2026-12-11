@@ -119,6 +119,13 @@ wt = [None] * len(words)
 for (k0, t0_), (k1, t1_) in zip(bounds[:-1], bounds[1:]):
     cs_ = [(max(a2, t0_), min(b2, t1_)) for a2, b2 in segs if b2 > t0_ + 0.02 and a2 < t1_ - 0.02]
     align(list(range(k0, k1)), cs_, wt)
+# exact word times from ElevenLabs /with-timestamps (spec "words_json") override the estimate
+if spec.get("words_json"):
+    _ew = json.load(open(spec["words_json"]))["words"]
+    if len(_ew) == len(words):
+        wt = [[w["start"], w["end"], words[k]] for k, w in enumerate(_ew)]
+    else:
+        print("WARN words_json count", len(_ew), "!= script words", len(words), "- using estimate")
 # snap sentence ends to nearest silence start
 sil_starts = [segs[k][1] for k in range(len(segs))]
 sil_ends = [segs[k][0] for k in range(len(segs))]
@@ -327,7 +334,7 @@ for fi in range(nframes):
         draw_caption(img, t)
     else:
         img = frame_bg(t, sh)
-        if stamp_t is not None and t >= stamp_t - 0.05 and t < board_start:
+        if stamp_t is not None and fx == "stamp" and t >= stamp_t - 0.05:
             draw_stamp(img, t - stamp_t + 0.05)
         else:
             draw_caption(img, t)
