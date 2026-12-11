@@ -39,3 +39,11 @@ Yechimlar (12 tadan 5 tasi): 1 platforma-karavot tortmalari bilan · 7 shipgacha
 22–26 Chiroqlar yonadi (LED), ko'z balandligida sekin yurish.
 26–28 Savol: "What would you fit in 108 sq ft?" → birinchi kadrga qaytish.
 VO (≤ 55 so'z): "This bedroom is 108 square feet. Watch it swallow everything. Bed — with three drawers under it. A wall of niches behind your head. A wardrobe to the ceiling, double hanging. Desk at the window. Cabinets over the bed. Sixty percent of the floor is still free. What would you fit in here?"
+
+## TAYYOR (2026-12-12, chat Trade) — `interiors/interiors_ep01_108sqft_bedroom.mp4`
+28.0 s, 1080×1920, 30 fps, Blender 5.3 Workbench (FLAT + o'zim hisoblagan yorug'lik vertex rangda), ovozsiz: faqat sintez sfx (musiqa yo'q). Kadrlar: `docs/looks_samples/interiors_ep01_2026-12-12.jpg`.
+Skriptlar: `engine/interiors/build_ep01.py` (sahna, animatsiya, `seg A B out.mp4` — bo'laklab render; CPU'da ~4 s/kadr), `engine/interiors/post_ep01.py` (yozuvlar, "STORAGE cu ft" hisoblagich, sfx, bitta kodlash).
+Tuzilishi: 0–2 s tayyor xona → mebel uchib chiqib ketadi → bo'sh xona; 2–21 s 9 qadam, har biri bir marta ochiladi; 21–26 s ko'z balandligida yurish; 26–28 s savol, 1-kadrga qaytadi (loop).
+Storyboarddan farqi: hookda "uyum tushadi" o'rniga "tayyor xona bo'shaydi"; "lights on"da faqat LED tasmalar paydo bo'ladi (Workbench haqiqiy yorug'likni hisoblamaydi).
+hook_check: luma 0.42, 1-soniya harakati 0.10 (PASS chegarada), WARN — tepadagi ikki yozuv kartasi.
+KOD/VAZIFA UCHUN: (1) VO (matn yuqorida, ≤55 so'z) ElevenLabs bilan — sfx ustiga, sfx −6 dB; (2) yuklash uchun kanal hali YO'Q — Shohjahon ochadi.

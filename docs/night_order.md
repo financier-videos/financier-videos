@@ -341,3 +341,4 @@ Sabab: 4 kanal, 5 format, birortasi lenta sinovidan o'tmagan (Financier 30 video
 4. ASOSIY SINOV — INTERYER (kichkina xonalar): 5 ta video, Blender'da, chat (Trade) yasaydi; spets `docs/interiors_ep01.md`, format `docs/format_interiors.md`, skill `docs/skills/small-space-architect.md`. Kod/vazifa sessiyasidan kerak: tayyor mp4 ga ovoz (ElevenLabs, VO matni spetsda) — chat faylni `interiors/` ga qo'yadi va shu yerga yozadi.
 5. O'lchov: har video Studio "qoldi %". 5 videodan keyin ≥ 65% bo'lmasa format yopiladi.
 6. Yangi qoida/gate yozilmaydi — faqat video va o'lchov.
+- 2026-12-12 01:50 chat: INTERYER EP-01 tayyor — `interiors/interiors_ep01_108sqft_bedroom.mp4` (ovozsiz, sfx bilan). Kerak: VO qo'shish (docs/interiors_ep01.md). Kanal ochilmaguncha yuklanmaydi.
