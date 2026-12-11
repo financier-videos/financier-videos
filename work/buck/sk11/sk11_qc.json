@@ -1,0 +1,87 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    31.3 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.2 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -1.5 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.4 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 12.6 Mbit/s, 20.8s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.967,\n \"rechecked_ok\": [],\n \"missing\": [\n  \"while\"\n ],\n \"numbers_missing\": [],\n \"unverified_2word\": [],\n \"extra\": [\n  \"well\"\n ],\n \"heard\": \"$192,000 gone every second. Relax. That's all of America shopping. Oh, phew. forecast over a trillion dollars in 61 days. I only spent 50 bucks. America spends that in a quarter of a millisecond. And well I said that... Another.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "ed ninety-two thousand dollars. Gone. Ev\n 2   4.12s range= 9.4 st  gap=0.53  ok  | [bored] Relax. That's all of America shopping.\n 3   7.24s range=15.5 st  gap=0.59  ok  | [relieved] Oh. Phew.\n 4   8.70s range=23.1 st  gap=0.52  ok  | [fast, dry] Forecast: over a trillion dollars. In sixty-one \n 5  12.87s range=11.0 st  gap=0.24  ok  | [smug] I only spent fifty bucks.\n 6  15.01s range=15.8 st  gap=0.14  ok  | [deadpan] America spends that in a quarter of a millisecond.\n 7  17.96s range=14.7 st  gap=0.56  ok  | [shocked] And while I said that... another\n{\"median_f0\": 140.6, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/buck/sk11/sk11_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "FAIL  0.79  (layout 0.92, palette 0.60, tone 0.80)  vs buck_sk7_minimum_payment.mp4\nFAIL  0.79  (layout 0.93, palette 0.61, tone 0.82)  vs buck_sk8_gift_card.mp4\nFAIL  0.74  (layout 0.93, palette 0.48, tone 0.76)  vs buck_sk9_ai_shopper.mp4\nFAIL  0.86  (layout 0.93, palette 0.77, tone 0.87)  vs buck_sk10_same_stuff.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "15 hard cuts (ffmpeg scene>0.22) in 20.8 s = 1.4 s/cut (need >= 10); engine planned 16"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "sk11.json                          words  52 scenes  7 broll 7 look fullbleed line2 \"bored\" end \"another\"\nsk7.json                           words 102 scenes 11 broll 11 look fullbleed line2 \"jolly\" end \"nine\"\nsk8.json                           words  91 scenes 13 broll 13 look fullbleed line2 \"gushing\" end \"one\"\nsk9.json                           words 104 scenes 13 broll 13 look fullbleed line2 \"cheerful\" end \"thirty\"\nsk10.json                          words 119 scenes 12 broll 12 look fullbleed line2 \"dry\" end \"bigger\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 8% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.44, \"motion1\": 0.161, \"title_block\": 0.45} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "SMOOTH  seam 0.100  hist 0.265  luma_jump 0.028  (20.8 s)"
+ },
+ "15_competitors": {
+  "status": "WARN",
+  "note": "FALLBACK no external source: own winners <=30d ['Ay5tJcVRfuo', 'gRIFoc9Holk'] (FIN_NO_EXTERNAL_BENCH=1, until 2026-12-21)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.43 vs our 'Black Friday Spends $149,306 Every Second' (94 own titles)"
+ },
+ "18_fin_length": {
+  "status": "PASS",
+  "note": "20.8 s (target <= 22 s)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks (3 hook varianti, payoff-first), viral-youtube-shorts, viral-captions-and-ctas, comedy.md, pause_tighten_22s (dvigatel max_pause/tempo bilan), script_check, first_clip_luma, pixabay_bg + kadr ko'rigi, voice/prosody, look_check, title.py (94), qc_gate; ishlatilmadi: vidIQ (kredit 4), hookscore (skit), bg_reuse (spec shots formatini o'qimaydi \u2014 klip papkasi yangi sk11/)"
+ },
+ "verdict": "PASS"
+}
