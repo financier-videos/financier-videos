@@ -1,3 +1,28 @@
+# BUYURTMA 17 — Certified Idiots: JONLI amerikalik ovoz sinovi (2026-12-12, eng ustuvor)
+
+Shohjahon EP-01 ovozini rad etdi: "AI ekanligi bilinmasin, haqiqiy odamdek, hazilkash amerikalik, amerikaliklarga yoqimli ovoz".
+Brian + eleven_multilingual_v2 endi ISHLATILMAYDI.
+
+## Vazifa (ElevenLabs API, ELEVENLABS_API_KEY)
+1. Model: `eleven_v3` (audio teglar bilan). Agar v3 mavjud bo'lmasa, `eleven_multilingual_v2`, lekin natijada aytib o'tilsin.
+2. Nomzod ovozlar:
+   - Standart: Chris (iP95p4xoKVk53GoZ742B), Will (bIHbv24MWmeRgasZH58o), Roger (CwhRBWXzGAHq8TQ4Fs17), Eric (cjVigY5qzO86Huf0OWal), Liam (TX3LPaxmHKxFdv7VOQHJ).
+   - Voice Library: `GET /v1/shared-voices?search=<q>&language=en&accent=american&sort=usage_character_count_1y&page_size=10`,
+     q = "comedian", "funny storyteller", "conversational american", "podcast host".
+     Erkak, conversational/narrative, yuqori foydalanishli 4 tasini tanlab, `POST /v1/voices/add/{public_owner_id}/{voice_id}` bilan qo'shing.
+3. Har bir ovoz uchun bir xil SINOV matni (v3 teglar bilan), stability 0.3–0.4 ("Creative"/"Natural"):
+
+[casual] Okay. So. In nineteen thirty-two, Australia declared war... [pause] on birds. [chuckles] Not a metaphor. Actual birds. Emus.
+[deadpan] The army showed up with two machine guns and ten thousand bullets. [beat] The emus showed up with... legs.
+[laughs] And — spoiler alert — the birds won.
+[sarcastic] Give it up for Major Meredith, everybody. Certified Idiot. Eight point nine out of ten.
+
+4. Fayllar: `work/certified/voice_test/<nom>_<voice_id>.mp3` + `work/certified/voice_test/README.md` (har ovoz: nomi, id, manba, model, davomiyligi, qisqa izoh).
+5. Agar 1 ta sinov ovozi ham yaratilmasa, sababi natijaga yozilsin. Hech narsa jim o'tkazib yuborilmasin.
+6. Boshqa Certified Idiots ovozlarini HALI qayta qilmang: Shohjahon ovozni tanlagach, BUYURTMA 18 keladi.
+
+---
+
 # BUYURTMA 16 (2026-12-11 20:35Z / 12-dek 01:35 Toshkent) — CERTIFIED IDIOTS OVOZLARI — HOLAT: BAJARILDI 2026-12-11 21:45Z (12-dek 02:45 Toshkent)
 Shohjahon (2026-12-11): "ovoz matnlarini repoga docs/night_order.md ga buyurtma qilib yoz: har epizod uchun matn, ovoz tavsifi va fayl nomi. Ovozni Code sessiyasi yasab, repoga qo'yadi."
 Kim bajaradi (producer_task v4: "chatlar yozgan yangi buyurtma ustun" — 12-dek 04:17Z yoki 10:17Z yurishida): ElevenLabs kaliti bor Code/vazifa sessiyasi (Default muhit). Kanal: "Top Certified Idiots" (@CertifiedIdiots40), inglizcha.
