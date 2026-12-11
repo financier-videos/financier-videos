@@ -2,6 +2,10 @@
 Har ishga tushishda: tepadagi OCHIQ bandni ol → bajar → sina → natija bilan "BAJARILDI <sana>: ..." yoki "QAYTARILDI: sabab". Yangi muammo topilsa (qc_gate WARN/FAIL, past ko'rsatkich, skill sinalmagan, Shohjahon shikoyati) — shu yerga qo'sh. Kamida 5 ta OCHIQ band doim bo'lsin.
 
 ## OCHIQ
+- BAJARILDI 2026-12-11 A: Financier 11-dek SK-11 l7r7PO2ENN0 (13:00Z, 20.8 s, qc PASS). pause_tighten_22s: dvigatelning o'z `tempo`/`max_pause` maydoni (buck_voice va voices[guest]) bilan 23.5 → 20.8 s, ovoz 0.967 — skill ISHLADI (ffmpeg silenceremove kerak emas: word timing saqlanadi).
+- (2026-12-11 A, YUQORI — 11-dek B) Rocco 11-dek 14:00Z bo'sh: BUYURTMA 11 formulasi + ≤30 s sinovi (O'RTA band) — tempo 1.07/max_pause 0.3 Rocco ovozlariga ham.
+- (2026-12-11 A, O'RTA) raw.githubusercontent.com/.../media/<yangi>.mp4 push'dan keyin 404 (repo private yoki kesh) — vidIQ upload localFile bilan ishladi; studio_os §7/producer_task 'url' yo'lini localFile ga yangilash.
+- (2026-12-11 A, PAST) bg_reuse_check.py spec 'shots' (sahna ichidagi broll ro'yxati) ni o'qimaydi → 'no backgrounds in spec' (SK-10/11 da tekshiruv amalda ishlamagan). shots[].broll ni ham sanash.
 - BAJARILDI 2026-12-10 B: Rocco 10-dek RC-31 0gVIC6Uykj0 (14:00Z, qc PASS). add_reactions standarti 1.6 (pastdagi O'RTA bandning 1-qismi yopildi).
 - BAJARILDI 2026-12-10 C: qc_gate `18_fin_length` — Financier (spec 'buck_voice' yoki work/buck/) Short >25 s = FAIL, 22–25 s WARN, FIN_LONG_OK=1 istisno (changes.md ga yoziladi). Sinov: SK-10 52.2 s → FAIL; Rocco spec'lariga ta'sir yo'q.
 - (2026-12-10 C, YUQORI — 11-dek A) Financier g'oyasi tayyor: script_bank SHOSHILINCH 10-dek (NRF $1.013T → ≈$192,000/sekund, 0-kadr "$192,000 EVERY SECOND"). ≤50 so'z.

@@ -313,3 +313,8 @@ O'LCHOV: RC-31 0gVIC6Uykj0 24/48 soat ko'rish vs RC-30 (BUYURTMA 11 sinovi; raqa
 O'RGANILDI: BUYURTMA 12 (≤22 s) faqat matnda edi — qc_gate uni tekshirmasdi; 11-dek A da 35+ s video yana chiqib ketishi mumkin edi. changes.md ga konflikt belgilari (<<<<<<< / >>>>>>>) commit qilingan edi.
 O'ZGARTIRILDI: qc_gate 18_fin_length (Financier >25 s FAIL); changes.md tozalandi; IG caption'da kesilgan 'Sources: … 2.8 percentage...' qatori qo'lda tuzatildi (ig_caption.py uzun manba qatorini '...' bilan kesadi — backlog).
 O'LCHOV: 11-dek SK-11 qc_gate 18_fin_length PASS (≤22 s) bo'lishi; 72 soatda SK-11 vs SK-10 ko'rish/qoldi % (Studio yoki vidIQ 21-dek).
+
+## 2026-12-11 A (vazifa)
+O'RGANILDI: 7 sahna/40 so'z ham ElevenLabs v3 da 23.5 s beradi — gap-ichidagi pauzalar va sahna chetlari. Dvigatelda 2026-11-20 dan beri `tempo`/`max_pause` bor edi (ishlatilmagan).
+O'ZGARTIRILDI: SK-11 — birinchi ≤22 s Financier (20.8 s), natija (raqam) 0-kadrda, mehmon = hamyon (Charlie), tempo 1.07 + max_pause 0.3 (Buck va mehmon).
+O'LCHOV: SK-11 l7r7PO2ENN0 'qoldi %' (≥65) va 'o'rtacha ko'rilgan %' (≥80) — chat Studio'dan; SK-10 (52 s) bilan solishtirish.
