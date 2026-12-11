@@ -1,0 +1,164 @@
+{
+ "frames_dir": "/tmp/ep01/frames",
+ "vo": "/tmp/ep01/vo_t2.wav",
+ "sil": "/tmp/ep01/sil2.txt",
+ "case": "CASE #001",
+ "score": "8.9",
+ "title": "THE EMU WAR",
+ "out": "/tmp/ep01/ep01_emu_war.mp4",
+ "keywords": [
+  "emus",
+  "emu",
+  "birds",
+  "bird",
+  "jams",
+  "still",
+  "won",
+  "wheat",
+  "flock",
+  "ambush",
+  "war",
+  "major",
+  "meredith"
+ ],
+ "board": [
+  [
+   "THE EMU WAR",
+   "8.9"
+  ],
+  [
+   "???",
+   "?"
+  ],
+  [
+   "???",
+   "?"
+  ],
+  [
+   "???",
+   "?"
+  ],
+  [
+   "???",
+   "?"
+  ]
+ ],
+ "script": "Imagine you're an army major. Your government gives you two machine guns, ten thousand rounds, and one mission: defeat the birds. Let me tell you. Western Australia, 1932. Farmers are begging for help. Thousands of emus are eating their wheat. Easy job, right? Birds can't shoot back. Day one. You find a flock. You open fire. The emus split up and sprint in every direction. Day two, you set an ambush. You wait. Hundreds of birds walk right toward you. You fire... and the gun jams. One week in, you've burned through twenty-five hundred rounds. The birds are still there. You go home. You come back. By December, you report nine hundred eighty-six. The emus? Still eating the wheat. History has a name for it: the Great Emu War. And the emus won. This was Major Meredith. Australia, 1932. Certified. Eight point nine. Who wins round two: you, or the bird?",
+ "shots": [
+  [
+   "Imagine you're an army major.",
+   "ci_ep01_00.png",
+   "in"
+  ],
+  [
+   "Your government gives you",
+   "ci_ep01_08.png",
+   "right"
+  ],
+  [
+   "and one mission:",
+   "ci_ep01_01.png",
+   "in"
+  ],
+  [
+   "Let me tell you.",
+   "ci_ep01_03.png",
+   "out"
+  ],
+  [
+   "Western Australia, 1932.",
+   "ci_ep01_09.png",
+   "left"
+  ],
+  [
+   "Farmers are begging",
+   "ci_ep01_06.png",
+   "in"
+  ],
+  [
+   "Thousands of emus",
+   "ci_ep01_18.png",
+   "right"
+  ],
+  [
+   "Easy job, right?",
+   "ci_ep01_07.png",
+   "in"
+  ],
+  [
+   "Day one.",
+   "ci_ep01_10.png",
+   "in"
+  ],
+  [
+   "The emus split up",
+   "ci_ep01_11.png",
+   "left"
+  ],
+  [
+   "Day two, you set",
+   "ci_ep01_12.png",
+   "in"
+  ],
+  [
+   "Hundreds of birds",
+   "ci_ep01_13.png",
+   "up"
+  ],
+  [
+   "You fire... and",
+   "ci_ep01_14.png",
+   "in"
+  ],
+  [
+   "One week in,",
+   "ci_ep01_15.png",
+   "out"
+  ],
+  [
+   "The birds are still there.",
+   "ci_ep01_04.png",
+   "in"
+  ],
+  [
+   "You go home.",
+   "ci_ep01_16.png",
+   "in"
+  ],
+  [
+   "By December, you",
+   "ci_ep01_17.png",
+   "in"
+  ],
+  [
+   "The emus? Still",
+   "ci_ep01_05.png",
+   "in"
+  ],
+  [
+   "History has a name",
+   "ci_ep01_19.png",
+   "up"
+  ],
+  [
+   "This was Major Meredith.",
+   "ci_ep01_00.png",
+   "sepia"
+  ],
+  [
+   "Certified. Eight point nine.",
+   "ci_ep01_00.png",
+   "stamp"
+  ],
+  [
+   "Who wins round two:",
+   "ci_ep01_19.png",
+   "board"
+  ]
+ ],
+ "anchors": {
+  "Certified. Eight point nine.": 46.85,
+  "Who wins round two:": 49.6,
+  "This was Major Meredith.": 43.7
+ }
+}
