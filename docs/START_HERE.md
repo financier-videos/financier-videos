@@ -1,4 +1,5 @@
 # SHU YERDAN BOSHLA — kod chati / vazifa uchun yagona tartib (chat Trade, 2026-11-21 22:10 Toshkent)
+**!!! 2026-12-12: `docs/producer_task.md` v4 USTUN (BUYURTMA 14/15) — Financier kanali endi Small Room Math (faqat interyer, Buck yuklanmaydi); Rocco haftasiga 2 ta bitta formatda; yangi qoida/gate yozilmaydi. Bu fayldagi hajm/format bandlari BEKOR.**
 **!!! HAJM (Shohjahon 2026-11-27 tasdiqladi; docs/analysis_2026-11-27.md): Financier kuniga ≤2 Short, oraliq ≥5 soat, bir vaqtda ≤1 yuklash, bir xil sarlavha qayta yuklanmaydi. Yo'nalish — ULKAN RAQAM MASSHTABI (trend + $ mlrd/trln → sekundiga/kuniga/qancha vaqt). Skit, sent/tanga narxi, tarix, raqamsiz 'sir' sarlavha — TO'XTATILDI. Quyidagi 'kuniga 8' va '8 Short aralashma' bandlari BEKOR.**
 > **2026-11-27: VIZUAL HOOK** — har videoda `visual_hook` (docs/visual_hook.md): 0.0 s dan harakat, yorug' 1-kadr, markazda bitta buyum, yozuv tepada; qc_gate `16_visual_hook`. Buyurtma 10.
 > **2026-11-23: POST FAQAT vidIQ ORQALI** (Metricool to'xtatildi) — producer_task "POST FAQAT vidIQ ORQALI" va night_order BUYURTMA 10.

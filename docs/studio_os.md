@@ -1,4 +1,5 @@
 # STUDIYA OS — 8 rol, ikkala kanal (Shohjahon 2026-11-25: "aytgan kasblaring kabi o'zing ishla, hammasini o'zing qil, hech biri qolib ketmasin, o'z vaqtida va a'lo darajada bo'lishini tekshirib tur")
+**!!! 2026-12-12: `docs/producer_task.md` v4 USTUN (BUYURTMA 14/15) — Financier kanali endi Small Room Math (faqat interyer, Buck yuklanmaydi); Rocco haftasiga 2 ta bitta formatda; yangi qoida/gate yozilmaydi. Bu fayldagi hajm/format bandlari BEKOR.**
 
 **DOIMIY RUXSAT (Shohjahon 2026-11-25 21:20: "bundan keyin mendan ruxsat kutma va o'zing ishla"):** video e'lon qilish (vidiq_social_post_publish), izohlarga javob, Instagram Reel, draft vaqtini o'zgartirish — Shohjahonning alohida "ha"sini KUTMASDAN bajariladi. Faqat YouTube/Google o'zi so'raydigan tasdiq (MFA havolasi) va pul to'lovi Shohjahonga qoladi: havolani 1 qator bilan yubor va qolgan ishni davom ettir. QAT'IY CHEGARALAR (fakt, mualliflik, real odam, sotib olingan ko'rish yo'q) o'zgarmaydi.
 

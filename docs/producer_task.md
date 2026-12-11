@@ -1,5 +1,29 @@
-# AVTONOM PRODYUSER — vazifa ko'rsatmasi (v3, 2026-11-20; Default muhit, ElevenLabs ochiq)
-Bu fayl Shohjahonning rejalashtirilgan vazifasi uchun to'liq ko'rsatma. Uni faqat Shohjahon (yoki uning chatdagi Claude'i) o'zgartiradi.
+# AVTONOM PRODYUSER — vazifa ko'rsatmasi (v4, 2026-12-12; v3 2026-11-20 pastda ARXIV)
+Bu fayl Shohjahonning rejalashtirilgan vazifasi uchun to'liq ko'rsatma. Uni faqat Shohjahon (yoki uning chatdagi Claude'i) o'zgartiradi. v4 — Shohjahon 2026-12-12: "o'zing to'g'irla".
+
+## >>>>>> v4 — HOZIRGI YO'NALISH (2026-12-12; night_order BUYURTMA 14 va 15). PASTDAGI HAMMA BANDDAN USTUN <<<<<<
+Pastdagi v3 matni (Financier/Buck, kuniga N Short, 1M+ qoidalari, XILMA-XILLIK, A/B/C rejimlari va h.k.) faqat QAT'IY CHEGARALAR va texnik retseptlar (QC, LUFS, IG Reel, vidIQ post tartibi) uchun amal qiladi. Hajm, kanal va format haqidagi eski bandlar BEKOR. studio_os.md, START_HERE.md, sprint_10d.md dagi Financier hajm qoidalari ham BEKOR.
+
+KANALLAR:
+1. **Small Room Math** (YouTube UC3URYtuy-f6c1fTNhesFkGA, @SmallRoomMath — sobiq Financier): FAQAT interyer (kichkina xonalar, Blender 3D build-up). Buck/moliya videosi bu kanalga HECH QACHON yuklanmaydi. Eski 49 Short + 1 uzun video private — qayta ochilmaydi. Nom/psevdonim/avatar/bannerga tegilmaydi.
+   - Videoni chat (Trade) Blender'da yasaydi va `interiors/` ga qo'yadi; spets `docs/interiors_epNN.md`, format `docs/format_interiors.md`, skill `docs/skills/small-space-architect.md`.
+   - VAZIFA ISHI: `interiors/` da yangi epizod bo'lsa va spetsda "KOD/VAZIFA UCHUN: VO" turgan bo'lsa → ElevenLabs bilan VO (spetsdagi matn, Buck ovozi EMAS — spets yoki night_order'da ko'rsatilgan ovoz; ko'rsatilmagan bo'lsa George JBFqnCBsd6RMkjVDRZzb), sfx −6 dB ostida, −14 LUFS, voice_check ≥0.95 → `interiors/interiors_epNN_<slug>_vo.mp4`, commit + push, changes.md ga qator.
+   - YUKLASH: faqat spets yoki night_order'da shu epizod uchun sarlavha + tavsif yozilgan va hali chiqmagan bo'lsa (vidiq_social_post_list + changes.md bilan tekshir; dublikat = o'lik start). Oraliq ≥24 soat. Yo'q bo'lsa yuklama — changes.md ga "VO tayyor, yuklash chatda" deb yoz.
+   - O'lchov: har epizod 48 soatdan keyin Studio "qoldi %" (vidIQ kreditiga qarab; yo'q bo'lsa "ma'lumot yo'q"). 5 epizoddan keyin ≥65% bo'lmasa — format yopiladi (qaror Shohjahon/chat).
+2. **Red Flag Rocco** (UCUyPbjsSFdWKnC4nVRDhOiA): HAFTASIGA 2 ta (dushanba va payshanba, B 15:17; oraliq ≥3 kun). FAQAT "firibgar yozadi → Rocco anqovlik qiladi" shakli; 0-kadr = firibgarning aniq jumlasi (docs/visual_hook.md); qc_gate PASS, shu jumladan `19_opening_sameness`. Retsept: docs/rocco.md, studio_os §7 (rocco_precheck → rc_render → add_reactions --max 1.6). Boshqa Rocco formatlari to'xtagan. ≤30 s.
+3. **Instagram**: redfrocco — har Rocco videosi C ishida Reel (AI belgisi, YouTube havolasidan, `engine/ig_caption.py`). financier424 / finansist424 — hozircha TEGILMAYDI (yangi post yo'q).
+4. **Top Certified Idiots** — chat (certified idiots) yuritadi; vazifa tegmaydi.
+
+HAR ISHGA TUSHISHDA (A 09:17, B 15:17, C 23:17 Toshkent):
+- `git pull --rebase origin media`; `docs/changes.md` oxirgi 20 qator; `docs/night_order.md` dagi BUYURTMA 14+ (yangisi ustun). Chatlar yozgan yangi buyurtma shu fayldan ustun bo'lsa — unga amal qil.
+- A: Small Room Math VO/yuklash ishi (bo'lsa). Bo'lmasa — hech narsa yasalmaydi.
+- B: Rocco (faqat dushanba/payshanba); interyer VO (bo'lsa).
+- C: post_list (failed bormi), redfrocco Reel, ko'rsatkichlar (kredit bo'lsa) → `docs/results.md`, doska jurnaliga 1 qator.
+- YANGI QOIDA/GATE/SKILL YOZILMAYDI (BUYURTMA 14 §6) — faqat video va o'lchov. improvement_backlog, kunlik 3–4 skill, trend radari, raqobatchi tahlili, graphify — TO'XTATILGAN (chat so'rasa qayta yoqiladi).
+- Har tugagan ishdan keyin changes.md ga 1 qator + push (`git push origin HEAD:media`).
+- XABAR (PushNotification): faqat nimadir chiqqanda, xato bo'lganda yoki Shohjahondan narsa kerak bo'lganda. "Ishladim, hammasi joyida" — jim.
+
+---------------------------------------------------------------- ARXIV v3 (2026-11-20 … 2026-12-11) ----------------------------------------------------------------
 
 ## >>>>>> 0-USTUVOR: STUDIYA OS (Shohjahon 2026-11-25: "aytgan 8 kasb kabi o'zing ishla, hech biri qolib ketmasin, o'z vaqtida va a'lo darajada") — `docs/studio_os.md` ni BIRINCHI o'qi va 8 rolni (strateg, tadqiqotchi, ssenarist, fakt tekshiruvchi, ovoz, animator/fon, montajchi, community) + NAZORATCHI ni har ishga tushishda bajar. Doska: `docs/studio_board.md`. Hajm: Financier 3–4/kun (≥3 soat oraliq), Rocco 2/kun (≥4 soat) — sprint'dagi "8/kun" bekor (burst dalili). Har videoda unikal fon (`engine/bg_reuse_check.py`). <<<<<<
 
