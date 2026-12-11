@@ -14,6 +14,8 @@ KANALLAR:
 3. **Instagram**: redfrocco — har Rocco videosi C ishida Reel (AI belgisi, YouTube havolasidan, `engine/ig_caption.py`). financier424 / finansist424 — hozircha TEGILMAYDI (yangi post yo'q).
 4. **Top Certified Idiots** — chat (certified idiots) yuritadi; vazifa tegmaydi.
 
+HAR YUKLASHDAN OLDIN: night_order BUYURTMA 20 (engine/dup_check.py + 12 kadrni ko'z bilan ko'rish + channel_catalog.md). O'tmasa — yuklanmaydi.
+
 HAR ISHGA TUSHISHDA (A 09:17, B 15:17, C 23:17 Toshkent):
 - `git pull --rebase origin media`; `docs/changes.md` oxirgi 20 qator; `docs/night_order.md` dagi BUYURTMA 14+ (yangisi ustun). Chatlar yozgan yangi buyurtma shu fayldan ustun bo'lsa — unga amal qil.
 - A: Small Room Math VO/yuklash ishi (bo'lsa). Bo'lmasa — hech narsa yasalmaydi.

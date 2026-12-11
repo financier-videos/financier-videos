@@ -1,0 +1,40 @@
+# KANAL KATALOGI — chiqqan va navbatdagi videolar (BUYURTMA 20; `engine/dup_check.py` shu faylni o'qiydi)
+Har yangi video YUKLANGANDAN keyin shu jadvalga 1 qator qo'shiladi (kanal | topic | sarlavha | holat). topic = mavzu kaliti (bir xil kalit = bir xil video, qayta chiqmaydi).
+Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 public, Small Room Math 1 public + 1 rejalashtirilgan).
+
+| kanal | topic | sarlavha | holat |
+|---|---|---|---|
+| rocco | charity | The Fake Toy Drive Text Scam Backfires | public RC-32 |
+| rocco | refund_recovery | The 'Get Your Money Back' Scam Backfires | public RC-31 |
+| rocco | federal_agent | The Fake Federal Agent Scam Backfires | public RC-30 |
+| rocco | delivery_text | The Fake Delivery Text Scam Backfires | public RC-29 |
+| rocco | safe_account | The 'Safe Account' Bank Scam Backfires | public RC-28 |
+| rocco | gift_card | The Gift Card Charity Scam Backfires | public RC-27 |
+| rocco | qr_package | A QR Code in a Box You Never Ordered? | public |
+| rocco | money_by_mistake | Someone Sent You $1,000 by Mistake? | public |
+| rocco | secret_santa | POV: The Secret Santa Scam Backfires | public RC-26 |
+| rocco | detective_call | Scammer Calls a Detective. Big Mistake. | public |
+| rocco | pump_skimmer | He Visited Pump 7 Every Night. He Never Bought Gas. | public |
+| rocco | refund_recovery | POV: The Scammer's Refund Trick Backfires | public RC-24 |
+| rocco | black_friday_text | Black Friday Texts: Only 1 Is Real | public |
+| rocco | password_or_card_number | Penny Plays Dumb With a Scammer: Part 2 | public RC-23 |
+| rocco | delivery_text | I'm the Guy Who Texts You About a Package | public |
+| rocco | scam_or_legit_quiz | Scam or Legit? #1 Fools Almost Everyone | public |
+| rocco | gift_card | He Touched Every Gift Card on the Rack. Here's Why. | public |
+| rocco | scam_or_legit_quiz | Scam or Legit? Most People Get #2 Wrong | public |
+| rocco | crypto_romance | Her Crypto Boyfriend Has a Broken Camera | public |
+| rocco | black_friday_text | 90% Off on Black Friday? Count the Red Flags | public |
+| rocco | scam_or_legit_quiz | Scam or Legit? Only 1 of These 3 Texts Is Real | public |
+| rocco | family_hi_mom | The "Hi Mom" Text Scam in 40 Seconds | public |
+| rocco | password_or_card_number | This Just Happened to Penny | public |
+| rocco | fake_prize_fee | She Won a Free TV... For $2.99 | public |
+| rocco | crypto_romance | He Promised to Double Her Coins | public |
+| rocco | scam_or_legit_quiz | 2 Texts Are Scams, 1 Is Real. Can You Tell? | public |
+| rocco | password_or_card_number | The Scammer Wrote Down Her Card Number | public |
+| rocco | wrong_target | He Tried to Scam the Wrong Piggy Bank | public |
+| rocco | dating_profile | 3 Red Flags in One Dating App Match | public |
+| rocco | free_game_download | Free GTA 6 for PC? Free Cheese. | public |
+| rocco | password_or_card_number | Penny Plays Dumb With a Scammer | public |
+| rocco | password_or_card_number | Penny Gives a Scammer Her Password | RC-25 (kanal ro'yxatida bu nom bilan yo'q: private yoki nomi o'zgargan) |
+| srm | bedroom_108sqft | This 108 Sq Ft Bedroom Fits Everything | public EP-01 -JxU41f9kpc |
+| srm | loft_85sqft_stair_drawers | 85 Sq Ft Room: Every Step Is a Drawer | rejalashtirilgan 12-dek 21:00 Toshkent |
