@@ -26,6 +26,16 @@ Brian + eleven_multilingual_v2 endi ISHLATILMAYDI.
 - Standart: Chris, Will, Roger, Eric, Liam. Library (qo'shildi, 'CI test <ism>'): Arthur sfJopaWaOtauCD3HKX6Q (Casual Conversational American, 160M belgi/yil), Mike vDchjyOZZytffNeZXfZK (Podcast Host), Matt Q1QcmfZPmFDVUWmzASdy (Dramatic Radio Podcast Host), Witty McGee R9RZPy40Zzy1wNxrgQpj (Snarky & Warm Podcast Host). 'comedian' qidiruvi 0 natija; 'funny storyteller' — faqat keksa personaj ovozi, olinmadi.
 - Ovoz slotlari 15/30; kredit ~57K→~61K/131K. Boshqa CI ovozlari qayta qilinmadi — BUYURTMA 18 kutilmoqda (Shohjahon tanlaydi).
 
+## QO'SHIMCHA (2026-12-12 03:20 Tashkent, Shohjahon tasdiqlagan): uslub = Deadpool RUHIDA
+- Ovoz kinoyali, tez, deadpan bo'lishi va tomoshabinga to'g'ridan-to'g'ri gapirishi (fourth wall) kerak. Iloji boricha tabiiy, robotga o'xshamasin.
+- Ryan Reynolds ovozini klonlamang va imitatsiya qilmang. Library'dan "Ryan/Deadpool" nomli ovozlarni olmang.
+- Library qidiruvi uchun qo'shimcha so'rovlar: "sarcastic", "deadpan", "witty narrator", "comedic narrator". Tavsifida shu so'zlar bor erkak ovozlar ustun.
+- 7-band: sinov matnidan keyin eng mos 4 ovoz bilan (2 ta library sarcastic/comedic + Chris + Will) TO'LIQ EP-01 v3 matnini ovozlashtiring:
+  `work/certified/ep01v3/script_v3.txt` (v3 teglari bilan).
+  Fayllar: `work/certified/ep01v3/vo_<nom>.mp3`. Imkon bo'lsa `/with-timestamps` + `.timestamps.json` ham bo'lsin. v3 qo'llamasa, faqat mp3 yetadi.
+  stability 0.3 ("Creative"). Uzunlik 80–100 s bo'lsin. 100 s dan uzun chiqsa, speed 1.08 bilan qayta yarating.
+- Yakuniy tanlovni chat sessiyasi qiladi.
+
 ---
 
 # BUYURTMA 16 (2026-12-11 20:35Z / 12-dek 01:35 Toshkent) — CERTIFIED IDIOTS OVOZLARI — HOLAT: BAJARILDI 2026-12-11 21:45Z (12-dek 02:45 Toshkent)
