@@ -1,0 +1,83 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    19.4 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -15.2 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.4 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -15.2 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 5.2 Mbit/s, 31.0s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.984,\n \"rechecked_ok\": [],\n \"missing\": [\n  \"know\"\n ],\n \"numbers_missing\": [],\n \"unverified_2word\": [],\n \"extra\": [\n  \"no\"\n ],\n \"heard\": \"Donate $50 to the Kids Toy Fund, only through my link, tonight only! Toys for Kids, count me in! Great, tap the link, hurry! Sure! I'll just give on the charity's own website. No! The website doesn't! No me! The FTC says if giving through you is the only way... It's a scam. Fine. The toy fund closes forever. The real one is open all year. $50 donated.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "!\n 3   7.27s range=11.4 st  gap=0.46  ok  | [smug] Great. Tap the link. Hurry.\n 4   9.67s range=11.2 st  gap=0.6  ok  | [sweetly] Sure! I'll just give on the charity's own website.\n 5  12.87s range= 6.9 st  gap=0.53  ok  | [nervous] No! The website doesn't... know me.\n 6  16.73s range=10.1 st  gap=0.32  ok  | [deadpan] The FTC says if giving through you is the only way\n 7  21.60s range=12.0 st  gap=0.44  ok  | [sigh] Fine. The Toy Fund closes forever.\n 8  25.24s range=11.2 st  gap=0.46  ok  | [cheerful] The real one is open all year. Fifty dollars, don\n{\"median_f0\": 305.9, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 90"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/rocco/r32/rocco_rc32_fake_charity_text_backfires_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "FAIL  0.79  (layout 0.93, palette 0.66, tone 0.68)  vs rocco_rc31_recovery_scam_backfires.mp4\nFAIL  0.80  (layout 0.94, palette 0.72, tone 0.64)  vs rocco_rc30_fake_agent_backfires.mp4\nFAIL  0.85  (layout 0.94, palette 0.79, tone 0.74)  vs rocco_rc29_delivery_text_backfires.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "20 hard cuts (ffmpeg scene>0.22) in 31.0 s = 1.6 s/cut (need >= 15); engine planned 24"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "_render 2D dialogue - footage share not applicable (drawn sets)\nrc32.json                          words  70 scenes 24 broll 24 look rc2d      line2 \"toys\" end \"donated\"\nrc31.json                          words 109 scenes 31 broll 31 look rc2d      line2 \"ooh\" end \"holidays\"\nrc30.json                          words  96 scenes 30 broll 30 look rc2d      line2 \"a\" end \"bye\"\nrc29.json                          words  81 scenes 23 broll 23 look rc2d      line2 \"my\" end \"bye\"\nrc28.json                          words  87 scenes 22 broll 22 look rc2d      line2 \"oh\" end \"department\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 20% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.45, \"motion1\": 0.111, \"title_block\": 0.14} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.204  hist 0.632  luma_jump 0.038  (31.0 s)"
+ },
+ "15_competitors": {
+  "status": "WARN",
+  "note": "FALLBACK no external source: own winners <=30d ['gRIFoc9Holk', 'lFYpbLSIqa4'] (FIN_NO_EXTERNAL_BENCH=1, until 2026-12-21)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.60 vs our 'The Fake Federal Agent Scam Backfires' (95 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: viral-hooks (3 hook, 0-kadr va'da), rocco_precheck, bg_reuse_check, add_reactions 1.6, voice_check, qc_gate; ishlatilmadi: vidIQ outliers (4 kr), Pixabay (2D chizma sahnalar)"
+ },
+ "verdict": "PASS"
+}

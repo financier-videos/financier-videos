@@ -1,0 +1,414 @@
+{
+ "topline": [
+  {
+   "t": "POV: THE FAKE CHARITY TEXT BACKFIRES",
+   "at": 0
+  }
+ ],
+ "speed": 1.1,
+ "id": "RC-32",
+ "title": "The Fake Toy Drive Text Scam Backfires",
+ "tail": 2.0,
+ "grade": "cool",
+ "hot": [
+  "DONATE",
+  "LINK",
+  "CHARITY",
+  "WEBSITE",
+  "FTC",
+  "SCAM",
+  "TOY"
+ ],
+ "lines": [
+  [
+   "S",
+   "[excited] [fast] Donate fifty dollars to the Kids' Toy Fund! Only through my link. Tonight only!"
+  ],
+  [
+   "P",
+   "[gasps] Toys for kids? Count me in!"
+  ],
+  [
+   "S",
+   "[smug] Great. Tap the link. Hurry."
+  ],
+  [
+   "P",
+   "[sweetly] Sure! I'll just give on the charity's own website."
+  ],
+  [
+   "S",
+   "[nervous] No! The website doesn't... know me."
+  ],
+  [
+   "P",
+   "[deadpan] The FTC says if giving through you is the only way, it's a scam."
+  ],
+  [
+   "S",
+   "[sigh] Fine. The Toy Fund closes forever."
+  ],
+  [
+   "P",
+   "[cheerful] The real one is open all year. Fifty dollars, donated!"
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "link",
+   "name": "impact",
+   "gain": 0.3
+  },
+  {
+   "line": 2,
+   "word": "Hurry",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 4,
+   "word": "No",
+   "name": "scratch",
+   "gain": 0.3
+  },
+  {
+   "line": 4,
+   "frac": 0.7,
+   "name": "wahwah",
+   "gain": 0.35
+  },
+  {
+   "line": 5,
+   "word": "scam",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 6,
+   "frac": 0.0,
+   "name": "boing",
+   "gain": 0.3
+  }
+ ],
+ "sources": "FTC consumer alert (Nov 2026) 'How to avoid charity scams when donating on Giving Tuesday' and FTC 'Give to charity, not a scam': if someone says giving through them is the only option, it's a scam; donate through the charity's official website rather than an unexpected donation request (texts out of the blue are a red flag); never pay by gift card, wire or crypto. Report at ReportFraud.ftc.gov. Dramatization: the 'Kids' Toy Fund' and the texter are fictional.",
+ "benchmarks": [
+  "lFYpbLSIqa4 \u2014 Rocco own winner 'Hi Mom' text-scam explainer (24-noy, 1,213; results_2026-11-29): scammer's exact line as frame-0 hook",
+  "gRIFoc9Holk \u2014 studio own winner SK-4 two-voice skit (4-dek, 667/5.3 h): twist title + deadpan second voice"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "call",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug",
+   "bg2": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright2": 1.15,
+   "hook": null,
+   "caller": "TEXT FROM: \"KIDS' TOY FUND\"",
+   "p": "shock",
+   "msg": "\"DONATE $50. ONLY THROUGH MY LINK!\"",
+   "msg_at": 0.0
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.28,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 0,
+   "from": 0.55,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "sideeye",
+   "msg": "\"TONIGHT ONLY!\"",
+   "msg_at": 0.1
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.78,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "angry",
+   "r": "smug"
+  },
+  {
+   "line": 2,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "blur": 1,
+   "r": "sideeye"
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "panic",
+   "r": "smug",
+   "msg": "\"USE MY LINK!\"",
+   "msg_at": 0.2
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 4,
+   "from": 0.25,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 4,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 4,
+   "from": 0.75,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "blur": 1,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.25,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.75,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 6,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.15,
+   "r_peek": true,
+   "s": "sly",
+   "r": "smug"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 6,
+   "from": 0.33,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.3,
+    "push": 0.1,
+    "fy": 0.47
+   },
+   "line": 6,
+   "from": 0.67,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 7,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "blur": 1,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon/penny_livingroom.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.38,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/slick_hideout.jpg",
+   "p": "shock",
+   "r": "happy",
+   "cam": {
+    "z": 1.2,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.76,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  }
+ ]
+}
