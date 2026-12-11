@@ -323,3 +323,8 @@ O'LCHOV: SK-11 l7r7PO2ENN0 'qoldi %' (≥65) va 'o'rtacha ko'rilgan %' (≥80) �
 O'RGANILDI: YouTube YPP o'zgarishi (tubefilter/emarketer, avg-2026 e'lon, fev-2027 dan): yangi kanallar 8 000 soat yoki 20M Shorts ko'rish/90 kun; Shorts daromadini saqlash uchun 10M malakali ko'rish/90 kun (mavjud a'zolarga ta'sir qilmaydi). Dekabr Shorts algoritm yangiligi topilmadi.
 O'ZGARTIRILDI: Rocco ≤30 s sinovi — RC-32 70 so'z, speed 1.1, 31.0 s (RC-31 42.6 s); 0-kadr va'da overlay saqlandi.
 O'LCHOV: RC-32 FQAmCAmmnv8 vs RC-31 0gVIC6Uykj0 — 'qoldi %' va 'o'rtacha ko'rilgan %' (chat Studio'dan); yutsa Rocco ham ≤30 s standart.
+
+## 2026-12-11 C (vazifa)
+O'RGANILDI: ig_caption.py 140 belgidan uzun manba qatorini so'z o'rtasida '...' bilan kesardi — SK-10 va SK-11 da ikki kun ketma-ket qo'lda tuzatish kerak bo'ldi.
+O'ZGARTIRILDI: ig_caption.py endi ':' gacha (manba nomi + sana) kesadi va nuqta qo'yadi; SK-11 Reel caption'i to'liq manba bilan chiqdi.
+O'LCHOV: 12-dek C da SK-12/RC-33 caption qo'lda tuzatishsiz chiqishi; SK-11 (20.8 s) vs SK-10 (52.2 s) 'qoldi %' — Studio yoki vidIQ 21-dek.

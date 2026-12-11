@@ -2,6 +2,8 @@
 Har ishga tushishda: tepadagi OCHIQ bandni ol → bajar → sina → natija bilan "BAJARILDI <sana>: ..." yoki "QAYTARILDI: sabab". Yangi muammo topilsa (qc_gate WARN/FAIL, past ko'rsatkich, skill sinalmagan, Shohjahon shikoyati) — shu yerga qo'sh. Kamida 5 ta OCHIQ band doim bo'lsin.
 
 ## OCHIQ
+- BAJARILDI 2026-12-11 C: ig_caption.py uzun manba qatori ('...' bilan kesilish, 2026-12-10 C growth_log) — endi ':' gacha (manba nomi + sana). Sinov: sk11 → 'Sources: National Retail Federation holiday forecast (Oct 15, 2026).', sk10/rc32 o'zgarmadi.
+- (2026-12-11 C, YUQORI — 12-dek A) 12-dek ikkala kanal bo'sh. Financier ≤22 s (SK-11 tempo 1.07/max_pause 0.3 retsepti); g'oya: script_bank SHOSHILINCH 11-dek (47% bayram xaridini asosan kartaga — PwC; foiz 22.36% bilan 'yanvar hisobi' burilishi). Rocco — B, BUYURTMA 11 + ≤30 s.
 - BAJARILDI 2026-12-11 B: Rocco 11-dek RC-32 FQAmCAmmnv8 (14:00Z, qc PASS). ≤30 s sinovi: 70 so'z + speed 1.1 → 31.0 s (tempo/max_pause rc_render'da yo'q — faqat 'speed' atempo). O'lchov: RC-32 vs RC-31 'qoldi %' / 'o'rtacha ko'rilgan %' — chat Studio'dan.
 - (2026-12-11 B, O'RTA) rc_render.py: Buck dvigatelidagi `max_pause` (ElevenLabs dialog ichidagi uzun pauzalarni qisqartirish) Rocco'da yo'q — 70 so'zli dialog ham 31 s; ≤25 s uchun rc_render'ga max_pause qo'shish (word timing saqlansin).
 - (2026-12-11 B, PAST) add_reactions 'two' kadrini oxirgi sahnaga qo'ysa pol tekis maydoni 20–23% (14_empty_panel chegarasi) — oxirgi 2 s da 'two' o'rniga cu_p/cu_r tanlash.

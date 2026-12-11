@@ -35,7 +35,12 @@ def build(desc, extra_tags=None):
         src = src.split(";")[0]
         src = re.sub(r"\s*\(survey of[^)]*\)", "", src)
         if len(src) > 140:
-            src = src[:137].rsplit(" ", 1)[0] + "..."
+            # cut at a clause boundary (source name + date before ':'), never mid-phrase with '...'
+            head = src.split(": ", 2)
+            src = (head[0] + ": " + head[1]) if len(head) > 2 and len(head[0] + head[1]) < 138 else src
+            if len(src) > 140:
+                src = src[:137].rsplit(" ", 1)[0] + "..."
+            src = src.rstrip(" .,") + ("" if src.endswith("...") else ".")
     nfa = any(l.lower().startswith("not financial advice") for l in body)
     tags = re.findall(r"#\w+", " ".join(l for l in body if l.startswith("#")))
     if nfa:

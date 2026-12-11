@@ -1,7 +1,7 @@
 # Graph Report - financier-videos  (2026-12-11)
 
 ## Corpus Check
-- 540 files · ~654,913 words
+- 540 files · ~654,968 words
 - Verdict: corpus is large enough that graph structure adds value.
 - Unclassified: 41 file(s) not represented in the graph (top: (none) 24, .blender-skills 11, .vyral 6)
 
@@ -11,7 +11,7 @@
 - Token cost: 0 input · 0 output
 
 ## Graph Freshness
-- Built from commit: `d3389560`
+- Built from commit: `cdeb4d87`
 - Run `git rev-parse HEAD` and compare to check if the graph is stale.
 - Run `graphify update .` after code changes (no API cost).
 
