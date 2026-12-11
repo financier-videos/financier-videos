@@ -37,4 +37,4 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 | rocco | password_or_card_number | Penny Plays Dumb With a Scammer | public |
 | rocco | password_or_card_number | Penny Gives a Scammer Her Password | RC-25 (kanal ro'yxatida bu nom bilan yo'q: private yoki nomi o'zgargan) |
 | srm | bedroom_108sqft | This 108 Sq Ft Bedroom Fits Everything | public EP-01 -JxU41f9kpc |
-| srm | loft_85sqft_stair_drawers | 85 Sq Ft Room: Every Step Is a Drawer | rejalashtirilgan 12-dek 21:00 Toshkent |
+| srm | loft_85sqft_stair_drawers | 85 Sq Ft Room: Every Step Is a Drawer | almashtirildi 2026-12-12: EP-01 ga o'xshash, private qoldi (4qLpgdpXTFs), o'rniga EP-02b |

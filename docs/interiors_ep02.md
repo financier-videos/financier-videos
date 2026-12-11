@@ -1,3 +1,16 @@
+# EP-02b (QAYTA YASALGAN, 2026-12-12) — "His 85 Sq Ft Room Was a Mess. Then We Built Up"
+Sabab: birinchi EP-02 dup_check da FAIL (4 ta yozuv, vaqt to'ri, 28 s, ranglar EP-01 bilan bir xil). Xona va hisob-kitob o'sha (pastdagi jadval), ko'rinish butunlay boshqa:
+- Ochilish: tepadan reja ko'rinishi, tartibsiz OLDIN holati (polda matras, qutilar, kiyim ilgichi, deraza oldida stol) + eshikda odam; "HE GETS 85 SQ FT" / "BED ON THE FLOOR. BOXES EVERYWHERE." / "TIME TO BUILD UP".
+- Ranglar: terrakota choyshab va stul, yong'oq rang yog'och, och pol, to'q ko'k gilam, olive/osmon/qum/olxo'ri kiyimlar, fon to'q binafsha (EP-01: yashil, och yog'och, to'q yashil fon).
+- Ritm: 5 qadam (EP-01: 9), 30.0 s, yozuvlar pastki uchdan birda, chapga tekislangan, "STEP n OF 5"; hisoblagich yo'q.
+- Kamera: tepadan reja, g'arbdan, sharqdan past burchak, eshikdan ko'z balandligida; oxirida odam yangi stolda o'tiradi.
+- Oxiri: OLDIN | KEYIN yonma-yon (bir xil kamera) + "101 CU FT OF STORAGE" + "WOULD YOU LIVE HERE?" (EP-01: "WHAT WOULD YOU FIT").
+- Ovoz: o'z sfx to'plami (pluck notalari + yengil ritm), EP-01/02 dagi chime/thud yo'q.
+Fayl: `interiors/interiors_ep02b_85sqft_before_after.mp4`. Skriptlar: `engine/interiors/build_ep02b.py` (bpy 5.3.1 headless Workbench), `post_ep02b.py`.
+Sarlavha: `His 85 Sq Ft Room Was a Mess. Then We Built Up`
+Tavsif: `His 85 sq ft (7.9 m²) room: a mattress on the floor, boxes everywhere, a desk blocking the window. Building up gives a loft bed, stairs made of drawers, a ceiling-high closet and a desk under the bed: 101 cu ft of storage and 67% of the floor free. Would you live here? 3D visualisation, for ideas only. #smallroom #loftbed #roomdesign #shorts`
+
+---
 # INTERYER EP-02 — "85 Sq Ft Room: Every Step Is a Drawer" (7.9 m², 2.4 × 3.3 × 2.7 m) — skill: small-space-architect
 
 Brief (odatiy holat): bitta talaba/o'smir; uxlash, ish stoli, kiyim. Eshik janub devorda (x 1.5–2.3), deraza shimol devorda (x 1.05–1.70, tokcha 0.9).

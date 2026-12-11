@@ -140,6 +140,8 @@ def main():
     a = ap.parse_args()
     res = {"fail": [], "warn": [], "info": []}
     cat = catalog(a.channel)
+    # almashtirilgan (hech qachon public bo'lmagan) qatorlar bilan solishtirilmaydi
+    cat = [r for r in cat if not r["state"].lower().startswith("almashtirildi")]
     if a.title:  # o'zi (hali public bo'lmagan, katalogga oldindan yozilgan qatori) bilan solishtirilmaydi
         cat = [r for r in cat if not (r["title"].lower() == a.title.lower() and not r["state"].startswith("public"))]
     if a.topic:
