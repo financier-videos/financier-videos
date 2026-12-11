@@ -331,3 +331,13 @@ To'liq: `docs/analysis_2026-12-11_openings.md`; kadrlar `docs/looks_samples/open
 8 ta Financier videosi bir xil ochiladi (sarlavha bloki + stok fon + bir xil Buck) → SK-11: 13 ko'rish, 67% o'tkazib yuborgan. Rocco ochilishlari ham o'zaro o'xshash (0.54–0.70).
 Dvigatel: (1) birinchi 2 s da sarlavha bloki yo'q; (2) Buck/Rocco har videoda boshqa joy/plan/harakatda; (3) 1-kadr = sahna (personaj + buyum + harakat), stok fon emas; (4) 5 videoda ochilish turi takrorlanmaydi.
 Gate: qc_gate `19_opening_sameness` (engine/opening_check.py) ≥ 0.60 = FAIL. Shu o'tmaguncha yangi video yuklanmaydi — kun bo'sh qolsa, bo'sh qoladi.
+
+
+## BUYURTMA 14 — YO'NALISH O'ZGARDI (2026-12-12 00:00, Shohjahon ruxsati: "o'zing bilganingdek qil"; BUYURTMA 12–13 ning "kuniga 1 ta" qismini BEKOR qiladi)
+Sabab: 4 kanal, 5 format, birortasi lenta sinovidan o'tmagan (Financier 30 videodan eng yaxshisi 1,108; 28 kunda +4 obunachi).
+1. FINANCIER: kundalik chiqarish TO'XTADI. Stok fon + Buck + fakt formatida yangi video yasalmaydi va yuklanmaydi. Navbatdagi rejalashtirilgan postlar chiqmasin. Kanal o'chirilmaydi.
+2. ROCCO: haftasiga 2 ta, FAQAT "firibgar yozadi → Rocco anqovlik qiladi" shakli; 1-kadr = firibgarning aniq jumlasi (docs/visual_hook.md); qc 19_opening_sameness o'tishi shart. Boshqa Rocco formatlari to'xtaydi.
+3. TOP CERTIFIED IDIOTS: muzlatildi (pullik generator kerak; qaror yo'q).
+4. ASOSIY SINOV — INTERYER (kichkina xonalar): 5 ta video, Blender'da, chat (Trade) yasaydi; spets `docs/interiors_ep01.md`, format `docs/format_interiors.md`, skill `docs/skills/small-space-architect.md`. Kod/vazifa sessiyasidan kerak: tayyor mp4 ga ovoz (ElevenLabs, VO matni spetsda) — chat faylni `interiors/` ga qo'yadi va shu yerga yozadi.
+5. O'lchov: har video Studio "qoldi %". 5 videodan keyin ≥ 65% bo'lmasa format yopiladi.
+6. Yangi qoida/gate yozilmaydi — faqat video va o'lchov.
