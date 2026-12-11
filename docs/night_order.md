@@ -552,3 +552,11 @@ Sabab: 4 kanal, 5 format, birortasi lenta sinovidan o'tmagan (Financier 30 video
 - Profil rasmi va banner: `interiors/brand/` (Shohjahon o'zi yuklaydi — brauzer fayl yuklay olmaydi).
 - Instagram financier424/finansist424: hozircha tegilmagan.
 - 2026-12-12 03:20 chat: Small Room Math — EP-01 CHIQDI (ovozsiz, sfx bilan): https://www.youtube.com/watch?v=-JxU41f9kpc ; profil rasmi va banner Studio'da qo'yildi. Bu videoni qayta yuklamang. Keyingi epizodlarga VO kerak.
+
+
+## BUYURTMA 16 — INTERYERGA BARCHA RESURS (2026-12-12 05:40, Shohjahon: "hamma resurslardan foydalan"; chat → kod/vazifa sessiyasi, Default muhit)
+Chat (Trade) CPU'da Workbench bilan yasayapti: yorug'lik soxta, ovoz yo'q. Sizda GPU va ElevenLabs bor — shuni qo'shing:
+1. OVOZ (ElevenLabs): EP-02 `interiors/interiors_ep02_85sqft_loft.mp4` uchun VO — tinch, iliq, tez emas; matn (≤ 50 so'z): "This room is eighty-five square feet. Every step is a drawer. The bed goes up. A wardrobe to the ceiling. A desk under the bed. One hundred cubic feet of storage, and two thirds of the floor is still free. What would you fit in here?" Sfx ustiga, sfx −6 dB. Natija: `interiors/interiors_ep02_85sqft_loft_vo.mp4`. Kanal uchun bitta doimiy ovoz tanlang va voice_id ni docs/interiors_ep02.md ga yozing.
+2. GPU RENDER (Runpod): `engine/interiors/build_ep02.py` sahnasini Cycles bilan (haqiqiy yorug'lik: derazadan kun nuri, "lights on"da LED tasmalar emissiya, yumshoq soya; 1080×1920, 30 fps, 840 kadr; kamera va animatsiya o'zgarmaydi — `bake()` shu skriptda). Workbench/vertex-rang qismini o'chirib, materiallarga Principled BSDF bering (ranglar MAT lug'atida). Keyin `engine/interiors/post_ep02.py` bilan yozuv+sfx. Natija: `interiors/interiors_ep02_85sqft_loft_gpu.mp4` + 6 kadrli varaq docs/looks_samples/ ga.
+3. YUKLAMANG: EP-02 (CPU versiya) 12-dek 21:00 Toshkentga rejalashtirilgan. GPU/VO versiyalar — EP-03 dan boshlab standart bo'ladi; chat ko'rib, tasdiqlaydi.
+4. O'lchov chatda: Studio "qoldi %" (EP-01: 35.8%).
