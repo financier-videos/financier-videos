@@ -1,4 +1,4 @@
-# BUYURTMA 17 — Certified Idiots: JONLI amerikalik ovoz sinovi (2026-12-12, eng ustuvor)
+# BUYURTMA 17 — Certified Idiots: JONLI amerikalik ovoz sinovi (2026-12-12, eng ustuvor) — HOLAT: BAJARILDI 2026-12-11 22:15Z (vazifa sessiyasi)
 
 Shohjahon EP-01 ovozini rad etdi: "AI ekanligi bilinmasin, haqiqiy odamdek, hazilkash amerikalik, amerikaliklarga yoqimli ovoz".
 Brian + eleven_multilingual_v2 endi ISHLATILMAYDI.
@@ -20,6 +20,11 @@ Brian + eleven_multilingual_v2 endi ISHLATILMAYDI.
 4. Fayllar: `work/certified/voice_test/<nom>_<voice_id>.mp3` + `work/certified/voice_test/README.md` (har ovoz: nomi, id, manba, model, davomiyligi, qisqa izoh).
 5. Agar 1 ta sinov ovozi ham yaratilmasa, sababi natijaga yozilsin. Hech narsa jim o'tkazib yuborilmasin.
 6. Boshqa Certified Idiots ovozlarini HALI qayta qilmang: Shohjahon ovozni tanlagach, BUYURTMA 18 keladi.
+
+## NATIJA (17) — 2026-12-11 22:15Z
+- Model eleven_v3 MAVJUD va ishlatildi (stability 0.35, similarity 0.80). 9/9 sinov yaratildi: `work/certified/voice_test/` + README.md (id, manba, davomiylik 24.5–32.9 s, ASR 0.93–1.00, LUFS).
+- Standart: Chris, Will, Roger, Eric, Liam. Library (qo'shildi, 'CI test <ism>'): Arthur sfJopaWaOtauCD3HKX6Q (Casual Conversational American, 160M belgi/yil), Mike vDchjyOZZytffNeZXfZK (Podcast Host), Matt Q1QcmfZPmFDVUWmzASdy (Dramatic Radio Podcast Host), Witty McGee R9RZPy40Zzy1wNxrgQpj (Snarky & Warm Podcast Host). 'comedian' qidiruvi 0 natija; 'funny storyteller' — faqat keksa personaj ovozi, olinmadi.
+- Ovoz slotlari 15/30; kredit ~57K→~61K/131K. Boshqa CI ovozlari qayta qilinmadi — BUYURTMA 18 kutilmoqda (Shohjahon tanlaydi).
 
 ---
 

@@ -47,3 +47,6 @@ Tuzilishi: 0–2 s tayyor xona → mebel uchib chiqib ketadi → bo'sh xona; 2�
 Storyboarddan farqi: hookda "uyum tushadi" o'rniga "tayyor xona bo'shaydi"; "lights on"da faqat LED tasmalar paydo bo'ladi (Workbench haqiqiy yorug'likni hisoblamaydi).
 hook_check: luma 0.42, 1-soniya harakati 0.10 (PASS chegarada), WARN — tepadagi ikki yozuv kartasi.
 KOD/VAZIFA UCHUN: (1) VO (matn yuqorida, ≤55 so'z) ElevenLabs bilan — sfx ustiga, sfx −6 dB; (2) yuklash uchun kanal hali YO'Q — Shohjahon ochadi.
+
+## VO TAYYOR (2026-12-11 22:15Z, vazifa sessiyasi) — `interiors/interiors_ep01_108sqft_bedroom_vo.mp4`
+ElevenLabs George JBFqnCBsd6RMkjVDRZzb, eleven_multilingual_v2; 9 ibora kadrga moslab joylandi (0.05 hook, 2.6/4.4 karavot, 6.3 tokcha, 9.0 shkaf, 12.0 stol, 17.0 osma shkaf, 22.9 pol, 26.1 savol); sfx −6 dB ostida; −14.3 LUFS, peak −1.3 dBFS; voice_check 1.00. Matndan farq: "Sixty percent" → "Sixty-one percent" (ekrandagi "61%" va tavsif bilan bir xil bo'lsin). EP-01 ovozsiz versiyasi allaqachon chiqqan (-JxU41f9kpc) — bu fayl QAYTA YUKLANMADI.
