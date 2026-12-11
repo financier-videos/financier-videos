@@ -8,6 +8,7 @@ environment's network settings (done 2026-11-21).
                                             [--channel <id>] [--privacy public] [--draft]
   python3 -I engine/buffer_post.py list            # scheduled posts of the organization
   python3 -I engine/buffer_post.py delete <postId>
+  Certified Idiots (own Buffer account): add  --key-env BUFFER_CI_API_KEY --org auto --channel <id> --category 23 --ai
 
 Limits (Buffer free): 3 channels, 10 scheduled posts per channel at a time; the free plan appends #PoweredByBuffer
 to the caption; no custom Shorts thumbnail. YouTube category 27 = Education. Rocco is an original cartoon -> not
@@ -20,8 +21,11 @@ ORG = "6b01941140458756ad9d2f17"          # "My organization"
 ROCCO = "6b01953dece6dfde5f442367"        # YouTube: Red Flag Rocco
 
 
+KEY_ENV = "BUFFER_API_KEY"   # --key-env BUFFER_CI_API_KEY -> Certified Idiots' own Buffer account (2026-12-11)
+
+
 def gql(query, variables=None):
-    key = os.environ.get("BUFFER_API_KEY") or sys.exit("BUFFER_API_KEY not set")
+    key = os.environ.get(KEY_ENV) or sys.exit(KEY_ENV + " not set")
     body = json.dumps({"query": query, "variables": variables or {}})
     r = subprocess.run(["curl", "-sS", "--max-time", "60", API, "-H", "Content-Type: application/json",
                         "-H", "Authorization: Bearer " + key, "--data-binary", "@-"], input=body.encode(),
@@ -32,11 +36,21 @@ def gql(query, variables=None):
 
 
 def main():
+    global KEY_ENV, ORG
     ap = argparse.ArgumentParser(); ap.add_argument("cmd"); ap.add_argument("arg", nargs="?")
     ap.add_argument("--video"); ap.add_argument("--title"); ap.add_argument("--text"); ap.add_argument("--at")
     ap.add_argument("--channel", default=ROCCO); ap.add_argument("--privacy", default="public")
     ap.add_argument("--draft", action="store_true")
+    ap.add_argument("--key-env", default="BUFFER_API_KEY"); ap.add_argument("--org", default=ORG,
+                    help="organization id, or 'auto' = first organization of the key's account")
+    ap.add_argument("--category", default="27"); ap.add_argument("--ai", action="store_true",
+                    help="declare altered/synthetic content (isAiGenerated)")
     a = ap.parse_args()
+    KEY_ENV = a.key_env
+    if a.org == "auto":
+        ORG = gql("query{account{organizations{id name}}}")["account"]["organizations"][0]["id"]
+    else:
+        ORG = a.org
     if a.cmd == "channels":
         print(json.dumps(gql("query($o:OrganizationId!){channels(input:{organizationId:$o}){id name service}}", {"o": ORG}), indent=1))
     elif a.cmd == "list":
@@ -57,8 +71,8 @@ def main():
         inp = {"channelId": a.channel, "text": text, "schedulingType": "automatic", "mode": "customScheduled",
                "dueAt": a.at, "needsApproval": False, "saveToDraft": bool(a.draft),
                "assets": [{"video": {"url": a.video}}],
-               "metadata": {"youtube": {"title": a.title, "privacy": a.privacy, "categoryId": "27",
-                                        "madeForKids": False, "isAiGenerated": False, "notifySubscribers": True}}}
+               "metadata": {"youtube": {"title": a.title, "privacy": a.privacy, "categoryId": a.category,
+                                        "madeForKids": False, "isAiGenerated": bool(a.ai), "notifySubscribers": True}}}
         q = ("mutation($i:CreatePostInput!){createPost(input:$i){__typename "
              "... on PostActionSuccess{post{id status dueAt}} ... on InvalidInputError{message} "
              "... on LimitReachedError{message} ... on UnexpectedError{message} ... on RestProxyError{message} "
