@@ -12,7 +12,7 @@ SHOSHILINCH: EP-01 birinchi. U 12-dek 10:00 ET (15:00Z) ga rejalashtirilgan — 
 - Format: mp3 44.1 kHz 128 kbps. Iloji bo'lsa `/with-timestamps` endpoint bilan — so'z vaqtlari JSON ni ham saqla (render subtitrlarni aniqroq qo'yadi).
 
 ## Qo'shimcha tekshiruv (faqat hisobot, hech narsa o'zgartirma)
-- `python3 -I engine/buffer_post.py channels` → kanallar ro'yxati (nomi, servis, id). @CertifiedIdiots40 ulanganmi?
+- Buffer (Certified Idiots'ning O'Z akkaunti, kalit env BUFFER_CI_API_KEY): `python3 -I engine/buffer_post.py channels --key-env BUFFER_CI_API_KEY --org auto` → kanallar (nomi, servis, id) va organization id. @CertifiedIdiots40 YouTube ko'rinishi kerak. `--org auto` xato bersa, Buffer GraphQL'da account→organizations so'rovini to'g'rilab, id ni yoz. Rocco kaliti (BUFFER_API_KEY) ga TEGMA.
 - Gemini: env `Gemini_API_Key` (yoki GEMINI_API_KEY), host generativelanguage.googleapis.com ochildi (2026-12-11 21:00Z). Modellar ro'yxati + bitta 9:16 rasm sinovi ("a smug cartoon emu wearing a WWI army helmet saluting, 3D animated film style, vertical 9:16, no text") → `work/certified/test/gemini_test.png`. Xato bo'lsa — aniq matnini yoz.
 - Natijalarni NATIJA (16) ga yoz.
 
