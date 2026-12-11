@@ -11,6 +11,11 @@ SHOSHILINCH: EP-01 birinchi. U 12-dek 10:00 ET (15:00Z) ga rejalashtirilgan — 
 - ElevenLabs: model eleven_multilingual_v2 (yoki v3 bo'lsa v3), stability ~0.40, similarity ~0.80, style ~0.35, speaker boost on. Ovozni tanlab, voice_id ni shu faylga yoz va hamma epizodda shuni ishlat.
 - Format: mp3 44.1 kHz 128 kbps. Iloji bo'lsa `/with-timestamps` endpoint bilan — so'z vaqtlari JSON ni ham saqla (render subtitrlarni aniqroq qo'yadi).
 
+## Qo'shimcha tekshiruv (faqat hisobot, hech narsa o'zgartirma)
+- `python3 -I engine/buffer_post.py channels` → kanallar ro'yxati (nomi, servis, id). @CertifiedIdiots40 ulanganmi?
+- Gemini: env `Gemini_API_Key` (yoki GEMINI_API_KEY), host generativelanguage.googleapis.com ochildi (2026-12-11 21:00Z). Modellar ro'yxati + bitta 9:16 rasm sinovi ("a smug cartoon emu wearing a WWI army helmet saluting, 3D animated film style, vertical 9:16, no text") → `work/certified/test/gemini_test.png`. Xato bo'lsa — aniq matnini yoz.
+- Natijalarni NATIJA (16) ga yoz.
+
 ## Fayllar
 - Ovoz: `work/certified/voice/<nom>.mp3`; vaqtlar: `work/certified/voice/<nom>.timestamps.json`.
 - QC: davomiylikni yoz; 70–95 s oralig'ida bo'lsin; kesilgan so'z yo'q (oxirgi so'z "Subscribe" yoki "Netflix" va h.k. eshitilsin).
