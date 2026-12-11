@@ -232,3 +232,8 @@ IG Reel: SK-5 Dgk6EKEBonG (financier424), RC-27 Dgk6FKVPVFP (redfrocco), AI belg
 ### 2026-12-06 C (vazifa, 18:3xZ)
 KO'RISH: ma'lumot yo'q — vidIQ 4 kr (video_stats/user_videos 5 kr; renewal 21-dek). SK-6 3_IPdvxNYfA 13:00Z public (post_list completed). SK-4 72 soatlik va SK-5/RC-27/SK-6 24 soatlik raqamlar ochiq — Shohjahon Studio skrinshoti yoki kredit kerak.
 IG Reel: SK-6 Dgne6LVgc09 (financier424, AI belgisi). post_list 5–13-dek: 1 completed, failed 0.
+
+## Small Room Math (sobiq Financier kanali) — interyer sinovi
+| Sana (Toshkent) | Video | Yoshi | Ko'rish | Lenta | Qoldi % | Ketdi % | Layk | Izoh |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-12 02:33 | EP-01 108 sq ft (-JxU41f9kpc) | 72 daq | 168 (oxirgi 60 daq: 119) | 107 | 35.8 | 64.2 | 4 | O'rtacha ko'rish ≈ 6 s. Ko'rish tezligi Financier'nikidan yuqori, lekin ochilish ushlamayapti → EP-02 ochilishi harakatga almashtirildi |

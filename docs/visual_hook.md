@@ -82,3 +82,7 @@ Ochilgan videolar qayta chiqarilmaydi; qoida shu kundan boshlab har yangi videog
 - Mashina o'lchamaydigan qism (rasm da'voni isbotlaydimi, savol tug'diradimi) — 5 kadrlik varaq (`--sheet`) bilan ko'z bilan: "ovozsiz, yozuvsiz to'xtarmidim?"
 - Natija o'lchovi: YouTube Studio → Shorts → "Viewed vs Swiped Away". Har video uchun docs/results ga yoziladi; maqsad — kanalning oldingi o'rtachasidan yuqori, etalon 70%+.
 - Sinov: haftasiga 3 ta juftlik (bir mavzu, ikki xil vizual hook turi) — qaysi tur yutganini growth_log ga.
+
+## OLTIN QOIDA (Shohjahon, 2026-12-12): "Odamlarga qanday yoqishi kerak?"
+Har bir tanlov (mavzu, 1-kadr, yozuv, tovush, uzunlik) shu savol bilan tekshiriladi; qoida/gate emas, tomoshabin ko'zi bilan. Javobi yo'q bo'lsa — video chiqmaydi.
+Interyer uchun birinchi dalil: EP-01 (tayyor xona + katta yozuv kartalari bilan ochilgan) — 64% o'tkazib yuborgan. EP-02: 1-kadrda eng yoqimli harakatning o'zi (tortmalar otilib chiqadi), yozuv bitta va kichik.
