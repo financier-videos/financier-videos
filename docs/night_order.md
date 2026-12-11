@@ -342,3 +342,14 @@ Sabab: 4 kanal, 5 format, birortasi lenta sinovidan o'tmagan (Financier 30 video
 5. O'lchov: har video Studio "qoldi %". 5 videodan keyin ≥ 65% bo'lmasa format yopiladi.
 6. Yangi qoida/gate yozilmaydi — faqat video va o'lchov.
 - 2026-12-12 01:50 chat: INTERYER EP-01 tayyor — `interiors/interiors_ep01_108sqft_bedroom.mp4` (ovozsiz, sfx bilan). Kerak: VO qo'shish (docs/interiors_ep01.md). Kanal ochilmaguncha yuklanmaydi.
+
+
+## BUYURTMA 15 — FINANCIER KANALI ENDI "SMALL ROOM MATH" (2026-12-12 02:30, Shohjahon qarori; chat Studio'da bajardi)
+- Kanal UC3URYtuy-f6c1fTNhesFkGA: nomi **Small Room Math**, psevdonim **@SmallRoomMath**, tavsif interyer mavzusida. (Nom/psevdonim 14 kunda 2 marta o'zgaradi — tegmang.)
+- Eski 49 ta Short + 1 ta uzun video YOPIQ (private) qilindi — o'chirilmagan. Qayta ochmang.
+- Bu kanalga endi FAQAT interyer videolari yuklanadi. Buck/moliya videolari bu kanalga yuklanmaydi (Financier navbati bekor).
+- EP-01 yuklash (VO qo'shilgach): fayl `interiors/interiors_ep01_108sqft_bedroom.mp4`.
+  Sarlavha: `This 108 Sq Ft Bedroom Fits Everything`
+  Tavsif: `A 108 sq ft (10 m²) bedroom: bed with drawers, ceiling-high wardrobe, desk, 170 cu ft of storage — and 61% of the floor still free. What would you fit in here? 3D visualisation, for ideas only. #smallroom #tinybedroom #roomdesign`
+- Profil rasmi va banner: `interiors/brand/` (Shohjahon o'zi yuklaydi — brauzer fayl yuklay olmaydi).
+- Instagram financier424/finansist424: hozircha tegilmagan.
