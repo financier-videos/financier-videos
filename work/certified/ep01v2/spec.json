@@ -1,0 +1,227 @@
+{
+ "frames_dir": "/tmp/ep01v2/frames",
+ "vo": "/tmp/ep01v2/vo.wav",
+ "sil": "/tmp/ep01v2/sil.txt",
+ "case": "CASE #001",
+ "score": "8.9",
+ "title": "THE EMU WAR",
+ "out": "/tmp/ep01v2/ep01_emu_war_v2.mp4",
+ "keywords": [
+  "emus",
+  "emu",
+  "birds",
+  "bird",
+  "war",
+  "jams",
+  "won",
+  "medals",
+  "truck",
+  "undefeated",
+  "jealous",
+  "idiot",
+  "netflix",
+  "subscribe",
+  "rematch"
+ ],
+ "board": [
+  [
+   "THE EMU WAR",
+   "8.9"
+  ],
+  [
+   "???",
+   "?"
+  ],
+  [
+   "???",
+   "?"
+  ],
+  [
+   "???",
+   "?"
+  ],
+  [
+   "???",
+   "?"
+  ]
+ ],
+ "script": "In nineteen thirty-two, Australia declared war. On birds. Spoiler: the birds won. Meet the enemy. The emu. Six feet tall, fifty kilos, and zero respect for you. Twenty thousand of them march into the wheat fields of Western Australia. The farmers say: we know what to do. Send machine guns. So the army sends Major Meredith. Two machine guns. Ten thousand bullets. The plan: line up, aim, home by lunch. Day one. The emus see the guns... and split up. In every direction. Like they read the manual. Two days later, the perfect ambush. A thousand birds walk right up to the gun. Fire! Twelve birds down. Then the gun jams. New plan: put the gun on a truck. Emus run fifty kilometres an hour. The truck does not. Neither does the aim. After one week, the army retreats. The newspapers call it the Emu War. A politician asks if the emus get medals. And then? The government sends him back. Round two. Final score: about ten bullets per bird. The Major's report: these birds could face machine guns like tanks. He wasn't mocking them. He was jealous. The emus? Still there. Undefeated. Certified. Eight point nine. Who's the bigger idiot: the Major who brought machine guns to a bird fight, or the government that sent him back for a rematch? Comments. The Hall of Idiots has nine empty seats. Subscribe. Next case: the company that laughed at Netflix.",
+ "shots": [
+  [
+   "In nineteen thirty-two, Australia declared war.",
+   "g_salute_1.jpg",
+   "in"
+  ],
+  [
+   "On birds.",
+   "ci_ep01_01.png",
+   "in"
+  ],
+  [
+   "Spoiler: the birds won.",
+   "ci_ep01_19.png",
+   "up"
+  ],
+  [
+   "Meet the enemy.",
+   "ci_ep01_03.png",
+   "out"
+  ],
+  [
+   "Six feet tall,",
+   "ci_ep01_02.png",
+   "in"
+  ],
+  [
+   "and zero respect for you.",
+   "ci_ep01_04.png",
+   "in"
+  ],
+  [
+   "Twenty thousand of them",
+   "ci_ep01_18.png",
+   "left"
+  ],
+  [
+   "The farmers say:",
+   "ci_ep01_06.png",
+   "in"
+  ],
+  [
+   "Send machine guns.",
+   "ci_ep01_08.png",
+   "right"
+  ],
+  [
+   "So the army sends Major Meredith.",
+   "ci_ep01_00.png",
+   "in"
+  ],
+  [
+   "The plan:",
+   "ci_ep01_07.png",
+   "in"
+  ],
+  [
+   "Day one.",
+   "ci_ep01_10.png",
+   "in"
+  ],
+  [
+   "and split up.",
+   "ci_ep01_11.png",
+   "left"
+  ],
+  [
+   "In every direction.",
+   "g_council_1.jpg",
+   "in"
+  ],
+  [
+   "Like they read the manual.",
+   "g_manual_1.jpg",
+   "in"
+  ],
+  [
+   "Two days later,",
+   "ci_ep01_12.png",
+   "in"
+  ],
+  [
+   "A thousand birds walk",
+   "ci_ep01_13.png",
+   "in"
+  ],
+  [
+   "Then the gun jams.",
+   "ci_ep01_14.png",
+   "in"
+  ],
+  [
+   "New plan:",
+   "ci_ep01_16.png",
+   "right"
+  ],
+  [
+   "Emus run fifty",
+   "g_truck_1.jpg",
+   "in"
+  ],
+  [
+   "Neither does the aim.",
+   "g_truck_2.jpg",
+   "out"
+  ],
+  [
+   "After one week,",
+   "ci_ep01_15.png",
+   "in"
+  ],
+  [
+   "The newspapers call it",
+   "ci_ep01_17.png",
+   "in"
+  ],
+  [
+   "A politician asks",
+   "g_medal_1.jpg",
+   "up"
+  ],
+  [
+   "And then?",
+   "g_office_2.jpg",
+   "in"
+  ],
+  [
+   "Round two.",
+   "g_office_1.jpg",
+   "in"
+  ],
+  [
+   "Final score:",
+   "g_bullets_1.jpg",
+   "in"
+  ],
+  [
+   "The Major's report:",
+   "g_jealous_2.jpg",
+   "in"
+  ],
+  [
+   "He wasn't mocking them.",
+   "g_jealous_1.jpg",
+   "in"
+  ],
+  [
+   "The emus? Still there.",
+   "g_sunglasses_1.jpg",
+   "in"
+  ],
+  [
+   "Undefeated.",
+   "g_sunglasses_2.jpg",
+   "out"
+  ],
+  [
+   "Certified. Eight point nine.",
+   "ci_ep01_07.png",
+   "stamp"
+  ],
+  [
+   "Who's the bigger idiot:",
+   "g_office_1.jpg",
+   "in"
+  ],
+  [
+   "or the government",
+   "g_office_2.jpg",
+   "in"
+  ],
+  [
+   "The Hall of Idiots",
+   "g_salute_2.jpg",
+   "board"
+  ]
+ ],
+ "anchors": {}
+}
