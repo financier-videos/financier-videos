@@ -353,3 +353,4 @@ Sabab: 4 kanal, 5 format, birortasi lenta sinovidan o'tmagan (Financier 30 video
   Tavsif: `A 108 sq ft (10 m²) bedroom: bed with drawers, ceiling-high wardrobe, desk, 170 cu ft of storage — and 61% of the floor still free. What would you fit in here? 3D visualisation, for ideas only. #smallroom #tinybedroom #roomdesign`
 - Profil rasmi va banner: `interiors/brand/` (Shohjahon o'zi yuklaydi — brauzer fayl yuklay olmaydi).
 - Instagram financier424/finansist424: hozircha tegilmagan.
+- 2026-12-12 03:20 chat: Small Room Math — EP-01 CHIQDI (ovozsiz, sfx bilan): https://www.youtube.com/watch?v=-JxU41f9kpc ; profil rasmi va banner Studio'da qo'yildi. Bu videoni qayta yuklamang. Keyingi epizodlarga VO kerak.
