@@ -1,4 +1,4 @@
-# BUYURTMA 18 — Certified Idiots EP-01 v3 TO'LIQ OVOZ (2026-12-12 04:55Z, eng ustuvor)
+# BUYURTMA 22 (avval 18 edi, bajarilmagan) — Certified Idiots EP-01 v3 TO'LIQ OVOZ (2026-12-12 10:55Z). 19–21 ni BEKOR QILMAYDI, ular bilan PARALLEL bajarilsin. Taxminan 4K belgi, 5 daqiqalik ish
 Tanlov (chat sessiyasi, BUYURTMA 17 sinovidan): 2 finalist, A/B uchun.
 - A: Witty McGee R9RZPy40Zzy1wNxrgQpj ("Snarky & Warm Podcast Host"): uslubga eng mos, eng tez.
 - B: Arthur sfJopaWaOtauCD3HKX6Q ("Casual Conversational American", library #1).
@@ -6,7 +6,7 @@ Vazifa:
 1. `work/certified/ep01v3/script_v3.txt` ni har ikkala ovoz bilan `eleven_v3` da ovozlashtiring (matnni o'zgartirmang). stability 0.35, similarity 0.80.
 2. Fayllar: `work/certified/ep01v3/vo_A_witty.mp3`, `work/certified/ep01v3/vo_B_arthur.mp3`. `/with-timestamps` ishlasa, `.timestamps.json` ham saqlansin (so'z vaqtlari).
 3. Uzunlik 80–100 s bo'lsin. 100 s dan oshsa, speed 1.08 bilan qayta yarating. ASR (engine/voice_check.py) ≥0.93 bo'lsin.
-4. Natijani shu yerga NATIJA (18) qilib yozing. Ovozlarni o'chirmang: qolgan 7 ta 'CI test' ovozi slotlardan o'chirilishi mumkin.
+4. Natijani shu yerga NATIJA (22) qilib yozing. Ovozlarni o'chirmang: qolgan 7 ta 'CI test' ovozi slotlardan o'chirilishi mumkin.
 
 ---
 
