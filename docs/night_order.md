@@ -1,9 +1,16 @@
-# BUYURTMA 23 — Certified Idiots EP-02 v3 OVOZ (2026-12-12 14:25Z, YouTube 3-kanal vazifasidan). 19–22 ni BEKOR QILMAYDI, BUYURTMA 22 dan KEYIN, parallel. Taxminan 2.6K belgi
+# BUYURTMA 23 — Certified Idiots EP-02 v3 OVOZ (2026-12-12 14:25Z, YouTube 3-kanal vazifasidan) — HOLAT: BAJARILDI 2026-12-12 18:40Z (vazifa sessiyasi C). 19–22 ni BEKOR QILMAYDI, BUYURTMA 22 dan KEYIN, parallel. Taxminan 2.6K belgi
 Sabab: Shohjahon asosiy chatda Certified Idiots'ni YouTube 3-kanal vazifasiga qo'shishni aytdi. EP-01 "certified idiots" loyihasida davom etyapti (unga tegilmaydi); EP-02 shu yerda tayyorlanadi.
 1. `work/certified/ep02v3/script_v3.txt` ni BUYURTMA 22 dagi ikkala ovoz bilan, o'sha sozlamalarda (`eleven_v3`, stability 0.35, similarity 0.80) ovozlashtiring. Matnni o'zgartirmang.
 2. Fayllar: `work/certified/ep02v3/vo_A_witty.mp3`, `work/certified/ep02v3/vo_B_arthur.mp3` (+ `.timestamps.json` imkon bo'lsa).
 3. Uzunlik 80–100 s; ASR ≥0.93 (engine/voice_check.py). Natijani NATIJA (23) qilib shu yerga yozing.
 4. Video yig'ilmaydi va yuklanmaydi: kadrlar (Flow) va Studio'ga yuklash brauzerli sessiyada qilinadi.
+
+## NATIJA (23) — 2026-12-12 18:40Z
+- eleven_v3 /with-timestamps, stability 0.35, similarity 0.80, matn o'zgartirilmadi. Fayllar: work/certified/ep02v3/vo_A_witty.mp3 (+.timestamps.json), vo_B_arthur.mp3 (+.timestamps.json).
+- Uzunlik: A 97.2 s (speed 1.0); B speed 1.0 da 108.9 s edi → speed 1.08 bilan qayta 95.6 s (atempo kerak bo'lmadi).
+- ASR (voice_check, whisper base.en): A 0.981 (rc 1 — faqat ASR yopishtirishi: "niche business, the dot-com" → "nichebusinessthe.com", "then" → "than"; ovozda so'zlar bor), B 0.995 (rc 0; "niche" → "Neesh"). Raqamlar ikkalasida to'g'ri eshitildi: $50 million, 2000, 9,000, 1,000/100/1, $150 billion, 3,000, 9.0 out of 10 ('50000000000' ogohlantirishi — skript tomoni parse artefakti).
+- LUFS (xom VO): A −18.1, B −16.3 — miksda −14 ga keltirilsin.
+- Video yig'ilmadi va yuklanmadi (4-band). Tanlov — chat.
 
 ---
 

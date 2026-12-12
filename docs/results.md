@@ -237,3 +237,6 @@ IG Reel: SK-6 Dgne6LVgc09 (financier424, AI belgisi). post_list 5–13-dek: 1 co
 | Sana (Toshkent) | Video | Yoshi | Ko'rish | Lenta | Qoldi % | Ketdi % | Layk | Izoh |
 |---|---|---|---|---|---|---|---|---|
 | 2026-12-12 02:33 | EP-01 108 sq ft (-JxU41f9kpc) | 72 daq | 168 (oxirgi 60 daq: 119) | 107 | 35.8 | 64.2 | 4 | O'rtacha ko'rish ≈ 6 s. Ko'rish tezligi Financier'nikidan yuqori, lekin ochilish ushlamayapti → EP-02 ochilishi harakatga almashtirildi |
+
+### 2026-12-12 C (vazifa, 18:4xZ)
+KO'RISH: ma'lumot yo'q — statistika faqat Studio orqali (BUYURTMA 21), vazifada brauzer yo'q. SRM EP-02b (suJ1JnDH-Yw) 21:00 da chiqdi — 48 soatlik "qoldi %" 14-dek 21:00 dan keyin Studio'da. Rocco RC-33 yuklanmagan.
