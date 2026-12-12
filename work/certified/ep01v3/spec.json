@@ -1,0 +1,271 @@
+{
+ "frames_dir": "/tmp/ep01v3/frames",
+ "vo": "/tmp/ep01v3/vo.wav",
+ "sil": "/tmp/ep01v3/sil.txt",
+ "case": "CASE #001",
+ "score": "8.9",
+ "title": "THE EMU WAR",
+ "out": "/tmp/ep01v3/ep01_emu_war_v3.mp4",
+ "hook_text": "2 MACHINE GUNS\nvs 20,000 EMUS",
+ "hook_end": 2.6,
+ "keywords": [
+  "emus",
+  "emu",
+  "birds",
+  "bird",
+  "war",
+  "jams",
+  "machine",
+  "guns",
+  "truck",
+  "twelve",
+  "medals",
+  "worse",
+  "idiot",
+  "netflix",
+  "subscribe",
+  "rematch",
+  "genius"
+ ],
+ "board": [
+  [
+   "THE EMU WAR",
+   "8.9"
+  ],
+  [
+   "???",
+   "?"
+  ],
+  [
+   "???",
+   "?"
+  ],
+  [
+   "???",
+   "?"
+  ],
+  [
+   "???",
+   "?"
+  ]
+ ],
+ "script": "Australia lost a war. To birds. Imagine you're Major Meredith. It's 1932. Twenty thousand emus are eating your farmers' wheat. Your plan? Machine guns. Two machine guns. Ten thousand bullets. Versus a bird that runs fifty kilometers an hour. What could possibly go wrong? Day one. You open fire. The emus split into tiny little groups and just... leave. Like they rehearsed it. So you bolt a machine gun onto a truck. Genius. Except the road is so bumpy your gunner can't hit a thing. And the emus? They outrun the truck. Oh, but it gets worse. Your gun jams. After about twelve birds. Twelve. Back home, a politician asks if anyone's getting medals for this. You're recalled. Humiliated. And then... they send you back. Round two. Final score: nine thousand, eight hundred and sixty bullets. Nine hundred and eighty-six birds. That's ten bullets... per emu. And you? You publicly praise the enemy. Quote: if we had a division with the bullet-carrying capacity of these birds, it would face any army in the world. The emus are still there. Doing great, by the way. Major Meredith, welcome to the Hall of Idiots. Eight point nine out of ten. Certified. Okay, you decide. Bigger idiot: the Major who brought machine guns to a bird fight, or the government that sent him back for a rematch? Next case: the guy who laughed Netflix out of his office. The Hall of Idiots has empty seats. Subscribe.",
+ "shots": [
+  [
+   "Australia lost a war.",
+   "g_salute_2.jpg",
+   "in"
+  ],
+  [
+   "To birds.",
+   "ci_ep01_19.png",
+   "punch"
+  ],
+  [
+   "Imagine you're Major Meredith.",
+   "ci_ep01_07.png",
+   "in"
+  ],
+  [
+   "It's 1932.",
+   "ci_ep01_00.png",
+   "out"
+  ],
+  [
+   "Twenty thousand emus",
+   "ci_ep01_06.png",
+   "left"
+  ],
+  [
+   "Your plan?",
+   "ci_ep01_12.png",
+   "in"
+  ],
+  [
+   "Machine guns.",
+   "ci_ep01_10.png",
+   "punch"
+  ],
+  [
+   "Two machine guns.",
+   "ci_ep01_08.png",
+   "in"
+  ],
+  [
+   "Ten thousand bullets.",
+   "g_bullets_1.jpg",
+   "up"
+  ],
+  [
+   "Versus a bird",
+   "ci_ep01_11.png",
+   "right"
+  ],
+  [
+   "What could possibly go wrong?",
+   "ci_ep01_03.png",
+   "in"
+  ],
+  [
+   "Day one.",
+   "ci_ep01_13.png",
+   "up"
+  ],
+  [
+   "You open fire.",
+   "ci_ep01_10.png",
+   "punch"
+  ],
+  [
+   "The emus split",
+   "ci_ep01_09.png",
+   "left"
+  ],
+  [
+   "Like they rehearsed it.",
+   "g_manual_1.jpg",
+   "in"
+  ],
+  [
+   "So you bolt",
+   "g_truck_1.jpg",
+   "right"
+  ],
+  [
+   "Genius.",
+   "ci_ep01_07.png",
+   "punch"
+  ],
+  [
+   "Except the road",
+   "g_truck_2.jpg",
+   "left"
+  ],
+  [
+   "And the emus?",
+   "ci_ep01_16.png",
+   "in"
+  ],
+  [
+   "They outrun the truck.",
+   "ci_ep01_02.png",
+   "out"
+  ],
+  [
+   "Oh, but it gets worse.",
+   "ci_ep01_05.png",
+   "punch"
+  ],
+  [
+   "Your gun jams.",
+   "ci_ep01_14.png",
+   "in"
+  ],
+  [
+   "After about twelve birds.",
+   "ci_ep01_15.png",
+   "out"
+  ],
+  [
+   "Twelve.",
+   "ci_ep01_04.png",
+   "punch"
+  ],
+  [
+   "Back home,",
+   "g_office_1.jpg",
+   "in"
+  ],
+  [
+   "You're recalled.",
+   "g_office_2.jpg",
+   "in"
+  ],
+  [
+   "Humiliated.",
+   "ci_ep01_17.png",
+   "out"
+  ],
+  [
+   "And then...",
+   "g_council_1.jpg",
+   "in"
+  ],
+  [
+   "Round two.",
+   "g_council_2.jpg",
+   "punch"
+  ],
+  [
+   "Final score:",
+   "g_bullets_2.jpg",
+   "up"
+  ],
+  [
+   "Nine hundred and eighty-six birds.",
+   "ci_ep01_18.png",
+   "in"
+  ],
+  [
+   "That's ten bullets...",
+   "g_bullets_1.jpg",
+   "punch"
+  ],
+  [
+   "And you?",
+   "g_jealous_1.jpg",
+   "in"
+  ],
+  [
+   "Quote:",
+   "g_jealous_2.jpg",
+   "in"
+  ],
+  [
+   "The emus are still there.",
+   "g_sunglasses_1.jpg",
+   "in"
+  ],
+  [
+   "Doing great,",
+   "g_sunglasses_2.jpg",
+   "out"
+  ],
+  [
+   "Major Meredith, welcome",
+   "g_medal_1.jpg",
+   "in"
+  ],
+  [
+   "Eight point nine",
+   "ci_ep01_14.png",
+   "stamp"
+  ],
+  [
+   "Okay, you decide.",
+   "g_salute_1.jpg",
+   "in"
+  ],
+  [
+   "Bigger idiot:",
+   "ci_ep01_08.png",
+   "in"
+  ],
+  [
+   "or the government",
+   "g_office_2.jpg",
+   "in"
+  ],
+  [
+   "Next case:",
+   "g_office_1.jpg",
+   "in"
+  ],
+  [
+   "The Hall of Idiots",
+   "g_salute_2.jpg",
+   "board"
+  ]
+ ],
+ "anchors": {}
+}

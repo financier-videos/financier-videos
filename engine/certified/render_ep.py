@@ -153,7 +153,7 @@ for n in range(len(shots)):
 # split long shots into two sub-shots (punch-in) to keep ~1.5 s rhythm
 final = []
 for st, img, fx, en in shots:
-    if en - st > 2.6 and fx not in ("board", "stamp"):
+    if en - st > 2.6 and fx not in ("board", "stamp", "punch"):
         mid = st + (en - st) / 2
         final.append([st, img, fx, mid, 0])
         final.append([mid, img, fx, en, 1])
@@ -187,6 +187,9 @@ def frame_bg(t, sh):
     if part == 1:  # punch-in second half
         z0, z1 = z0 + 0.12, z1 + 0.12
     z = z0 + (z1 - z0) * p
+    if fx == "punch":
+        a = min(1, (t - st) / 0.3)
+        z = 1.30 - 0.22 * (1 - (1 - a) ** 3) + 0.04 * p
     cw, ch = im.width / (1.18 * z) * 1.0, im.height / (1.18 * z)
     cw, ch = W * im.width / (W * 1.18) / z, H * im.height / (H * 1.18) / z
     cx, cy = im.width / 2, im.height / 2
@@ -199,6 +202,10 @@ def frame_bg(t, sh):
         cy += (im.height - ch) / 2 * 0.8 * (0.5 - p)
     if part == 1:
         cy -= ch * 0.06
+    if fx == "punch" and t - st < 0.25:
+        k = (0.25 - (t - st)) / 0.25
+        cx += math.sin(t * 90) * 18 * k
+        cy += math.cos(t * 77) * 14 * k
     box = (cx - cw / 2, cy - ch / 2, cx + cw / 2, cy + ch / 2)
     return im.resize((W, H), Image.BILINEAR, box=box)
 
@@ -258,6 +265,22 @@ def draw_tag(img):
     tw = F_TAG.getlength(txt)
     d.rounded_rectangle((60, 170, 60 + tw + 44, 236), 18, fill=(200, 25, 25))
     d.text((82, 178), txt, font=F_TAG, fill=WHITE)
+
+def draw_hook(img, t):
+    ht = spec.get("hook_text")
+    if not ht or t > spec.get("hook_end", 2.8):
+        return
+    k = min(1, t / 0.18)
+    sc = 1.6 - 0.6 * (1 - (1 - k) ** 3)
+    f = ImageFont.truetype(FONTS + "ArchivoBlack-Regular.ttf", int(104 * sc))
+    d = ImageDraw.Draw(img)
+    y = 300
+    for ln in ht.split("\n"):
+        tw = f.getlength(ln)
+        pad = 28
+        d.rounded_rectangle(((W - tw) / 2 - pad, y - 10, (W + tw) / 2 + pad, y + f.size + 22), 20, fill=(255, 212, 40))
+        d.text(((W - tw) / 2, y), ln, font=f, fill=(20, 10, 0))
+        y += f.size + 46
 
 # ---------- stamp + board
 def draw_stamp(img, age):
@@ -338,7 +361,9 @@ for fi in range(nframes):
             draw_stamp(img, t - stamp_t + 0.05)
         else:
             draw_caption(img, t)
-        draw_tag(img)
+        draw_hook(img, t)
+        if t > spec.get("hook_end", 2.8):
+            draw_tag(img)
     # flash on cut
     if cuts and t - cuts[-1] < 0.05 and fi > 0:
         img = ImageEnhance.Brightness(img).enhance(1.12)
@@ -361,6 +386,12 @@ noise = rng.standard_normal(L)
 whoosh = np.convolve(noise, np.ones(40) / 40, "same") * np.sin(np.pi * tt) ** 2
 for c in cuts[1:]:
     add(whoosh, max(0, c - 0.12), 0.05)
+Lp = int(0.3 * sr)
+tp = np.arange(Lp) / sr
+boom = np.sin(2 * np.pi * 55 * tp) * np.exp(-tp * 11) + rng.standard_normal(Lp) * np.exp(-tp * 60) * 0.4
+for sh in final:
+    if sh[2] == "punch" and sh[4] == 0:
+        add(boom, sh[0], 0.45)
 if stamp_t:
     Lt = int(0.35 * sr)
     tt2 = np.arange(Lt) / sr
