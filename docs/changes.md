@@ -291,3 +291,4 @@ Ishlab chiqaruvchi (vazifa/chat): HAR render va HAR post oldidan `git pull --reb
 | 2026-12-12 19:55 | chat (certified idiots, reelztema tadqiqoti) | @reelztema 17 reel tahlili: docs/research/2026-12-12_reelztema.md; lessons.md ga 3, dont_do.md ga 2 band (Hamma kanallar) | QAYTA RENDER: YO'Q |
 | 2026-12-12 20:05 | chat (certified idiots, tadqiqot) | @tony.shev.ai + @tema.na.lyam tahlili: docs/research/2026-12-12_tony_shev_ai_tema_na_lyam.md; lessons.md ga 3, dont_do.md ga 1 band | QAYTA RENDER: YO'Q |
 | 2026-12-12 20:15 | chat (certified idiots, tadqiqot) | @solditallornothing + @gologan_ai tahlili: docs/research/2026-12-12_solditallornothing_gologan_ai.md; lessons +1, dont_do +1 | QAYTA RENDER: YO'Q |
+| 2026-12-13 02:30 | chat (tadqiqot) | Transkriptlar boshlandi: docs/research/transcripts/arthur_mature.md (7/7) + docs/research/knowledge_base.md (bilim bazasi); lessons +1 (dofamin halqasi) | QAYTA RENDER: YO'Q |
