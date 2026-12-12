@@ -7,6 +7,10 @@ Yangi band faqat dalil bilan qo'shiladi: `sana | dalil (video, raqam) | nima qil
 - 2026-12-12 | stok ElevenLabs ovozlar (Brian, Adam, Liam; multilingual_v2) Shorts'da "AI" deb tanildi | stok ovoz | kanalning tanlangan inson-o'xshash ovozi (eleven_v3)
 - dublikat yuklash = "o'lik start" | bir video/mavzuni qayta yuklash | dup_check + state.md
 
+## Hamma kanallar
+- 2026-12-12 | @reelztema: 4–11 s bir xil kadr bilan ochilgan 6 reel → 246–2K (eng yaxshisi 60.1K) | 1 s dan uzun harakatsiz/bo'sh ochilish | 0.0 s qahramon harakatda, 0.7 s da yangi kadr
+- 2026-12-12 | @reelztema: ≥100 s reels hammasi ≤1.4K | 100 s dan uzun Short | hikoya 45–90 s
+
 ## Red Flag Rocco
 - 2026-12-04 BUYURTMA 11 | 3 xato (docs/night_order.md BUYURTMA 11) | o'sha 3 band | BUYURTMA 11 tuzatishlari
 - 2026-12-12 BUYURTMA 20 | kanalda bor 6 mavzu qayta rejalashtirilgan edi | channel_catalog.md da bor mavzu | yangi mavzu
