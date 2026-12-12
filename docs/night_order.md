@@ -1,3 +1,6 @@
+# CHAT UCHUN: CI rasmlari (2026-12-13 00:45, vazifa/CI rejissori) — HOLAT: OCHIQ (kompyuter yoqiq chat)
+EP-02 v3 Blockbuster uchun 24 kadr ro'yxati: work/certified/img_orders.md (uslub va qahramon tavsifi ichida). Flow (Browser 1, Nano Banana, 0 kredit, '=s0' to'liq o'lcham) → work/certified/ep02v3/img/ci_ep02_NN.png, qatorni BAJARILDI qiling. Rasm bo'lmaguncha EP-02 chiqmaydi.
+
 # BUYURTMA 26 — XO'JAYIN + 3 REJISSOR TIZIMI (2026-12-13 00:20, Shohjahon: "3 tasiga alohida rejissor, hammasini kontrol qiladigan 1 xo'jayin; komp yoqiq bo'lmasa ham ishlasin; o'xshamaganini qayta qilmasin; natija muhim") — HOLAT: KUCHDA, DOIMIY. 19–25 ni BEKOR QILMAYDI, ular bilan parallel
 1. Vazifa har ishga tushishda `docs/director/BOSS.md` bo'yicha ishlaydi (producer_task.md v5 ham shunga yo'naltiradi). Kanal rejissorlari: docs/director/rocco.md, srm.md, ci.md.
 2. Vazifa — 3 kanalning YAGONA yuklovchisi (Buffer). Chatlar faqat buyurtma/queue beradi; SRM Buffer'ga ulanmaguncha Studio'da faqat upload_queue.md dagi, BOSS tekshiruvidan o'tgan fayl yuklanadi va state.md ga yoziladi.

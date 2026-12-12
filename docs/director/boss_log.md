@@ -1,2 +1,6 @@
 # XO'JAYIN JURNALI — har video bahosi va haftalik maqsad tekshiruvi
 `sana | kanal | video | savollar 1..10 | hukm | sabab`
+| 2026-12-13 00:45 | rocco | RC-33 toll_text_no_car | 1✓(harakat 0.12, matn ≤7 so'z, 0-kadr firibgar jumlasi) 2✓(10.5 s) 3✓ 4✓(ASR 0.92 dialog, $6.99 to'g'ri, −14.6) 5✓ 6✓(dup WARN, katalogda toll yo'q) 7✓ 8✓ tuzatildi(sarlavhaga #shorts, heshteg #redflagrocco birinchi, himoya qadami+manba) 9✓ 10✓ | CHIQSIN | Buffer 13-dek 20:00Z; bashorat: Rocco median, qoldi ~70% (10 s meme) |
+| 2026-12-13 00:45 | srm | EP-04 cut office/guest | 1✗→✓(harakat 0.08 <0.10 → boshidan 0.5 s kesildi, 0.17) 2✓ 3✓ 4✓ N/A ovoz yo'q, o'z sfx; −15.8→−14.7 LUFS 5✓ 6✓(dup FAIL faqat o'zining chiqmagan asl renderiga — almashtiradi) 7✓ 8✓(5 heshteg, kanal brendi birinchi) 9✓ 10✓ | CHIQSIN | Buffer 14-dek 16:00Z; gipoteza: harakatli ochilish + ≤30 s → qoldi ≥45% (EP-02b 18.7%) |
+| 2026-12-13 00:45 | srm | EP-05 cut dog | 1✓(0.12) 2✓ 3✓ 4✓ −15.4→−14.6 5✓ 6✓(o'z asl renderi) 7✓ 8✓ 9✓ 10✓ | CHIQSIN | Buffer 15-dek 16:00Z |
+| 2026-12-13 00:45 | srm | EP-03 cut, EP-06 cut | 4: EP-03 −16.0→−14.6 tuzatildi; EP-06 −14.5 ✓ | KUTADI | 4qLpgdpXTFs qoldi % (14-dek) ko'rilgach — ochilish uslubi tasdiqlansa Buffer |
