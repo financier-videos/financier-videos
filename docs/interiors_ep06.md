@@ -24,7 +24,7 @@ Sinov o'zgaruvchisi: "orzu" hikoyasi + yorug'lik payoff (pardali burchak, LED yo
 - Pol bo'shligi: xona 6.96 m². OLDIN band: karavot 2.00 + shkaf 0.45 + komod 0.40 + stol 0.50 + javon 0.24 + o'yinchoq qutisi 0.25 + puf 0.36 + stul 0.12 + qutilar 0.32 + kir savat 0.12 = 4.76 m² → bo'sh 32%. KEYIN band: alkov 2.00 + javon 0.40 + shkaf 0.55 + o'tirg'ich 0.48 = 3.43 m² (stol osma) → bo'sh 51%.
 - Ko'prik shkaflar va osma stol devor tuzilmasiga mahkamlanadi; LED va rozetkalar — elektrik va mahalliy qoidalar.
 
-## Video rejasi (~50 s, 1080×1920)
+## Video rejasi (37.3 s, 1080×1920; har 3 s da yangi qadam, EP-05 ritmidan farqli)
 Hook 0–3.5 s: tartibsiz xona + bola + ayiqcha; "75 SQ FT." / "SHE WANTS A NOOK." (6 so'z).
 Qadamlar: 1/5 THE BED GOES INTO AN ALCOVE · 2/5 A BOOKCASE MAKES THE WALL · 3/5 CABINETS BRIDGE OVER THE BED · 4/5 THE CLOSET SLIDES: NO DOOR SWING · 5/5 THE TOY BOX IS A SEAT.
 Hikoya: 4 PM: HOMEWORK (stol) · 8 PM: THE CURTAIN CLOSES... · ...AND THE NOOK LIGHTS UP (LED, xona iliq va xiraroq) · TEDDY GETS A SHELF TOO.
