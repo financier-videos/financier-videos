@@ -9,6 +9,7 @@ Yangi band faqat dalil bilan qo'shiladi: `sana | dalil (video, raqam) | nima qil
 
 ## Hamma kanallar
 - 2026-12-12 | @reelztema: 4–11 s bir xil kadr bilan ochilgan 6 reel → 246–2K (eng yaxshisi 60.1K) | 1 s dan uzun harakatsiz/bo'sh ochilish | 0.0 s qahramon harakatda, 0.7 s da yangi kadr
+- 2026-12-12 | @tony.shev.ai/@tema.na.lyam: mavhum yoki sirli hook ('buni yolg'iz qil', 'milliarderlar nega...') 630–2.9K | sirli/mavhum 1-gap | 1-gapda aniq raqam, garov yoki kundalik narsa
 - 2026-12-12 | @reelztema: ≥100 s reels hammasi ≤1.4K | 100 s dan uzun Short | hikoya 45–90 s
 
 ## Red Flag Rocco
