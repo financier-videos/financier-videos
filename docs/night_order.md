@@ -638,3 +638,9 @@ Chat (Trade) CPU'da Workbench bilan yasayapti: yorug'lik soxta, ovoz yo'q. Sizda
 2. GPU RENDER (Runpod): `engine/interiors/build_ep02.py` sahnasini Cycles bilan (haqiqiy yorug'lik: derazadan kun nuri, "lights on"da LED tasmalar emissiya, yumshoq soya; 1080×1920, 30 fps, 840 kadr; kamera va animatsiya o'zgarmaydi — `bake()` shu skriptda). Workbench/vertex-rang qismini o'chirib, materiallarga Principled BSDF bering (ranglar MAT lug'atida). Keyin `engine/interiors/post_ep02.py` bilan yozuv+sfx. Natija: `interiors/interiors_ep02_85sqft_loft_gpu.mp4` + 6 kadrli varaq docs/looks_samples/ ga.
 3. YUKLAMANG: EP-02 (CPU versiya) 12-dek 21:00 Toshkentga rejalashtirilgan. GPU/VO versiyalar — EP-03 dan boshlab standart bo'ladi; chat ko'rib, tasdiqlaydi.
 4. O'lchov chatda: Studio "qoldi %" (EP-01: 35.8%).
+
+
+## BUYURTMA 24 — REPO TOZALASH (2026-12-13 00:00, Shohjahon: "eski chiqib bo'lgan videolarni o'chirvor"; chat Trade)
+- Repo ildizidan yopilgan Financier kanalining 67 ta videosi (buck_*, sana bilan boshlanadiganlar; 3.2 GB) va `work/buck/` (0.7 GB) OLIB TASHLANDI. YouTube'dagi videolarga tegilmadi (ular yopiq holatda turibdi). Git tarixida qolgan — kerak bo'lsa `git show <commit>:<fayl>`.
+- Rocco videolari (41 ta, 1.4 GB) QOLDIRILDI: `engine/dup_check.py` yangi videoni shular bilan solishtiradi.
+- BUNDAN KEYIN: tayyor video repoga faqat chiqquncha kerak bo'lsa qo'yiladi (queue/ yoki interiors/), chiqqandan keyin 5 tadan ortig'i o'chiriladi; oraliq render fayllari (work/) gitga qo'shilmaydi. Repo 19 GB — pull/push bir necha daqiqa olyapti.
