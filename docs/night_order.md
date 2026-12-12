@@ -1,3 +1,12 @@
+# BUYURTMA 23 — Certified Idiots EP-02 v3 OVOZ (2026-12-12 14:25Z, YouTube 3-kanal vazifasidan). 19–22 ni BEKOR QILMAYDI, BUYURTMA 22 dan KEYIN, parallel. Taxminan 2.6K belgi
+Sabab: Shohjahon asosiy chatda Certified Idiots'ni YouTube 3-kanal vazifasiga qo'shishni aytdi. EP-01 "certified idiots" loyihasida davom etyapti (unga tegilmaydi); EP-02 shu yerda tayyorlanadi.
+1. `work/certified/ep02v3/script_v3.txt` ni BUYURTMA 22 dagi ikkala ovoz bilan, o'sha sozlamalarda (`eleven_v3`, stability 0.35, similarity 0.80) ovozlashtiring. Matnni o'zgartirmang.
+2. Fayllar: `work/certified/ep02v3/vo_A_witty.mp3`, `work/certified/ep02v3/vo_B_arthur.mp3` (+ `.timestamps.json` imkon bo'lsa).
+3. Uzunlik 80–100 s; ASR ≥0.93 (engine/voice_check.py). Natijani NATIJA (23) qilib shu yerga yozing.
+4. Video yig'ilmaydi va yuklanmaydi: kadrlar (Flow) va Studio'ga yuklash brauzerli sessiyada qilinadi.
+
+---
+
 # BUYURTMA 22 (avval 18 edi) — Certified Idiots EP-01 v3 TO'LIQ OVOZ (2026-12-12 10:55Z) — HOLAT: BAJARILDI 2026-12-12 14:25Z (vazifa sessiyasi). 19–21 ni BEKOR QILMAYDI, ular bilan PARALLEL bajarilsin. Taxminan 4K belgi, 5 daqiqalik ish
 Tanlov (chat sessiyasi, BUYURTMA 17 sinovidan): 2 finalist, A/B uchun.
 - A: Witty McGee R9RZPy40Zzy1wNxrgQpj ("Snarky & Warm Podcast Host"): uslubga eng mos, eng tez.

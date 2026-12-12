@@ -1,0 +1,10 @@
+Sources (description): Newsweek fact check 2021 ($50M offer in 2000, declined; last store Bend, Oregon). Fortune 2023-04-14 ("niche business", "dot-com hysteria is completely overblown"; 9,000 stores; Netflix value over $150B). Late-fee revenue: widely reported ~$800M in 2000 (Fortune). No living person is named. Score is our opinion.
+Hook candidates (gate: 6+, 3 archetypes):
+1 [shock-number] Someone offered you Netflix. For fifty million dollars. You laughed.   <- pick
+2 [question] Would you pay fifty million for Netflix? Blockbuster said no.
+3 [second-person] You could have owned Netflix. You laughed instead.
+4 [contrast] 9,000 stores. One left. Here's the meeting that did it.
+5 [question] What's the most expensive laugh in business history?
+6 [object] This red envelope cost Blockbuster everything.
+A/B: #1 (statement) vs #2 (question), per ci_hook_audit_2026-12-12.
+Muted first 3 s: on-screen text "$50M FOR NETFLIX? / 'NO THANKS'".
