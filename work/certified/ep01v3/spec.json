@@ -267,5 +267,6 @@
    "board"
   ]
  ],
- "anchors": {}
+ "anchors": {},
+ "hook_y": 130
 }

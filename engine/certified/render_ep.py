@@ -242,7 +242,10 @@ def draw_caption(img, t):
     total = sum(widths) + space * (len(toks) - 1)
     lines = [list(range(len(toks)))]
     if total > W - 140:
-        lines = [list(range(len(toks) - 1)), [len(toks) - 1]]
+        half = (len(toks) + 1) // 2 if len(toks) > 2 else len(toks) - 1
+        if len(toks) - half == 1 and len(toks[-1]) <= 3:
+            half = len(toks) - 2
+        lines = [list(range(half)), list(range(half, len(toks)))]
     d = ImageDraw.Draw(img)
     y = int(H * (0.80 if board_on else 0.69))
     for ln in lines:
@@ -272,9 +275,13 @@ def draw_hook(img, t):
         return
     k = min(1, t / 0.18)
     sc = 1.6 - 0.6 * (1 - (1 - k) ** 3)
-    f = ImageFont.truetype(FONTS + "ArchivoBlack-Regular.ttf", int(104 * sc))
+    base = 104
+    fm = ImageFont.truetype(FONTS + "ArchivoBlack-Regular.ttf", base)
+    longest = max(fm.getlength(l) for l in ht.split("\n"))
+    base = min(base, int(base * (W - 160) / longest))
+    f = ImageFont.truetype(FONTS + "ArchivoBlack-Regular.ttf", int(base * sc))
     d = ImageDraw.Draw(img)
-    y = 300
+    y = spec.get("hook_y", 300)
     for ln in ht.split("\n"):
         tw = f.getlength(ln)
         pad = 28
