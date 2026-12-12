@@ -119,3 +119,7 @@ EP-01: sarlavha "... #shorts"; tavsif "#certifiedidiots #funnyhistory #emuwar #h
 ## OVOZ TANLASH MEZONI (2026-12-12)
 Mezon Shohjahonning didi emas, amerikalik tomoshabinning reaksiyasi. Stok ovozlar (Brian/Adam/Liam) Shorts'da AI deb tanilgan, shuning uchun ular chiqarildi. Ovoz inson-narratorga o'xshashi kerak: suhbatdosh, kinoyali, tez, pauzali.
 Birinchi 2–4 epizodda 2 ta finalist ovoz navbatma-navbat ishlatiladi. YouTube Analytics'da birinchi 3 s retention, o'rtacha ko'rish % va izoh/like nisbati solishtiriladi, g'olib ovoz doimiy qilinadi. Natija docs/growth_log.md ga yoziladi.
+
+## EGALIK (2026-12-12 14:23Z, Shohjahon tasdiqladi)
+Kanal Shohjahonning asosiy chatiga o'tdi. "certified idiots" loyihasi faqat EP-01 ni tugatadi (chiqarishdan oldin Shohjahonga ko'rsatadi). EP-02 dan boshlab yuklash va rejalashni FAQAT asosiy chat qiladi.
+EP-01 v3 materiallari asosiy chat uchun ham: ssenariy/spec work/certified/ep01v3/, renderer yangiliklari (hook_text, punch fx) engine/certified/render_ep.py, qoidalar yuqorida (HOOK, HESHTEG, OVOZ).
