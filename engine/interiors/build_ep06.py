@@ -1,7 +1,7 @@
 # Interiors EP-06 (75 sq ft room for a girl: alcove bed with drawers, floor-to-ceiling bookcase as the nook wall, bridge cabinets with LED and a curtain, sliding wardrobe, toy box seat, wall-hung desk) scene build + bake (Blender 5.3, Workbench). Usage: python build_ep06.py [test f1,f2,.. | still F out.jpg | seg A B out.mp4] [scale%]
 import bpy, bmesh, sys, math, os
 from mathutils import Vector, Matrix
-FPS=30; NF=1440
+FPS=30; NF=1000
 args=sys.argv[1:]
 bpy.ops.wm.read_factory_settings(use_empty=True)
 sc=bpy.context.scene
@@ -178,18 +178,18 @@ def u(f,a,b): return clamp((f-a)/float(b-a))
 def pulse(f,a,b,c,d): return sm(u(f,a,b))*(1-sm(u(f,c,d)))
 # (exit, enter, kind[, leave])
 # (exit, enter, kind[, leave])
-ST={'m_toys':(100,None,'x'),'m_laundry':(101,None,'x'),'m_boxes':(103,None,'x'),'m_bean':(105,None,'x'),'m_dress':(107,None,'x'),'m_desk':(109,None,'x'),'m_shelf':(111,None,'x'),'m_ward':(113,None,'x'),'m_bed':(116,None,'x'),
- 'girl':(118,1,'stay'),'bear0':(118,1,'stay'),
- 'alc':(None,128,'drop'),
- 'bkc':(None,272,'drop'),'books':(None,305,'pop'),
- 'brg':(None,412,'drop'),
- 'ward':(None,572,'drop'),
- 'tbox':(None,712,'drop'),
- 'rug':(None,852,'pop'),'wdesk':(None,858,'pop'),'chair':(None,866,'pop'),
- 'hw':(None,912,'win',1008),
- 'read':(None,1020,'win',1300),
- 'bear_end':(None,1206,'pop')}
-LEDON=1130
+ST={'m_toys':(80,None,'x'),'m_laundry':(81,None,'x'),'m_boxes':(83,None,'x'),'m_bean':(85,None,'x'),'m_dress':(87,None,'x'),'m_desk':(88,None,'x'),'m_shelf':(90,None,'x'),'m_ward':(92,None,'x'),'m_bed':(94,None,'x'),
+ 'girl':(96,1,'stay'),'bear0':(96,1,'stay'),
+ 'alc':(None,104,'drop'),
+ 'bkc':(None,206,'drop'),'books':(None,226,'pop'),
+ 'brg':(None,298,'drop'),
+ 'ward':(None,378,'drop'),
+ 'tbox':(None,470,'drop'),
+ 'rug':(None,564,'pop'),'wdesk':(None,568,'pop'),'chair':(None,574,'pop'),
+ 'hw':(None,610,'win',684),
+ 'read':(None,690,'win',884),
+ 'bear_end':(None,836,'pop')}
+LEDON=770
 ENT=17
 def gstate(name,f):
     ex,en,kind=ST[name][:3]; Z=Vector((0,0,0)); O=Vector((1,1,1))
@@ -211,21 +211,21 @@ def gstate(name,f):
         return Vector((0,0,2.8*max(e,0))),Vector((sq,sq,(1/sq)**2 if sq!=1 else 1))*min(1,t*6)
     if kind=='pop':
         s=max(0.001,back(u(f,en,en+12),2.4)); return Z,Vector((s,s,s))
-SUB=[(DR1,lambda f: Vector((0,-0.45*pulse(f,196,214,244,262),0))),
-     (DR2,lambda f: Vector((0,-0.45*pulse(f,204,222,248,264),0))),
-     (DOOR,lambda f: Vector((0,0.5*pulse(f,628,648,690,708),0)))]
-def lidopen(f): return pulse(f,750,770,800,822)
-def curtw(f): return 0.25+0.65*sm(u(f,1040,1090))
+SUB=[(DR1,lambda f: Vector((0,-0.45*pulse(f,148,164,184,198),0))),
+     (DR2,lambda f: Vector((0,-0.45*pulse(f,154,170,188,202),0))),
+     (DOOR,lambda f: Vector((0,0.5*pulse(f,408,424,446,460),0)))]
+def lidopen(f): return pulse(f,498,512,538,554)
+def curtw(f): return 0.25+0.65*sm(u(f,700,740))
 def camA(az,el,dist,tgt,lens):
     a,e=math.radians(az),math.radians(el); t=Vector(tgt); return (tuple(t+Vector((math.sin(a)*math.cos(e),-math.cos(a)*math.cos(e),math.sin(e)))*dist),tgt,lens)
 def mix(p,q,t): return (tuple(Vector(p[0]).lerp(Vector(q[0]),t)),tuple(Vector(p[1]).lerp(Vector(q[1]),t)),p[2]+(q[2]-p[2])*t)
 C=(1.2,1.45)
 HKa=camA(-30,58,6.0,(1.2,1.45,0.45),30); HKb=camA(-38,54,5.5,(1.2,1.45,0.5),30)
-S1a=camA(16,22,4.6,(1.0,2.35,0.4),28); S1b=camA(26,26,4.2,(1.0,2.35,0.4),28)
+S1a=camA(16,30,3.7,(1.0,2.3,0.35),28); S1b=camA(26,34,3.4,(1.0,2.3,0.35),28)
 S2a=camA(-62,14,3.6,(2.1,2.4,1.05),28); S2b=camA(-52,18,3.2,(2.1,2.4,1.1),28)
 S3a=camA(-4,8,3.4,(1.15,2.7,1.95),26); S3b=camA(6,12,3.0,(1.15,2.7,1.95),26)
 S4a=camA(-92,10,3.2,(2.0,1.4,1.1),26); S4b=camA(-80,14,2.9,(2.0,1.4,1.05),26)
-S5a=((0.85,1.6,1.45),(0.6,0.2,0.3),22); S5b=((0.8,1.35,1.3),(0.6,0.2,0.3),22)
+S5a=((0.8,1.3,1.65),(0.6,0.3,0.15),22); S5b=((0.75,1.15,1.5),(0.6,0.3,0.15),22)
 S6a=camA(34,56,5.6,(1.2,1.45,0.6),30); S6b=camA(22,62,5.3,(1.2,1.45,0.6),30)
 K1=((1.7,0.75,1.4),(0.35,1.55,0.8),20); K2=((1.65,0.95,1.3),(0.35,1.55,0.8),20)
 G1=((1.7,0.45,1.55),(0.9,2.35,0.8),22); G2=((1.6,0.75,1.45),(0.95,2.35,0.8),22)
@@ -234,18 +234,18 @@ B1=((0.55,1.6,1.55),(2.15,2.4,1.2),22); B2=((0.75,1.75,1.45),(2.15,2.4,1.2),22)
 TOP=camA(-6,80,6.6,(1.2,1.45,0.3),30); TOPb=camA(0,84,6.9,(1.2,1.45,0.3),30)
 def cam_at(f):
     if os.environ.get('CAMT'): return eval(os.environ['CAMT'])
-    if f<=124: return mix(HKa,HKb,sm(u(f,1,124)))
-    if f<=268: return mix(S1a,S1b,sm(u(f,125,268)))
-    if f<=405: return mix(S2a,S2b,sm(u(f,269,405)))
-    if f<=565: return mix(S3a,S3b,sm(u(f,406,565)))
-    if f<=705: return mix(S4a,S4b,sm(u(f,566,705)))
-    if f<=845: return mix(S5a,S5b,sm(u(f,706,845)))
-    if f<=905: return mix(S6a,S6b,sm(u(f,846,905)))
-    if f<=1014: return mix(K1,K2,sm(u(f,906,1014)))
-    if f<=1124: return mix(G1,G2,sm(u(f,1015,1124)))
-    if f<=1200: return mix(N1,N2,sm(u(f,1125,1200)))
-    if f<=1305: return mix(B1,B2,sm(u(f,1201,1305)))
-    return mix(TOP,TOPb,sm(u(f,1306,NF)))
+    if f<=100: return mix(HKa,HKb,sm(u(f,1,100)))
+    if f<=203: return mix(S1a,S1b,sm(u(f,101,203)))
+    if f<=295: return mix(S2a,S2b,sm(u(f,204,295)))
+    if f<=375: return mix(S3a,S3b,sm(u(f,296,375)))
+    if f<=467: return mix(S4a,S4b,sm(u(f,376,467)))
+    if f<=557: return mix(S5a,S5b,sm(u(f,468,557)))
+    if f<=606: return mix(S6a,S6b,sm(u(f,558,606)))
+    if f<=686: return mix(K1,K2,sm(u(f,607,686)))
+    if f<=766: return mix(G1,G2,sm(u(f,687,766)))
+    if f<=832: return mix(N1,N2,sm(u(f,767,832)))
+    if f<=890: return mix(B1,B2,sm(u(f,833,890)))
+    return mix(TOP,TOPb,sm(u(f,891,NF)))
 def hidden(f):
     h={'ceil'}; p=cam_at(f)[0]
     if p[1]<0: h|=set(SOUTH)

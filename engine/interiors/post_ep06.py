@@ -3,7 +3,7 @@
 # Usage: python post_ep06.py render.mp4 before.jpg after.jpg out.mp4 [stills f1,f2..]
 import sys, subprocess, numpy as np, cv2, wave, os
 from PIL import Image, ImageDraw, ImageFont
-W,H,FPS,NR,NF=1080,1920,30,1440,1590
+W,H,FPS,NR,NF=1080,1920,30,1000,1120
 FB='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 BLUE=(122,104,176,255); YEL=(242,214,168,255); COR=(178,66,88,255); NAVY=(54,40,62,255); WHITE=(255,255,255,255); INK=(29,35,50,255)
 def sticker(text,size,bg,fg=WHITE,tilt=0.0,pad=(36,22),maxw=980):
@@ -16,12 +16,12 @@ def sticker(text,size,bg,fg=WHITE,tilt=0.0,pad=(36,22),maxw=980):
     if tilt: im=im.rotate(tilt,resample=Image.BICUBIC,expand=True)
     return np.array(im)
 def pill(text): return sticker(text,50,NAVY,pad=(26,12))
-HOOK=[(1,112,sticker('75 SQ FT.',118,BLUE)),(1,112,sticker('SHE WANTS A NOOK.',86,COR))]
-CAPS=[(128,262,'THE BED GOES INTO AN ALCOVE','1/5',BLUE,WHITE),(272,402,'A BOOKCASE MAKES THE WALL','2/5',COR,WHITE),
-      (412,562,'CABINETS BRIDGE OVER THE BED','3/5',YEL,INK),(572,702,'THE CLOSET SLIDES: NO DOOR SWING','4/5',BLUE,WHITE),(712,842,'THE TOY BOX IS A SEAT','5/5',COR,WHITE),
-      (852,902,'ALL IN 75 SQ FT',None,YEL,INK),(912,1010,'4 PM: HOMEWORK',None,BLUE,WHITE),(1020,1120,'8 PM: THE CURTAIN CLOSES...',None,COR,WHITE),
-      (1130,1200,'...AND THE NOOK LIGHTS UP',None,YEL,INK),(1206,1300,'TEDDY GETS A SHELF TOO',None,COR,WHITE),
-      (1306,1440,'FLOOR FREE: 32% → 51%',None,YEL,INK)]
+HOOK=[(1,94,sticker('75 SQ FT.',118,BLUE)),(1,94,sticker('SHE WANTS A NOOK.',86,COR))]
+CAPS=[(104,200,'THE BED GOES INTO AN ALCOVE','1/5',BLUE,WHITE),(206,292,'A BOOKCASE MAKES THE WALL','2/5',COR,WHITE),
+      (298,372,'CABINETS BRIDGE OVER THE BED','3/5',YEL,INK),(378,464,'THE CLOSET SLIDES: NO DOOR SWING','4/5',BLUE,WHITE),(470,554,'THE TOY BOX IS A SEAT','5/5',COR,WHITE),
+      (560,604,'ALL IN 75 SQ FT',None,YEL,INK),(610,684,'4 PM: HOMEWORK',None,BLUE,WHITE),(690,762,'8 PM: THE CURTAIN CLOSES...',None,COR,WHITE),
+      (770,830,'...AND THE NOOK LIGHTS UP',None,YEL,INK),(836,886,'TEDDY GETS A SHELF TOO',None,COR,WHITE),
+      (892,1000,'FLOOR FREE: 32% → 51%',None,YEL,INK)]
 CAPI=[(a,b,sticker(t,66,bg,fg),pill(n) if n else None) for i,(a,b,t,n,bg,fg) in enumerate(CAPS)]
 LB=sticker('BEFORE',56,NAVY); LA=sticker('AFTER',56,COR); E2=sticker('WHAT WOULD YOU ADD?',86,YEL,INK)
 def put(fr,img,x,y,alpha=1.0,sc=1.0):
@@ -35,9 +35,15 @@ def popsc(f,a):  # sticker pop: 0.6 -> 1.08 -> 1.0 over 8 frames
 def centre(fr,img,cy,f,a,b,fade=5):
     s=popsc(f,a) if f>1 else 1.0; al=1 if f<b-fade else max(0,(b-f)/fade); w,h=img.shape[1]*s,img.shape[0]*s
     put(fr,img,(W-w)/2,cy-h/2,al,s)
+NG=None
 def overlay(fr,f):
-    k=sm((f-1126)/16.0)*(1-sm((f-1290)/16.0))
-    if k>0: fr[:]=np.clip(fr.astype(np.float32)*(1-k*np.array([0.46,0.40,0.28])),0,255).astype(np.uint8)   # 8 PM: warm, dimmer room (BGR)
+    k=sm((f-766)/14.0)*(1-sm((f-874)/14.0))
+    if k>0:   # 8 PM: room dims, warm glow around the nook (centre of frame)
+        global NG
+        if NG is None:
+            yy,xx=np.mgrid[0:H,0:W]; r=np.sqrt(((xx-540)/620.0)**2+((yy-1060)/760.0)**2); g=np.clip(1-r,0,1)**1.5
+            NG=(np.stack([0.50-0.32*g,0.44-0.30*g,0.34-0.30*g],2).astype(np.float32), (g[...,None]*np.array([6,34,58],np.float32)))
+        fr[:]=np.clip(fr.astype(np.float32)*(1-k*NG[0])+k*NG[1],0,255).astype(np.uint8)
     for i,(a,b,im) in enumerate(HOOK):
         if a<=f<=b: centre(fr,im,330 if i==0 else 330+HOOK[0][2].shape[0]/2+70,f,a if i==0 else 1,b)
     for a,b,ci,ni in CAPI:
@@ -95,17 +101,17 @@ def sfx(path):
     for i,f in enumerate(range(1,NF-10,10)): add(f,pluck(C[(i//2)%4]*(1 if i%16<8 else 1.335),0.35),0.14)   # light pluck bed every 1/3 s
     for f in range(1,NF-10,20): add(f,tap(),0.12)
     add(1,pluck(440,0.7),0.6); add(1,pluck(554.4,0.7),0.45); add(1,chime(1318.5),0.3); add(6,chime(1760),0.25)   # sound + chime at 0.0
-    for f in range(100,119,3): add(f,whoosh(0.3),0.3)
-    DROP=[128,272,412,572,712]; POP=[305,852,858,866,912,1020,1206]
+    for f in range(80,97,3): add(f,whoosh(0.3),0.3)
+    DROP=[104,206,298,378,470]; POP=[226,564,568,574,610,690,836]
     for f in DROP: add(f+12,thud(),0.5); add(f,whoosh(0.35),0.25)
     for f in POP: add(f,pop(),0.45)
-    for f in (196,244,750,800): add(f,knock(),0.45)
-    add(628,whoosh(0.5),0.35); add(690,whoosh(0.5),0.3); add(1040,whoosh(0.7),0.35)
-    for i,f in enumerate((1130,1134,1138,1142,1146)): add(f,chime([1318.5,1568,1760,2093,2637][i],1.2),0.3)
-    add(1208,chime(1568),0.3); add(1212,chime(2093),0.25)
+    for f in (148,184,498,538): add(f,knock(),0.45)
+    add(408,whoosh(0.5),0.35); add(446,whoosh(0.5),0.3); add(700,whoosh(0.7),0.35)
+    for i,f in enumerate((770,774,778,782,786)): add(f,chime([1318.5,1568,1760,2093,2637][i],1.2),0.3)
+    add(838,chime(1568),0.3); add(842,chime(2093),0.25)
     for i,(a,*_) in enumerate(CAPS): add(a+2,pluck(C[(i+1)%4]*2,0.3),0.35)
-    add(880,pluck(659.3,0.8),0.4); add(884,pluck(880,0.8),0.3)
-    add(1306,pluck(329.6,0.6),0.4); add(1310,pluck(440,0.6),0.4); add(1314,pluck(554.4,0.9),0.45)
+    add(564,pluck(659.3,0.8),0.4); add(568,pluck(880,0.8),0.3)
+    add(892,pluck(329.6,0.6),0.4); add(896,pluck(440,0.6),0.4); add(900,pluck(554.4,0.9),0.45)
     add(NR+1,whoosh(0.5),0.4); add(NR+26,pluck(659.3,0.5),0.5); add(NR+30,pluck(880,0.8),0.5); add(NR+40,chime(1760),0.3)
     out=np.tanh(out*0.9)*0.8; st=np.stack([out,out],1)
     with wave.open(path,'wb') as w: w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR); w.writeframes((st*32767).astype(np.int16).tobytes())

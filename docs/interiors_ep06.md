@@ -32,3 +32,4 @@ Oxiri: FLOOR FREE: 32% → 51%, OLDIN/KEYIN + "WHAT WOULD YOU ADD?", birinchi ka
 Ko'rinish EP-05 dan farqi: kechki iliq yorug'lik payoff, lavanda/olcha/krem ranglari, eshik sharqqa yaqin, deraza burchak ichida.
 Sarlavha (dup_check dan oldin): `She Asked for a Secret Reading Nook`
 Skriptlar: `engine/interiors/build_ep06.py`, `engine/interiors/post_ep06.py`.
+Tavsif: `A 75 sq ft (7 m²) room, and she wanted a secret reading nook. The bed moves into an alcove with drawers underneath, a floor-to-ceiling bookcase becomes the nook's wall, cabinets bridge over the bed with soft lights, the closet slides instead of swinging, and the toy box is a seat: half the floor stays free. What would you add? 3D visualisation, for ideas only. #smallroom #kidsroom #readingnook #tinybedroom #shorts`
