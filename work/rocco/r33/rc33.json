@@ -1,0 +1,125 @@
+{
+ "speed": 1.1,
+ "id": "RC-33",
+ "title": "Toll Scammer Texted a Guy With No Car",
+ "tail": 2.2,
+ "pause_before": {
+  "3": 0.5
+ },
+ "grade": "cool",
+ "hot": [
+  "TOLL",
+  "ROAD",
+  "BIKE",
+  "SIDEWALK"
+ ],
+ "lines": [
+  [
+   "S",
+   "[urgent] [fast] Unpaid toll, six ninety-nine! Pay now!"
+  ],
+  [
+   "R",
+   "[confused] Which road?"
+  ],
+  [
+   "S",
+   "[hesitant] ...Highway nine."
+  ],
+  [
+   "R",
+   "[deadpan] I ride a bike. On the sidewalk."
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "Pay",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 3,
+   "word": "sidewalk",
+   "name": "wahwah",
+   "gain": 0.35
+  }
+ ],
+ "sources": "FTC consumer alert (Jan 2025) 'Got a text about unpaid tolls? It's probably a scam': don't click links in unexpected toll texts; check your account on the toll agency's real website or phone number. Report at ReportFraud.ftc.gov. Dramatization: the texter is fictional.",
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "bright": 1.1,
+   "r_peek": true,
+   "s": "sly",
+   "r": "sideeye"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 0,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_rooftop.jpg",
+   "blur": 1,
+   "r": "sideeye"
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "bright": 1.1,
+   "s": "panic"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 2,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_rooftop.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 3,
+   "from": 0.55,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/bf_street_night.jpg",
+   "bright": 1.1,
+   "s": "angry"
+  }
+ ]
+}
