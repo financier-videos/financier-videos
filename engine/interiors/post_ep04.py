@@ -16,10 +16,10 @@ def sticker(text,size,bg,fg=WHITE,tilt=0.0,pad=(36,22),maxw=980):
     if tilt: im=im.rotate(tilt,resample=Image.BICUBIC,expand=True)
     return np.array(im)
 def pill(text): return sticker(text,50,NAVY,pad=(26,12))
-HOOK=[(1,112,sticker('89 SQ FT. ONE OFFICE.',104,BLUE,tilt=-3)),(1,112,sticker('MOM ARRIVES TONIGHT.',66,COR,tilt=2))]
+HOOK=[(1,112,sticker('89 SQ FT OFFICE.',104,BLUE,tilt=-3)),(1,112,sticker('MOM ARRIVES TONIGHT.',66,COR,tilt=2))]
 CAPS=[(128,262,'THE BED HIDES IN THE WALL','1/6',BLUE,WHITE),(272,372,'CABINETS ABOVE IT','2/6',COR,WHITE),
       (382,562,'A DESK UNDER THE WINDOW','3/6',YEL,INK),(572,722,'CLOSET WITH SLIDING DOORS','4/6',BLUE,WHITE),(732,862,'THIS SHELF BECOMES A NIGHTSTAND','5/6',COR,WHITE),
-      (872,988,'THE DOOR SLIDES INTO THE WALL','6/6',YEL,INK),(996,1040,'LIGHTS ON',None,BLUE,WHITE),(1046,1140,'9 AM: OFFICE',None,BLUE,WHITE),(1150,1250,'10 PM: GUEST ROOM',None,COR,WHITE),
+      (872,988,'THE DOOR SLIDES INTO THE WALL','6/6',YEL,INK),(996,1040,'WORK MODE: ON',None,BLUE,WHITE),(1046,1140,'9 AM: OFFICE',None,BLUE,WHITE),(1150,1250,'10 PM: GUEST ROOM',None,COR,WHITE),
       (1256,1308,'THE TEDDY KEEPS MOM COMPANY',None,YEL,INK),(1314,1370,'MORNING: BED BACK IN THE WALL',None,BLUE,WHITE),
       (1378,1470,'FLOOR FREE: 42% → 67%',None,YEL,INK)]
 CAPI=[(a,b,sticker(t,66,bg,fg,tilt=(-2.5 if i%2 else 2.0)),pill(n) if n else None) for i,(a,b,t,n,bg,fg) in enumerate(CAPS)]
@@ -59,6 +59,9 @@ def ending(f,BEF,AFT):
     fr=(AFT.astype(np.float32)*(1-t)+LAY.astype(np.float32)*t).astype(np.uint8)
     put(fr,LB,170,345,t); put(fr,LA,170,1125,t)
     if k>=22: centre(fr,E2,215,f,NR+22,NF+50)
+    if k>16:   # slow push-in on the end card so it never sits still (ritm: no static run over 3 s)
+        z=1+0.07*(k-16)/(NF-NR-16); cw,ch=int(W/z),int(H/z); x0,y0=(W-cw)//2,(H-ch)//2
+        fr=cv2.resize(fr[y0:y0+ch,x0:x0+cw],(W,H),interpolation=cv2.INTER_LINEAR)
     if k>NF-NR-10 and FIRST is not None:   # last 10 frames: dissolve back into frame 1 (loop)
         a=(k-(NF-NR-10))/10.0; fr[:]=(fr.astype(np.float32)*(1-a)+FIRST.astype(np.float32)*a).astype(np.uint8)
     return fr

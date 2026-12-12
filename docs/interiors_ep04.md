@@ -30,7 +30,7 @@ Harakatlar (12 tadan): 4 devor karavoti, 9 ko'prik shkaflar, 8 surma/cho'ntak es
 - Konstruksiya, elektr: devor karavoti va ko'prik shkaflar devor konstruksiyasiga mahkamlanadi; buni litsenziyali usta va mahalliy normalar hal qiladi.
 
 ## Video (54 s)
-Hook 0–3.7 s: tartibsiz xona + odam; "89 SQ FT. ONE OFFICE." / "MOM ARRIVES TONIGHT." Keyin 6 qadam (1/6..6/6), LIGHTS ON, 9 AM: OFFICE (odam stolda), 10 PM: GUEST ROOM (stul suriladi, karavot tushadi, ona), THE TEDDY KEEPS MOM COMPANY, MORNING: BED BACK IN THE WALL, FLOOR FREE: 42% → 67%, oxiri OLDIN/KEYIN + "WOULD YOU SLEEP HERE?", birinchi kadrga loop.
+Hook 0–3.7 s: tartibsiz xona + odam; "89 SQ FT OFFICE." / "MOM ARRIVES TONIGHT." Keyin 6 qadam (1/6..6/6), WORK MODE: ON, 9 AM: OFFICE (odam stolda), 10 PM: GUEST ROOM (stul suriladi, karavot tushadi, ona), THE TEDDY KEEPS MOM COMPANY, MORNING: BED BACK IN THE WALL, FLOOR FREE: 42% → 67%, oxiri OLDIN/KEYIN + "WOULD YOU SLEEP HERE?", birinchi kadrga loop.
 
 ## Sarlavha / tavsif (taklif)
 Sarlavha: "Office by Day, Guest Room by Night" (33 belgi).

@@ -40,3 +40,4 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 | srm | loft_85sqft_stair_drawers | 85 Sq Ft Room: Every Step Is a Drawer | almashtirildi 2026-12-12: EP-01 ga o'xshash, private qilindi, rejasiz (4qLpgdpXTFs), o'rniga EP-02b |
 | srm | loft_85sqft_before_after | His 85 Sq Ft Room Was a Mess. Then We Built Up | rejalashtirilgan 12-dek 21:00 Toshkent (EP-02b, suJ1JnDH-Yw) |
 | srm | kids_shared_90sqft | 3 Kids, 3 Beds, One Tiny Room | navbatda (EP-03, queue/srm_ep03_3kids_tiny_room.mp4), 13-dek uchun |
+| srm | office_guest_89sqft | Office by Day, Guest Room by Night | navbatda (EP-04, queue/srm_ep04_office_guest_room.mp4), 14-dek uchun |
