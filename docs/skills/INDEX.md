@@ -13,6 +13,7 @@ QOIDA (har chat, har vazifa sessiyasi, Financier ham, Rocco ham):
 ## A. SSENARIY VA G'OYA
 | Vaziyat | Skill | Qayerda / buyruq |
 |---|---|---|
+| CHIQARISHDAN OLDIN oxirgi ko'rik (3 kanal, har biri alohida): CHIQSIN / QAYTA ISHLANSIN hukmi, ≤3 tuzatish | **rejissor** | docs/skills/rejissor.md (akkaunt skilli ham) |
 | Short ssenariysi, hook yozish | yt-script + hookscore (21 formula); claude-youtube hook/shorts | docs/skills/youtube-agent-skill/yt-script/, docs/skills/claude-youtube/sub-skills/hook.md, shorts.md |
 | Hook bahosi (3 variant yoz, eng yuqorisini ol; ≥50) | hookscore.py | docs/skills/instagram-agent-skill/ig-reel/hookscore.py, youtube-agent-skill/yt-script/ |
 | Sarlavha va muqova | title.py linti; sarlavha checklist | docs/skills/youtube-agent-skill/yt-package/title.py; docs/skills/sergebulaev-youtube-skills/ |
