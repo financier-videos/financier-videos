@@ -644,3 +644,14 @@ Chat (Trade) CPU'da Workbench bilan yasayapti: yorug'lik soxta, ovoz yo'q. Sizda
 - Repo ildizidan yopilgan Financier kanalining 67 ta videosi (buck_*, sana bilan boshlanadiganlar; 3.2 GB) va `work/buck/` (0.7 GB) OLIB TASHLANDI. YouTube'dagi videolarga tegilmadi (ular yopiq holatda turibdi). Git tarixida qolgan — kerak bo'lsa `git show <commit>:<fayl>`.
 - Rocco videolari (41 ta, 1.4 GB) QOLDIRILDI: `engine/dup_check.py` yangi videoni shular bilan solishtiradi.
 - BUNDAN KEYIN: tayyor video repoga faqat chiqquncha kerak bo'lsa qo'yiladi (queue/ yoki interiors/), chiqqandan keyin 5 tadan ortig'i o'chiriladi; oraliq render fayllari (work/) gitga qo'shilmaydi. Repo 19 GB — pull/push bir necha daqiqa olyapti.
+
+
+## BUYURTMA 25 — SMALL ROOM MATH: JADVAL O'ZGARDI, EP-03…06 QAYTA ISHLANADI (2026-12-13 00:10, Shohjahon: "bilib to'g'risini qil, asosiysi natija"; chat Trade = rejissor)
+DALIL (Studio, 12-dek 23:50): EP-01 1,361 ko'rish, qoldi 49.7%. EP-02b "His 85 Sq Ft Room Was a Mess" 122 ko'rish, qoldi 18.7% (81% ketgan). EP-02b va EP-03…06 bir xil ochiladi: harakatsiz tartibsiz xona 2.5 s + ikki yozuv (harakat 0.04–0.06), uzunligi 53–54 s. Kadrlar: docs/looks_samples/srm_openings_2026-12-12.jpg.
+STUDIO'DA BAJARILDI: (1) EP-03 3 Kids (yL5b7pyhkL0), EP-04 Office (HWYdXKrW5OE), EP-05 Dog (kVzQm9cEVMM), EP-06 Nook (q32uJbnb-sg) — rejadan olindi, YOPIQ (o'chirilmagan). (2) "85 Sq Ft Room: Every Step Is a Drawer" (4qLpgdpXTFs) — 13-dek 21:00 Toshkentga rejalashtirildi (sinov: ochilish harakat bilan).
+EP-03…06 NI QAYTA ISHLASH (3-kanal ipi): 
+- 0.0 s dan HARAKAT: videoning eng yoqimli o'zgarishi birinchi soniyada (karavot devordan tushyapti, it uyasi ochilyapti, parda yopilyapti…), tartibsiz xona emas. hook_check harakat ≥ 0.10.
+- Yozuv bitta, ≤ 5 so'z, buyumni yopmaydi. Uzunlik ≤ 30 s.
+- To'rttasining ochilishi bir-biridan farq qilsin (opening_check < 0.45) — hozir to'rttasi bitta shablon.
+- Yopiq turgan eski yuklamalar o'rniga yangi fayl yuklanadi; eski to'rttasini qayta ochmang.
+- Chiqarishdan oldin rejissor ko'rigi (docs/skills/rejissor.md); kuniga 1 ta, 21:00 Toshkent. 4qLpgdpXTFs natijasi (qoldi %) 14-dek ertalab docs/results.md ga yoziladi — ochilish uslubi shunga qarab tanlanadi.
