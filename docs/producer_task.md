@@ -1,3 +1,5 @@
+# >>>>>> v5 (2026-12-12, Shohjahon: "3 kanalga alohida rejissor + 1 xo'jayin"): BIRINCHI `docs/director/BOSS.md` ni o'qi va aynan bajar — u shu fayldagi hamma narsadan USTUN. Bu fayl faqat QAT'IY CHEGARALAR va texnik retseptlar uchun. v4 dagi "Certified Idiots — vazifa tegmaydi" BEKOR: endi 3 kanalni ham shu vazifa yuritadi va yagona yuklovchi. <<<<<<
+
 # AVTONOM PRODYUSER — vazifa ko'rsatmasi (v4, 2026-12-12; v3 2026-11-20 pastda ARXIV)
 Bu fayl Shohjahonning rejalashtirilgan vazifasi uchun to'liq ko'rsatma. Uni faqat Shohjahon (yoki uning chatdagi Claude'i) o'zgartiradi. v4 — Shohjahon 2026-12-12: "o'zing to'g'irla".
 
