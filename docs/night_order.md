@@ -1,3 +1,15 @@
+# BUYURTMA 18 — Certified Idiots EP-01 v3 TO'LIQ OVOZ (2026-12-12 04:55Z, eng ustuvor)
+Tanlov (chat sessiyasi, BUYURTMA 17 sinovidan): 2 finalist, A/B uchun.
+- A: Witty McGee R9RZPy40Zzy1wNxrgQpj ("Snarky & Warm Podcast Host"): uslubga eng mos, eng tez.
+- B: Arthur sfJopaWaOtauCD3HKX6Q ("Casual Conversational American", library #1).
+Vazifa:
+1. `work/certified/ep01v3/script_v3.txt` ni har ikkala ovoz bilan `eleven_v3` da ovozlashtiring (matnni o'zgartirmang). stability 0.35, similarity 0.80.
+2. Fayllar: `work/certified/ep01v3/vo_A_witty.mp3`, `work/certified/ep01v3/vo_B_arthur.mp3`. `/with-timestamps` ishlasa, `.timestamps.json` ham saqlansin (so'z vaqtlari).
+3. Uzunlik 80–100 s bo'lsin. 100 s dan oshsa, speed 1.08 bilan qayta yarating. ASR (engine/voice_check.py) ≥0.93 bo'lsin.
+4. Natijani shu yerga NATIJA (18) qilib yozing. Ovozlarni o'chirmang: qolgan 7 ta 'CI test' ovozi slotlardan o'chirilishi mumkin.
+
+---
+
 # BUYURTMA 21 — YUKLASH VA O'LCHOV vidIQ O'RNIGA TO'G'RIDAN-TO'G'RI BRAUZERDA (YouTube Studio) (2026-12-12 07:20 Toshkent; Shohjahon: "Vidiq o'rniga to'g'ridan-to'g'ri brauzer ishlat, muammo qilma") — HOLAT: KUCHDA, 3 kanalga
 1. YouTube'ga yuklash, rejalashtirish, sarlavha/tavsif/ko'rinishni o'zgartirish va statistika (ko'rish, "qoldi %") — FAQAT Shohjahonning Chrome'idagi YouTube Studio orqali. vidIQ video_upload / social_post_* / update_video / statistika YouTube uchun ISHLATILMAYDI. (Eski "POST FAQAT vidIQ ORQALI" bandi va producer_task v4 dagi vidIQ bandlari shu bilan bekor.)
 2. Studio akkauntlari (Chrome akkaunt menyusi -> Сменить аккаунт): Red Flag Rocco = velox.int.logistics, Small Room Math = financier4241, Certified Idiots — o'z chati. Ish tugagach Studio'ni topilgan kanalga qaytaring. Parol so'ralsa — to'xtang, Shohjahonga ayting.
