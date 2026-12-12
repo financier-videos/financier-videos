@@ -65,3 +65,9 @@ QOIDA (BUYURTMA 20): 7 ta hazilning har biri boshqa usulda — bir xil "bu menin
 
 ## KANALDA BOR — QAYTA ISHLATILMAYDI (topic kalitlari, docs/channel_catalog.md)
 gift_card (3 video), qr_package, family_hi_mom, password_or_card_number, delivery_text (2), money_by_mistake, safe_account, federal_agent, refund_recovery, secret_santa, charity (2), pump_skimmer, black_friday_text (2), fake_prize_fee, crypto_romance (2), dating_profile, free_game_download, scam_or_legit_quiz (4), detective_call.
+
+## Zaxira — dekabr mavsumi (2026-12-12 tadqiqot; har biri dup_check dan o'tishi kerak)
+- (topic: delivery_address_text) "Posilka manzili noto'g'ri, $1.99 to'lang" SMS. Manba: FBI IC3 bayram ogohlantirishi (techrepublic, 3-dek-2025) — kuzatuvni faqat do'kon ilovasidan.
+- (topic: home_warranty_letter) Uyga "kafolat muddati tugayapti" degan rasmiy ko'rinishdagi xat. Manba: FTC consumer alert, 3-dek-2026.
+- (topic: clone_store_ad) Ijtimoiy tarmoqda 90% chegirmali "brend" do'kon reklamasi — nusxa sayt. Manba: FBI IC3. Himoya: manzilni harfma-harf tekshirish, sovg'a kartasi bilan to'lamaslik.
+Sarlavha qoidasi (saboq): aniq summa/buyum + burilish, "...Scam Backfires" takrorlanmaydi.
