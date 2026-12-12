@@ -45,3 +45,8 @@ Yechimlar (12 tadan): 2 loft karavot · 3 zina-tortma · 7 shipgacha shkaf · 8 
 21–26 s ichkarida yurish; 26–28 s savol "WHAT WOULD YOU FIT IN 85 SQ FT?" va 1-kadrga qaytish.
 Tekshiruv: hook_check luma 0.52, harakat 0.096 (chegarada WARN); opening_check EP-01 ga o'xshashlik 0.41 PASS. Kadrlar: `docs/looks_samples/interiors_ep02_2026-12-12.jpg`. Skriptlar: `engine/interiors/build_ep02.py`, `post_ep02.py`.
 Sarlavha: `85 Sq Ft Room: Every Step Is a Drawer` · Tavsif: `An 85 sq ft (7.9 m²) room: loft bed, stairs made of drawers, a ceiling-high wardrobe and a desk under the bed. 101 cu ft of storage and 67% of the floor still free. What would you fit in here? 3D visualisation, for ideas only. #smallroom #loftbed #roomdesign #shorts`
+
+## VO TAYYOR (2026-12-12 09:30 Toshkent, vazifa sessiyasi A; night_order BUYURTMA 16 §1) — `interiors/interiors_ep02_85sqft_loft_vo.mp4`
+KANAL DOIMIY OVOZI: ElevenLabs **George `JBFqnCBsd6RMkjVDRZzb`**, eleven_multilingual_v2 (stability 0.55, similarity 0.75, style 0.15, speed 0.95) — EP-01 VO bilan bir xil; tinch, iliq, tez emas.
+7 ibora kadrga moslab: 0.10 xona, 2.20 zina-tortma, 3.65 karavot tepaga, 8.60 shkaf, 11.60 stol, 19.40 "100 cu ft … two thirds free" (67% kartasi 23.5 s da), 26.20 savol. sfx −6 dB ostida; −14.0 LUFS, peak −0.8 dBFS; 28.0 s; voice_check 0.96 (ASR "drawer"→"draw" deb eshitdi; raqamlar 85 / 100 / 2/3 to'g'ri).
+YUKLANMAGAN (BUYURTMA 16 §3): bu eski EP-02 (4qLpgdpXTFs private, o'rniga EP-02b chiqdi). Fayl — ovoz standartining namunasi; chat ko'rib tasdiqlaydi.
