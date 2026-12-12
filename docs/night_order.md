@@ -1,3 +1,9 @@
+# BUYURTMA 26 — XO'JAYIN + 3 REJISSOR TIZIMI (2026-12-13 00:20, Shohjahon: "3 tasiga alohida rejissor, hammasini kontrol qiladigan 1 xo'jayin; komp yoqiq bo'lmasa ham ishlasin; o'xshamaganini qayta qilmasin; natija muhim") — HOLAT: KUCHDA, DOIMIY. 19–25 ni BEKOR QILMAYDI, ular bilan parallel
+1. Vazifa har ishga tushishda `docs/director/BOSS.md` bo'yicha ishlaydi (producer_task.md v5 ham shunga yo'naltiradi). Kanal rejissorlari: docs/director/rocco.md, srm.md, ci.md.
+2. Vazifa — 3 kanalning YAGONA yuklovchisi (Buffer). Chatlar faqat buyurtma/queue beradi; SRM Buffer'ga ulanmaguncha Studio'da faqat upload_queue.md dagi, BOSS tekshiruvidan o'tgan fayl yuklanadi va state.md ga yoziladi.
+3. Har videodan oldin 10 savollik tekshiruv + docs/director/dont_do.md; o'lchov natijasi lessons.md / dont_do.md ga.
+4. Certified Idiots endi shu vazifada (producer_task v4 dagi "vazifa tegmaydi" bekor).
+
 # BUYURTMA 23 — Certified Idiots EP-02 v3 OVOZ (2026-12-12 14:25Z, YouTube 3-kanal vazifasidan) — HOLAT: BAJARILDI 2026-12-12 18:40Z (vazifa sessiyasi C). 19–22 ni BEKOR QILMAYDI, BUYURTMA 22 dan KEYIN, parallel. Taxminan 2.6K belgi
 Sabab: Shohjahon asosiy chatda Certified Idiots'ni YouTube 3-kanal vazifasiga qo'shishni aytdi. EP-01 "certified idiots" loyihasida davom etyapti (unga tegilmaydi); EP-02 shu yerda tayyorlanadi.
 1. `work/certified/ep02v3/script_v3.txt` ni BUYURTMA 22 dagi ikkala ovoz bilan, o'sha sozlamalarda (`eleven_v3`, stability 0.35, similarity 0.80) ovozlashtiring. Matnni o'zgartirmang.
