@@ -4,6 +4,7 @@ Bu fayl "Financier prodyuser v3" rejalashtirilgan vazifasining (bulut, kompyuter
 
 ## 0. YAGONA YUKLOVCHI QOIDASI (eng muhim)
 - 3 kanalga (Red Flag Rocco, Small Room Math, Top Certified Idiots) video FAQAT shu vazifa yuklaydi/rejalashtiradi. Chatlar (Trade, "certified idiots" loyihasi va boshqalar) YUKLAMAYDI — ular faqat `docs/night_order.md` ga buyurtma yoki tayyor fayl qo'yadi. Istisno: Shohjahon chatda aniq "shu videoni hozir yukla" desa — o'sha chat yuklaydi va `state.md` ga darhol yozadi.
+- O'tish davri: kanal Buffer'ga ulanmaguncha (hozir Small Room Math) yuklashni kompyuter yoqiq chat Studio'da qiladi — lekin FAQAT `docs/upload_queue.md` dagi, BOSS tekshiruvidan o'tgan fayl, va darhol `state.md` ga yozadi. Bu vazifaning "qo'li", alohida qaror markazi emas.
 - Har yuklashdan oldin: `docs/director/state.md` + kanalning ro'yxati (Buffer `list`, `docs/upload_queue.md`) — dublikat bo'lsa yuklanmaydi.
 
 ## 0.5 NATIJA MUHIM — O'YLAB ISHLA (Shohjahon 2026-12-12: "natija muhim, ahmoqona ishlamasin")
