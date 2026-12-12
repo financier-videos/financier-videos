@@ -1,4 +1,4 @@
-# BUYURTMA 22 (avval 18 edi, bajarilmagan) — Certified Idiots EP-01 v3 TO'LIQ OVOZ (2026-12-12 10:55Z). 19–21 ni BEKOR QILMAYDI, ular bilan PARALLEL bajarilsin. Taxminan 4K belgi, 5 daqiqalik ish
+# BUYURTMA 22 (avval 18 edi) — Certified Idiots EP-01 v3 TO'LIQ OVOZ (2026-12-12 10:55Z) — HOLAT: BAJARILDI 2026-12-12 14:25Z (vazifa sessiyasi). 19–21 ni BEKOR QILMAYDI, ular bilan PARALLEL bajarilsin. Taxminan 4K belgi, 5 daqiqalik ish
 Tanlov (chat sessiyasi, BUYURTMA 17 sinovidan): 2 finalist, A/B uchun.
 - A: Witty McGee R9RZPy40Zzy1wNxrgQpj ("Snarky & Warm Podcast Host"): uslubga eng mos, eng tez.
 - B: Arthur sfJopaWaOtauCD3HKX6Q ("Casual Conversational American", library #1).
@@ -7,6 +7,12 @@ Vazifa:
 2. Fayllar: `work/certified/ep01v3/vo_A_witty.mp3`, `work/certified/ep01v3/vo_B_arthur.mp3`. `/with-timestamps` ishlasa, `.timestamps.json` ham saqlansin (so'z vaqtlari).
 3. Uzunlik 80–100 s bo'lsin. 100 s dan oshsa, speed 1.08 bilan qayta yarating. ASR (engine/voice_check.py) ≥0.93 bo'lsin.
 4. Natijani shu yerga NATIJA (22) qilib yozing. Ovozlarni o'chirmang: qolgan 7 ta 'CI test' ovozi slotlardan o'chirilishi mumkin.
+## NATIJA (22) — 2026-12-12 14:25Z
+- eleven_v3 /with-timestamps, stability 0.35, similarity 0.80, matn o'zgartirilmadi. Fayllar: work/certified/ep01v3/vo_A_witty.mp3 (+.timestamps.json), vo_B_arthur.mp3 (+.timestamps.json).
+- Uzunlik: speed 1.0 da A 113.9 s, B 100.5 s; speed 1.08 bilan qayta — A 102.4 s, B 102.0 s (v3 speed'ni deyarli e'tiborsiz qoldiradi). 100 s dan oshgani uchun ffmpeg atempo (A ×1.029, B ×1.025) bilan 99.5 s ga keltirildi; timestamps shu koeffitsientga bo'lib moslandi (json'da tempo_factor_applied).
+- ASR (voice_check, whisper base.en): A 0.983, B 0.988, rc 0; raqamlar hammasi to'g'ri eshitildi (1932, 20,000, 10,000, 50 km, 12, 9,860, 986, 10, 8.9). B "Quote:" so'zini tashlab ketgan.
+- LUFS (xom VO, normallashtirilmagan): A −18.8, B −15.3 — miksda −14 ga keltirilsin.
+- Ovozlar o'chirilmadi; 'CI test' slotlariga tegilmadi. Tanlov — chat.
 
 ---
 
