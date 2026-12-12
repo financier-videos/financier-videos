@@ -53,7 +53,7 @@ Natija `boss_log.md` ga: `sana | kanal | video | 1..10 ✓/✗ | CHIQSIN/QAYTA |
 | Ovoz | ElevenLabs API (shu vazifa muhitida kalit bor) | — |
 | Rocco video | `engine/rocco_precheck.py` → rc_render (bulut) | — |
 | SRM video | Blender headless (bpy) bulutda, kerak bo'lsa Runpod GPU (`engine/gpu_render.py`, ≤$1/video) | — |
-| CI rasmlari | Gemini API (Nano Banana) — Google AI Studio'da BILLING yoqilgan bo'lsa | chat (Chrome, Flow) kompyuter yoqiq paytda rasm qiladi → `work/certified/epNN/img/`; rasm bo'lmasa CI epizod kutadi, jimgina sifatsiz rasm qilinmaydi |
+| CI rasmlari | QAROR (Shohjahon 2026-12-12 "2-variantda ishla"): BEPUL Flow, kompyuter yoqiq chat bajaradi (ci.md 3-qadam, work/certified/img_orders.md); Gemini billing YO'Q | chat (Chrome, Flow) kompyuter yoqiq paytda rasm qiladi → `work/certified/epNN/img/`; rasm bo'lmasa CI epizod kutadi, jimgina sifatsiz rasm qilinmaydi |
 | Yuklash | Buffer API (`engine/buffer_post.py`; Rocco va SRM — `BUFFER_API_KEY`, CI — `BUFFER_CI_API_KEY`) | Buffer'da kanal ulanmagan bo'lsa: `queue/` + `docs/upload_queue.md` (BUYURTMA 21), chat Studio'da rejalashtiradi |
 | O'lchov | vidIQ / ommaviy son | "ma'lumot yo'q" |
 
