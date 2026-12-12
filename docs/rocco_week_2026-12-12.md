@@ -71,3 +71,7 @@ gift_card (3 video), qr_package, family_hi_mom, password_or_card_number, deliver
 - (topic: home_warranty_letter) Uyga "kafolat muddati tugayapti" degan rasmiy ko'rinishdagi xat. Manba: FTC consumer alert, 3-dek-2026.
 - (topic: clone_store_ad) Ijtimoiy tarmoqda 90% chegirmali "brend" do'kon reklamasi — nusxa sayt. Manba: FBI IC3. Himoya: manzilni harfma-harf tekshirish, sovg'a kartasi bilan to'lamaslik.
 Sarlavha qoidasi (saboq): aniq summa/buyum + burilish, "...Scam Backfires" takrorlanmaydi.
+- (topic: crypto_kiosk) "Pulingiz xavfda — naqd olib, kripto-kioskka soling" qo'ng'irog'i. Manba: FBI (WRDW 4-dek-2026): kiosk shikoyatlari 2024→2025 +23%, yo'qotish +58%. Himoya: hech bir bank yoki idora kripto-kioskka pul so'ramaydi.
+- (topic: voice_clone_call) AI bilan klonlangan "nevara/bola" ovozi, shoshilinch pul so'raydi. Manba: BBB Wisconsin (8-dek-2026). family_hi_mom (SMS) dan farqi — ovozli qo'ng'iroq; himoya: oilaviy maxfiy so'z, qayta o'zi qo'ng'iroq qilish.
+- (topic: fake_holiday_job) "Bayramga uydan ishlash, oldindan uskuna uchun to'lang" e'loni. Manba: BBB Wisconsin (8-dek-2026). Himoya: haqiqiy ish beruvchi ishga olish uchun pul so'ramaydi.
+Eslatma: scam_or_legit_quiz kanalda 4 marta bor — viktorina formati yangi emas; avval o'sha 4 tasining Studio raqamlarini (qoldi, v24) boshqa formatlar bilan solishtiramiz.

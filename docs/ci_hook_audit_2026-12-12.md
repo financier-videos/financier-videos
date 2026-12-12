@@ -24,3 +24,7 @@ Bu faqat TAKLIF. Skriptlar va ovoz CI chatiniki; ovoz tanlovi (BUYURTMA 18) Shoh
 - 10 epizoddan yarmi eski ochilish, yarmi savol bilan (navbatma-navbat), boshqa hamma narsa bir xil.
 - Har epizodda Studio "Stayed to watch" va 24 soatlik engaged views solishtiriladi.
 - 5 tadan keyin yaxshisi qoida bo'ladi.
+
+## Uzunlik (qo'shimcha)
+- CI epizodlari 70–94 s. opus.pro tavsiyasi: hikoya Shorts 30–45 s, 45 s dan keyin tushish (manba o'z raqamlarini isbotlamagan — taxmin sifatida).
+- Taklif: bitta epizodning ~45 s versiyasi (ikkinchi darajali tafsilotlar olib tashlanadi) va to'liq versiyasi Studio raqamlari bilan solishtiriladi.
