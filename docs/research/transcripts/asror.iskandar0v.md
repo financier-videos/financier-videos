@@ -1,6 +1,6 @@
 # @asror.iskandar0v — reel transcripts
 
-Video posts found: 114 · transcribed: 110 · generated 2026-12-13
+Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 
 ## DgqE3uCRI7a
 
@@ -2183,7 +2183,8 @@ Video posts found: 114 · transcribed: 110 · generated 2026-12-13
 **Transcript:**
 
 ```
-(not transcribed)
+# DPqVfHADady | 6 video(s), none has an audio track: nothing to transcribe (see caption)
+(no audio track)
 ```
 
 ## DPqStb1jaQm
@@ -2304,7 +2305,8 @@ Video posts found: 114 · transcribed: 110 · generated 2026-12-13
 **Transcript:**
 
 ```
-(not transcribed)
+# DPmNjyajUIK | 1 video(s), none has an audio track: nothing to transcribe (see caption)
+(no audio track)
 ```
 
 ## DOi-uuwjaen
@@ -2700,7 +2702,8 @@ Video posts found: 114 · transcribed: 110 · generated 2026-12-13
 **Transcript:**
 
 ```
-(not transcribed)
+# DESZ3OMq34j | 6 video(s), none has an audio track: nothing to transcribe (see caption)
+(no audio track)
 ```
 
 ## DDuHoszqQqM
@@ -3179,7 +3182,8 @@ Video posts found: 114 · transcribed: 110 · generated 2026-12-13
 **Transcript:**
 
 ```
-(not transcribed)
+# C_A5fpazvPY | 1 video(s), none has an audio track: nothing to transcribe (see caption)
+(no audio track)
 ```
 
 ## C-7BJf2S8Kz
