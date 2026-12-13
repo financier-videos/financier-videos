@@ -242,3 +242,6 @@ IG Reel: SK-6 Dgne6LVgc09 (financier424, AI belgisi). post_list 5–13-dek: 1 co
 KO'RISH: ma'lumot yo'q — statistika faqat Studio orqali (BUYURTMA 21), vazifada brauzer yo'q. SRM EP-02b (suJ1JnDH-Yw) 21:00 da chiqdi — 48 soatlik "qoldi %" 14-dek 21:00 dan keyin Studio'da. Rocco RC-33 yuklanmagan.
 | 2026-12-12 23:50 | EP-01 108 sq ft (-JxU41f9kpc) | 22 soat | 1,361 | — | 49.7 | 50.3 | — | Financier'ning eng yaxshisidan (1,108) o'tdi; obunachi 0; birinchi to'lqin tugagan (soatiga ~10) |
 | 2026-12-12 23:50 | EP-02b "His 85 Sq Ft Room Was a Mess" (suJ1JnDH-Yw) | 3 soat | 122 | — | 18.7 | 81.3 | — | Ochilishi: harakatsiz tartibsiz xona 2.5 s + 2 yozuv (harakat 0.058). EP-03…06 (13–16 dek rejada) AYNAN shunday ochiladi (0.038–0.048), 53–54 s — kadrlar docs/looks_samples/srm_openings_2026-12-12.jpg |
+
+### 2026-12-13 C (vazifa, 18:3xZ)
+KO'RISH: ma'lumot yo'q — vidIQ 4 kr (channel_videos 5 kr; yangilanish 21-dek), YouTube ommaviy sahifasi vazifa tarmog'ida yopiq, Studio faqat chatda. SRM 4qLpgdpXTFs 'Every Step Is a Drawer' 13-dek 16:00Z chiqdi (Buffer 6b1ec1df = Studio rejasining aksi, externalLink youtube.com/shorts/4qLpgdpXTFs — dublikat EMAS). 48 soatlik qoldi % — 15-dek 16:00Z dan keyin; EP-02b (suJ1JnDH-Yw) 48 soati 14-dek 16:00Z. Rocco RC-33 20:00Z da chiqadi. Buffer failed 0.
