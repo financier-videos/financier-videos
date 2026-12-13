@@ -14,23 +14,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DgqE3uCRI7a.m4a | lang=az p=0.46 | dur=45.7s
-[00:00.00 - 00:02.32] Anıq onu, bradəm bələn qəbləş paldır.
-[00:02.32 - 00:07.68] Etdələk ki, sızı bu, hazır gerişə vədkən nərsələri izizə, səbəbə o izizdəməstədir.
-[00:07.68 - 00:08.28] Anıq.
-[00:08.28 - 00:09.40] Tələqəsə gəlir.
-[00:09.40 - 00:11.12] Sızı, dələk, kimdir?
-[00:11.12 - 00:17.12] Qattıq duaqı qəngəm, dələk duaqı qəngəm ki, sız nəmə, şi bələn şəxurlənsəyiz, o şeydə qoqər oldu.
-[00:17.12 - 00:21.88] Sızı, ortezdə, rüdeyəm qattı adamlarına duağasdırdır.
-[00:21.88 - 00:23.60] O isənləkə qəngəm, o iləp çıxdın.
-[00:23.60 - 00:26.12] Hətək qattı bizi, həmə bələn bələkəliş qolmuzdur.
-[00:26.12 - 00:27.08] Acə o yetəməm.
-[00:27.08 - 00:29.24] Kimdir, dələk, qubraq, qizur, ona səqməyəmizdir.
-[00:29.24 - 00:31.56] Bu mələn, dələk, qottı qəngəm bələn deyirəm şəxar.
-[00:31.56 - 00:34.12] Dələk, olamdan, o çilərdən oldu, bələn qəngəm.
-[00:34.12 - 00:35.72] Hər doyum duaqın şəxar, deyir.
-[00:35.72 - 00:39.76] Dələk, hər duaqı qəllərdə, hər qönübür, ummətdə kemədə barə qətab kəndirdələrdir.
-[00:39.76 - 00:42.76] Məbə o iləp qaldır, bəl ki idi, dələk, dələk, duaqlarıdır.
+# DgqE3uCRI7a.m4a | lang=uz p=1.00 | dur=45.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] ana kuni bir odam bilan gaplashib qoldim. aytdilarki, sizni bu hozirga erishayotgan narsalaringizni sababi o'zingizda emas dil. ha. qanaqasiga? sizni dila kimdir qattiq duo qilgan, dildan duo qilibganki, siz nima ish bilan shug'ullansangiz o'sha joy ko'karyapti. hm. sizni orqangizda juda ham katta odamlarni duos turibdi-da. o'shandan keyin o'ylab chiqdim. haqiqatda bizlar hamma bilan bir xil ish qilyapmiz. ochuv etaman. kimdirdan ko'proq u zo'ronasi qilmayapmisan? bugun bilan
+[00:30.00 - 00:43.56] odam bilan katta bo'lganman-da, shahar. dodam olamdan ochishlaridan oldin men qaraganman. har doim duo qilishardi-da. to'g'rimi? har duo qiganlarida har kuni bir o'n marta kamida baraka topgindirdilar-da... men o'ylab qoldim, balki edi-da! shu dodamni duolari.
 ```
 
 ## DgmzTldOpQM
@@ -47,33 +33,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DgmzTldOpQM.m4a | lang=az p=0.40 | dur=70.3s
-[00:00.00 - 00:03.92] Oxtu üçü, geografi boyu ki, kəntəntiyo, metimət ki, boyu ki var.
-[00:03.92 - 00:07.92] Metimət ki, boyu ki var, eti ilə geografi boyu ki, kəntəntiyo edə, məsə hal üçün etməm.
-[00:07.92 - 00:11.12] Mənə, mən geografi həni xaqiyən seksiyon faiz adamdan yaxşana biləməm.
-[00:11.12 - 00:15.80] Şu işin biləm, qənaq qəb adam digi faydəliyivələ olayım həndi, gənsə var, hal digi qoyundur.
-[00:15.80 - 00:17.32] Bu hodur ki, xəqiyəm də məqlın el.
-[00:17.32 - 00:21.52] Şunu da telefonla nədə, mikrofon, sütətif, sütətif, sütətif, hərtəməs, başı qəb.
-[00:21.52 - 00:24.88] Telefonla hal digi, ekrəndi yaxş des, kebbaşlar des.
-[00:24.88 - 00:26.28] Ozu neştə qıda var?
-[00:26.28 - 00:28.84] Evropa nəmə üçün münaqı rojdən qəddətir?
-[00:28.84 - 00:30.84] Videonu koruttur eləməşim çünçür verəm.
-[00:30.84 - 00:34.88] Nəməkə adamda Ameriki ki, barış arzıqqa ilə deyil, eləkəm o ozu teheki yo dəvələti idi.
-[00:34.88 - 00:37.60] Hənaq payda vaqqal, videonu koruttur eləməşim çünçür verəm.
-[00:37.72 - 00:40.72] Vaqa qozu, xud düşünək kənddə etməyikdən yüslə çıqalərdir.
-[00:40.72 - 00:41.72] Bəlgən nərsələr bu iş?
-[00:41.72 - 00:43.72] Dəkil, başı qıza vaşı kəri.
-[00:43.72 - 00:45.22] Haa, başı qıza vaşı kəri.
-[00:45.22 - 00:47.72] Saqabı, ahırda qalə deyəm deyəm.
-[00:47.72 - 00:49.72] Haa, vaşı des, halal biləm başliyiz.
-[00:49.72 - 00:52.22] Ortası malumat, ahırda city.
-[00:52.22 - 00:53.72] City qana qıbalır.
-[00:53.72 - 00:55.22] Ahırda keyətələt.
-[00:55.22 - 00:57.64] Nabada geografiyanı çıxurraq orqəm vaqçı bəsəyiz,
-[00:57.64 - 01:01.64] Qopsaya xatqalədə deyəm və siz məndə online derslə bor, darikdən yazıq.
-[01:01.64 - 01:04.28] Xud də məhətətdə qana qədarsın məhətət və ot kem və sələ,
-[01:04.28 - 01:07.48] zoom-də etüylü məhətətdə 5 mili ola ot kem və sələ,
-[01:07.48 - 01:10.48] bu yada online derslən qoy, bəni 5 mili ondan bu top vuralıdır.
+# DgmzTldOpQM.m4a | lang=uz p=1.00 | dur=70.3s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] oʻqituvchi, geografiya boʻyicha kontent yoʻu. matematika boʼyicha bor. matematika bo'yicha borda aytaylik-ku, geografiya bo‘yicha content yoʼya-da misol uchun aytyapman. mana men geografiyani qolgan 80% odamdan yaxshiroq bilaman. shu ishim bilan qanaqa qilib odamlarga foydali boʠla olaman degan savol oldingi qoʻying-da. bu yerda keyin nima qilinadi? shunda telefonlanadi, mikrofon shtati, svet, shart emas boshiga. telefondan oldingiz-da ekranda yoqdingiz, keyin boshladingiz. oʼzi nechta qitʼa bor? yevropa nima uchumgina
+[00:30.00 - 01:00.00] nimaga odamlar amerikaga borishni orzu qiladi-yu, lekin u o'zi tegi yo davlat edi. qanaqa paydo bo'lib qoldi? videoni oxirigacha ko'rib turaylik, tushuntirib beraman. vohid aka hozir xuddi shunaqa kontentdan 100 ta chiqaradi. bilgan narsalari bo'yicha. keyin nima... lekin boshi qiziq bo'lishi kerak boyida bu yerda. ha, boshi, boshqa qiziqi bo'lishi kerak. savol javobi oxirida oladiganimdek, ko'p deydi. boshida savol bilan boshlaysiz. o'rtasida ma'lumot, oxirda city. city qanaqi boʻladi? oxiridan keyin aytiladi. nobodo geografiyani chu
+[01:00.00 - 01:10.30] darslar bor, daraxtdan yozing. zoomni xuddi maktabda qanaqa dars berayotgan bo'lsalar, zoomni aytaylik, maktablarda 5 million olayotganda bo'lsa, bu yerda onlayn darslarni qo'yib yana 5 milliondan pul topib turadi.
 ```
 
 ## DghtHPquVkx
@@ -90,152 +53,20 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DghtHPquVkx.m4a | lang=az p=0.48 | dur=369.5s
-[00:00.00 - 00:02.00] Burası 30 milyon da prasım odur qöldə.
-[00:02.00 - 00:04.00] Burası 30 milyon da prasım odur qöldə.
-[00:04.00 - 00:08.00] Yildə omaqə, her oya sağodan məsə, 3-4 oya-cə o şüksədir.
-[00:08.00 - 00:10.00] Qərosdın ammaqə.
-[00:10.00 - 00:12.00] Technikə qəsi qəbiyo.
-[00:12.00 - 00:14.00] Sə məşələ izmələtləkə, asıl neq səsrası qottur.
-[00:14.00 - 00:16.00] Yə, albəstur.
-[00:16.00 - 00:20.00] Bana oki, samarkan haqadı, samarkallilə haqadı fikrə umu özgərkiyik.
-[00:20.00 - 00:22.00] Yəklik tam onda meşələk.
-[00:22.00 - 00:24.00] Yə, videonu koruq pürsəyənə çıttır verəməm.
-[00:24.00 - 00:26.00] Yəni, ammaqçə bilgim.
-[00:26.00 - 00:28.00] Yəndə oki, məsə, taşqəndə ammaq.
-[00:28.00 - 00:30.00] Harqəl qəbiyi işdəri.
-[00:30.00 - 00:32.00] Samarkan qəbi orsən, səngi yolləyən kursət işmiydə,
-[00:32.00 - 00:34.00] məşələdə yürsən yoll bir işmiydə.
-[00:34.00 - 00:36.00] Şi ki, sə mələm, oz becə gəpləyəşmiydə.
-[00:36.00 - 00:38.00] Xo qoza deyən məsələk,
-[00:38.00 - 00:40.00] bə oz muzumda qəbi gəmək,
-[00:40.00 - 00:42.00] məsələ gəpləyəşdəri.
-[00:42.00 - 00:44.00] Birlə şəlod kəmbusu,
-[00:44.00 - 00:46.00] hər səfər kelinə, hiç kim gəldə,
-[00:46.00 - 00:48.00] məram təadəms qəbi or beyrmi,
-[00:48.00 - 00:50.00] problemə qəb,
-[00:50.00 - 00:52.00] səməngi oruq yox ki,
-[00:52.00 - 00:54.00] hətkədir qırıb mədür satoləri gəmbusu,
-[00:54.00 - 00:56.00] rəstələn qəkramızı məgədik,
-[00:56.00 - 00:58.00] həmuz bitirlədə qəpləyəşə oda.
-[00:58.00 - 01:00.00] Həmək çələliyəm o,
-[01:00.00 - 01:02.00] hiç kim xopal məmələk,
-[01:02.00 - 01:04.00] hiç kim əldə varməyət,
-[01:04.00 - 01:06.00] səzi mənə koruq məh,
-[01:06.00 - 01:08.00] həmələkən,
-[01:08.00 - 01:10.00] məhmundəs xalq, o çiq xalq,
-[01:10.00 - 01:12.00] məhmunlərinə vüdam
-[01:12.00 - 01:14.00] xölb edəşirəm, şunətə
-[01:14.00 - 01:16.00] xurumat qılıb qutub olamın, albəktə.
-[01:16.00 - 01:18.00] Alşarı qəmləvində,
-[01:18.00 - 01:20.00] bu da xoləs bizə kəntrəktiniz,
-[01:20.00 - 01:22.00] tüqəş arafasıdır.
-[01:22.00 - 01:24.00] Qanaqı umuma öz gərşilə buldü,
-[01:24.00 - 01:26.00] fıkırlar izxanətə gələk,
-[01:26.00 - 01:28.00] bələsmə, əsor bəq,
-[01:28.00 - 01:30.00] həm xafam var, həm xursamlar,
-[01:30.00 - 01:32.00] xursam bölgənin şuki proyektimiz
-[01:32.00 - 01:34.00] mən şu, siz bilən, yanlar oyga işini
-[01:34.00 - 01:36.00] boşalqan büsək,
-[01:36.00 - 01:38.00] mən şu, hozurqun nəkilə
-[01:38.00 - 01:40.00] bril daumu qəbilişlədik.
-[01:40.00 - 01:42.00] Biz dənə şu media oğlanı də
-[01:42.00 - 01:44.00] sizə bir ustoz deyip,
-[01:44.00 - 01:46.00] tanısa qəmbulədi,
-[01:46.00 - 01:48.00] sarada siz bilən mən şu boşalqanımızı qəmərək
-[01:48.00 - 01:50.00] qərardır, xanlədir, fikrimlə
-[01:50.00 - 01:52.00] isxor qılış qind bilərdim,
-[01:52.00 - 01:54.00] e ki, mən o zil kelim,
-[01:54.00 - 01:56.00] əncə, əncə,
-[01:56.00 - 01:58.00] əncə özü qərdim,
-[01:58.00 - 02:00.00] qadrlarını brikki mərdə olub,
-[02:00.00 - 02:02.00] biz tamondan əncə bir foydələ nərsərəl
-[02:02.00 - 02:04.00] bələ, yaxın da şu
-[02:04.00 - 02:06.00] yücisi blogerlər qəgənimizdə qər
-[02:06.00 - 02:08.00] bristokxuz milyon da prasmodur böldü.
-[02:08.00 - 02:10.00] Bristokxuz milyon prasmodur,
-[02:10.00 - 02:12.00] bu, bəra ilçidə və oda təkənlə.
-[02:12.00 - 02:14.00] Özlümdə şu media oğlanı qərgənindən ki,
-[02:14.00 - 02:16.00] qəbə odadan tanışlayan boşlədə
-[02:16.00 - 02:18.00] və şu qara momulələm özgəldir
-[02:18.00 - 02:20.00] və bizdə maxtlo otumuzu qəl,
-[02:20.00 - 02:22.00] xalədir ortamondan
-[02:22.00 - 02:24.00] boşqaçə nəzəlbə qarəyətdə
-[02:24.00 - 02:26.00] məhələyətdə təşqələdən eçdəm
-[02:26.00 - 02:28.00] nəma və şu nəçdəmdir isəm,
-[02:28.00 - 02:30.00] biz şu lişnbələ xəgənlək ki,
-[02:30.00 - 02:32.00] şu saudunu kırdıq, məsəlb
-[02:32.00 - 02:34.00] yanıvar o iqəbiz qəndi saudu xəgən bursaq,
-[02:34.00 - 02:36.00] yildə umaqə her o iqəs saudu
-[02:36.00 - 02:38.00] özü foydə o iqətdir.
-[02:38.00 - 02:40.00] Har o iqəs, özü foydə o,
-[02:40.00 - 02:42.00] başıq otlarə baxı.
-[02:42.00 - 02:44.00] Bu, cədə, bələlə,
-[02:44.00 - 02:46.00] bir iqə, cədə özü qəçdər
-[02:46.00 - 02:48.00] qəttə bələdir.
-[02:48.00 - 02:50.00] Manşu, xafa böganəm, siz şu
-[02:50.00 - 02:52.00] kontraktiniz Tugaşı.
-[02:52.00 - 02:54.00] Manə öləmən, keləcək qəmdə
-[02:54.00 - 02:56.00] iqəmələyətdir, iqətin çilgəm,
-[02:56.00 - 02:58.00] əlbətəsi bilən yana həmqolul bir doometram
-[02:58.00 - 03:00.00] məhə, sababda, man qəvur.
-[03:00.00 - 03:02.00] İngi sonun ilik, sifatədən, sizini cədəm
-[03:02.00 - 03:04.00] hürmət xılamaz.
-[03:04.00 - 03:06.00] Yəni, bələtə pilişləcində
-[03:06.00 - 03:08.00] ətə, ən də manşu kameran oldu,
-[03:08.00 - 03:10.00] də gəl, siz ətlisqi
-[03:10.00 - 03:12.00] kontrakt Tugaşı ağam, dəcə
-[03:12.00 - 03:14.00] manşu işimizin doometri şunam.
-[03:14.00 - 03:16.00] Səlqmədə zəb, böldə
-[03:16.00 - 03:18.00] manşu işimi tüqərdə, dəvək
-[03:18.00 - 03:20.00] kel, heşkimi qurgətməyimə demədir.
-[03:20.00 - 03:22.00] Şurə işimizin doometri
-[03:22.00 - 03:24.00] dənə keləcək,
-[03:24.00 - 03:26.00] təxdəq komanson, doomi
-[03:26.00 - 03:28.00] bürsündə gəl məxsəddi qəl,
-[03:28.00 - 03:30.00] şuna qə patxodlar izə
-[03:30.00 - 03:32.00] məngə bu, hürmət qəlaqi qəlbətdə
-[03:32.00 - 03:34.00] əlbətdə, əlbətdə
-[03:34.00 - 03:36.00] əlbətdə, əlbətdə
-[03:36.00 - 03:38.00] kəbi, ölsün bir mündə böldəyik,
-[03:38.00 - 03:41.00] nəsib əxilməyikməyikməyikməyikməyikməyikməyikməyikməyikməyikməyikməyikməyikməyikməyikməyikməyikməyikməyikməkəncə bölsə qəm
-[03:41.00 - 03:43.00] Şun manfaatidir yəbəsəyən
-[03:43.00 - 03:44.00] bu kontraktlərimiz
-[03:44.00 - 03:46.00] əbətəm faudəm bir həm
-[03:46.00 - 03:47.96] isə adəm darəmşəsizli yaşıq+,
-[03:47.96 - 03:49.96] hürmət kəsəsizdə sadə marginal,
-[03:49.96 - 03:51.96] hürmət hər adəm danə biləməmə,
-[03:51.96 - 03:54.70] Çünki mənim tələbıq eləkəm, ləkəm səhvodəs ki, o fayızəm və səşməmək.
-[03:54.70 - 03:58.22] Səhvod bəzədə, o çiz fayız on ayəcədə və ad keməsək, o cüzə.
-[03:58.22 - 03:59.02] Yarşıraqa.
-[03:59.02 - 04:04.54] Mən qəbrikdəsi ətədə, mən pastisiklərinim sonu eqam, ləkəm pastisikləri milyonləb öpqibdədə.
-[04:04.54 - 04:08.90] Şəxən qəb, anakalar, blogir deyimiz məhələşək, yaxanlar, ətədə yox.
-[04:08.90 - 04:14.48] Öm minkdə, yiqəm minkdə, pastisikləri milyon prasmotorq belədə, məhətəm bu işini üstəsə bağır,
-[04:14.48 - 04:19.08] özə işini üstəsə asırbəq şüqlanaşın, şünəcəm prasmotorlar, şüxə, xodəb belədə.
-[04:19.08 - 04:20.28] Bu büzəni ki, məhət, əhəm.
-[04:20.28 - 04:21.08] Da, nikiə, oki.
-[04:21.08 - 04:24.90] Sizi qəvəşlə nəsə nəsəq pəqə, büzəyə kop işit işləyimiz kopaldan qor qətəm.
-[04:24.90 - 04:31.52] Həm mədə bu nəqəbə umuyun. Sizi dəyən şu, həna qəsturucu yaxşı tamallar iz barki, məhəşəm belə Allah siilə gəlir ki.
-[04:31.52 - 04:33.02] Ahman, şüxəzi adı bəsə.
-[04:33.02 - 04:34.52] Samarqəni qəbtürəsən, o yiqədur.
-[04:34.52 - 04:40.82] Ya, bəzə, bəzə, bəzədə, bəzədə, zəni, yaxşqor pələşkəm, oki, mən samarqəli klintm, o kuçlarım,
-[04:40.82 - 04:44.78] mən samarqəli pətpişklərəmə komik etdə, samarqəli işlə şəhəşlə gəlirmdə ki.
-[04:44.78 - 04:48.70] Ameliyyələkə rahmət, həm həm hərdə o storc xoymadın bu nəsib.
-[04:48.70 - 04:53.14] Yəni, kəsə, o ki, Qorəşi eləyək, o yiqələk, o aqəli çay çilə, o aqələk, rası qobaya gətəxilək.
-[04:53.14 - 05:00.54] Asaddək, asaddəkən qəbtər ahma, asaddək, kəmandası, hamalələləkə rahma, asaddək nəqələk nəqələlək,
-[05:00.54 - 05:03.46] kəmərə qoblələk, xəqər, kəmərəni ort edər bəqşələk,
-[05:03.46 - 05:08.50] Qorbəşinə, Svədlərinə, hamı, detarlaraqəcə şüksə etqorqa qaldırlar,
-[05:08.50 - 05:11.56] ləkin siz ki, ədvişləm minadorçli, kəmərəni oldə qəma,
-[05:11.56 - 05:14.58] taşqarı siz qəmətə olamam, oldə qəmətə manz qəmər,
-[05:14.58 - 05:17.28] bu o şiqəm, asaddəkən bəqələk eləyək, maşunca,
-[05:17.28 - 05:19.58] vəzərinə hər madqlə, bu şunca hərdən kelir,
-[05:19.58 - 05:23.34] vizə qəyərdən qələk, nəmələrinə o beləyəməsiz.
-[05:23.98 - 05:25.48] Təxnəkə qələkə, o zə qəbəyəm.
-[05:26.66 - 05:28.06] O zizə, o şunca qəbəyəm.
-[05:28.06 - 05:30.94] Ərbə, detarlqə etqorqa qaldırlar ki, bu asarəqən hətərinə şüksə et,
-[05:30.94 - 05:34.10] asaddək hər detarlqə etqorqa qaldırlar ki, amma qund qılıçqələk,
-[05:34.10 - 05:36.86] etqorqələkdə, bəzərinə sabri yetməyədən,
-[05:36.86 - 05:39.70] səkə sabrbə ol, şəkələri zümdən hən zədiyətə edək.
+# DghtHPquVkx.m4a | lang=uz p=1.00 | dur=369.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] shunaqa. keyin yil davomiga har oy savdobimiz 30%dan oshib ketdi-da, ya'ni rostidan ham rahmat. samarqand bo'ling sizga. texnikaga o'zi gap yo'q. smashe rezultatlarga asabli qisqasi rosa katta. albatta. meni aka, samar qani haqida, samorqalilar haqidagi fikrim umuman o'zgarib ketdim. yaxshi, yaxshilik tomonidan emasmi? ha, videoni ko'rib tursanglar tushuntirib beraman nima demoqchiligimni. endi aka biz toshkentdamiz. har xil gap eshitardik. samorqinga borsang senga yo'llay
+[00:30.00 - 01:00.00] ko'rsatishmaydi, mashinalarda yursang yo'l berishmaydida. hech kim sen bilan o'zbekcha gaplashmaydi va hokazo degan narsalar endi men o'zi mavzumdan ko'p kelmaganman mana shunaqa gaplashtiradi. ana siz bilan menimcha bir 10 oydan beri birlar ishlayotgan bo'lsam, har safar kelin-da, hech kimi yo'lda. bironta odam siqib, yo'n bermay, problema qilib, sal menga boru yoki qayergadir kirib nimadir sotib oladigan bo'lsa, restoranga, kramizni negading? kramimizni hech kerak bilan hamma o'zinglarga gaplasha oladi-da. hammasi chiroyli bor.
+[01:00.00 - 01:30.00] hech kim hal davormayapti, sizni mana ko'ryapmaysiz ishxonangizdagi odamlar bilan ko'rayapman. narsalar qanaqasini ayf ekan-da? hamma qanday mehmondo's xalq, ochiq xalk. bizlar ham mehmonlarni juda ham qo'l berishib shunaqa hurmat qilib kutib olamiz albatta. alisher akamlar bunaqa, xudo xohlasa bizning kontraktimiz tugash arafasida ana aka, qanaqi o'zi umuman o'zgarishlar bo'ldi, fikrlaringiz qanafaga agar ko'rgatganligi... endi bilasizmi asurbek men hozir ham xafaman, ham xursamman. xursand bo'lganim shu
+[01:30.00 - 02:00.00] proyektimiz udashni tugayapti. mana shu siz bilan yanvar oyiga ishni boshlagan bo'lsak, mana hozirgi kundan kelib bir yil davomida biz ishladik. biz ana shu media olamida sizda bir ustoz deb tan olsak ham bo'ladi. sababi siz bilaman mana shuni boshlaganimizga. men shu kameraga qarardim, qandaydir fikrimni izhor qilish qiyin bo'lar-da, lekin men hozirda kelib ancha bemalol olazilik gapiraverdim. ancha o'zgardim, kadrlarni bir-ikki marta olib, shu bilan ancha yaxshi bo'lib ketdi.
+[02:00.00 - 02:30.00] biz tomondan ham ancha bir foydali narsalar bo'ldi. yaqinda shu ujc bloggerlar qilganimizga 90 millionta prosmotr bo'ladi. 109 million prosmotir, u bir oy yechida bo'layotganda shunaqa. o'zimni shu media olamiga kirganimdan keyin ko'p odam tanishishni ham boshladi va shunga qarab muomalani ham o'zi berdi va bizni mahsulotimizga xaridor tomondanoq boshqacha nazar bilan qarayapti deb o'ylayman sababi, otseblarni tashqaridan eshitdim. nima shuni eshitding desam, biz shu lichniy band qilgandan keyin shu savdoni ko'rdik
+[02:30.00 - 03:00.00] misol, yanvar oyiga biz qanday savdo qilgan bo'lsak. keyin yil davomiga har oy savdobimiz 30%dan oshib ketdi-da. har oyga 30%, mashina kattaroq bor. bu juda mana bir yilda... bir yil da'maga judam o'zgachlar katta bo'ldi. shuning uchun men shu munosabatdan foydalanib sizga bir rahmat aytmoqchiman. men shuni xafa bo'lganim, siz shu kontraktimiz tugashi. men o'ylayman kelajakka endi 2027-yilga albatta siz bilan yana hamkorlikni davom ettiramiz. sababi menga insoniylik sifatidan
+[03:00.00 - 03:30.00] yana bitta plyusni aytay, endi mana shu kamerani oldida ekan. siz aytsangizga kontrakt tugasam, daje mana shuni o'rgatib ketaman dedingiz. shu shogirdlar qo'ydik, o'zimizga ana shu ishingizni davom etdingiz tushunarmi? siz aytmadingiz yo... bo'ldi, mana shuning uchun ishim tugadi, davay keling hech kimga o'rtgatmayman demadim-da, shu eshimiz davom aytsa bo'lgan. yana kelajakka to'xtab qolmasin bizdan kelgandan keyin. to'qta qolmoqsan, davomiy bo'lsin degan maqsadiga shunaqa podxodlaringiz ham menga bu hurmatga loyiq albatta. salomat bo'ling
+[03:30.00 - 04:00.00] rahmat aka. muridziyodimiz. endi 36 000 tami, qani 31 000 ta bo'ldik nasib qilsa bir 50 000 tmi 100 000 timi qancha bo'lsak ham shu manfaatli bo'lsa ham ha bu odam raqam-u aka u glavniysiy odamlar sizni yaxshi ko'rsin hurmat qilsin sizdan sotib olsin. shunaqa. bir xil odam bilaman misol podpischik 300 000 talab bo'gan lekin soddasida 10% ham o'sish bo'lamaydi. misol bizlarda 300% 10 oyga ichida bo'layotgan bo'lib bu juda yaxshira qanday? keyin menga bir ikkita
+[04:00.00 - 04:30.00] men podpischiklarim soni kam, lekin prosmotr millionlab bo'lib ketdi-da. shunga ko'p anaqalar blogger deymizmi, o'sha yaqinlar aytdiki qanday? 10 000 ta, 20 000 ta podpichliklar million prosmotru bo'ladi. men aytdim bu ishni ustasi bor, oʻsha ishning ustasi asrabek shug'ullangan, shuning uchun prosmotirlar shu xudo bergan. bu biznikimasan, xudolikka aka, sizga mana shu narsa nasib qilgan. bizlar ham ko'pi ishda ishlaymiz, ko'proq odamga o'rgatamiz, hammada bunaqa bo'lolmaydi. sizda ham shu qaysidir yaxshi tomonlaringiz borki,
+[04:30.00 - 05:00.00] alloh siylagan aka. rahmat. shu yo'q deb... samarqand kelib turasiz, yana oyiga turadi-da? yo'g'e, biz bo'ldi bu yerga. bizdan bizlarni yaxshi ko'rib qolishgan, aka men samar qanday klientim, o'quvchilarim, meni samar gali tadpichklarim ham ko'ngil ketdi, samar kanda ishlashni boshlaganimdan keyin. amirligi rahmat, hamma har doim hozir stories qo'ymadim bugun spetsiyani. kelsam, oka ko'rishinglarmi mehmon qiling joyingchilik va oshxona. rosa bo'lmaylik aytib qoladi. asadbek, asadbegin katta rahmat! azadbek komandasi hammalaringizga rahmat degan ekan
+[05:00.00 - 05:30.00] kamerani ortidan bu kishi, lekin ko'p ishini svetlarni hamma detallarigacha shu kishida e'tibor qiladilar. lekin sizga adnushchilik minnatdorchilik u kameraning oldiga men tashqarisiga ham ayta olaman. oldiga ham aytaman, sizga rahmat. o'sha boshiga ham shu asolbek bilan birga kelib mana shuncha bizni hurmat qilib, shunchadan kelib, bizlarga yordam qilib nimalarni olib beryapsiz? texnikaga o'zi gap yo'q. o'zingiz borishdan gap yo'. har bir detalga e'tiroq qilasiz-ku,
+[05:30.00 - 06:00.00] asadda katta detalga e'tibor qilayotgan mumkin. qunt qilish kerak, aytib ol kerak-da. ba'zilarini sabri yetmaydi, sizlarga sabr bor. ishlaringiz undan ham ziyod bo'lsangiz. haqiqatniy ishini ustasi mana shu rezultatligi aslida eng hissatsiya rozi katta. albatta, albatto. bitta chirog'ini xato qo'ysa, o'zi ham shunga gapirsak deb biz yoqqandir yaxshi anaqa bo'lsa ham, lekin chirorg'ni bitta bermasangiz yuziga bu o'zingizni qancha minusi borda? prosta shu jamoaga rostdan ham minnatdorman. salomat bo'lishimdan rahmat. hammaga tavsiya etamiz adushyev unaq
+[06:00.00 - 06:09.45] nima dedi, kamera oldiga, kamera orqasiga emas. abdushi maslahat beramiz. zo'r bo'ldi, yana davom ettiramiz, nasib qilsin. xohlasa, xizmatinglardami? rahmat rahmat. assalomu alaykum.
 ```
 
 ## DgXptDDtu95
@@ -252,11 +83,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DgXptDDtu95.m4a | lang=fa p=0.35 | dur=49.0s
-[00:30.00 - 00:34.00] کمینتاره بیازب که تیلی و کنتینت خود که لیکن او سامه بکن آدم لکورم
-[00:34.00 - 00:36.00] او سام بوسته محفد دار بوسته
-[00:36.00 - 00:38.00] اشلا رواج لنس روشه کمینتیزه کورم
-[00:38.00 - 00:40.00] کمینتاره آچو رحمت سلگی
+# DgXptDDtu95.m4a | lang=uz p=1.00 | dur=49.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] instagramda mashhur obunatsko bo'lgan bloggerlar bormi? nechta o'zi odamlar. hammaligiga murojaat qilmoqchiman, iltimos desa ham bo'ladim. hozir ko'ryapsizlar, ko'pchilik instagramga kontent qilyapti, blog yuritmoqchi, mana shunaqa orqasidan tirikchilik qilmog'chi va hokazo. lekin ko'proqchilikda bo'layotgan muammo vijarani bo'lib qoladi, kontentlar yemaydi, prosmotrlar yemiydi. podpichliklari ko'paymayapti va hokozo. iltimozimiz shuki
+[00:30.00 - 00:49.03] endi bilasizlar, ko'p maslahat beraman mana shu yo'nalishda. sizlardan ham ikki og'iz tekin maslahatinglarni. hech kommentariyada yozib ketinglar. o'sha kontent qilayotgan lekin bo'lsa olmayotgan odamlar ko'rib, xursand bo'lsin, manfaatdor bo'lasan, ishlar rivojlansa o'shi kommentingizni ko'rinib, kommentariga ochuv. rahmat sizlarga!
 ```
 
 ## DgSfiC6NCCC
@@ -273,16 +102,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DgSfiC6NCCC.m4a | lang=fa p=0.43 | dur=87.9s
-[00:00.00 - 00:04.34] جا اخرای که سزگیبیت ده ایرکل اقسام معلوم هاکه
-[00:04.34 - 00:06.78] اینسگرم گالری گوه ویدیولار نزانه
-[00:06.78 - 00:08.22] استانبولیگوه بار اتکلی ویله
-[00:08.22 - 00:10.30] طبیت واشی چرا لی بات که نکنه
-[00:10.30 - 00:11.78] بجهت مزه کتر ها دمه
-[00:12.56 - 00:17.56] بجهت تویلمه اصرار کتو پس پرتشه منامزیر کتوز نتاش کنده
-[00:17.56 - 00:20.24] برو موری سزی خالد دیگوه اینانش بولده
-[00:20.24 - 00:23.28] خلص بزن استانبولیگوه بگی نسا فرمس تخمین ها
-[01:23.28 - 01:27.92] خلص بزن استانبولیگوه بگی نسا فرمس تخمین استانبولیگوه بگی نسا فرمس تخمین هاکه
+# DgSfiC6NCCC.m4a | lang=uz p=1.00 | dur=87.9s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] javohir aka, sizga bitta erkalik qilsam ma'lum aka. instagramga oladigan videolarimizni istanbulga borib ot kelinglar-a? tabiat vashe chiroyli bo'layotgan ekan. budjetimiz ko'taradimi? budjetda o'ylamang asror ketdi u pasport tashlang mana bizga katta ro'zini toshkentda. bir umr reysizda qoladigan aylanish bo'ladi. xullas, bizlarni istanbuliga bo'ladigan safarimiz taxminan shunaqa boshlandi. videoni oxirigacha ko'rib tursangiz, birinchi kunimizni qanaqa o'tganiga o'zingiz baho berasiz. aeroportga 70 ta
+[00:30.00 - 01:00.00] oʻchert, noqulayliklar degan narsalar umuman boʻlmadi. stambulga tushishimiz bilan bizni maybiq kutib oldi va toʻliq safarimizda shu mashinani olib yurishini aytdi i toʼgʻri mehmonxonaga olib ketdik. mehmoxonagi bor-dey, bilmayman nechta yulduzlar bor mehimonxonani lekin stambulda bunaqa darajadagi chiroyli servislari zoʼr boʼlgan mehmalxona bor deb oʼylamagan edim. u yoqqa joylashib obid qilishga chiqib ketdi-ku bu narsalarni yegandek boʠlding va suvni boyiga
+[01:00.00 - 01:27.93] videolar olishga tushdik. suvni bo'yida instagramga videolar olib, stambuldagi eng mashhur restoranlardan bittasi elbet degan restoranga bordik. ovqatlariga, servislariga vab kishi gap yo'q, zo'r ekan. albatta stambulaga yo'lingiz tushganda kirib ko'rishni tavsiya qilamanmi mehmonlanib olib borsangiz ham umuman uyaltirmas ekan? xullas birinchi kunimizda taxminlashini qo'tdi. stambulla fonida qanaqa video olganimiz sizga qiziq bo'lsa javohir akani profillarni qo'yib boramiz-ku ko'rsangiz bo'ladimi
 ```
 
 ## DfzcXffNrIe
@@ -299,29 +122,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DfzcXffNrIe.m4a | lang=az p=0.67 | dur=85.6s
-[00:00.00 - 00:03.90] Yəni, qottu-qottu kəmpaniyelə bar ki, marketing-ı cüda-qottu bu cədə çərəpilir.
-[00:03.90 - 00:08.10] Cüda-qottu-qottu, cüda-qottu və qulədə marketing bolumlara bolədə.
-[00:08.10 - 00:11.30] Çikaya qəkrisiz bir, o çıxışı-qırıq kişi işlavat yəməlir.
-[00:11.30 - 00:13.00] Çabasın məh? O çıxışı-qırıq kişi işlavat.
-[00:13.00 - 00:20.40] O da designer, copywriter, scenarist, targetler, market owner, producer, PM manager, xal...
-[00:20.40 - 00:27.70] Xuləs, şunə də, qop adam, o təyəndi ozu gerəşi, işləm şun gerəşi qottı bolur, bu biznesi marketing-ı oz qottı təyəmədir.
-[00:27.70 - 00:31.70] Şəxsi bəriyəntə marketing-ı oz içində gəbiddə, anak, usturumə.
-[00:31.70 - 00:37.10] Yəndi, marketing-ı gəyit yüli qəkizmində olur, beşizmində olur, bir milyon da olurlar, pul işlətirlək.
-[00:37.10 - 00:40.10] Yə, adam elə qoşun çişlətəli məqottu və qanə qədər efekti alaqot.
-[00:40.10 - 00:41.30] Yüksiz azam idi və arama.
-[00:41.30 - 00:48.00] Müsəl, ən qanə qədər efekt alaqot, o tı çişlətə, o tı prosesqənd ki, adam qopə isə başqar şəmpim bəriyətə qalətdir.
-[00:48.00 - 00:51.48] Bizə belə işlətəşi vət, bizə o ucaidə eqəsi çıxot kənin uçu,
-[00:51.48 - 00:54.88] ungeçə, marketing-ı qoqot kənin uçur, qarxonan eqəsi çıxməyətdir, qü!
-[00:54.88 - 00:56.88] Unə efekt-i başqa çiqolətdir.
-[00:56.88 - 01:03.20] İgəsin, o zıç qıttırub, məxsulot haqqada, satot kənin nərsəs haqqada et bir qənin efekt-i başqa çıqolətdir.
-[01:03.20 - 01:05.96] Bizə o şət hər getlərinə, marketing-ı tamandana,
-[01:05.96 - 01:09.60] o firlərimə, başqalar bərinə zor pukuf qəqəli aptüq kənin vəzədən ki,
-[01:09.60 - 01:13.40] məhət ki, işlətətəli omot ki, kizmini qəqələtdir, bizə eləyələ ot kəm fuləyə qəqələtdir,
-[01:13.40 - 01:15.70] hərəsən, məhət ki, kufra rezultatı aptüq kəqələtdir.
-[01:15.70 - 01:18.82] Çabasın, e, e, zor tamandanı mı, e, zor tamandanı mı?
-[01:18.82 - 01:21.94] Marketing-i de, uşu, uçqisini işlətəşəm ki, eləyə deyik.
-[01:21.94 - 01:25.46] Bu, qıttırbizi ki, pul birələdir, o qəyəm, adamı bizə işlətəm.
+# DfzcXffNrIe.m4a | lang=uz p=1.00 | dur=85.6s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] yoki yana katta-katta kompaniyalar borki, marketingga juda katta byudjet ajratiladi. juda kattayotdi va ularda marketing bo'limlari bo'ladi. ichkariga kirsangiz bir 30 kishi 40 kishi ishlayotgan bola. tushunyapsizmi? 30-40 kishida ishlamoqda. u yerda dizayner, kopirator, ssenariyist, tarkibdor, marketolog, prodyuser, pm menejer, xohlasa shu narsa. ko'p odam o'tda endi o'ziga yarasha, ish ham shunga yarasha katta bo'ladimi. biznesni marketingga o'zi katta tema-da i shaxsiy brenddan
+[00:30.00 - 01:00.00] endi marketingga aytaylik yiliga 200 000 dollar, 500 000 dollar 1 million dollar bilan pul ishlatadigan odamlar shuncha ishlayotilyapti va qanaqadir effekti olinyapti. 100 soat olmaydi baribir. misol, endi qana qadar effekt olinyapman? 30 kishi ishlamyapti, u yerda protsess qancha odam ko'paysa boshqarish ham qiyin bo'lib ketib qoladi-da. bizda bilan ishlashyaptik. biz bu joyida egasi chiqayotgani uchun ungacha marketing qilinyotganda o'sha korxonani egasi chaqmayapti edi-ku. uning effeksi boshigacha bo'ladi-de. egasini o'zi chiqib turib mahsuloti haqida
+[01:00.00 - 01:25.56] sotayotgan narsasi haqida aytib berganini effekti boshqacha bo'ladi. biz o'sha targetlarini ham, marketing tomonidan ham, shu offerlari bilan, bosh qilar bilan zo'r pukovga qilib olib chiqqanimizdan keyin mana bu yerda ishlatilmayotgan 200 mingga qaraladida-yu, biz ayb berilayotgandigan pulga qarzlar. qarasam mana bu ko'proq rezultatni otib kelib qoldi, to'g'rismi? eng zo'rt tomoni nima? engzo'rt tamoni nimi? marketingda o'shi 30 kisini ishlatish ham kerak-da. bu yerlarda bitta bizga pul beriladi, qolgan odamni biz ishlayapmiz.
 ```
 
 ## Dfr1F6mNavz
@@ -349,23 +153,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Dfr1F6mNavz.m4a | lang=az p=0.40 | dur=62.1s
-[00:00.00 - 00:05.12] İnstagram umru qobqamad, açı yətəmə, İnstagram umru uyaqə qobbəməs.
-[00:05.12 - 00:07.88] Məni insanlar qebaha berişdə bir nərsəgə yetibarqələmən.
-[00:07.88 - 00:10.16] Unun yəplərə gəməz, xaləyətkən işlərə gətəm.
-[00:10.16 - 00:14.08] Asor arıskən darı faqda fikirlərimlə, həm əinən şu mezanı suda bildirmaqdır məqtəmən.
-[00:14.08 - 00:17.08] Bugün qobçulik ozunu, mutəhəsi sifat edik orsacəki hərəkət qalədə.
-[00:17.08 - 00:21.32] Ləkin o, lənin bəzələri, qoşdurnak içədəki, bəzələrisə haqiqi mutaqəsiz.
-[00:21.32 - 00:25.56] Asor arıskən darı faqda təsuratım şu ki, o oz işinin haqiqətən ustasəkən.
-[00:25.56 - 00:27.60] Bunu şunca ki, məqtə uçun ətəyətkənim yox.
-[00:27.60 - 00:29.56] Albətə, hiç bir insan məqtəmələyəməs.
-[00:29.56 - 00:36.00] Ləkin oz işləkə məsulət bələn xarəyədikən, bilgələni başqalar qətə şunəli yetikəzə qalədikən, insanlarını etraf etişkirək.
-[00:36.12 - 00:41.32] Çünki, yaxşı ustadın en qətdə yutuqı, şagrətlərin həyatıda qaldırqən icabi özgərişidir.
-[00:41.32 - 00:48.32] Bizə bitti etiylü ayıdır, o tıstı, kəntənti zorqı çıxarotkən musu, eləyə bilən ayıq 10.000-lə kəntənti çıxar.
-[00:48.32 - 00:52.12] Hətkəncə, asor arıskən darı ustadın indəşlərdə qətnəşkələr bağırmək?
-[00:52.12 - 00:55.60] Sizlərdən, iz axta səmimi fikirlərinə kutub qaləməm.
-[00:55.72 - 00:59.52] Ustadın nəslərisiz gəndəmə bərdə və həyatınızdə nəmə özgərişlər qaldır.
-[00:59.52 - 01:02.12] Kəni, bunu sizə təcrüviz orqali bilbə aləyik.
+# Dfr1F6mNavz.m4a | lang=uz p=1.00 | dur=62.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] instagram umri koʻp qolmadi. ochiq aytaman, instagramni umri u yogʻiga koʼp emas. men insonlarga baho berishda bir narsaga eʼtibor qilaman. uning gaplariga emas, qilayotgan ishlariga. asror iskandarov haqida fikrlarimni ham aynan shu mezoni suda bildirmoqchiman. bugun koʘpchilik oʻzini mutaxassis sifatida koʜrsatishga harakat qiladi. lekin ularning baʼzilari qoʻshtirnoq ichidagi, baʠzilar esa haqiqiy mutaxasis. asrur iskandan faqat taassurotim shuki, u oʼzi ishining haqiqi tan ustasi ekan. buni shunchaki maqto
+[00:30.00 - 01:00.00] oʻz ishiga masʼuliyat bilan qaraydigan, bilganini boshqalarga tushunarli yetkaza oladigan insonlarni eʼtirof etish kerak. chunki yaxshi ustozning eng katta yutugʻi shogirdlarning hayotida qoldirgan ijobiy oʼzgarishidir. bizda bitta aytaylik oyida 30 ta kontentni zoʻrgʻa chiqarayotgan boʻlsak, ai bilan oyiga 10 ming talab kontent chiqarsin. aytgancha, aslida riskanidagi ustozdagi darslarda qatnashganlar bormi? sizlardan izohdan samimiy fikrlarnizi kutib qolaman. ustozding darslari sizga nima berdi va hayotingizda nima oʘzgarishi
+[01:00.00 - 01:02.08] buni sizni tajribangiz orqali bilib olaylik.
 ```
 
 ## Dfmqvn4tfqK
@@ -382,8 +173,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Dfmqvn4tfqK.m4a | lang=fa p=0.39 | dur=69.3s
-[00:00.00 - 00:05.34] باکستو دیورت، ام پاکنی خلام زمه بسمیل
+# Dfmqvn4tfqK.m4a | lang=uz p=1.00 | dur=69.3s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:05.45] maks-studio, aniqlarni qilamizmi?
 ```
 
 ## De2G087tbyz
@@ -400,18 +191,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# De2G087tbyz.m4a | lang=az p=0.50 | dur=47.0s
-[00:00.00 - 00:03.36] Okəli, şuan əsləmi, şuan misləmi, məşhisilə ki, mətirət çıbıq gitsin.
-[00:03.36 - 00:08.72] Caxon qəri kəbini əsiyum kiki baroğumuz, asad belə, siviyyətlə, mikrofonlə, xəmən arsa aldığımızı türüpdir.
-[00:08.72 - 00:11.52] Şunda, oianteydi türüpdir, tayyor balı, statli türüpdir.
-[00:11.52 - 00:14.32] Ləkim, məh, caxon qəri kətə oma, yö, anaqı da omiyimiz.
-[00:14.32 - 00:21.76] Yöki, şu maşda ki, çıxon məzədi, telefon da olamız, okədə omaq, təbirə çıxsın, anaqı çıx, samimi çıxsın, təbək çıxsın, telefonləuz da olamız da olamızdır.
-[00:21.76 - 00:24.72] Asad belə oturtdı, orqamızı da anaqı da oturtdur.
-[00:24.72 - 00:27.12] Döki süzgəyən səfərdir, maşda ki, anaqı kıldın.
-[00:27.12 - 00:31.04] Nə və ki, maşda ki, anaqı kiri, yaqirli kiri, tarqit reklamasıdır.
-[00:31.04 - 00:36.88] Profesyonalli kamerədə alingələ nə qurə, telefonləuzda, prosisi helfiq bə alingə videonu, anaqası lid nərxar zarar üçün.
-[00:36.88 - 00:42.52] Və kamerə boməstən, telefonləuzda qəqər adam qəbrədiyən vəsə, kopinçəq halətdə narəsmi qəbrəd.
-[00:42.52 - 00:46.96] E, bu, ki, çıx təmauq ço, o, zəni, yəxən adamın iştət gəndiq hissiyyətdir.
+# De2G087tbyz.m4a | lang=uz p=1.00 | dur=47.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] okalar ishonasizlarmi, ishonmaysizlarimi? mana shu sizlarga motivatsiya bo'lib ketsa. jahongir aka bilan syomkaga boryapmiz. asadbeklar, svetlar, mikrofonlar hamma narsa oldimizda turibdi. shundoq oyoni tegida turibdik-da tayyor bolalar startni turib. lekin men jahogir aka aytyapman yo anaqada olmaymiz yoki o'sha boshidagi chiqyapmangizda telefonda olamiz, aka deyapman. tabirovchi qilsin, anaqacha samimiy chiqsin, tabiiy chi qilsun. telefonni o'zida olamizi davomida. asodbeklar o'tiribdi, o'shani orqamizda-da anaqadan o'tirdi. yoki sizga ham safarda mashinalarga
+[00:30.00 - 00:46.99] professionalniy kamerada olingandan ko'ra telefonni o'zida prosta selfi qilib olingan videoni anaqasi lit narx arzonroq tushadi va kamera bo'lmasdan telefonini o'zi agar odam gapiradigan bo'lsak, ko'pincha holatda norasmiy gapiradi. i bu ikkinchi tomon uchun o'ziniy yaqin odamini eshitayotgandek hissiyotni beradi.
 ```
 
 ## DemYPNdoqbQ
@@ -434,21 +216,13 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DemYPNdoqbQ.m4a | lang=fa p=0.32 | dur=70.5s
-[00:00.00 - 00:02.40] یک شه طرفته، یک شه کانتینته، یک شه انسان لرشاب
-[00:02.40 - 00:05.50] آلوش چون کنچلی تور که توت توزیچ سباهی دلو
-[00:05.50 - 00:07.30] او کلاک فورماله
-[00:07.30 - 00:08.62] سزگه
-[00:08.62 - 00:11.58] کورشتو تکن اینفارمتسا سرندومنی مستی
-[00:12.86 - 00:16.42] او سزگز قودکن اینفارمتسان کورشتش باش لگن
-[00:16.42 - 00:18.58] پکت و فکت بیت دنیت بلنکی گن
-[00:18.58 - 00:21.08] و بونه اوز نا ایش چیلن حالامی
-[00:21.08 - 00:24.32] امیر سید قودکن آدم اشمی چی کودکن ایش چیلن اقیم آدم
-[00:24.32 - 00:28.20] آدم اقیم سد بیره دلدیدون اقیمی که یا قالید و دیگن نرسانی تردیدی
-[00:28.20 - 00:33.95] برای این چه استوزه خزمتانا که گن
-[00:33.95 - 00:36.67] خزمتانا که گن این که یکا ده دیگن نرسانه
-[00:36.67 - 00:41.67] کوب اولمان لگی اپرشدی و برخل پاید امسان لگی ارش تیلندی
-[00:41.67 - 00:45.35] ما سغت سورا باشر قلب خرقیت قلی ری جاندیس و ایل دا بار ری جان جایگه
+# DemYPNdoqbQ.m4a | lang=uz p=1.00 | dur=70.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:33.07] yaxshi tarafda, yaxshiy kontentda, yaxshi insonlarni ushlab qolish uchun qanchalik to'g'ri ketyapti o'zi hech nima odamlar?
+u platformalar sizga ko'rsatyotgan informatsiyasi randomniy emas-da.
+u siz qiziqayotgan transformatsiyani ko'rsa tashishi boshlagan.
+faqatma-faqati bitta niyat bilan kelgan va buni oʻzidan eshitishinglarini xohlamiz. universitet qurayotgan odam shuncha katta ishlarni qilgan odaman. adam ruxsat bermadilar deydi, uni qilmay qoʻya qoldim deb aytadigan narsani aytardingiz-ku.
+[00:33.07 - 01:03.07] xizmatini qilgan, xizmati qilgandan keyin yuqadi degan narsani ko'p ulamolar gapirishadi-yu. bir xil payt insonlarga erish tuyuladi-da. maslahat so'rab boshlab qilib harakat qiladigan bo'lsam, o'n yilda boradigan joyiga juda qisqa bir ikki yillik deb olib qo'yish ehtimoli juda katta ekanda. yoshlarimiz o'zi nega kontent yaxshi kontent qilishi kerak-ku yoki nega umuman kontentni qilish kerak emas deb bilasiz? mana qilmasligi kerakligini bilib olsa, o'sha ish qilayotgan odamlardan ajralib qolgan hisobiga ham oldinda bo'lib qolar degan
+[01:03.07 - 01:10.49] e, dunyo boryapman meni qarshi ol. shu buyuk millatning umidim aynan.
 ```
 
 ## Deeq1hvtkZ6
@@ -465,38 +239,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Deeq1hvtkZ6.m4a | lang=az p=0.75 | dur=85.7s
-[00:00.00 - 00:02.00] İnstagram umuru qobqamədir.
-[00:02.00 - 00:03.20] Aç uyətəmə,
-[00:03.20 - 00:05.20] İnstagram umuru uyağıqə qobbəməs.
-[00:05.20 - 00:07.06] Bunlar uçuyla aldın, toruyla aldın.
-[00:07.06 - 00:08.08] Cüda aktualboga.
-[00:08.08 - 00:10.80] Hazırga yəni, məhşişmələ şubhulə nəmən çıq verirəcəyiz,
-[00:10.80 - 00:12.48] bu həldiydi, adamlığı korum racaq uğrar.
-[00:12.48 - 00:15.20] Yəndi, yüyağıqıqı, biyadır, aqabət, qüçayaqaddır.
-[00:15.20 - 00:17.08] Bizə qoxşak yəni adamləyiz, mənə siz çıqqqan izlə,
-[00:17.08 - 00:22.82] Bitdəyən vizə boyu ki, kəntənt qılədik, adam yox yəni, məhşələ yəni çox. Hazırna işdir, yox ki, maşını boyu ki, yox ki, başqa yunan işdir.
-[00:22.82 - 00:25.00] Hazıra qabət qüçəyəqad, bırınçıdən, ikincidən,
-[00:25.00 - 00:28.86] yəni, şu darəcədə qobb kəntənt çıqar və təkəkək ki, bizə kənguləyəsə qılamayim.
-[00:28.86 - 00:30.86] Haləsə yəni, prosesə təkək qılamayim.
-[00:30.86 - 00:35.20] Bizə Bitdə, eti yəni, ayıdır, o tıstı, kəntənt zor qıçqar və təkəkən vəsə,
-[00:35.20 - 00:37.70] e, yəni, bələ, ayıqə, o, min tələb kəntənt çıqar yox.
-[00:37.70 - 00:41.40] Kəntənt zavod digə nərsək ki, tüşkə, videolarını bəl ki,
-[00:41.40 - 00:43.62] tik-tökulədə yox ki, başqa yəni, xorq poləsələ,
-[00:43.62 - 00:46.94] kilfoilə eturədə, maşda yox ki, maşda Hazır,
-[00:46.94 - 00:49.58] şunçə lidərə də, e, yəni, bələ, kəntənt çıqətək ki, asan və qətkək ki,
-[00:49.58 - 00:53.78] Bitdə, proses, o zı təkstəyətə, o zı video yəsəkdir, o zı cəhələyir.
-[00:53.78 - 00:58.86] Yəxid, düşünəqə, kəntənt yüstəqdur, və o yəni, min tələb kəntənt çıqar yox ki,
-[00:58.86 - 01:01.10] o zı adəmləni qor və az, min tələb, o min tələb kəntənt çıqır.
-[01:01.10 - 01:04.76] Üzüksüz, bələ, bizə, ki, e, ki, uç, beş illiydə,
-[01:04.76 - 01:07.10] İnstagram-da, kəntənt kəntənt çıqla, məsələk ki, məsələk.
-[01:07.10 - 01:09.60] O şəni üçün, məxəl ışqəri, o tə Hazır bizə,
-[01:09.60 - 01:11.90] bərinç orunda, adamligimizə ki, şan-tələri ışqəri,
-[01:12.02 - 01:14.42] Adəm məsələk, e, bələ, kəntənt kəntənt kəntənt məsələk,
-[01:14.42 - 01:16.92] e, məsələk ki, deyənlərisə, şan-tələri,
-[01:16.92 - 01:20.10] YouTube-da kəntənt ki, kopra, uçur, o, beş illiydəri.
-[01:20.10 - 01:22.66] Çünki keləcəyədə, bərinçə, həm, o, zürra videonu,
-[01:22.66 - 01:25.72] YouTube-da, qoruş, qoruş, qətəriyə, o, zə, xalət, bəlin.
+# Deeq1hvtkZ6.m4a | lang=uz p=1.00 | dur=85.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] instagramni umri ko'p qolmadi. ochiq aytaman, instagrammi umri u yog'iga ko'pi emas. bundan uch yil oldin to'rt yiloldin juda aktual bo'lgan. hozirgi mana shu ish bilan shug'ullanaman deb chiqib bersangiz bo'ldik-da odamlar ko'rib murojaat qovurar. endi uyog'iga bu yoqda raqobat kuchayapti. bizga o'xshagan odamlaringiz, mana siz chiqqaningizda bitta ham viza bo'yicha kontent qiladigan odam yo'q edi-da misol uchun. hozi nechta yoki mashina bo'yichi yoki boshqa yo'nalishda? hoziraqobati kuchoyapti birinchidan. ikkinchidan ai shu darajada
+[00:30.00 - 01:00.00] bizlar bitta aytaylik oyida 30 ta kontentni zo'rg'a chiqarayotgan bo'lsa, ai bilan oyiga 10 000 talab kontent chiqarsin. kontent zavod degan narsa ishga tushgan, anavi videolarini balki tiktoklarda yoki boshqa joylarda ko'rib qolasizlar. telefonlar turadi mana shunaqa yoki mana shu hozir shunchalik darajada ai bilani kontent qilish oson bo'lib ketganki, bitta prompt berasiz o'zi tekst yozadi, o'zim video yasaydi, o'sha joyli edi. i xuddi shunaqiq kontentdan 100 ta qilib turib oyiga 1000 ta lab kontent uje chiqaryaptigan odamlarni ko'ryapsiz.
+[01:00.00 - 01:00.70] uje siz bilan biz keyingi ikki, uch, besh yillikda instagramni konkurensiya qila olmasligimiz aniq. o'shaning uchun nima qilish kerak? u yerda hozir biz birinchi o'rinda odamligimizga ishontira olish kerak. siz odammiz ai bo'yicha ai bilan kontent qilmayapmiz, ai emasmiz degan narsa ishondirib olib, youtubeda kontentga ko'proq urug'u berish keragini. chunki kelajakda barimcha hamma uzunroq videoni youtube'da ko'rishga o'tib ketadigan holat bo'ladi.
 ```
 
 ## DeRidKSI_0v
@@ -513,35 +259,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DeRidKSI_0v.m4a | lang=az p=0.49 | dur=112.5s
-[00:04.53 - 00:08.55] 2000-ci ildə Qorixar bazarıda savda qılıç bilən başlayınqən,
-[00:08.55 - 00:13.65] küçük biznesimiz ki, 2014-ci ildə davlatımız rəxbəri təşirək böyürdüləm.
-[00:13.65 - 00:16.85] Ismim Aikmal, müdusel grub direktirəməm.
-[00:16.85 - 00:24.00] Bugün Korxonələramızda, minge yaxın insan mextənatqılədir.
-[00:24.00 - 00:30.50] Bize kəbel, lamp çikaya, rəzətli və kulüçətik və başqı elektriks texniki məxflotlarını çiləp çıqaramız.
-[00:30.50 - 00:34.42] Kəmpanyamız əsasusi ədəmlə, Dostmu Xamid, Oman Xamidəviç,
-[00:34.42 - 00:39.54] 2013-ci ildə bərincə yığırma kışılik kçik zavutimiz qə asal saldırı.
-[00:40.54 - 00:43.82] Və şüphün qəcəm, uku ənbələnməyə qoşçılik qəvaddırı.
-[00:43.82 - 00:48.14] 2016-ci ildən başlısı zavut və ombarxonələramız neyik məydanın,
-[00:48.14 - 00:49.54] o qeytləri yakınlaşdırı.
-[00:49.54 - 00:52.42] Masvuratlar aramını sağını qoçsa, yetkimi iğnə rəşidə.
-[00:52.42 - 00:55.94] Bu mürquz bəqstanda qədərli xər iki lamp çıqəniyən bəri,
-[00:55.94 - 00:57.42] biz neyik masvulatımızdır.
-[00:57.42 - 00:59.42] Bu yönələştə bazar yetəkçisimiz.
-[00:59.42 - 01:03.58] 2026-ci yılda düsəl, yıl bəri əndə də etraf etildi.
-[01:03.58 - 01:08.34] Prizidentimizdik təşrifə təlləgən yolumuz, qəb olqən işançımızda yenə daşırdı.
-[01:08.34 - 01:12.42] Çünki imprt orunqə uzum zəni ki satılısı pul uzumuzda xoladı.
-[01:12.42 - 01:14.42] Yengə iş orunları yaratıladı.
-[01:14.42 - 01:16.82] İnsanlar işləş uçun çet elgik etmiydi.
-[01:16.82 - 01:18.30] ıqsa adı otumuz kuçayadı.
-[01:18.30 - 01:20.30] Bəz aynən şu yoldan baroqamız.
-[01:20.30 - 01:24.94] Albətdə bu yol asam bəməkə, hatolarımız elə, nator qarorlarımız elə bəgə.
-[01:24.94 - 01:32.22] ən de zavodumuz əni içki xəyotını, camovumuz əni, yutxularımız əni və eqim uxumu şu yolda olgan sabaqlarımız əni
-[01:32.22 - 01:34.62] Instagram səqifəmdə kursatı borumən.
-[01:34.62 - 01:37.38] Bu işdə asrar bilən ham qarlıqını boşladık.
-[01:37.38 - 01:39.78] Quzbiq milli brandını qulla quvaqləş,
-[01:39.78 - 01:46.26] bizzincs də qətcəribən və sahaqamız də qəngəliklərdən haberdar boluş üçün şəxsi səqifəmdə kursatı boring.
-[01:46.26 - 01:49.66] Fahaliyatımız əni qulla quvaqləysiz digən umiddəmən.
+# DeRidKSI_0v.m4a | lang=uz p=1.00 | dur=112.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:04.53 - 00:37.92] ikki minginchi yilda ko'rikzor bozorida savdo qilish bilan boshlangan kichik biznesimizga 2024-yilda davlatimiz rahbari tashrif buyurdilar. ismim akmal, russel group direktoriman. bugun korxonalarimizda mingga yaqin inson mehnat qiladi. bizlar kabel, lampochka, razvedkli kulchatov va boshqa elektrotexnika mahsulotlarini ishlab chiqaramiz. kompaniyamiz asosisi adamlar do'st muhammedov omon hamidovich 2013-yulda birinchi 20 kishilik
+[00:37.92 - 01:07.92] zavodimizga asos soldilar. va shu kungacha ukam bilan menga boshchilik qilib kelyaptilar. 2016-yildan boshlab, zavot va omborxonalarimizning bugungi maydonini 10 gektarga yaqinlashdi. mahsulotlarimizni soniga oʻsa 7000 hildan oshdi. bugun oʼzbekistondagi deyarli har ikki lampichganing biri bizning mahsullotimizdir. bu yoʻnalishda bozor yetakchisimiz. 2026 yilda desang, yil brendi deb eʼtirof etildi. prezidentimizning tashrifi tanlagan yoʼlimizga boʻlgan ishonchimizni yanada
+[01:07.92 - 01:37.92] chunki import o‘rniga o’zimiznikka sotilsa, pul o‼zimizda qoladi. yangi ish o※rinlari yaratiladi. insonlar ishlash uchun chet elga ketmaydi. iqtisodiyotimiz kuchayadi. biz aynan shu yo’ldan boryapmiz. albatta bu yo‘l oson bo‘magan. xatolarimiz ham, noto‘g‘ri qarorlarimiz ham bo’lgan. endi zavodimizni ichki hayotini, jamoamizni, yutuqlarimizni va eng muhimi shu yerda olgan saboqlarimizni instagram sahifamda ko‘rsatib boraman. bu ishda asror bilan hamkorlikni boshladik.
+[01:37.92 - 01:49.80] milliy brendini qo‘llab-quvvatlash, biznesdagi tajribam va sohamizdagi yangiliklardan xabardor bo‘lish uchun shaxsiy sahifamni kuzatib boring. faoliyatimizani qoʻllab quvvataysiz degan umiddaman.
 ```
 
 ## DePFoTVsOJW
@@ -556,32 +278,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DePFoTVsOJW.m4a | lang=az p=0.26 | dur=95.9s
-[00:00.00 - 00:05.12] Qobqanrəc xazıq elədiyi şəddə, broyda 5-də sifatli kəntəc xazıq elədiyəqşəmə,
-[00:05.12 - 00:07.96] yəki, 60-də orta çıq kəntəc xazıq elədiyəqşəm.
-[00:07.96 - 00:12.68] Bu, tu Yonalişəq aradır, çox pro-farklı etiluməni pre-sarans fərəstəşləşədə,
-[00:12.68 - 00:17.32] oradan Yonalişləradır, adamla kundaləyə korup turəşi uçurlu uçur faodələyəriyəri.
-[00:17.32 - 00:19.20] Çünki, xarqunu oqqatlənişəkəyəxidəyəxidəyək,
-[00:19.20 - 00:25.04] Xarqunu adam, nəmə bugün esəmiyikindir pətruq oyridir və o şə Narsana sat və leşəyikdir ocaq.
-[00:25.04 - 00:27.08] Aga o şəxəq haqqıda oylabdır o yəndir.
-[00:27.08 - 00:32.32] Bizəni videoyu aldıdən şuna oqatla bilən, onu məsal kançəli işrəli gə bilən, teçqıq poleri qanması.
-[00:32.32 - 00:36.36] Ulanı fardələ aradı kançə qop kontentçısı, xarquni kontentçikə qoptursa fardəli.
-[00:36.36 - 00:38.04] Uluq üçün, bərixil yon alışlı var.
-[00:38.04 - 00:44.04] Dehəli, alaqası yox, yoxuruşa mümkün, yəniş müqoxşu yəniqə nə qədur yon alışıda boluşumun qədur.
-[00:44.04 - 00:47.36] Xər qunu koruq korunub, xər qunu esnələnt turşu şərtəmələ.
-[00:47.36 - 00:51.24] Qob çıxor məli, adamın mədəsi qətib qom məli, bizə qor yəndə,
-[00:51.24 - 00:56.48] qoynayın iriqan, yəniş o adamı, yəni məqlili çıxotdırıgənəsə, buq komansı.
-[00:56.48 - 00:59.88] Algəri tim ki, xər qunu kontent xoişiz yox ki,
-[00:59.88 - 01:02.40] Kunara kontent qoyuşu izlə qottak xəməti yox.
-[01:03.10 - 01:06.12] Bunlarca 30 yıldır kopra moda böldü,
-[01:06.12 - 01:09.88] kunagi bizə ozumuzam August 7-8-ləki videolab qoyduk.
-[01:10.18 - 01:16.08] Azır bu yıldır kopra maşınarsan sez oksiyanı və qob kontent qoyu odqan adamdan ahbətlə çüpiyət qoy,
-[01:16.08 - 01:17.74] prasmotorlar çüpiyət qoydur.
-[01:17.98 - 01:20.52] İlbə bunda qoru minimum etiyodur.
-[01:20.52 - 01:24.72] Kunagi bitti yox ki, en zoru iki gün də bitti video qoyup kətilisə,
-[01:24.72 - 01:31.00] Agər videomu və ozı yaxşəməyə yox yömə, digər xaqşı bolsa, bayaq edəkə saxi videonun təyarmanı çıxar qoymaqcama,
-[01:31.00 - 01:32.92] dilgəxaqşı boları yömbosu,
-[01:32.92 - 01:35.92] trial qəqəxəməsini qoyub, test-ballingən əzor ekəm.
+# DePFoTVsOJW.m4a | lang=uz p=1.00 | dur=95.9s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] ko'p kontent chiqarish kerak deyishadi-da. bir oyda beshta sifatli kontentni chiqasiga yaxshimi yoki 60 ta o'rtacha kontentchi qizga yaxshi? bu yerda yo'nalishga qarab turib, ko'proq farqi qiladi. aytaylik mana, restoran sferasida ishlashadi. ularni yo'nalishlarida odamlar kundalik ko'rib turishi uchun foydaliroq. chunki har kuni ovqatlanishga ehtiyoj bo'ladi, har kunini odam nima bugun yesamikin deb turib o'ylaydi va o'sha narsani sotib olishga e'tiyoj boradi. agar o'sa haqida o'ynab turganda bizni video oldidan shunaqa ovqatlar bilan uni misol
+[00:30.00 - 01:00.00] qanchalik shirinligi bilan bitta chiqib qoladigan bo'lsa, ularni foydalarida qancha ko'p kontent chiqsa har kuni kontentchi qilib tursa foydali. ular uchun bir xil yo'nalishlar bor, deyarli aloqasi yo'q. aytaylik uy qurishi mumkin. aylangiz-u yana shunga o'xshagan qanaqadir yo'nallashlar bo'lishi mumkin? har kuniy ko'rib, ko'rinib, har kuniya eslatib turishi shart emas. ko'proq chiqavermaylik. odamni merasiga tep qolmaylik, bizlarni ko'rganda anavi qo'ynaydigan, yana bu shu odamning yanada men aqllilik chiqyapti degan narsa bo'lib q
+[01:00.00 - 01:30.00] kunora kontent qoʻyishingizni katta ahamiyati yoʻq. bu narsa oʻtgan yilida koʻproq moda boʻldi, kuniga biz oʼzimiz ham 6 ta 7 ta 8 tacha videolab qo'ydik. hozir bu yilda koʼproq mana shu narsani sezayotganimizda koʠp kontent quvayotgandigan odamlarni axborotlarini tushib ketib qoldi, prosmotrlarini tujib ketish qilyapti i undan koʘra minimum aytaylik, kunaga bitta yoki eng zoʻri ikki kunda bitta video qo‘yib ketilsa, agar videom oʘzi yaxshimi yoki yoʼmi degan agar xohish boʼlsa boyagidek sakkizta videoni
+[01:30.00 - 01:35.87] chiqarib qo‘ymoqchiman, yilgan xohish bo‘ladigan bo’lsa, travelga hammasini qo'yib test qilib olingani eng zo‘ri ekan.
 ```
 
 ## DeKCxa3jUPq
@@ -598,8 +299,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DeKCxa3jUPq_02.m4a | lang=en p=0.43 | dur=34.2s
-[00:01.84 - 00:03.84] Okay
+# DeKCxa3jUPq_02.m4a | lang=uz p=1.00 | dur=34.2s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:01.84 - 00:02.70] xo‘p.
 ```
 
 ## DeJ65jntfeK
@@ -616,35 +317,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DeJ65jntfeK.m4a | lang=az p=0.43 | dur=68.3s
-[00:00.00 - 00:02.00] Saç kexərə qət qıməsliyib ar Q?
-[00:02.00 - 00:04.00] Bu, həbşi zor təyəmə.
-[00:04.00 - 00:06.00] Saç kexərə qət qıməsliyib, hə?
-[00:06.00 - 00:08.00] Anıqunu, şəhək telefonu deyə qəpləşətkən qızlarına,
-[00:08.00 - 00:10.00] treniq qiqəmizi, xud düşünərsən etkəyəlim.
-[00:10.00 - 00:12.00] Xoy, sən qəbiz həni dərsimizi,
-[00:12.00 - 00:14.00] sonra bir kümdür telefon qısı.
-[00:14.00 - 00:16.00] Sən, bu adamla,
-[00:16.00 - 00:18.00] sa-t üç paisəsi qəpləşməkdir.
-[00:18.00 - 00:20.00] Sən, məsləxətçi bugün.
-[00:20.00 - 00:22.00] Sonra qənsiz kimsiz,
-[00:22.00 - 00:24.00] nimə qımaxçısiz,
-[00:24.00 - 00:26.00] Bundan dəmə yetimə o maxtısız.
-[00:26.00 - 00:28.00] Amnaq, amnaq, amnaq maxtıma.
-[00:28.00 - 00:32.00] Disi, o şəngi bizəm produktoru kesəkəyət təklif qəqəm.
-[00:32.00 - 00:35.00] Yəməsə, yəsiz ki, bizəm dərsiniz toru keməzəkəndir.
-[00:35.00 - 00:36.00] Etkəni.
-[00:36.00 - 00:42.00] O adam oma gəni səngi faydələri, o çünki irtiqi oqqıb dərs ki, o da adam ağaqıb pülmə vəzirətqiləri.
-[00:42.00 - 00:43.00] Diyən nərsən etədim.
-[00:43.00 - 00:45.42] Anıxın, siz o zidən ən əsat o maqcı böldüm.
-[00:45.42 - 00:47.82] 15 doldur deyin, ən əsat o maqcı böldüm.
-[00:47.82 - 00:49.70] Kerim əsat doldur deyiz.
-[00:49.70 - 00:53.74] Mesal, bu, məh toru əttə, aldı bəri deyirdə boğamadır, toru.
-[00:53.74 - 00:57.02] Ləkəm, mən bu, ləqoca qayalini klind bəqqa böldüm deyə,
-[00:57.02 - 01:00.42] taxtı, yəni, keynizə vərdən vədə edəkəsi, soru aqaməndiyim.
-[01:00.42 - 01:02.42] Əməm nəqə qaya bar nəməd ismələk edirsəm.
-[01:02.42 - 01:06.22] Yəbun, imbolat ədisələ, o şəpət ki, oca pulq tələşməstən birləddir.
-[01:06.22 - 01:08.22] Çünki, o şəpət amma beşmində məkənə xıqqalın.
+# DeJ65jntfeK.m4a | lang=uz p=1.00 | dur=68.3s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] sotishga harakat qilmaslik bor-ku. vapshe zo'r temi. sotishingga harakat qilasiz, men anavi kuni o'sha telefonda gaplashayotgan qizlar bilan trening qilganimizni xuddi shu narsani aytib keldim. voy senga bizlarni darsimizda so'rab kimdir telefon qilsa, sen u odam bilan sotuvchi pozitsiyasi gaplashingman keyin, sen maslahatchi bo'lgin. so'ragin siz kimsiz, nima qilmoqchisiz? nima muammoyingiz bor, nimi anaqingiz bor i bundan nima yechimoqmoqtsiz? ham unaqa, ham unaqi, ham bunaqa qilmaqchiman, hamunaqa yechmoqmoquchiman. desa...
+[00:30.00 - 01:00.00] bizlarni produkt to'g'ri kelsa, keyin taklif qilgin. yo'qmasa, yo sizga bizlaringiz darsimiz to'ri kemas ekan deb aytgin. u odam olmagani senga foydaliroq, chunki ertaga o'qib, darsga yozilib, shu 10 ta odam ovora qilib pulni vazirat qiladi degan narsani aytdim. anavi kuni siz o'zingdan-da narsa sotmoqchi bo'ldimi? 15 000 dollarlik narsa olmoqchiga ham kerak emas deb yubordingiz-ku. misol bu men to'rt yerda oldi berdi bo'lmadi, to'ngra, lekin men bularga uje vayalniy klient bo'pqa bo'ladim-da to'xta. ya'ni keyin safar nimadir
+[01:00.00 - 01:08.26] nima deyman, mana bunaqa g'oya bor. nima dedingiz men shunga desam? buni bo'ladi desalar o'sha paytga uje pul talashmasdan beriladi-da. chunki o'shani payt 15 000 nima ekan o'qib qolinadi.
 ```
 
 ## DeCIrc2tpsf
@@ -661,38 +337,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DeCIrc2tpsf.m4a | lang=fa p=0.68 | dur=88.8s
-[00:00.00 - 00:01.80] اون سکت از کشی گبی رالیم از هم
-[00:01.80 - 00:03.80] که دیم همنا خلم از اون سکت از اینچ فیلیال
-[00:03.80 - 00:05.52] اون سکت از گرند اورنه
-[00:05.52 - 00:07.28] اون سکت اینچه اکتی امرت نمیده
-[00:07.28 - 00:08.34] های اون اکی آتی دو باشه نه
-[00:08.34 - 00:10.00] هرار مگازی نمی یا پلپ
-[00:10.00 - 00:12.34] اخو مرکس اچلی اینجای ایسی لده همه
-[00:12.34 - 00:13.00] مناشیم
-[00:13.00 - 00:15.28] ری موت بات و دو تکیز های ویدیو اقیان اماز داده
-[00:15.28 - 00:16.58] منه بیت اکی
-[00:16.58 - 00:17.38] حبر کلیم ها
-[00:17.38 - 00:18.18] تکان رحمت
-[00:48.18 - 00:54.74] این نباده او گرند تا گرل حالس اوز اکیلو بخید حالس ویدگلره گی یکلو بخید رو را
-[00:54.74 - 00:56.06] خطر نگه مادم اگه بیرشه امی که
-[00:56.06 - 00:57.42] کنق اکلو هم شارتنه
-[00:57.42 - 00:58.78] ایند بود اوز یکش رو بلس
-[00:58.78 - 00:59.46] بولده
-[00:59.46 - 01:00.34] نمه نقلو همزه
-[01:00.34 - 01:01.46] ویدیو اگه بیت تلاک باشتی هیده
-[01:01.46 - 01:02.66] اوز سن قلو همزه اوکیل
-[01:02.66 - 01:05.34] کم انتریده نمه گنگلسن اورگنش مخچه
-[01:05.34 - 01:07.50] یکی یکلار بس دمه گورگیتش مخش.
-[01:07.50 - 01:09.10] اوشن هر سنی آسف کاندر شد.
-[01:09.10 - 01:12.62] بس از بروفیلیزیگه آبونه بوک بوشکن بس بولده.
-[01:12.62 - 01:14.10] هچا آنقلیمز آلیب لن.
-[01:14.10 - 01:16.22] که دیم هم نخلامس 18 نجی فیلیال.
-[01:16.22 - 01:17.10] 18.
-[01:17.10 - 01:17.90] گرند اورنه.
-[01:17.90 - 01:18.62] 18.
-[01:18.62 - 01:19.34] اکتی ابرکونده.
-[01:19.34 - 01:21.34] اینجلس تلمه، اون ده کن بریش
+# DeCIrc2tpsf.m4a | lang=uz p=1.00 | dur=88.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] 18 kishiga bera olamiz. keling mana bunaqa qilamiz, 18-filyal. 18 ta grant oʻrni 18-oktyabrda aniqlaymiz. aroq magazinini yopilib, oʼquv markazi ochilgan joy esinglardami? mana shu remont botida oʘtkazib ham video qilganimiz edi. mana bitibdi aka. tabriklayman, togʻon rahmat. xudo xohlasa, 18 filial boʻldi. 18-filial, oloy bozori roʻparasida yoʻnalishi kerak. oloyi bozor roʼparasidan. mana shuni ochilish munosabati bilan, 18 filyani ochilishi munosabi bilan sizning kuzatadigan insonlarga nimadir
+[00:30.00 - 01:00.00] keling undan unaqa qilamiz, biz endi ingliz tilini o'quv markazimiz. 18-filiyalar ochuvchi munosabati bilan 18 ta o'qituvchiga grant ajratsak, bir oy bepul o'xshayotgan imkoniyatda, kemburchi o'qiq markazida. xohlagan filialida. 18 kishiga bera olamiz hammi? albatta. aynan oloyada bo'lishi ham shart emas. istalgan filialda. endi nobodan u grantni olganlar xolasi o'zi kelib o'qinglar, xolasa uydagilarga yaqinligi berib yuboradi. xolasini topmagan odamga berishi ham mumkin. qanaqa aqllanish shartini? endi buni oʻzingiz yaxshiroq bilasiz
+[01:00.00 - 01:28.76] videoga bitta layk bosishadi. oson qilamiz, aka. kommentariyada nimaga ingliz tilini o'rganishmoqchi yoki yaqinlari bo'lsa, nimaga o'rtgatishmoxchi? o'sha narsani yozib qoldirishadi va sizni profilingizga obuna bo'lib qo'yishgan bo'lsak, bo'ldi. qachon aniqlaymiz avvalo bilan? keling mana bunaqa qilaymiz 18-filyal. 18 ta grant o'rinni 18-oktyabr kunida... ayol kiryapti, demak shu narsa kerak emas. 18- oktyabrdan 18 ta grand egalarini aniqlimiz, foydalanib olaylik. ingliz tilimi unda kembrij?
 ```
 
 ## Ddy594qN5Gv
@@ -709,45 +357,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Ddy594qN5Gv.m4a | lang=az p=0.43 | dur=108.4s
-[00:00.00 - 00:03.60] Kimi yiqirmən çiyir, karantin boldurmən o zamanın bizensimi başladım.
-[00:03.60 - 00:08.36] Və və və vərne çəkişədən cəma yığdı, bəlum səbəplə yiqorə cəma digilə.
-[00:08.36 - 00:12.44] Kitpalıştı, ofisaryindəsə, laiqalı, otdəgi, abion.
-[00:12.44 - 00:14.80] Bu mən, cədə kijnaldır. Mən qüşünə qətpüyüldür.
-[00:14.80 - 00:20.48] Ülgə, yəyi, kətərkənmə, hodda kijnalə digidə ap hava qoçada yandıq, keçxorun qombur.
-[00:20.48 - 00:22.28] Qulağımda, nə o şunə, kitom.
-[00:22.28 - 00:24.08] Çinəməkə ozun məşhini çişiq olma.
-[00:24.08 - 00:26.24] Şunki məsuləkti boynum qəvalıb kimiə barəyid.
-[00:26.24 - 00:29.08] Valıqəyim əmki, ahşali qəbər olmadınmış anıçın, kətifalışdı.
-[00:29.08 - 00:31.76] Ofisarendə qəvaliyən məhqalam pilotu rəs xutbar.
-[00:31.76 - 00:34.64] Bundan koru, karxonəgi ad-di hadın bəqqırıb,
-[00:34.64 - 00:38.24] o şətdə işləsəm, təcəntirəsəm, ilənsəm, aylıqsəm.
-[00:38.24 - 00:39.92] Yətədə qoğumən gedək, fyrı kelim.
-[00:39.92 - 00:41.76] Və deyəli, şu qararət sülətirəm.
-[00:41.76 - 00:44.56] Kəkən, Tosa'tan müyəm ki, bitti səval kebqalı.
-[00:44.56 - 00:47.76] Qulumda kisə ki, hazırga qot keçlərim o xşəsi,
-[00:47.76 - 00:49.18] rvaçlanıb kitqosa,
-[00:49.18 - 00:50.96] o ilə qənin deyil nəticələgi çıxsam,
-[00:50.96 - 00:52.20] həyatımda nəməli öz gəlir?
-[00:52.20 - 00:54.34] O tanım ki, orda arzıqlar yəni,
-[00:54.34 - 00:55.68] həyat deyəsi verir ki,
-[00:55.68 - 00:57.12] qan qədir imkonətim bolədir.
-[00:57.12 - 00:59.20] Ozumla arzıq ümrləgi həyat deyəşəş ki,
-[00:59.20 - 01:01.36] neştədir iş uğrunu yərət ki,
-[01:09.92 - 01:14.16] Bələn, təslim bol iş xaqada oylamasdan nəmə bolarkən digən,
-[01:14.16 - 01:17.84] küçük elə biçimdən təcə telefonumu aboyları geçə qoyubqan yedim,
-[01:17.84 - 01:19.34] işəsə səzəm yəni kəbqə qəngə,
-[01:19.34 - 01:21.04] agər kolumdan kesəkədir,
-[01:21.04 - 01:22.04] çünki kəri yəni kətək,
-[01:22.04 - 01:24.40] küçük belə şəxonadır yadq pəalı biçiləşim ki,
-[01:24.40 - 01:26.88] doğru kegəm və bu nərsələ cüda xısaqa vaxt,
-[01:26.88 - 01:29.28] bəri kirliydi otub iz izgət şübqət gələkə.
-[01:29.28 - 01:33.12] Ləkə, agər mən oşa noxtadır bu vəziyyətdən vasıq etkətkə kədimdir,
-[01:33.12 - 01:36.64] hazır ki, nəticələ mənim ki, mən başqa çəboga yəmbol artırdı, buylayım.
-[01:36.64 - 01:39.44] Şun içən, agər sizəyəm, həyat izə düşünbək,
-[01:39.44 - 01:41.32] o xoşq yəngə qənaqadır halət bələt yəmbolsə,
-[01:41.32 - 01:43.52] həvsiyəm, o yüzden kesəni mələ boləşə,
-[01:43.52 - 01:45.72] mənim kulliqi haqqada bir qətə buylək, buylək, qorayın.
+# Ddy594qN5Gv.m4a | lang=uz p=1.00 | dur=108.4s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] 2020-yil karantin bo'ldi, men o'zimni biznesimi boshladim va bir necha kishidan jamoa yig'ding. ma'lum sabablarga ko'ra, jamoadagilar ketib qolishdi. ofis arendasi loyihalar u yerdagi obyom bu man juda qiynaldi. menga shunaqa tuyildi uyga, yayov ketarkanman. xuddi kinolardagidek ob-havo, ko'chada yomg'ir, kechqurun 11. qulog'imda naushnik ketyapman. nimaga o'zi mana shuncha ish qilyapman? shuning uchun mas'uliyatda bo'ynimga olib nima bor edi. bolalarga menimcha yaxshi oyli qilib bera olmadim, o'shaning uchunga ketib polishdi
+[00:30.00 - 01:00.00] oddiy xodim bo'p kirib, o'sha yerda ishlasam, bitta gentra olsam, uylansam oila qilsam. yetadi-ku menga degan fikr keldi va deyarli shu qarori ustida turdim. keyin to'satdan miyamga bitta savol kelib qoldi. qo'limdan kesachi hozirgi qilayotgan ishlarim o'xshasi rivojlanib ketib qolsa, o'ylaganimdek natijalarga chiqsam, hayotimda nimalar o'zgara? ota-onamga ular orzu qiladigan hayotni yasab berishga qanaqadir imkoniyatim boʻladi. o'zi men orzuyumdagi hayotda yashashga nechtadir
+[01:00.00 - 01:30.00] ish o'rni yaratishga, orzu qilgan davlatlarimga borishga. umuman hozirgi holatimdan boshqa darajaga chiqishga imkoniyat bo'larkan. keyin oxirgi marta bor kuchim bilan taslim bo'lish haqida o'ylamasdan nima bo'lar ekan degan kuch kelib ichimda. daje telefonimni oboylarigacha qo'yib olgan edim, o'sha so'z zim yang kelib qolgan. agar qo'llamdan kesachi degan, qilishim kerak degan. kuch bilan ishxonada yotib qilib ishlashimga to'g'ri kelgan va bu narsalar juda qisqa voqt bir-ikki yillikda o'tib iz-iziga tushib ketgan. lekin agar men
+[01:30.00 - 01:45.90] o'sha nuqtada bu vaziyatdan voz kechib chiqib ketganimda, hozirgi natijalar menimcha umuman boshqacha bo'lgan bo'lar edi deb o'ylayman. shuning uchun agar sizni ham hayotingizda shunga o'xshagan qanaqa bir holat bo'layotgan boʻlsa tavsiya ham qo'lingizdan kelsa nimalar bo'lishi mumkinligi haqida bitta o'ynab ko'ring.
 ```
 
 ## DdRj2HPNfhO
@@ -764,29 +378,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DdRj2HPNfhO.m4a | lang=az p=0.68 | dur=80.7s
-[00:00.00 - 00:06.92] Ahmet Altıncocan deyi, Abrora ki, profillar yürütilin yanında kopçili kordu və şubilən ulanı cüdə kop adam tanıdır.
-[00:06.92 - 00:14.00] Abrora ki, bələn altı ay dağımıdır 49 dağına rilis çıqardı və 56 mintədən kopro abunə çıyıqdır.
-[00:14.00 - 00:18.00] Bu cəryandı ki, fauliyyətimiz mafaqətli bolədə qorq məyi etə alayım ha
-[00:18.00 - 00:20.28] və asasi səbəblarını etə bəriməqcəm.
-[00:20.28 - 00:24.24] Brant səbəbə Ahmet Altıncocan'ı qottə taraxı.
-[00:24.24 - 00:29.28] 22 ildən bəri barbogen brand, ulanı klenski bazasını uz-ücudəyəm kopbogen
-[00:29.28 - 00:31.80] o adamla ki, bizəni profil qızıb ol.
-[00:31.80 - 00:35.00] İkinçisi, abrorə qənavuzlarına harizmalar.
-[00:35.00 - 00:41.16] Qor qəmbu ses, mənim ses qənsiz, yaqamli adamla üçüncür bir irişləri həmcə raili, fikirləşləri həmcə orubu.
-[00:41.16 - 00:45.60] Bu lə, Ahmet Altıncə ocağına bu qümükündik rəxbər ısıfatırı çıxlərdən ki,
-[00:45.60 - 00:48.84] üçüncür ki, o adam ki, qızıb ol, demək malumotlar faydəliyib ol.
-[00:48.84 - 00:51.48] İkinçisi, bizəni kəmtəranı müəxətimizə,
-[00:51.48 - 00:54.24] Albətli, bu laxayxad ictilətləyəngən, streciyə qəmiz.
-[00:54.24 - 00:59.84] Üad digə toru yondaşu, şəxsiyyət taçəş, satuq yönəltirəş, satulan oşırış umuman.
-[00:59.84 - 01:04.48] Ahmet Altıncocan tanıqlindegini yenəyəm oşırışı qozumuz, həni, kiçikini xoşqən xıssamız.
-[01:04.48 - 01:06.48] Aynən, şu streciyə qəmizə bu hüçə,
-[01:06.48 - 01:09.20] dəyəri yarım saatlik qott video dərsliyi təlləp buyudum.
-[01:09.20 - 01:12.72] Agər print izə ruojləntrışı mənə şüqlana odqəm və siz faydəliyə və olaqdır.
-[01:12.72 - 01:14.92] Unalışı üçün video, gəl bir daha ona like basır.
-[01:14.92 - 01:17.24] Kəminitəri yədə, kırtıq kızı rəqamını yazıq qalırsınız.
-[01:17.24 - 01:19.60] Dəriktizgi, automatik bir barq koymamı, və yəni bəlalır.
-[01:19.60 - 01:20.60] Faydələn üçün siz, mümkün.
+# DdRj2HPNfhO.m4a | lang=uz p=1.00 | dur=80.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] ahmad oltin jojadagi abror aka profillar yuritilganini ko'pchilik ko'rdi va shu bilan ularni juda ko'pi odam tanidi. abror akka bilan olti oy davomida 49 dona rels chiqardik va 56 000 tadan ko'proq obunachi yig'ding. bu jarayondagi faoliyatimiz muvaffaqiyatli bo'ldi deb qo'rqmay eta olaman va asosiy sabablarini aytib bermoqchiman. birinchi sababi, ahmad oldin jojonov katta tarixi. 22 yildan beri bor bo'lgan brend ularning klientskiy bazasini o'zi juda ham ko'rib bo'gan va u odamlarga
+[00:30.00 - 01:00.00] ikkinchisi, abror akani o'zlarini xarizmalari. ko'rgan bo'lsangiz, menimcha sezgansiz, yoqimli odamlar tushuntirib berishlari ham chiroyli, fikrlashilari ham zo'rivi. bular ahmad oltin jojani bugungi kundagi rahbari sifatida chiqqanlaridan keyin juda ko'p odamga qiziq bo'ldimi va ma'lumotlar foydali bo'ladi. uchinchisi bizni kamtarona mehnatimizda albatta bu loyihada ishlatilgan strategiyamiz. u yogdagi to'g'ri yondashuv, shaxsiyatni ochish, sotuvga yo'naltirish, sodduvlarni oshirish umuman
+[01:00.00 - 01:20.66] ahmatoltin jojani taniqliligini yana ham oshirishga o'zimizni kichkina qo'shgan hissamiz. aynan shu strategiyamiz bo'yicha deyarli yarim soatlik, katta video darslar tayyorlab qo'ydim. agar prentingizni rivojlantirish bilan shug'ullanayotgan bo'lsangiz foydali bo'ladi. uni olish uchun shu videoga bir dona layk bosib, kommentariyada 49 raqamini yozib qoldirsangiz, direktorga avtomatik yuborib qo'man bemalol foydalanishingiz mumkin.
 ```
 
 ## DdJv0stDV5v
@@ -803,21 +398,20 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DdJv0stDV5v_02.m4a | lang=en p=0.49 | dur=11.3s
-[00:00.00 - 00:02.00] Wow!
-[00:02.00 - 00:04.00] Wow!
+# DdJv0stDV5v_02.m4a | lang=uz p=1.00 | dur=11.3s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.00 - 00:03.92] voh, voh!
 
-# DdJv0stDV5v_04.m4a | lang=en p=0.40 | dur=17.8s
+# DdJv0stDV5v_04.m4a | lang=uz p=1.00 | dur=17.8s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.00 - 00:00.42] xo‘sh, yaxshi o‘zbek tilini ko‘rsatmoqda.
+
+# DdJv0stDV5v_06.m4a | lang=uz p=1.00 | dur=23.7s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.02 - 00:21.22] aytadik, aytadi. sizni qanaqa bir boshlash shuni deb? yarmlari yo'q-a? ha, uchun ishlayapman. atmosfera zo'r-ku-a?!
+
+# DdJv0stDV5v_09.m4a | lang=uz p=1.00 | dur=29.5s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# DdJv0stDV5v_06.m4a | lang=sk p=0.31 | dur=23.7s
-[00:00.02 - 00:20.98] Ať ma si razorkuje.
-
-# DdJv0stDV5v_09.m4a | lang=en p=0.36 | dur=29.5s
-(no speech detected)
-
-# DdJv0stDV5v_12.m4a | lang=tr p=0.59 | dur=19.0s
-(no speech detected)
+# DdJv0stDV5v_12.m4a | lang=uz p=1.00 | dur=19.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.18 - 00:18.97] bo‘yicha chiqib, bolalikda toshkent boshqa qatlar shu ishlariga yetib borishim kerak. ikki kun rosti goli o‘zi kech qolib, ko‘pini borayotgan beri buningdan bir yordam. bu yoqqa uy-qo‘mida ham agarda irochi tarjima har birinchi mehmonlarni aytadi bemalol...
 ```
 
 ## Dc_Xx-BtZs1
@@ -834,37 +428,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Dc_Xx-BtZs1.m4a | lang=mn p=0.21 | dur=88.8s
-[00:00.00 - 00:08.12] rocketng is to theyes class for a million bull engines
-[00:16.89 - 00:37.97] I am standing in front of the client who will ask for my opinion
-[00:38.19 - 00:40.43] I will not put you through this spoiler
-[00:40.63 - 00:43.75] But the most successful person in the course of this TV выглядит,
-[00:44.09 - 00:47.17] it's not the cheapest or прост tastes
-[00:47.17 - 00:48.41] ʻab qe wʻot ken ʻsātūdī.
-[00:48.41 - 00:50.45] វam ʻamzi ʻkantem ʻkulʃim zeda ʻmahsat
-[00:50.45 - 00:51.61] bi yodan ʻpult ʻapʻiʃ
-[00:51.61 - 00:52.45] bi yozlar ʻmizana
-[00:52.45 - 00:53.33] klient ʻlār ʻmizana
-[00:53.33 - 00:54.13] ʻkopay ʻtirish
-[00:54.13 - 00:55.57] ʻnākland ʻoʃirish ʻwok hok ozu.
-[00:55.57 - 00:56.37] ʻwab zi
-[00:56.37 - 00:58.37] ʻkimi ʻgirmu ʻcim ʻcim ʻiʰildan beri dars ʻberi
-[00:58.37 - 00:59.81] ʻwugungi ʻcim ʻingi ʻaqan
-[00:59.81 - 01:01.51] Babeor Korvas interfily kori gely gelyak,,
-[01:01.51 - 01:03.63] Ñ ale gir qalg syarab nir Kolch slowsdwarin Ṕh ṉ gara arni Rojlantrash iilya ṉloz njibAh ochi daresu b regulators
-[01:03.63 - 01:05.29] ṉ ve rlaлонbüsu通 Journalist dars mui ṉartta Sl interject
-[01:05.29 - 01:06.95] ṉ fucker prasmo tiromajs
-[01:06.95 - 01:08.09] implications paw 산 Guys
-[01:08.09 - 01:09.17] ṉ sawdana oshzi shki yon even dars
-[01:09.17 - 01:11.15] ṉ int, woa bu oれたọzalt
-[01:11.15 - 01:11.69] ṉ kontras
-[01:11.69 - 01:11.99] Aks s forgiven
-[01:11.99 - 01:12.99] ṉ pileko iyi kri main
-[01:12.99 - 01:13.33] ṉ ez x craw greetings
-[01:13.33 - 01:13.75] ṉ can thi mi event
-[01:13.75 - 01:23.65] ṉ ris, paata
-[01:23.65 - 01:24.75] some av to share
-[01:24.75 - 01:29.01] ṉ ṉ gil.
+# Dc_Xx-BtZs1.m4a | lang=uz p=1.00 | dur=88.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:47.63] prosmotrlar haqida gapirasiz, milliondan tepa bo'lgan videolaringiz. nechta o'zi? aka, o'zing seni olasizmi yoki sana beraymi? tovoshni qiling. bunisi bo'lsin men ishlayotgan klientlarimdagi prosmotrorlar. bularni ham ko'ring. mana bunisi meni o'quvchilarimda bo'gan prosmotorlar. har bittasini sanab o'tirsam video uzun bo'lib ketadi, lekin eng muhim va qizig'ini aytaman. gap prosmotorda emas, gap u prosmotirlar olib kelyapti
+[00:47.63 - 01:17.63] va bizlar 2023-yildan beri dars berib, bugungacha mingga yaqin tadbirkor va soha egalariga shaxsiy brendlarni rivojlantirish bo'yicha dars bering ham bu suv. umumiy darsimizni faqat prosmotramas eng asosiysi savdoni oshirishga yo'naltirganmiz va bu o'zini mevasini ko'rsatib kelyapti. agar siz ham 2026 yil men ham instagramimni yuritaman, sotuvlarimni oshiramayman, marketingimni kuchaytiraman deydi.
+[01:17.63 - 01:28.76] xohish bo'lsa, shu videoni kommentariyasida dars so'zini yozib qoldirsangiz avtomatik sizga link bor edi daraktingizdan. sizga bog'lanib batafsil ma'lumotlarni berib agar hammasi sizga ma'qul bo'lsin, darslarimizga qo'shib qo'yamiz.
 ```
 
 ## Dc3rzoQDfqf
@@ -879,7 +446,7 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Dc3rzoQDfqf_02.m4a | lang=en p=0.36 | dur=58.4s
+# Dc3rzoQDfqf_02.m4a | lang=uz p=1.00 | dur=58.4s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 ```
 
@@ -897,24 +464,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Dc1K1nztiu9.m4a | lang=az p=0.39 | dur=78.1s
-[00:00.00 - 00:08.56] Bugün qat-tabarlı bilən o da ciddi üçrəşi umuza bar videonun korupturuyun, siz tanəkən qat-tabarlı yəmbam yoxuyo texşir valamızı.
-[00:08.56 - 00:12.50] Ançıdən belə bu bitti klub keq oşeliş haxşım bar idi.
-[00:12.50 - 00:17.12] Səbəbə daim yengi insaytla alış, tədbirkarlı energi etikəsdə bol işiydi.
-[00:17.12 - 00:20.26] Şubələn klublana qıdır vaxtdımda bir tıqayı eqəp kaldı.
-[00:20.26 - 00:25.02] Kimi yiqirmu üçün çiildən belə mingi də yaxın tədbirkarı umut xəsləgi dərs birim mə.
-[00:25.02 - 00:27.82] Nəməki şu klubu ozun təşkilətləştirib qoyaq amima.
-[00:27.82 - 00:31.10] Haqla üçələ, mənə ançıdən soru odqan klubu,
-[00:31.10 - 00:37.18] və şubulən klub ozum açıb, nişəmizəni, şəxsi bərenti rojlərin tərşikəq tısaslətləştirəri yon budur.
-[00:37.18 - 00:41.88] O klubu ozun dən cəma yığıb, bərent üçələşirət şubun təşkilətləştirib klub mumu zəni açdır.
-[00:41.88 - 00:46.26] Yığıqiləşimiz həni davamdı, Instagramdə, nəməki ahvatlı, çübqət odqanı,
-[00:46.26 - 00:51.42] iniya xayrsa satu texnikələri qaysi bu adkəni və başla platformu alana aktualiqə haqqrə qəpləşdir.
-[00:51.42 - 00:58.46] Şubilən, bası mafiə qozura səxubətlə bilən klubumuzdanı dairəsində ki, bərinç tanışıq uqnumuzdan odqızdır.
-[00:58.46 - 01:03.06] Siz gəm təvsiəm şub ki, agər şəxsi bərinçəri rojdəntru adkəm bu səkəs,
-[01:03.06 - 01:07.26] o zizgi bu iş bilən şubqorlana odqan bərinəşdir dostlan orttır valiyyəm.
-[01:07.26 - 01:09.82] Çünki, hamdə harqın kez bolədir.
-[01:09.82 - 01:12.90] Bu, sizi vaxt izləyən, poliziyəm təcəb-i irşqi oradan bəradır.
-[01:12.90 - 01:18.14] Qulu bazarlardan təniqə adamlar izbosa videogi bitə like basıq, o işək səni çıqarıq, o yəni.
+# Dc1K1nztiu9.m4a | lang=uz p=1.00 | dur=78.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bugun katta bolalar bilan oʻta jiddiy uchrashuvimiz bor. videoni koʻrib turing, siz tanigan katta bola ham bormi yoki yo tekshirib olamiz. anchadan beri bu bitta klubga qoʻshilish xohishim bor edi. sababi doimiy yangi insaytlar olish, tadbirkorlik energetikasida boʻlish edi shu bilan klublarni qidirayotgan vaqtimda bitta gʻoya kelib qoldi. 2023-yildan beri mingga yaqin tadbirkorni mutaxassisligi dars beraman. nimaga shu klubni oʼzini tashkillashtirib qo'ya olmayman? xohlovchilar mendan anchadan soʻrayotgan
+[00:30.00 - 01:00.00] o'quvchilarim ko'p va shu bilan klubni o'zim ochib, nishamizani shaxsiy brendda rivojlantirishga ixtisoslashtiradigan bo'ldik. o'qituvchilarni o'zdan jamoa yig'ib, birinchi uchrashuvini tashkillashtirib klubimizni ochdik. yig'llishimizni davomida, instagramda nimaga ahvatlar tushib ketayotgani, eng yaxshi sotuv texnikalari qaysi bo'layotgan va boshqa platformalar aktualiga haqida gaplashdik? shu baland basseyn mafiya, o'ziroq suhbatlar bilan kulbimizni doirasidagi birinichi tanishuv kunimizni o'tkazdik . sizga ham tavsiya ham shu
+[01:00.00 - 01:18.13] chunki, agar shaxsiy brendingizni rivojlantirayotgan bo'lsangiz o'zingizga bu ish bilan shug'ullanyotgan bir nechta do'stlarni orttira olin. chunaki hammada har xil case bo'ladi. bu sizning vaqtingizni ham pulingizda ham tejab berishga yordam beradi. klub a'zolaridan tanigan odamlaringiz bo'lasa videoga bitta layk bosib qo'yishingizdan chiqarib qolmaydi.
 ```
 
 ## Db-w_3aNRWC
@@ -931,12 +484,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Db-w_3aNRWC.m4a | lang=en p=0.56 | dur=39.6s
-[00:00.00 - 00:01.00] That's it.
-[00:01.00 - 00:02.00] I'll see you next time.
-[00:02.00 - 00:03.00] Bye.
-[00:03.00 - 00:04.00] Bye.
-[00:04.00 - 00:05.00] Bye.
+# Db-w_3aNRWC.m4a | lang=uz p=1.00 | dur=39.6s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.00 - 00:01.23] o‘zbekistonda uchun to‘g‘rimi?
 ```
 
 ## DbS41UXNcH6
@@ -953,42 +502,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DbS41UXNcH6.m4a | lang=az p=0.75 | dur=101.7s
-[00:00.00 - 00:03.44] 28 yaş kek kırıb, hayatımda ozum üçün bir iləb oqə
-[00:03.44 - 00:08.06] 20-i 10 diqoydələramı etibərimi ahçıbən video nağğır geçiq orayı
-[00:08.06 - 00:09.26] faydəliyi bu orışımın qun.
-[00:09.26 - 00:11.98] Hayatımız yamalligi uçun nalı bir yaşamiyimiz
-[00:11.98 - 00:14.36] nalı bir yaşəgənimiz uçun hayatımız yamalligi.
-[00:14.36 - 00:15.92] İyiyin yol, hərdə öm faydəliyik.
-[00:15.92 - 00:17.62] Çünki uyudu, raqabətkən.
-[00:17.62 - 00:21.38] Qümrət satış üçün ozumuza ya uşaq hayatı xıxıq qoruşumuz kəri.
-[00:21.38 - 00:24.70] Qısaqı muddətli yaşayan adam ki, xar daimət və cikiri.
-[00:24.70 - 00:30.30] Otanımız, yəqirlərimiz ki, qilinqə yaxşiri, darəmətli aşışı ki, toğrudan toğru təsırqılad.
-[00:30.30 - 00:35.06] Pul tecəb kopiyatır elmiydi, onu xursam bolub toğrucaq işlətkənimizdə günə kopiyat.
-[00:35.06 - 00:37.96] Hayatımda, hiç kim uzun çəliyim buxunmaz,
-[00:37.96 - 00:40.46] qaçan kimə uzunma qadrləşi başlayıqənımdı,
-[00:40.46 - 00:44.50] atraf tegiləyən bəngi, xud düşünəqə, unasəbətli bolişi başlayışədik.
-[00:44.50 - 00:49.32] Bu nə istəgən vəxudda tapışı mümkün, ləykin yoxatırıqən formatı tapı bomid.
-[00:49.32 - 00:52.78] Ruhacilənir, komfort zonası tüqəgən çizdəqdən başını,
-[00:52.78 - 00:57.76] muvhaqqət çizdlik bob-korinqə iş əslədə keyiğində basıq çiqiş yolu.
-[00:57.76 - 01:03.32] Tımhət yox ki, arzan, bu niz bir çüncə, bizi birruadqən qeymətimizgi yerəşi il tapamız.
-[01:03.32 - 01:05.72] Vaxd bu, halətməs, tallo.
-[01:05.72 - 01:07.92] Bunu, xarqunu xısaqsa böyledir.
-[01:07.92 - 01:11.96] Bənuxtamızgi, ağnuxtamızdəki xarəkət belə yetişi bomid.
-[01:11.96 - 01:15.08] optimistik fikirləş, muhafqət, asosidir.
-[01:15.08 - 01:18.08] Vaxtdən koru qımbətraq reisursun bu energi.
-[01:18.08 - 01:19.88] Erişmaqcı boga nəticəm ki,
-[01:19.88 - 01:22.96] uzun borganımdan koru uşaqdır turqiyan adamdan orqiyansam,
-[01:22.96 - 01:24.48] vaxtdınmı və pulumət eciyi mü?
-[01:24.48 - 01:26.20] Erişmaqcı boga nətirəsəm ki,
-[01:26.20 - 01:27.88] bunda olsun boga nəmdə günə erişəmək.
-[01:27.88 - 01:30.32] Bu xayatda kim qədər nədərini,
-[01:30.32 - 01:31.76] ispatlab boyuşum şərtəməs.
-[01:31.76 - 01:33.48] Miyyamızı qeykirgə hər boru ruh,
-[01:33.48 - 01:35.04] bırqun uz məyvesini bərim.
-[01:35.04 - 01:37.22] Çəklə oluq, pakat kini milyamızıdır,
-[01:37.22 - 01:40.36] hər kim öz çəkərəsi doğrasıdır, arzıqla oladı,
-[01:40.36 - 01:41.76] və umudun qə irşə.
+# DbS41UXNcH6.m4a | lang=uz p=1.00 | dur=101.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] 28 yoshga kirib, hayotimni o'zim uchun belgilab olgan. 20 ta oddiy qoidalarimni aytib bermoqchiman. videoni oxirigacha ko'ring, foydali bo'lishi mumkin. hayotimiz yomonligi uchunga nolib yashamaymiz. nolub yashaganimiz uchunchun hayotmiz yomon. keyin yo'l har doim foydalik, chunki uyoda raqobat kam. qimmat sotish uchundan o'zi biz ham o'sha hayotda his qilib ko'rishimiz kerak. qisqa muddatli yashagani odamga har doimo motivatsiya kerak . ota-onamiz yaqinlarimizga qilingan yaxshilik daromadni oshishiga to'g'ridan-to'gʻri ta's
+[00:30.00 - 01:00.00] pul tejab ko‘paytirilmaydi, uni xursand bo‘lib to‘g‘ri joyiga ishlatganimizdagina ko’payadi. hayotimda hech kim o‘zim chalin muhim emas, qachonki men o’zimni qadrlashish boshlaganimda atrofdagilar ham menga xuddi shunaqa munosabatda bo’lishi boshlashtiradi. pulni istagan vaqtda topish mumkin, lekin yo’qotilgan hurmat-da topib bo”maydi. rivojlanish, komfort zonasi tugagan tiziqdan boshini, muvaffaqiyatsizlik bo※lib ko”ringan ish aslida keyingi bosqichga chiqish yo‘li. qimmat yoki arzon bu nisbiy tush
+[01:00.00 - 01:30.00] bizlar berayotgan qiymatimizga yarasha pul topamiz. vaqt bu holat emas, tanlov. uni har kuni his-hisi bo'ladi. b nuqtamizgi a nuqtamizdagi harakat bilan yetishi bo'laydi. optimistik fikrlash muvaffaqiyat asosidir. vahtdan ko'ra qimmatroq resursim bu energiya. erishmoqchi bo'ldi natijamga o'zim borganimdan koʻra o'sha yerda turgan odamdan o'rgansam, vaqtimni va pulimi tejami? erish moqchi olgan narsamga munosib bo'ganimdagina erishaman. bu hayotda kimgadir nimadir
+[01:30.00 - 01:30.76] isbotlab qoʻyishim shart emas. miyamizga ekilgan har bir urugʻ bir kun oʻz mevasini berib, cheklovlar faqatgina miyamsida, har kim oʼz chegarasi doirasida orzu qila oladi va unga erisha.
 ```
 
 ## Da-m0UQTVxJ
@@ -1005,23 +523,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Da-m0UQTVxJ.m4a | lang=hy p=0.36 | dur=97.8s
-[00:00.66 - 00:06.30] Խտունար որգանութում, ոշտոր եմ շագվորըփ, մեպունղ եշ լեշ կերազոպողեն ցոնգ հավլավ բզվոս եգ եգ երյի.
-[00:21.45 - 00:25.93] Խմմ մոխամ մատրցո, գա շտիս մեմ եմ սման այս տայրնցք հավվ։
-[00:25.93 - 00:28.51] դազտանրը մանդեքի չիզյս հիմ մագաբել եթտտկորը,
-[00:28.51 - 00:30.93] արխտեկտորը եմ անյսյդ է կեթճյմ ու թավսի հկլիշկը.
-[00:31.77 - 00:34.41] Մակիտապը պիտրըպ ռպ ռիսպոբլիկը դիզանի կորլիճիկ է կրտըմ.
-[00:34.41 - 00:38.41] ԱՄչչթտան տաշկարը, շու սախանը ենգ զորմութը հայստիլ էրը գետյստում.
-[00:38.41 - 00:41.41] Բրգյանյճ դարըղմը դյմ եմ ծախագղյն չնչալի խ՞սխվկպատը։
-[00:41.41 - 00:43.41] մանգիվ ու սախատը պուլ դապշտան գորը
-[00:43.41 - 00:46.41] մայս սախատը ոտրըվ մայս բակլը ոիջատկլըվ մայնգի հախշվաշլավ.
-[00:46.41 - 00:49.41] Հորգեն էշ դավրտը դիկը մայմ մայմ մայմ ալը
-[00:49.41 - 00:52.13] կինչլի տի մես ու դհամալի դարստետույլ ատ։
-[00:52.13 - 00:55.41] Մորլի չտուղ էտ։ կարյը խալկարը ունիրստետի կիկրը,
-[00:55.41 - 00:58.01] արդիկտուրը եմնալչիդը, ու ստալամում դամիտ տրնը.
-[00:58.01 - 00:59.91] ու մբր իմբրի իմբրի իմբրի իմբրի իմբրիատում դամիտը,
-[00:59.91 - 01:04.91] Ասբբգստան բազարը դհտը, Ախտեխտրը լվը դիզայննը լվ որտյստը ու ու որնմը տապտըմ դբոյմ է.
-[01:34.91 - 01:35.91] Մուսատը բանի։
+# Da-m0UQTVxJ.m4a | lang=uz p=1.00 | dur=97.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.66 - 00:41.09] xunar o‘rganish uchun, uch to‘rt yil shogird bo‘lib, bepulga ishlashga rozi bo’lgan so‘nggi avlod bizni buzsa kerak.
+[00:41.09 - 01:11.09] ketdimki, menga bu sohada pul topishdan ko'ra mana shu sohadan o'tirib mazza qilib ijod qilish menga yoqishi boshladi. o'rganish davridagi muammolar qiyinchilikda emas, xuddi amaliy darsga tuyulardi. kollejni tugatib, koreya xalqaro universitetiga kirib, arxitektura yo'nalishida o'z ta'limini davom ettirdim va 11 yillik faoliyatim davomida o'sbekiston bozorida arxitektorlar va dizaynerlar o'rtasida oʻz oʼrnimi topdim deb o'ylayman. shuni tushundimki, inson qaysi sohaga bo'lishidan qat'iy nazar, pul tushunamiz.
+[01:11.09 - 01:37.77] sohada kelajagina qurishni ko'rayotgan bo'lsa, pul ham mijozlar ham uni o'zi topib keladi. ochig'ini aytsam, meni faoliyatimdan foydalanib kelayotgan mijozalar faqat bir-biridan eshitib kelardi. lekin endi yig'gan tajribalarim va sohamdagi nozik nuqtalarni instagram sahifamda ko'rsatib borishga qaror qildim. bu masalada asror bilan hamkorlik qilyapmiz. qurilish sohasida sizga qiziq bo'lsin, sahifasiga obuna bo'ling kuzatib boring.
 ```
 
 ## DaiL8isID1-
@@ -1038,21 +543,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DaiL8isID1-.m4a | lang=az p=0.74 | dur=68.7s
-[00:00.53 - 00:03.09] Pitəkə çi xolları nəmə uçun qımmatraq?
-[00:03.09 - 00:04.49] Ismım Nadır.
-[00:04.49 - 00:10.65] İki mevərınçı yildən birə pitəkə brindəni Ozbekistan'da qeyyə qanana rəsm-i xamqarqə aynəndim.
-[00:10.65 - 00:14.77] Pitəkə bilən xamqarlıqimiz və onu Ozbekistan-i alıbqırışımız,
-[00:14.77 - 00:18.61] özüm və ayləm uçun çi xollar büyürtmə qılıçdən başlən gənidir.
-[00:18.61 - 00:25.81] Bu qümün kəlim isə yürüyə 10 mindən artıq pitəkə çi xollarını Ozbekistan boyulə və getkəzi birəmiz.
-[00:25.81 - 00:29.03] Bitakə nəmə uçun qımbət raq?
-[00:29.03 - 00:33.39] Çünki o, maxsus ərami taləs əsaslıdə işləp çıqarılədə.
-[00:33.39 - 00:39.39] Bu material aviyyətcə və harbi çoxadə, hətta oktan xmayə qılıç üçün işətlindədə.
-[00:39.39 - 00:44.25] Qolətləm bırxıl ağalikdə bolsədə ondan 5 qədəvər müstəhləm raq.
-[00:44.25 - 00:51.87] Biznesdəki 15 yirlik təcibəm və Bitakə maxsusatları haqqıdə Instagramda şəxsi blogumunu yürütüşkə qararqıldım.
-[00:51.87 - 00:55.81] Bu, bu arada, asrabla hamqarlikdə işləşi keliştik.
-[00:56.31 - 01:01.79] Piteq məxsulatları və şəxsi təcibəm siz üçün qızıq bursa blogümlə qızətə barayım.
-[01:01.79 - 01:03.99] Qollab qotəşingizdən minnə darbələm.
+# DaiL8isID1-.m4a | lang=uz p=1.00 | dur=68.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.53 - 00:30.53] pitaka chixollari nima uchun qimmatroq? ismim nodir. 2021-yildan beri pitaka brendini oʻzbekistondagi yagona rasmiy hamkorga aylandim. pitaka bilan hamkorligimiz va uni oʼzbekistonga olib kirishimiz, oʜzim va oilam uchunga chixollar buyurtma qilishdan boshlangan edi. bugungi kunga kelib esa, yiliga 10 mingdan ortiq pitaka chexollarini o'zbekistan boʻylab yetkazib beramiz. pitaha nima hujum qimmatroq?. chunki u
+[00:30.53 - 01:00.53] maxsus aramid tolasi asosida ishlab chiqariladi. bu material aviatsiya va harbiy sohada, hatto oʻqdan himoya qilish uchun ishlatilinadi. fulat bilan bir xil ogʻirlikda boʻlsa-da undan besh baravar mustahkamroq. biznesdagi 15 yillik tajribam va pitaka mahsulotlari haqida instagram’da shaxsiy blogimni yuritishga qaror qildim. bu borada asror bilan hamkorlikda ishlashi kelishdik. pitaka maqsuloti va shaxsiy tajrimam siz uchunga qiziq boʼlsa
+[01:00.53 - 01:04.27] blogimni kuzatib boring. qo‘llab-quvvatlashingizdan minnatdor bo‘laman.
 ```
 
 ## DaKjNsRNEWv
@@ -1067,30 +561,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DaKjNsRNEWv.m4a | lang=fa p=0.25 | dur=58.2s
-[00:00.00 - 00:03.60] شخصی برین تیجو تک یا آدم را دا آدت ده گیب سوز لرم
-[00:03.60 - 00:05.68] مطللر باشکا آدم ترامان ایوز بیر لدم
-[00:05.68 - 00:08.08] کرک ایلی فایس خالد ترمش نقب بسی که ری
-[00:08.08 - 00:09.28] تس اورکسیز
-[00:09.28 - 00:11.44] یگر می کیاش لیگیت
-[00:11.44 - 00:13.28] ایتیلو سز بلن شلوات دوست
-[00:13.28 - 00:16.48] و آدم کچھ قناق هستیگه سزیده که فکرلا میده خواپل سیمس
-[00:16.48 - 00:18.08] من سزیده گیگر می کیاش
-[00:18.08 - 00:22.00] باله صفت ده بمممم بیتیم که اتنی که اتنی دن ام نقیب را بیره است دیشم
-[00:22.00 - 00:23.20] هکیشن ناطور دیش
-[00:23.20 - 00:26.60] ایسیز بونرسوگه میلو میلو عبر اطقالی ریون تر برکار صفت دیش
-[00:26.60 - 00:30.32] اوشه باله ایت کنگی اپ برشیزم چلا اکیشن ناطور دیش
-[00:30.32 - 00:34.16] او تا سیزی یوزیز بلا من شخصی برینطم هده اوک که یا موک کالدی
-[00:34.16 - 00:35.84] محققیت موظونی اتشیم مونکون
-[00:35.84 - 00:39.32] امرو بیکی ممم موظون اپ چخصوق قضو بولد آدم دیگی دیسم
-[00:39.32 - 00:41.00] سیز او موظون اپ اویلک قرد
-[00:41.00 - 00:43.16] اچه دن ممممسی یا اختی دیب ترکتر لب
-[00:43.16 - 00:44.72] که گیموشن ارسان یارت بیرسیس
-[00:44.72 - 00:46.40] فکرد یارت شجرین ایز ده مم
-[00:46.40 - 00:48.68] سرنم باشنه ممنقارا باشن بیرسیس
-[00:48.68 - 00:50.32] منه اوز گرمیده خودوش اگر
-[00:50.32 - 00:52.24] توپ کی چکر بیتیس اوز بنا ایتکنده
-[00:52.24 - 00:55.24] دبیر سا منو متقاستی کمشتی یا بلیگن یکشر.
+# DaKjNsRNEWv.m4a | lang=uz p=1.00 | dur=58.2s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] shaxsiy brend yuritayotgan odamlarda, odatda gap-so'zlari, matnlari boshqa odam taromini yozib beriladimi? qirq ellik foiz holatida mana shunaqa bo'lsa kerak. tasavvur qilsangiz 20 yosh, 22 yoshli yigit aytdingiz siz bilan ishlayapti emas u odam hech qanaqasiga sizdagi fikrlar olmaydi xohlasa ham. men sizga 22 yoshi bola sifatida manman bu gaplarni ketma-ketligidan bunaqa gapirib berasiz deyishim. bagichna noto'g'ri-da i siz bu narsaga million-million oborot qiladigan tadbirkor sifati siz o'sha bola aytgan gapni aytib berishingiz ham chelagichna
+[00:30.00 - 00:55.47] u yerda sizni yuzingiz bilan meni shaxsiy brendim qadam o'qib qolgan bo'lib qoladi-da. men faqat mavzuni aytishim mumkin, umrbek aka mana bu mavzuini olib chiqsa-u, qiziq bo'ladi odamlarga desam, siz u mavjudni o'ylab ko'rib, ichidan mana bunisi yoqdi deb turib tanlab, keyin o'sha narsani yoritib bersangiz, faqati yoritish jarayoningizda man sarlarni ham bu boshini, mana bunaqaroq boshlab bersang, meni o'zgarmaydi xuddi o'shanga to'pga chiqarib bitta so'z bilan aytganda. deb bersam, men mutaxassisligi o'shanda yopilgan yaxshiroq.
 ```
 
 ## DaAurXWNOhz
@@ -1107,39 +580,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DaAurXWNOhz.m4a | lang=az p=0.79 | dur=102.0s
-[00:00.00 - 00:07.32] Qızlı bir bolun ismini Dauna Qoydiyi, Yengi-GiQoç-Ki boldiyi bugün Raddumlunuza da haləsə hazır.
-[00:07.72 - 00:10.12] Sələ bilən bir qəli idi, Qızın Raddumla,
-[00:10.40 - 00:12.00] Afçıqamızı getdi.
-[00:12.00 - 00:13.04] Qızı bolu,
-[00:13.32 - 00:14.16] Qız Farsant
-[00:14.56 - 00:16.96] rejələşdir bir qəli videoya qəlaqmasıq qoyulur.
-[00:17.12 - 00:19.52] Həmədə və qədür, Məxtovat Qız Farsantı məngin.
-[00:19.60 - 00:22.28] Farsantlı ozanı barəkəsi bilən kellədi deyişədiyəm.
-[00:22.28 - 00:27.76] Oğlum Mustafa Tolga nədə işlərin oylun və qətmə qəndiə cəhirlədən rojlərinə gətgən idi.
-[00:27.76 - 00:31.20] Şunu siz üçün üçməttəmi toruməttə maşna aldım.
-[00:31.20 - 00:39.52] Domogəmızı itə qədəliyikən mənə şu xızın toqılması də bəri gəsinizə işəyi başladın.
-[00:39.52 - 00:42.36] İki hana ilə üydə tıqılı pasal kəri kitəbə alabiləndir.
-[00:42.36 - 00:44.60] Yəni, xəyol bu bir gəndə oylun məsədə idi.
-[00:44.60 - 00:46.60] Cüdəyəm yaxşı məxalədən bitti.
-[00:46.60 - 00:50.22] Xorla çıxıq qaldı və ozumuz kutmaqəm, bilməkəm xaldı.
-[00:50.22 - 00:53.48] Valla yetkizib, oşa xorlını ovardır.
-[00:53.48 - 00:55.98] Qızın tuvol günçə bəsəmə, maksimərtəyəzir o.
-[00:55.98 - 00:58.32] Remont qalı bitirəm, yengüyəmizə yəkək.
-[00:58.32 - 01:01.84] Qoçıxəm, xəmə yaqırlarımızdan, koşnlarımızdan çəxəkırıb,
-[01:01.84 - 01:03.68] qızımız tuvol yənəni bəyram qıldı.
-[01:03.68 - 01:06.52] E, şunki iş 40 səndə, kızın iradələmlə çıxışıq ki, bitti.
-[01:06.52 - 01:09.14] Məhirsən qəpləş varməp səndək, deyişiz mümkündəcə.
-[01:09.14 - 01:13.14] Yaqamakə, mən gəlikim üdətürkdür, apkete qavuşan yəm dədələ,
-[01:13.14 - 01:16.54] nu, bənəm, ayolaməm, bunəq niçdə qənaqadır
-[01:16.54 - 01:19.74] bənə korbayımıza, nəməqz ucağıya bağırlıq enə çümləyimizə doğrusu.
-[01:19.74 - 01:22.78] Mustafa anyam o zamanı, uşa vaxtdəki maşinəmdə apçıq bəməm.
-[01:22.78 - 01:26.56] Nəbəlod videogi uşa pələttəmini bir ürgə maşinəmizə üçüse
-[01:26.56 - 01:29.78] Kələcəri şəni korvi eslimizədir gən, xula samizə bar.
-[01:29.78 - 01:33.38] Qılas qızım bilgi keləşi, raddımdan çıxşı təxminə şuna qoddur,
-[01:33.38 - 01:35.00] parzant rejələşsərdir durur gən.
-[01:35.00 - 01:39.76] Xəməgə xusunləyi, zəxirləyi, imaliyi, otana səkəməyi xirləyi,
-[01:39.76 - 01:41.96] parzant birəşinə tətlaq qalamam.
+# DaAurXWNOhz.m4a | lang=uz p=1.00 | dur=102.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] qizli bo‘ldim, ismini dono qo‘ydik. yengilga ko‘chib kel bo’ldik. bugun raddomimizda, xudo xohlasa hozir sizlar bilan birgalikda qizimni raddimdan olib chiqamiz ketdik. qizi bor-la, qiz farzand rejalashtirib turganlar videoga layk bosib qo'yinglar. hamma nimagadir maqtovot qizfarzat demagan. farzandi o'zini barakasi bilan keladi deyishadi-yu. o'g'lim mustafod tug'ilganida ishlarim o'zi o'ylamagan kutmagan joylardan rivojlanib ketgan edi. shuning uchun uch matnmi?
+[00:30.00 - 01:00.00] mashina oldim. do'm olganmiz, itak-dali. lekin mana shu qizim tug'ilmasidan barakasini sezishni boshladim. ikki xonalik uyda tiqilib qolsa kerak, ikkita bola bilan degan xayol deb bo'lib yurgan joyimiz edi. juda ham yaxshi mahalladan bitta hovli chiqib qoldi va o'zimiz kutmagan, bilmagan holda alloh yetkazib, o'sha hovlini og'ordik. qizimi tug'ulguncha bo'lsa uni maksimal tezroq. remont qilib bitirib, yangi uyimizga ko'chib, hamma yaqinlarimizdan
+[01:00.00 - 01:30.00] qoʻshnilarimizni chaqirib, qizimiz tugʻilganini bayram qildik. e shuncha ish qilsan-u, qizing radnomdan chiqishiga bitta bersam gaplashib yubormabsan-da deyishingiz mumkin. daje yaqin olganda men gelikim uyida turibdi, olib keta qovushani ham dedilar. nu, men ham ayolim ham bunaqa hech ta qanaqadir maʼno koʻrmaymiz, nima qiziq joyi borligini tushunmaymiza toʻgʻrisi. mustafoni ham oʻzimmi? oʼsha vaqtdagi mashinamda olib chiqqanman. naborot videoga oʜsha paytda minib yurgan mashinami tushsa, kelajakda oʘ
+[01:30.00 - 01:42.00] xullas, qizim uyga kelishi, radnomdan chiqishi taxminan shunaqa o‘tdi. farzand rejalashtirib turgan hammaga husnli, zehirlik, iymonlik, ota-onasiga mehrli farzanding berishini tiklab qolaman.
 ```
 
 ## DX9TNcWthRU
@@ -1156,31 +601,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DX9TNcWthRU.m4a | lang=az p=0.59 | dur=89.5s
-[00:00.00 - 00:02.96] Eğen zor iəkşambı siz üçün kanakot arıq.
-[00:02.96 - 00:07.76] Bugün bəl ozumlə, eğen zor iəkşambı künumlə, kanakot kəlini qorusətə bir moxtcima.
-[00:07.76 - 00:11.12] Ertələb bir üdüki rutini bəl üçün eğmüxumlarından,
-[00:11.12 - 00:14.36] çünki kundu iəxşi başlanışı barəkəli kunduna səsir.
-[00:14.36 - 00:16.84] Üdən çıqqalından kiyeğindir, bələn çıqqı iənişəm,
-[00:16.84 - 00:20.40] kurulış kətivatıya iəni xoğlumuza qibarıb, üstələdən haber alışıb ol.
-[00:20.40 - 00:21.84] Kurulışı iəxşini iət bilən,
-[00:21.84 - 00:27.16] Qulumda kegən çıxuamən, ləkən ixtiyacımdan artıq çi, haşəmət, xuşmaqcım əsmə.
-[00:27.16 - 00:36.24] Üyadən çıxıb toğru dərsəkək etdim, ertələbki saad, umburdan keçki saad, altı keçə, tolqqun yengə o qüçlərim bilən tanışıb dərsəni başla valdı.
-[00:36.24 - 00:39.80] Nəmə uçumunə qəyək şəmi, mən üçü, enq zorlardan bəridikən savalı qəsi.
-[00:39.80 - 00:44.56] Mə ozum xiç qaçan dərs ototikən vaxtımda qidi bəxtliyə xıxıxıqma gənməm.
-[00:44.56 - 00:48.34] Kim gədirin madr orqət ish? Kim midir yaxşıl yiqi səbəb çubab qalış?
-[00:48.34 - 00:56.56] O zizbəli gən az qenən arsanı bursayam bir orqət orqət ish o adamı hayat sıfatı yaxşıləşəgi xısıquşşı xısıatıcı deyən başqa çirp.
-[00:56.56 - 01:02.14] Yəyi asrı var, qoy sen çi, şinlə pul top posusundan şun üçün qosusundan deyən, fikrsizdə kelişim umkun.
-[01:02.14 - 01:06.32] Ləkən qorq mələtkən bolardım ki, mən bu işə hiç kim pul tolaməyəbkən,
-[01:06.32 - 01:10.96] Voxbiyəm qəmmən, hazirəm qomən və kelləcəydə bəlki 10-20 ildə kəgən,
-[01:10.96 - 01:14.68] hiç kim pült olaməgən təxdirdə xəm, yəni təqraq tülşkəri ozumən.
-[01:14.68 - 01:16.36] Albət tim konuətim dərəcəsi də.
-[01:16.36 - 01:17.84] Bulanı xəməs ozumdən,
-[01:17.84 - 01:19.54] brordinəmə qaldırıb kəti şüçün,
-[01:19.54 - 01:20.84] yaxşi imkonuətdə bu eləyəməm.
-[01:20.84 - 01:23.28] Və sizəm blok yürütüşəkərşi oddukən izdə
-[01:23.28 - 01:24.74] bərin çorundan iət izdə,
-[01:24.74 - 01:29.44] torulab olış izə tərsəyəqələməşində nətizə ən çəyəxşib oləl.
+# DX9TNcWthRU.m4a | lang=uz p=1.00 | dur=89.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] eng zo'r yakshanba siz uchun qanaqa o'tadi. bugun men o'zimni eng zoir yakshambu kunimmi, qanaqi o'tganini ko'rsatib bermoqchiman. ertalabki uyidagi rutina men uch uning muhimlaridan chunki kunda yaxshi boshlanishi barakali kundan asosi. uydan chiqqandan keyingi bilan chiqing ishim qurilish ketayotgan yangi hovlimizga borib ustalardan xabar olish bo'ldi. qurilishi yaxshiniyati bilan qo'limdan kelgancha quvonman, lekin ehtiyojimdan ortiqcha hashamat qo'shmoqchi emasman. u yoqdan chiqib to'g'ri darsga ketdim.
+[00:30.00 - 01:00.00] kechki soat oltigacha to'liq kun yangi o'quvchilarim bilan tanishib darslarni boshlab oldik. nima uchun bunaqa yakshanba men uch uning zo'rlaridan biri degan savolga kelsak, men o'zimni hech qachon dars o'tayotgan vaqtimdagidek baxtli his qilmaganman. kimgadir nimadir o'rgatish, kimnidir yaxshiligiga sababchi bo'lib qolish. o'zingiz bilgan ozgina narsani bo'lsa ham bir orqaga o'rsatib, u odammi hayot sifati yaxshi yashashiga hissa qo'shishi hissiyoti judayam boshqacha. ey asror, qo'ysang-chi, shin na pul topyapsan, shuning u
+[01:00.00 - 01:29.48] degan fikr sizda kelishi mumkin. lekin qo'rqmayotgan bo'lardimki, men bu ishni hech kim pul to'lamayotgan vaqti ham qilganman, hozir ham quvonman va kelajakda balki 10-20 yildan keyin hech kimi pul to'llamagan taqdirda ham yana takror qilishga roziman. albatta imkoniyatim darajasida. bularni hammasi o'zimdan biror nima qoldirib ketish uchun yaxshi imkoniya deb o'ylayman. va siz ham blok yuritishiga kirishayotgandingizda birinchi o'rinda niyatingizni to'g'irlab olishingizni tavsiya qilaman. shunda natija ancha yaxshi bo'lar.
 ```
 
 ## DXzNIr2tuJa
@@ -1197,9 +621,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DXzNIr2tuJa.m4a | lang=hy p=0.26 | dur=77.4s
-[01:00.00 - 01:05.00] Հաձրիվամ ասգինը ուսյան բլում ուսմում գաշանսիվ հապմանվատասը սուվյամ ուսյանվ.
-[01:05.00 - 01:17.24] այհդյե մի դեստ դպասնիմ ստես ես լիմ նիվ են ուվն այկնը Ղաքը ովկը մում խայք այվ այվ այվ այկնը ուվն իվբամը.
+# DXzNIr2tuJa.m4a | lang=uz p=1.00 | dur=77.4s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] gelik. hamma bolalarni menimcha orzusi bo'lsa kerak. bilasizlarmi kimni? mashinasi jahongir ekaniki, jahogir ekiniki, assalomu alaykum. bitta zo'r yengilligimizni turibmiz-da. o'zim ham jahorgir akamlar bilan ko'rishishi, bularga takliflar berishishi kontentlarni kamaytirib qo'yganlarini aytmoqchi bo'lib yurgan edim. va o'sha payt to'g'risi menga ham super kelganda youtube kami, instagram kami bir foydaliroq kontent tililuv va bu
+[00:30.00 - 01:00.00] demada asror deb bilan ishlashim kerak deganimizda oʻtib yuruvdi qarang. koʻngil yaqin ekanda, aka. oʼshanga jahongir aka bilan birgalikda kontentlarni chiqarishni foydali informatsiyalar berib borish yoʻlga qoʻymoqchimiz va tushunish sizlar hozir ishlayapmiz-a? nima deysizlar oʘzi jahogir akani muxlislari bormi? foydalik kontentlarini sogʻarganlar tilidan informatsiya olish kutayotganlar bormu? boʻlsangiz reaksiyalarni tindirmanglar xudo xohlasa bizlar shuni harakatidan. xudoxonasi yaxshi yangiliklarimiz bor. agar misol uchun o
+[01:00.00 - 01:17.36] tajribamizni ozgina bo'lsa ham, bilimizni ulasha olsak va bu yerdan xavf manfaat olsa, xursand bo'lamiz. aka juda kuchli odamsiz sizga berish mumkinmi? yo'q, berish bugun bo'gan informatsiyalar orasida bor. inshaalloh, xudo xohlasa. xudoga foydali bo'ladiki. katta rahmat. reaksiyalarni bongillatdinglar, layklarni ko'paytiringlar, ko'rsatinglar.
 ```
 
 ## DXtudnqDf5O
@@ -1216,32 +641,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DXtudnqDf5O.m4a | lang=az p=0.40 | dur=85.2s
-[00:00.00 - 00:05.28] Ko-pultopədikə ayollanı uçdur, enzor sosiyatədə deyəndə demələn etkəm bunlar biz,
-[00:05.28 - 00:06.84] gəxşi et tapıştəntəşqaraq.
-[00:06.84 - 00:09.44] Qul ilmanor gəxşi iskəri, bu Maliyevi sovaq khanli.
-[00:09.44 - 00:13.60] O səs ko-pultopəsizəm işlətətəşə uğraz qaqək etətkəniyən bələyəm isəs.
-[00:13.60 - 00:15.68] İkinçisi, sizi atraf muxtis.
-[00:15.68 - 00:19.80] Uzumdən də zor insanlığını çəkirəmdir, mənə daramətim, on xizki aşqəm.
-[00:19.80 - 00:25.28] Uçincisi, bu ayol kişi qə enzoru xozır momlam orqaliy,
-[00:30.00 - 00:32.00] qaramaqləri, əmbərəkələriyəm qəbpəyivətdir.
-[00:32.00 - 00:35.00] Və ozlərdə, ozləri məni qəpuraq pul birəşi başladırlar.
-[00:35.00 - 00:38.00] Mənə maş uçtasın qıbo yən izdənkiyə,
-[00:38.00 - 00:43.00] siz içtimai tarmaq orqaləyə qanaxıq qaləb yənə də zor pul tapışı qəpradıq yəni bosesiz.
-[00:43.00 - 00:45.00] Bu şəxsi brand izdir.
-[00:45.00 - 00:46.00] Doğru yol qəpo iş etkəriyik.
-[00:46.00 - 00:47.00] Şəxsi brand bu icət.
-[00:47.00 - 00:50.00] Bizə nə darslanı, abunətçilərizgi təfsəqləs mi yəni?
-[00:50.00 - 00:55.48] Məlbət də, agər şəxsi brindr rəvajləntrə məqtibəsəs, asrərar təfsirqələmə və ondan təşqara,
-[00:55.48 - 00:58.56] sizdən iltimaz qıqyəm vələrin, aynen, mən o ayollarım bətənə,
-[00:58.56 - 01:01.48] xəmiyombab, yəni, end başla vədən, ayollə bətənə,
-[01:01.48 - 01:03.92] xəmiyombab kursunlarını təşkil etmək.
-[01:03.92 - 01:06.52] Və xəmiyombab məz, birhud derslərəməm var.
-[01:06.52 - 01:07.28] Oh, zor.
-[01:07.28 - 01:09.96] Başı videonu qəmətərisdə aboneçləriyiz.
-[01:09.96 - 01:18.84] Ayol lə fəqət, ayol sozunu yaz qaldır istə, şuna ozi etəli, mən dəriqdil gigi məşəh video dəxsinlə, şunda ibarq qoyama bittə şərtə bəl.
-[01:18.84 - 01:21.26] Bəngi abone boga bol istəbəl.
-[01:21.26 - 01:25.32] Hazırı, like bolsi, kəm interədi ayol sozunu yaz qaldırayım.
+# DXtudnqDf5O.m4a | lang=uz p=1.00 | dur=85.2s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] ko'p pul topadigan ayollarni uchta eng zo'r xususiyati deganda nimalarni aytgan bo'lardingiz? yaxshi yer topishdan tashqari. pul ilmoni o'rganishingiz kerak edi, bu moliyaviy savodxonlik. u siz siz ko'pol topsangiz ham ishlatib tashlayverasiz qaqqatayotganini ham bilmaysiz. ikkinchisi, sizni atrof muhitdingiz. o'zimdan-da zo'ri insonlarni ichiga kirganimda meni daromadim onixga oshgan. uchinchisi, bu ayol kishiga eng zoʻri hozir momilam orqali fojianimdan ko'proq pul olaman-da. fojia inimga qanchalik mehr berganim sari ularni
+[00:30.00 - 01:00.00] daromadlari ham, barakalari ham ko'payyapti va o'zlardan-o'zlari menga ko'proq pul berishni boshladilar. mana mana shu ustasini qilib bo'lganingizdan keyin siz ijtimoiy tarmoq orqali qanaqa qilib yanada zo'r pul topishni gapiradigan bo'lsangiz bu shaxsiy brendingizda to'g'ri yo'lga qo'yishingiz kerak. shaxsi brend bo'yicha bizani darslarni obunachilaringizga tavsiya qilasizmi yo'qmi? albatta. agar shaxsay brendni rivojlantirmoqchi bo'lasangiz asror tavsiyalama va undan tashqari sizdan iltimos qilgan bo'larim aynan meni ayollarim uch
+[01:00.00 - 01:25.24] endi boshlayotgan ayollar uchun ham hamyonbop kurslarni tashkil qiling. va hamyombop emas, bepul darslarim ham bor. o zo'r. mana shu videoni kommentariyasida obunachilaringiz ayollar faqat ayol so'zini yozib qoldirishsa, shuni o'zi yetarli men darikligiga o'sha video darslikni shundoq yuborib qo'yaman. bitta sharti bor. menga obuna bo'lgan bo'lishsa bo'ldi. hozirroq layk bosing, kommentarida ayol-so'zni yozilib qoldiring
 ```
 
 ## DXZekJzoUhj
@@ -1258,20 +661,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DXZekJzoUhj.m4a | lang=hy p=0.15 | dur=60.9s
-[00:00.00 - 00:02.00] Հապրորըգ է, շույն չեր իսար արիս բար.
-[00:02.00 - 00:03.78] Ոո իյս ամակատ պիշրշի բլաս միշխլըվ.
-[00:03.78 - 00:04.78] Ոո սատ երիմ է.
-[00:04.78 - 00:05.78] Ոո մակատ պիշրվերըս.
-[00:05.78 - 00:07.28] Մորաս ասստեբ աստեբ աստեղանի.
-[00:07.28 - 00:08.28] կետ դաղակել.
-[00:12.22 - 00:14.46] "'fred, umes, Umes, Amme, Attaqan'
-[00:29.41 - 00:30.83] Ավ է, է տա տավանովնում իմ չրա,
-[00:31.33 - 00:32.67] է է բա shoulders,
-[00:33.39 - 00:35.99] ու չրա Մաասանութաս Ակո հայնրըս.
-[00:36.49 - 00:37.67] ուվ ԴԱսխվովնույմ բարՆւյաս ուվ շուվ Ավ,
-[00:37.79 - 00:40.55] բյնն հակնա սատավանարարաննավ իմս Ավ,
-[00:40.55 - 00:59.83] Որի� trabajandoերենավտ Բաստողյույյյույմ մի �
+# DXZekJzoUhj.m4a | lang=uz p=1.00 | dur=60.9s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:41.39] abror aka, shuncha reyslar ariz bor. o'zingiz ham ovqat pishirishni bilasizmi ish qilib? ko'rsatib beringman. nima ovqati tushunib berasiz? borasiz tepasida, qani? ketdim, aka. ismilla aka biroq, mayli biroqi imi.
+[00:41.39 - 00:42.15] xoq, xo'p. xo'sh! xo'llab-xo'l. o'g'izlar erkib aytdi-ku aka? qo'lingizdan kelmaydigan ishi yo'q ekan-da abror aka.
 ```
 
 ## DXZWmdMjUiV
@@ -1288,35 +680,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DXZWmdMjUiV.m4a | lang=az p=0.30 | dur=83.8s
-[00:00.00 - 00:07.58] Tədbür korbusiz şu yıllı ahıra geçə daramətizdi kəmədi iki bərar oşarış üçün nəmələ qleşiz kəri video nə ahıra geçə koru yoxa,
-[00:07.58 - 00:11.18] həzər bu sovalədi alınır, ibraxmıq ki, güləmək ki, qırıval amcı.
-[00:11.18 - 00:14.50] Asasik üçdə amıl digənlə nəmələrin səni bir gəm vələrti, ibraxmıq ki?
-[00:14.50 - 00:17.10] Man nazarımda brin ki, amıl bu, fikirləş tarzı.
-[00:17.10 - 00:21.00] Olat olanı boyunlə gəl, xaqla gəm bandasıya bir iş müqündə, xaqla gənti bir iş müqündə.
-[00:21.00 - 00:29.20] İkin çınarsa harbor bisnesdə öz ki, qorlışqə bilədiyən, öz üç nüxtasını bilgilə bilədiyən tor joy biləd.
-[00:29.20 - 00:32.28] Manasür joy-ni topşuqirəq bilədi. Harbor bisnesdə harxıl bilədi.
-[00:32.28 - 00:38.24] Qayster-bur bisnesdə bu, marketin bilədi, Qayster-bur bisnesdə bu, sotukçilər yaxşı işlə olma etkəm bilədi.
-[00:38.24 - 00:43.00] Qayster-bur bisnesdə qadrlar yetişməməm çirək bilədi. Manasür nüxtan topşuqirək bilədi.
-[00:43.00 - 00:47.82] Tüşünçələr turu bəsa, harqanı qasqə yeçim topamandan digən bir nastroyqə bəsa,
-[00:47.82 - 00:49.82] uski qorluşkan topadığı yeçim kitə uğradı.
-[00:49.82 - 00:51.02] Topadığı yeçim kitə uğradı.
-[00:51.02 - 00:53.02] Üçünkinərsə şaxsi bərent.
-[00:53.02 - 00:53.76] Ha ha!
-[00:53.76 - 00:54.74] Siz bilməkiz.
-[00:54.74 - 00:56.74] Bu korfonun ortada kim turuptı?
-[00:56.74 - 00:58.42] Bu ya qızıb şəhərdir.
-[00:58.42 - 01:00.78] Yəli, micsos bilan kampanya ortasında,
-[01:00.78 - 01:02.22] bərent ortasında işonç,
-[01:02.22 - 01:03.22] ürnətə olış,
-[01:03.22 - 01:04.30] saldını aşıqqaq biləm.
-[01:04.30 - 01:04.96] Acayıq.
-[01:04.96 - 01:05.78] Qoptır ağaqlar.
-[01:05.78 - 01:10.18] Fikrləri gəl, sizəxil xoşul qəmbosiz videogi like-vaxs xoşu isət çıxar mək.
-[01:10.18 - 01:16.92] Agər siz o düz-düz şəxsi bərentiz, rojlətrşı xarəkətidir və bunu qanaxa qalışı kimdə orqanışı bilmiyik, orqanbosiz.
-[01:16.92 - 01:18.60] Şu videonu komentəri əsdir.
-[01:18.60 - 01:21.84] 3 rakamını yazıq qaldırsiz, bizə şəxsi bərent derslərimizi haqqadır.
-[01:21.84 - 01:23.84] Və tartarsın malumotan, və bu asboya amızı.
+# DXZWmdMjUiV.m4a | lang=uz p=1.00 | dur=83.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] tadbirkor bo'lsangiz, shu yilni oxirigacha daromadingizda kamida ikki barobar oshirish uchun nimalar qilishingiz kerak? videoni oxirgacha ko'ring. hozirda savol yo'q buni ibrohim aka gulenovdan bilib olamiz-ku. asosiy uchta omil deganda nimalarni sanab bergan bo'lardi ishbiroq ham aka? men nazarimda birinchi omil bu fikrlash tarzi. olotolona boyligi xohlagan mandasiga berishi mumkin-da. xohlaguncha berishi. xo'p, ikkinchi narsa har bir biznesda kuchli gorilushka bo'ladimi? ya'ni o'sish nuqtasini belgilab beradigan tor joyi bo'lar edi. mana shu joyni
+[00:30.00 - 01:00.00] topish kerak bo'ladi. har bir biznesda, har xil bo'lishi mumkin. qaysidir bir biznessda bu marketing bo'lishingiz mumkin, qaysdir bir biznostda bu sotuvchilar yaxshi ishlay olmayotgan bo'lib o'sha mumkin? qaysir biznes-da kadrlar yetishmovchiligi bo'lichi mumki mana shu nuqtani topishga kerak biladi. tushunchalarni to'g'ri bo'lsa, har qanaqasiga yechim topaman degan bir nastroyka bo'lasa, uzgi golni ishganini topadi, yechimi ketaveradi, topadi yechimiz ketaversa. uchinchi narsa shaxsiy brend. sizning temangiz. bu korxonani ortida kim turibdi unga qiziqishi ham. ya'ni mijoz bilan
+[01:00.00 - 01:23.84] kompaniya oʻrtasida, brend oʼrtasidagi ishonch oʘrnata olish savdoni oshib qolib kerak. ajoyib! katta rahmat. fikrlariga sizdan qoʻshilgan boʻlsangiz videoga layk bosib qo'yishni esdan chiqarmay. agar siz oʜzingizga shaxsiy brendingizni rivojlantirish harakatida va buni qanaqa qilishini kimdan o�aki bilmay turgan bo'lsangz, shu videoni kommentariyasida uch raqamini yozib qoldirsangiz bizda shaxsi brend darslarimiz haqida batafsil maʼlumotlarni yuborib qoyamiz-ku.
 ```
 
 ## DW_reQMjQus
@@ -1333,25 +700,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DW_reQMjQus.m4a | lang=az p=0.62 | dur=87.1s
-[00:00.00 - 00:08.12] Bən dənqəsə box qoğulma videonu ahırı qətik orpırsəz, bun qəni məh səbəb bogaq yana və nəmə yətənqı yəni məh etməyəm, yahu nəmək çəkəm.
-[00:08.12 - 00:16.22] Sanab çıxsam, 2026-in çiil ozum üçün çıqarqəm blogumdaki kəntəntləni sani 13 tane təşkil qıttı.
-[00:16.22 - 00:21.60] 2025-in çiil yoz aya qətik 300.000-dən oşvuru auditoru yəxiş yərşəkən bu sam,
-[00:21.60 - 00:27.92] Kimi gecim 5-6 ildə ozada deyəri bir bərarar kopraq abunətəyə qəb 640 minti qətikdə.
-[00:27.92 - 00:33.08] Və mənə şunlar kegən bəndə xatırcən legubqal, aldımda çələnçlə yox, darabınət yetərliyik ki,
-[00:33.08 - 00:35.36] və kontent qəlişəmiyə mətivət səxamək halı.
-[00:35.36 - 00:42.28] Və bu nərsə mən qə istiqə dryf nə birməyətə və yonəbiyənə işləş sağınlım açıya etəməm.
-[00:42.28 - 00:49.40] Şu yirli yarma qətib, yəni iyul qayı qətib, avunəçlərim sahnını bir milyon tüqi çıxar moqtimi.
-[00:49.40 - 00:57.48] Acun yətəmən bu asan işləməz, əncə müğəxənət kəri, torusu özümgəyəm qızı, kən çəli bu nərsəni eflə alayım mə?
-[00:57.48 - 01:00.20] Efləməsli əxtimala 90 faiz.
-[01:00.20 - 01:03.56] Videolarım çıqqandı mən qə, mətibətcə boləşə uçun,
-[01:03.56 - 01:06.76] pola qotla likela basıq, komentəri li.
-[01:06.76 - 01:08.16] Yazıbdır, siz bol.
-[01:08.16 - 01:15.46] Mən, şu cərayondasız üçün, jüdyəm kuf xoydəliyim, alımotlı jüdyəm kub yengiliyləni bir işkə vadə birəməm.
-[01:15.46 - 01:19.86] Oldamızda April'dan 15 gün May və Yunoyları var.
-[01:19.86 - 01:22.30] İçizdə bitdir, o maddını bərsindir.
-[01:22.30 - 01:25.58] Duğaq oysayız, şu vızı üçün, qottı, Məthiyyat.
-[01:25.58 - 01:27.08] Rahmət vizə başlayın.
+# DW_reQMjQus.m4a | lang=uz p=1.00 | dur=87.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] men dangasa bo'lib qilyapman. videoni oxirigacha ko'rib tursangiz, bunga nima sabab bo'lgani va nima yechim qilganimni aytmaymoqchi. sanab chiqsam, 2026-yil o'zim uchun chiqargan blogimdagi kontentlarning soni 13 tani tashkil qilibdi. 2025-yili yoz oyigacha 300 mingdan oshvara auditoriya yig'ishga erishgan bo'lsam, 2025-iyilli o'zi deyarli bir baravar ko'proq obunachi yig'dib 640 ming taga chiqdim va mana shundan keyin manda xotirjam
+[00:30.00 - 01:00.00] oldimda chellenjlar yo'q, daromad yetarlicha va kontent qilishimga motivatsiya homiy qoldi. va bu narsa menga ishdagi drive ni bermayapti va yonib-yana ishlashni sog'indimi ochiq aytaman? shu yillik yarmigacha, ya'ni iyul oyigacha obunachilarim sonini bir milliontaga chiqarmoqchiman. ochiqi aytman, bu oson ishlamas, ancha mehnat kerak. to'g'risi o'zimga ham qiziq, qanchalik bu narsani eplolayman? epl olmaslik ehtimoli 90%
+[01:00.00 - 01:27.12] videolarim chiqqanda menga motivatsiya bo'lishi uchun, qo'llab-quvvatlab layklar bosib kommentariyada yozib tursangiz bo'ldi. men shu jarayonda siz uchung judayam ko'p foydali ma'lumotli, judayom ko'pi yengilliklarni berishga va'da beraman. oldimizda apreldan 15 kun may va iyun oylari bor. ichingizda bitta omadini bersin deb guvoh qilib qo'ysangiz, shu bizni uchon katta motivatsiyani. rahmat, bizni boshlaydi!
 ```
 
 ## DW9ZxE3Dc9h
@@ -1368,29 +720,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DW9ZxE3Dc9h.m4a | lang=fa p=0.44 | dur=79.4s
-[00:05.68 - 00:11.30] امیرکانو ناوز بره چکا
-[00:11.30 - 00:17.11] بشکتی ایتی سو چکشی ایتی نخطم همزاکه
-[00:17.11 - 00:18.11] برین شاکتی
-[00:18.11 - 00:19.11] باکر اخمت
-[00:19.11 - 00:21.91] هاز برین چشلی ایشکی باره همز
-[00:21.91 - 00:23.71] چارن بمبلاریز
-[00:23.71 - 00:25.31] هرین لیکی اوچمه سی
-[00:25.31 - 00:26.91] بلاریده ماشت بلاره
-[00:26.91 - 00:29.31] حایتر عابکلی کبار عابکلی تانفرنه
-[00:29.31 - 00:31.71] شیتر هرین یوره روگشن
-[00:32.71 - 00:35.11] مشنو قویشکی جای یوکو بیاده
-[00:35.11 - 00:45.00] بسانی
-[00:45.00 - 00:48.23] شرون ایک ام با
-[00:48.23 - 01:00.45] زر دیگه
-[01:02.05 - 01:03.05] مستو با
-[01:03.65 - 01:05.59] امه لن سکو دا بگل دی
-[01:06.57 - 01:09.19] ایده یا قرلش لا کتو اتا
-[01:09.19 - 01:10.39] آجان حارمی ایده
-[01:10.39 - 01:11.39] سلام این ایده
-[01:11.75 - 01:12.67] اصلام این این این این
-[01:12.67 - 01:13.69] آلیگا این این سلام
-[01:13.69 - 01:14.73] این این این این این این این
+# DW9ZxE3Dc9h.m4a | lang=uz p=1.00 | dur=79.4s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:05.68 - 01:02.05] oka, rahmat. hozir birinchi sharchli yeyishga boramiz. uchardim men bilaringiz? qarang lekin uchmasa... yo'q, mana shu yerda bo'ladi. qaytara olib kel, ikki barobar olib ketaman pulini. shvetsiyalarni yo'llari yoshlarida. mashina qo'yishiga joy yo'quv-ku bu yoqda. bu ham pasayniy. shirin ekanmi? zo'r degan.
+[01:02.05 - 01:15.02] mislo bor. ammalarni soqodan olib keldik. uyda ham qurilishlar ketyapti-a? salom, assalomu alaykum.
 ```
 
 ## DW6dwgniYB1
@@ -1407,18 +739,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DW6dwgniYB1.m4a | lang=az p=0.72 | dur=52.7s
-[00:00.00 - 00:04.00] Adam əçanki yaş kefiyyətdir bu gəndir, işlər alding yürə.
-[00:04.00 - 00:08.60] Qub adam, hayatıdır bəlki qorga kefiyyətdir bu məsə stress-bogendən vədır.
-[00:08.60 - 00:12.50] Sınırıq ki, gəndir, həmas alt-arqa orqaya qara kitürəri yoxalət bulur.
-[00:12.50 - 00:14.70] Bu nərsə adam siyalogizmə nət ordan durur?
-[00:14.70 - 00:21.70] Adama yaxşı kəfiyyətdir bol alışı, özün yaxşı kəfiyyət ki, üçün üçə qozun yaxıqadə yoxadə yoxadə yoxadə yoxadə şugul nəniş, o adamı xursanaq elədi,
-[00:21.70 - 00:24.20] nəxursanaq adamı xayat edə yaxşı işlə kum bolə.
-[00:24.20 - 00:32.70] Və yaman nərsələyək, onaqə tez reaksiyal xuvarmıdır, kəfiyyət yoxadə reaksiyası, yaman anıqadır keçik ilə nərsək, qottubub qitədir.
-[00:32.70 - 00:35.70] Və şunə nəticəsi problemini qupa ekbiyyət qoqadə qibəldir.
-[00:35.70 - 00:41.90] Adam ozu da optimistikru xoşaşı, yaxşı kəryfiyyətə boruşu adam deşləri yaxşıdamaq yürürşüye xorna boru bal.
-[00:41.90 - 00:45.10] Mən ozum deyən, bələ kəryfiyyətəm küşəri yəni başaqılıdır, yəkələ.
-[00:45.10 - 00:51.90] İlacə barəcə işq məh, işnərsən o ilə məh, adam nə bələk yətləş məh, kəryfiyyətəm qotarış çox haraqət.
+# DW6dwgniYB1.m4a | lang=uz p=1.00 | dur=52.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] odam, qachonki yaxshi kayfiyatda bo'lganda ishlar oldingi yuradi. ko'p odam hayotida balki ko'rgan kayfayati bo'masa stress bo'gan-da nimadir? snok eganda hammasi orqali orqaga qarab ketib turadigan holat bo'lib. bu narsa odam psixologiyasi bilan to'g'ridan-to'gri bog'liq. odam yaxshiy kayfeyatni bo'la olishi o'zini yaxsiy kayfaatga tushirishi, o'zing yoqadigan narsalar bilan shug'ullanish u odamni xursand qiladi va xursandi odami hayotiga yaxsiya ishlab ko'proq bo'lamiz. va yomon narsalarda unaqa tez reaksiya quvvarmaydi
+[00:30.00 - 00:52.68] qanaqadir kichkina narsaga ham katta bo'lib ketadi va shuni natijasida problemada ko'payib ketib qoladi deb o'ylayman. odam o'zida optimistik huqushashi, yaxshi kayfiyatda bo'lish u odamlar ishlari yaxshimiga yurishga to'g'ridan-to'gri borib olib. men o'zi menda ham bo'ldi, kayfiatin tushadigan boshqa qilib yoqardilar. iloji boricha ish qilmayman, hech narsani o'ylamayman, odamni bilan gaplashmayman. kayflatini ko'tarish uchun harakat qilaman.
 ```
 
 ## DWYvWt6jJIG
@@ -1439,29 +762,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DWYvWt6jJIG.m4a | lang=kk p=0.19 | dur=96.0s
-[00:06.86 - 00:12.14] Хар сафар, қызылфер арені көргенді, бөп кіммі кей көндіп қызықот көм бө сез кері.
-[00:12.14 - 00:13.94] Құсымым Мұхаммат Махымадуйд.
-[00:13.94 - 00:15.98] 89-й Қилді тұқұлген ма.
-[00:15.98 - 00:18.66] Ширали маушинелі баңы қоббуы.
-[00:18.66 - 00:20.98] Шынышы, айнан шу сақы дамы.
-[00:28.52 - 00:31.12] Адамлы өзбекстангі брынтеледің болып,
-[00:31.12 - 00:33.24] әфті аксесуарланы олып кіршкен.
-[00:33.24 - 00:38.76] Мәны мүстакыл босынды, озлардан Алахыды Саудықылышымы хақлығелді.
-[00:38.76 - 00:44.74] 2005-йі ле ді, Фархат Базарадан, озымге Алахыды кичкені магезия ойшы бейрділі,
-[00:44.74 - 00:46.26] аы, Саудығаны башыларым.
-[00:46.26 - 00:49.62] 2011-йі ле ді Алахыды Тьюниң Сентірпұрып,
-[00:49.62 - 00:54.82] хазургекуңді Мерседез, Бенгыланы, Эйнко-Пристален күлшелені біріңіз.
-[00:54.82 - 00:58.62] Бұл тюниң сентрімізіге афты тюниң дубайды бұн нонбердіг.
-[00:58.62 - 01:03.42] 2023-ін чілді, хайатымды еңі сақейпі бұшылынды.
-[01:03.42 - 01:07.82] Прадо-сентрімің нонблінгі афта салонуңызды оқып халқымызге
-[01:07.82 - 01:10.22] бұй еоналісті ең қызмат бұр сатышы бұшылынды.
-[01:10.22 - 01:12.54] Бұ жарайынды шүні-шүні бұеттім кей,
-[01:12.54 - 01:16.34] маны тахдырымге мошини соқасты шілаші озылгеніген.
-[01:16.34 - 01:22.66] Бұғымдан башылап басы бұтылен ел, ба кәжер ейбамны инстеграмды болışы башке қарарқылы.
-[01:22.66 - 01:26.14] Бұ елді асрарымына хамкарлейіні башылары.
-[01:26.14 - 01:33.41] Сіз уйым шықси сақифам оркалей, ойдалей маылыматлы бірі башке ваады берегі.
-[01:33.41 - 01:35.81] Күллап қуатлап туршиыздің қүрсан болыма.
+# DWYvWt6jJIG.m4a | lang=uz p=1.00 | dur=96.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:06.86 - 00:42.40] har safar qizil ferrariyni ko'rganda, bu kimniki ekan deb qiziqayotgan bo'lsangiz kerak. ismim muhammad mahmudovich. 89-yilda tug'ilganman. chiroyli mashinalar meni xobbi. shuning uchun aynan shu sohadaman. adamlar o'zbekistonga birinchilardan bo'lib avtoaksessuarlarni olib kirishgan. meni mustaqil bosin deb, o'zilardan alohida savdo qilishimni xohlaganlar. 2005 yilda farhod bozoridan o'zingga
+[00:42.40 - 01:12.40] alohida kichkina magazin ochib berdilar va savdoni boshladim. 2011-yilda alohidagi tuning center qurib, hozirgi kunda mercedes bangalarni eng ko'p rustalin qiluvchilardan birimiz bu tuning centerimizga avtotuning dubay deb nom berdik. 2023-yulda hayotimda yangi sahifa boshlandi. prodo center deb nomlangan avtosalonimizni ochib, xalqimizga bu yo'nalishda ham xizmat ko'rsatishni boshladi.
+[01:12.40 - 01:36.01] mening taqdirimga mashina sohasida ishlash yozilgan ekan. bugundan boshlab bosib o'tilgan yo'l va tajribamni instagramda bo'lishi borishga qaror qildim. bu yo'lda asror bilan hamkorlikni boshladim. siz uchun shaxsiy sahifam orqali, foydali ma'lumotlar berib borishiga va'da beraman. qo'llab-quvvatlab turishingizdan xursand bo'laman.
 ```
 
 ## DVI-dw7jcZX
@@ -1478,31 +782,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DVI-dw7jcZX.m4a | lang=az p=0.53 | dur=87.4s
-[00:00.00 - 00:05.50] Bu videoda erki ekşini almadığı, kanaq e-kerlişini, hayatımda gimi sallabına etmək məqcimə.
-[00:05.50 - 00:09.18] Yangil 40-ki gəndə, mənə tomahımda, angiyinə çıxdı.
-[00:09.18 - 00:13.68] O vazum mumam buqulub pa oldu, səməm bu se dəyərili, qırqqəriyyət skeçə çıxdı.
-[00:13.68 - 00:16.42] Mən işimiz boyutca yeni bir cəzə qəniydim.
-[00:16.42 - 00:20.56] Bu adamla xərməcəri yollanı kellişi bugün vəxudə səkətə siyum keqilişkəkini qəqiyəm.
-[00:20.56 - 00:21.96] Hatırla, video qalışın mı?
-[00:21.96 - 00:26.08] Plüçün o zaman bunca ləqi naməsləgim kəri iləyilikini etib video qalışıqara yetkildi.
-[00:26.08 - 00:28.68] Ləkin qəp pul deməz, mənə laxzım deyidir.
-[00:28.68 - 00:37.84] Mamu ki, son qə iş gününü anıq etmə demək bu laxz buz ilişi şemizəni boşdan mən xaqında yoman tasurot qalışıya səbər bulardır.
-[00:37.84 - 00:40.80] Aperatörümüzü əsad bir yoldə iləlikimiz idi.
-[00:40.80 - 00:43.68] Videoya xənəkə düşüşünmə tasurqla umayıbkən idi.
-[00:43.68 - 00:47.28] Daha-cə o zaman biçimdə bitti nərsəna qətəriqi tarıdım.
-[00:47.28 - 00:50.00] Ozu yüzümüzdə yorulqılışana.
-[00:50.00 - 00:52.80] Samarkangi keçəsi umrəl edədiyi bar deyir.
-[00:52.80 - 00:57.20] Gəlstəlisə, xula deyir, ərtəlaptur qəlimdə buzsa sığmam yox,
-[00:57.20 - 01:02.40] o ozumam beymur oluşqottu və ozumma hiç qəçəm kəsər bomə gəndik, xizxomu.
-[01:02.40 - 01:05.08] İrtəlapturq, oynaya qarir kəmvam yiyəmdir.
-[01:05.08 - 01:07.56] Bitdən ərsə bu modjizə yox.
-[01:07.56 - 01:09.76] Qanaxaq qalıb məsə olməndir, gən fikir.
-[01:09.76 - 01:13.40] Mənə şun də yiqit kişini olmadı, qanaxaq eləşinə düşünündür.
-[01:13.40 - 01:16.62] Anam çıxayotumuz əndə olmadı, her haqqınçlı ilə qoladı,
-[01:16.62 - 01:19.80] anəşi qıyın vaziyyətdir, kim yoluna qaytması,
-[01:19.80 - 01:23.92] olmədən, uşa adamınən bırqiq qoladır, deyə fikrədə qaldır.
-[01:23.92 - 01:27.12] Fikrim qəqoşursayız, like, post, poşiyyəslə çıxərinək.
+# DVI-dw7jcZX.m4a | lang=uz p=1.00 | dur=87.4s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bu videoda erkak kishini olmadi, qanaqa kelishini hayotimdagi misol bilan ayt bermoqchiman. yangi yil kirib kelganda meni tomog'imda angina chiqdi, ovozim umuman bo'g'ilib qoldi, siz man bo'lsa deyarli 40 gradusgacha chiqti. men ishimiz bo'yicha yangi mijoz olgan edim, u odamlar hamma jarayonlarni kelishib bo'ganmiz-u faqat syomka qilishgina qolgan. xotinim uyida qolishimmi? pul uchun o'zimni bunchalik qiynamasligim kerakligini aytib, uyda olib qolishi harakat qildi. lekin gap pulda emas, mana lavzimda edi.
+[00:30.00 - 01:00.00] buni aniq aytdimmi, demak bu lahz buzilishi ishimizni boshidan men haqimda yomon taassurot qolishiga sabab bo‘lardi. operatorimiz asadbek yo‘ldaligimiz edi, videoga qanaqa tushishimni tasavvur qila olmayapgan edi. daje o‘zim ham ichimda bitta narsani qaytarib ketardim. o’zi yuzimizni yorug‘ qilishini. samarqandga kechasi 11-likda e’tibordik, gazni esa uxladik. ertalab turganimda bo’lsa, hissig‘im ham yo’q, ovozim am bemalol chiqyapti va o”zim
+[01:00.00 - 01:27.35] hech qachon kasal bo'lmagandek his qoldim. ertalab turib, oyna yoqarayotganman miyamda bitta narsa bu mo'jiza-yu. qanaqa qilib men so'man degan fikr. mana shunda yigit kishini olmadi, qanaqi kelishini tushundim. menimcha hayotimizdan davomida har xil qiyinchiliklar bo'ladimi? ana shu qiyin vaziyatni kim yo'ldan qaytmasa, omadan o'sha odam bilan birga bo'la dedi degan, fikrda qoldi. fikrimga qo'shirsangiz, layp ost qo'yshingizdan chiqardim.
 ```
 
 ## DUlcsfUjViq
@@ -1520,14 +803,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DUlcsfUjViq.m4a | lang=mn p=0.27 | dur=81.1s
-[00:00.00 - 00:12.76] ڋ Tyl n genetic
-[00:24.28 - 00:29.20] ڛ ڡ ژ̧ ڜw ṋi  shio  producto  version
-[00:30.00 - 00:33.66] වුවව෉හ වවාමාදු හු වවොසශ් නිතා කිගයික් නිිතායින්
-[00:33.66 - 00:36.14] සැරාධාමාරවයින්
-[00:36.14 - 00:39.14] වුලිස් කිිතායලින්
-[01:01.34 - 01:04.44] වනිතාදු වනිස් මුලාටක්
-[01:04.44 - 01:21.08] ǉu ʇt pa dārstlar nіhzi ʊndi ʕi ʒiaya dāma ʕіā dne ʔi ʒu Ču ʔu ʔu ʕiā nsaʔle ʕ pse klamz d ʔiā ʜiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā nsa ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā ʔiā �
+# DUlcsfUjViq.m4a | lang=uz p=1.00 | dur=81.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bugungi kun kelishini deyarli bir oydan beri kutayotgandim. shunchalik qattiq kutganidan kechqurun uyqum-kemiy bor yo'q to'g'ri soat uxlanma. kunduz kuni vaqtda tezroq o'tkazish uchun, uyimizda ishlayotgan ustalardan xabar olishga bordim. u yoqda ham uyida buza-buza boshlangan, ishlab avjiyada ketyapti, oqibat berib tursa, shu ketishdi ikki-uch oyda remontni bitirib olamiz. u yog'dan chiqib tetillashuv olish energiya to'lov olish uchin kofe ichishiga bor.
+[00:30.00 - 01:19.20] ishlarim bilan band bo'lganimdan keyin, band bir oydan beri kutayotgan vaqt keldi. va bu jarayonni menimcha muzika bilan tomosha qilganingiz huzur ochiqadi. bu bizni tadbirkorlik uchun ixtisoslashgan massa gruppa darslarimiz endi ikki oy davomida shu insonlar bilan instagramda sotuvni oshirish bo'yicha dars qilamiz va birgalikda rivojlanamiz. darsda siz tanigan odamdan ham ko'rgan bo'lsangiz videoga bitta layk bosib qo'ysangiz
+[01:19.20 - 01:21.08] juda xursand bo'lgan bo'lar edim.
 ```
 
 ## DUIv7GEjf9A
@@ -1546,73 +825,13 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DUIv7GEjf9A.m4a | lang=fa p=0.36 | dur=120.8s
-[00:00.00 - 00:03.52] اصرار ما ام قویی ویدیوزنو قوییب شنو اقا پرس موتر شلوات دم.
-[00:03.52 - 00:04.42] کم بو باله؟
-[00:04.42 - 00:05.80] بولا اوز قوی ساتر ده.
-[00:05.80 - 00:06.50] ات قادر اکه.
-[00:06.50 - 00:09.12] انسگرامد کنطینت قلیش باشلده.
-[00:09.12 - 00:10.80] ات پیشکلی هم پرس موتر لیم.
-[00:10.80 - 00:12.00] سودی هم بمبو فکیر.
-[00:12.00 - 00:13.30] یه هبیو مامی کنم؟
-[00:13.30 - 00:14.64] بولا مخود دن اکه.
-[00:14.64 - 00:15.76] تلساتر له.
-[00:15.76 - 00:17.76] اصا سی کلینس کی بازه.
-[00:17.76 - 00:19.00] انسگرامد اکینه.
-[00:19.00 - 00:21.28] تلن اوک از نجنها پرس موتر با اتنی
-[00:21.28 - 00:23.28] پرس موتر مهله ساتوز اوک اه
-[00:23.28 - 00:25.80] محمد محمد صادق کنگسی مینده
-[00:25.80 - 00:27.96] بشلا اوک باشک یونار چکو اتبیت دمه
-[00:27.96 - 00:32.00] بوله اوز دارن دیچنی پروفیلارن اقاتل از از بیزنس ایگیسه
-[00:32.00 - 00:34.28] اوز اچکتر پروفیلی ایرچش اوز مودي با اتی
-[00:34.28 - 00:35.40] یحسو دقبیر واده
-[00:35.40 - 00:37.16] بزار محمد گلیکتی اوک ای که
-[00:37.16 - 00:39.80] بولا شاورخه که لگیستک کنپنین ایگیسه برد.
-[00:39.80 - 00:42.28] چیس تیچه ترکلاره بولا خمه سو منه
-[00:42.28 - 00:43.88] شاورخه قرطلارم دیسی هم بولده.
-[00:43.88 - 00:46.00] او کوچه دیسی هم بولا بزن درست دو اقشی که.
-[00:46.00 - 00:48.64] های جلیکتی یوردیگه آدم سوزه او کوچه از بولده.
-[00:48.64 - 00:50.32] این تکیریو او گنگه که او کشده.
-[00:50.32 - 00:51.44] بسیگه هم اورگتی هی.
-[00:51.44 - 00:53.40] هم ده منا پرسموطر لن آشرشه.
-[00:53.40 - 00:55.50] انسگرم پرسموطر قلشقیم بسو
-[00:55.50 - 00:56.76] سطو قلشقیم اوکه
-[00:56.76 - 00:57.92] نیتولکسیز گه
-[00:57.92 - 00:58.98] هتبیشکله گیا
-[00:58.98 - 01:00.68] قروات کن آدم لگی همورگیت آلیم
-[01:00.68 - 01:02.18] کمی ایگرم آلتن چیل ده
-[01:02.18 - 01:03.32] حد بر کارله
-[01:03.32 - 01:05.64] سعود آسان اینسگرم اورقالی اوشرشه گی
-[01:05.64 - 01:06.24] بیت ده
-[01:06.24 - 01:07.56] ویدیو درسی ترلاب کنم
-[01:07.56 - 01:08.14] جا
-[01:08.14 - 01:09.80] کم انتردی کمی ایگرم آلتن ده
-[01:09.80 - 01:10.86] بیوز گیا آدم گه
-[01:10.86 - 01:12.68] افتواتیسکی درکتلارگه
-[01:12.68 - 01:14.00] اوشه video نتشبیره اوانیو
-[01:14.00 - 01:15.00] نشبیر بولده
-[01:15.00 - 01:16.68] بحیت تکی اوکی
-[01:16.68 - 01:17.24] حقا
-[01:17.24 - 01:17.52] بیپولگه
-[01:17.52 - 01:18.52] بیپت شارطه بول
-[01:18.52 - 01:20.52] آبونه بوگن بولیسی بول
-[01:20.52 - 01:21.56] آبونه بولی
-[01:21.56 - 01:24.04] کمینتاری دی 2.026 دی بیاسده
-[01:24.04 - 01:25.72] شو درسی نی بیپولگه تشبیره
-[01:25.72 - 01:27.16] شنو تشبیره اوانیو سکوره
-[01:27.16 - 01:28.80] انسکرام دیوه جا برنچ کنطنت لارن
-[01:28.80 - 01:29.76] کوشش باشش بولیسی بولیسی
-[01:29.76 - 01:35.04] اوکیله باملت اورشکره فاویده لانشکره روستان هم انستگرام دن ارمانی پلتابسه بولد
-[01:35.04 - 01:37.50] پرستوانه ایلمنه اورشکره
-[01:37.50 - 01:40.64] شن اخمطا خیلی از کره از احسر اورگه اوپونو بوب کویله
-[01:40.64 - 01:45.52] ای بویدیوانه انستگرامن گرخوزامی گرگن سقلی گرگن دوستی کجو نتکوین
-[01:45.52 - 01:49.22] پرستو تک ریلس کورو بوترگن دن کوره ساقان اخسیس چاوکه
-[01:49.22 - 01:52.18] این از سگرم در اخوزیم اونیک کمیلونتر فایدر بایدر بایدر بایدر
-[01:52.18 - 01:53.64] از بیتید در کورا دیگه
-[01:53.64 - 01:55.14] اونیک کمیلونتر؟
-[01:55.14 - 01:56.68] این چی بایدر بایدر بایدر
-[01:56.68 - 01:57.94] شیزی کورس اتنا سیز بانید
-[01:57.94 - 02:00.68] دیگه چون چا ادا امسیز بیتایار ریکلامی کلاشت که دیگه
+# DUIv7GEjf9A.m4a | lang=uz p=1.00 | dur=120.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] asror, mana bu qo‘yi videosini qoʻyib shunaqa prosmotr ishlayaptimi? kim bu bola? bular o‘zi qo'y sotardi abduqodir aka. instagramda kontent qilishni boshladilar, podpischiklar ham, prosmotirlar ham, soda ham bo‘m-bo‘p ketdi. gap yo‘q, menmi kim? bila muhit diniki, tilli sotadilar. asosiy klientskiy baza instagramdan keyin edi. tillarni orqasidan jinoat prosmotri bo’lyaptimi?. prosmotrimaylik, sotuv zo‘r aka. mana bu muhammad sodiq, keyingisi endi ishlarni-yu, boshqa yo’nalishga o’tib ketdimi? bula o“zlarini lichniy
+[00:30.00 - 01:00.00] hozir biznes egasi o'zi chiqib turib profiga yuritish, hozirda modda bo'lyapti, yaxshi sodiq qilib beryapti. zo'r. mana bu gelikni yoki kim? bular shohruh aka, logistika kompaniyani egasi, 300 tacha traklari bor. bular hammasi meni shogirdlarim desa ham bo'ladi, o'quvchilarim desayam bo'lab, bizlarni darslarda o'qishgan. gelikda yuradigan odamsiz-u o' quvchingiz bo'ladimi? endi kerak bo'gandan keyin o'qiysa deb... bizga ham o'rgatay-yu undan bundoq prosmotirlarni oshirishi. instagram prosmotida qilish qiyin emas-ku, sotuv qilishi qiyan
+[01:00.00 - 01:30.00] 2026-yilda tadbirkorlar savdosini instagram orqali oshirishiga bitta video darslik tayyorlab qo'yganman. kommentariyada 2026 deb yozgan odamga avtomaticheskiy daraklariga o'sha videoni tashlab bera olaman. nish pul bo'ladi? tekin, aka. faqat bitta sharti bor. obuna bo'gan bo'lishsa bo'ldi. obuni bo'lib, kommentariyada 20 26 deb yoza, shu darsligini bepulga tashab beramiz. shundoq tashabbiramiz, ko'rib, instagramda birinchi kontentlarini qo'shishni boshlashingiz kerak.
+[01:30.00 - 02:00.00] foydalanish kerak, rostdan ham instagramda normalniy pul topsa bo'ladi. prosta uni ilmini o'rganish kerak. shunaqa mutaxassis kerakmi? mana asrorga obuna bo'lib qo'yinglar i bu videoni instagramni yurg'izolmay yurgan, siqilib yurganda ustiga jo'natib qo‘ying. prosto tak reels ko'rib o'tirgandan ko'ra soqqani qilsangiz-chi yoki... instagramlarda hozir 12 millionta foydalanaman uchun. o'zbek tilida ko'radik.
+12 millionta? ha, ikkinchi bo'p ketdim o'zi bu yerda. ishingizni ko'rsatmasangiz bormaydi-da, shuncha odam sizga tayyor reklaming
+[02:00.00 - 02:00.81] qo‘lga gaplashadik degan.
 ```
 
 ## DT8J72gjWBQ
@@ -1629,47 +848,12 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DT8J72gjWBQ.m4a | lang=az p=0.31 | dur=127.8s
-[00:00.00 - 00:03.72] 2025-ci ilini yətqılərdım, özümdə gəlik satvalı və əndir.
-[00:03.92 - 00:06.02] Xəmən ərsə bizə oylə gəndəyir, bu məsəkəl.
-[00:06.16 - 00:09.32] Otqan yəli gəlik püli qəxəli satvalıdır.
-[00:09.32 - 00:11.68] Xazır çünə, xıda yıqsa ilə yıqlıb,
-[00:11.68 - 00:12.84] krib keli bu işə,
-[00:13.44 - 00:15.44] remote qəli şeytə yəri gəlik, oramızı.
-[00:15.60 - 00:19.28] Hazırsılə qəxəli o qəngəxolımızdanı qısa təcəb zorqı birim ahcama.
-[00:19.28 - 00:21.28] Həl alışın yətx qıqqıqəlidir.
-[00:21.28 - 00:23.28] Ayləvi, qoçı çıqşın yətx qıqqıqəlidir.
-[00:23.28 - 00:25.28] Bu, video ne başıdır?
-[00:25.28 - 00:27.28] Like bas qoşə etsən çiqərq qoymayın.
-[00:27.28 - 00:29.28] Uyumuzdu, pasətdə taxminə şunəkə,
-[00:29.28 - 00:31.28] bu ya da,
-[00:31.28 - 00:33.28] toğlunq rekenstruq çıqlıp,
-[00:33.28 - 00:35.28] remont qılamiz, kapitalini,
-[00:35.28 - 00:37.28] məmi ol öz qəridir, darvazalır,
-[00:37.28 - 00:39.28] maşa nəqriq çıqşıları, alaqda xəməsi bol idi.
-[00:39.28 - 00:41.28] Həlın umumi
-[00:41.28 - 00:44.20] Əydanı torsotu dən sal aşura adışməsəm
-[00:45.44 - 00:49.20] və quruş izdəmənə şunəxə uzun uşa xoğlaq etədir.
-[00:50.08 - 00:51.80] Bəyanı, o bəzi təşəm ahcəm izə.
-[00:53.40 - 00:55.20] Bəyadən, bir tə quruş qalədir.
-[00:56.44 - 00:59.44] Bəyadə, letni qoxni bolədir, butamanda.
-[01:00.08 - 01:01.72] Butamanda bu sez zəl bolədir.
-[01:01.72 - 01:04.44] Məhmalı kegəndir, qutvalışki maşqəcə iləştirilədir.
-[01:04.88 - 01:08.00] Zəl dən, bəyadə, mən ozum ki, işləşki bir tə qəbinədir.
-[01:08.00 - 01:12.82] Yanıda suşilni bir təxana, onu yanıda qərdirutniyi bolədə
-[01:12.82 - 01:19.26] ve ortada yəni bitti eşi və bu eşi idə sənuz elbəsi yanıda bitti ispəlni üçədə.
-[01:19.26 - 01:24.22] Məhəmi yada bitti qatda xol bolədə, xol içidə aşxanası,
-[01:24.22 - 01:28.06] i dəmalədə digan, işə divan, piyuan, turəd digan icə ayıb osu,
-[01:28.06 - 01:30.78] bir adam krigənimizdə de bitti sənuz elbəliyə yanıda,
-[01:30.78 - 01:35.70] detiskiyə bolədə pastı pədvəl və təxmini üyük orundəşə hazır ki, halətdə şunəqə.
-[01:35.70 - 01:38.98] Buna iəni bittə remont qılıb, çərali qılıb, öz qərtırıb,
-[01:38.98 - 01:43.08] iəni bitti o bsi video qılıb, bitkənək, qədəxalısı cəliyəmən
-[01:43.08 - 01:47.96] və mənə iəni bitti o zəmiq başarı satıvalım, remont qələşin gələyəməşinə,
-[01:47.96 - 01:49.42] öz qərtırşım gələyəm.
-[01:49.42 - 01:53.82] Bu, iə adrısı mən bu, inxə universitetinə aldı digi IT Park ki,
-[01:53.82 - 01:57.12] orqası digi ucə məhallədə cələşkə,
-[01:57.12 - 01:59.12] Daxaliz, elməşdə qalınəşdir, yaşayın ism.
-[01:59.12 - 02:07.72] Beləsi yaşayın iət bildirət, təbrikləkə, həməki Qatbə Rahmət elməşudur. Daxaliz, ayləvi yaşayın izumun ısaq çıkaya başaq ışqaməyəmiz.
+# DT8J72gjWBQ.m4a | lang=uz p=1.00 | dur=127.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] 2025-yil niyat qiluvdim. o'zimga gelik sotib olaman deb, hamma narsa biz o'ylaganday bo'lmas ekan. o'tgan yili gelik puliga hovli sotivaldik hozirgina. xudoyiq qilib, ehsonlik qilib kirib kelib uje remont qilishga tayyorgarlik ko'ryapmiz. hozirda sizlarga olgan hovlimizni qisqacha afzor qilib bermoqchiman. poli olishni niyati qilib qo'yganlar, oilaviy, ko'chib chiqishi niyating qo'shiq qo'maganlar. bu esa videoni boshidan layk bosib qoʻyishingizdan chiqarib qolmaydi. uyimizning tashqi pasadda taxminan shunaqa
+[00:30.00 - 01:00.00] bu yoqda toʻliq rekonstruksiya qilib, remont qilamiz. kapitalniy mamayoni oʻzgaradi, darvozalar, mashina kirib chiqishlari alohida hammasi boʻladi. hovlini umumiy maydoni toʼgʻrisi oʼtuvdan sal oshvuroq adashmasam va kiraverishingizda mana shunaqa uzun uje hovli ketadi. bu yoʻni obshiy biz tashlamoqchimiz-a? bu yo‘ldan bitta kira urish qoladi. buyoqda litniy koʻk ne boʼladi bu tomonda
+[01:00.00 - 01:30.00] bu tomonda bo‘lsa zal bo’ladi. mehmonlar kelganda kutib olishga, mashqga joylashtiriladi. a zaldan buyog‘ida meni o‘zimga ishlashga bitta kabinet, yonida sushilniy bitta xona, uni yonidagi garderobniy bo※ladi va o’rtada yana bitta eshik va bu eshigida sanuzel bo“sa, yонida bitta spalniy tushadi. mana bu yoqda bitta katta holl bo”ladi, holl ichida oshxonasi i dam oladigan o'sha divan-piyon turadigan joy bo�rsak, buyodan kirganimizda bittasanuzel
+[01:30.00 - 02:00.00] yonida detskiy bo'ladi, pastda podval va taxminiy uyi ko'rinishi hozirgi holatda shunaqa. buni yana bitta remont qilib, chiroyli qilib o'zgartirib, yana bu yerda obshiy video qilib bitgandan keyin xudo xohlasa joylayman va mana endi yani bitta o'zingga bosh og'ri sotib oldim, remontni qilishim kerak mashina. o'zi gapirishim kere yo'q. bu uyi adresi mana bu inha universitetini oldidagi it parkka orqasidagi mahallada joylashgan. xudoxonasi eng mashina olimasiga yaxshi emas.
+[02:00.00 - 02:07.80] bildirib, tabriklagan hammaga katta rahmat. endi mana shu uyda xudo xohlasa oilaviy yashaymiz-ku buni sotishga boshqa qilishga olmayapmiz.
 ```
 
 ## DT5lXdAjbCf
@@ -1686,25 +870,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DT5lXdAjbCf.m4a | lang=az p=0.45 | dur=93.5s
-[00:00.00 - 00:07.08] Ozum ki, xursam mə ərtələp 5 yarım nətir valıb yengi xovb bir iğnə snapkorşu yol geçqikliyət maxtcəmə,
-[00:07.08 - 00:15.44] gülək bəlməssim ki, şunudum mə 5 qonvornəm nətir ami kəsəlbub, paləşinmə, smambosu deyələkləq qıraq qəriz geçikliyət çəkirətək.
-[00:15.44 - 00:18.92] Videoyu qalayq, basbdur bün isə, nəmə bu gələnə bağışcıdən çündir vəyrəməm.
-[00:18.92 - 00:21.28] Ortaqım yəməməmələ nəyəm, əməlləp kondırıb,
-[00:30.00 - 00:37.00] Bu yüyl yenəyə kopraq orqeneş üçün, lice uçq, korumakçı bolunu və qastqıldım, bu yüyl məhzınə rəsən zor orqene vəndir.
-[00:37.00 - 00:41.00] Yoldan kəri ilin rəsələni upqətdir, kuyaf çıxı barşı qeyt.
-[00:41.00 - 00:47.00] Yətim, bardik aksi qəli korumca kopyaqma gədəkən, tanı en tepəsdən pas keçüş ki,
-[00:47.00 - 00:52.00] turi keldi, uçdur ya məllək, uçdur, yama uçmadım, anca orqeneş üçün,
-[00:52.00 - 00:55.00] kemətdir, cüdyo qattım yıqıldım, bir təsitə oyaqım.
-[00:55.00 - 00:58.76] video qattım oradik ki, sədəbəsi ailəni piqil gələm uçum
-[00:58.76 - 01:02.88] Yəlikən belə qattım uçdum, yəlikən həliyə maru vəttin
-[01:02.88 - 01:08.32] Stüqüste, kurd qədə teriləyə bu çıkayənimizi uçurma uşaqunu şamallı olmama
-[01:08.32 - 01:12.16] bu çıkayənini ozda beləmədə, ləkə və qiyyətikə gələmdən kəgən
-[01:12.16 - 01:15.16] bitti yattım şu bilən, 5 gündə kəgən ozum yəkəldim
-[01:15.16 - 01:17.16] imam akıllı işqal düşətti
-[01:17.16 - 01:20.28] şunki yol basıb kəgən yəni gələm, rəsqot yəkəm
-[01:20.28 - 01:26.68] Qaram əsləti, inki ne bu sport bəngəməsəkə, yəni qərar qəkəldi, maşaşda qətçı xoqliq qaldı, məh o tipədə uçdun.
-[01:26.68 - 01:33.48] Məhşunəq o ilə paldım, bu sport və yəsi ağırlı uçun, səlqi irağa kəndi, yəni fikir qəkəldim.
+# DT5lXdAjbCf.m4a | lang=uz p=1.00 | dur=93.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] o'zimcha xursandman, ertalab besh yarimdan turib olib, yangi hobbini sinab ko'rishni yo'lga chiqib ketmoqchiman. lekin bilmasdimki shuni deb men besh kun o'rnimdan tura olmay kasal bo'lib qolishimmi? ism ham bo'lsa deyarli 40 gradusga chi qilib ketishini. videoga layk bosib turguningizcha nima bo'ganini boshidan tushuntirib beraman. o'rtog'imning muomalani ham amallab ko'mdirib, uni ham ertalar soat oltidan yo'lda chiqarib ketishga ko'ndirib chaqirib oldim. manzilimizda amirsoy. o'tgan yili ozgina o'rsangan
+[00:30.00 - 01:00.00] bu yil yana ham ko'proq o'rganish uchun lija uchib, ko'rmoqchi bo'ldim va qasd qildim. bu yillarda mana shu narsani zo'r o'rtganaman deb yo'ldan kerakli narsalarni olib ketdi-yu, quyosh chiqib borishiga yetib bordik. aksiga olib qoramcha ko'p yog'ma kerak ekan. toning eng tepasidan pastga tushishga to'g'ri keldik. uchta amallab, uchdim, yomon uchmadim, ancha o'lgandim lekin. ikki marta juda qatnimni yiqildim bittasida oyog'im. juda kattim bor edi ikkinchisida bo'lsa, aylanib yeqilganim uchum, yelkam bilan
+[01:00.00 - 01:30.00] tushdim, tushdim. yelkam hali ham yuborib o‘tdi. ustigusti kurtkada terilab uchganimiz uchun shu kuni shamollavonman. o’sha kunni o”zida bilinmadi, lekin keganimdan keyin bitta yotdim shu bilan besh kundan keyin o'zimga keldim. imom aqlli ish qildi o'sha yerda. shuncha yo'l bosib kelganiga ham, rasxodaga ham, qaramasdan tinchgina bu sport menga emas ekan degan qarorga keltirdik. mashinaga uxlay qoldim men u tepada uchdim. men shunaqa o'ylab qoldi. bu sport va esa
+[01:30.00 - 01:33.53] og‘irli uchun sal qiyinrog‘ ekan degan fikrga keldim.
 ```
 
 ## DTdFxX3iNEw
@@ -1721,25 +891,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DTdFxX3iNEw.m4a | lang=az p=0.67 | dur=81.6s
-[00:00.34 - 00:06.34] Əgər mən qəham yoşuləgimlə kimdir bu qablarını ətqəndə bəlki iş olmadan qulardır.
-[00:06.34 - 00:09.86] Səmar qanda otasitən 8 yoşulə yetimxolub,
-[00:09.86 - 00:13.54] məqtəb darıda musqaimox sotub yürgən otdək şəxləq bolası,
-[00:13.54 - 00:19.30] akaları bilən birə qəttəq məyinətqilə 1-2 milyon dollarlik kampaniyə qəziq ələnişi mümkün mü?
-[00:19.30 - 00:24.26] Əgər mən qəham yoşuləgimlə kimdir bu qablarını ətqəndə bəlki iş olmadan qulardır.
-[00:24.26 - 00:28.32] İsmim Alişer, agrobrawo-koqnasinin asociyulərdən biri və raqbarımən.
-[00:28.32 - 00:32.82] Onamdan 500 səm olub boşlanıqən kişilik biznesim Musqaymog sohcicisi.
-[00:32.82 - 00:40.12] Maktəmdə bir türq ürüncə isə Musqaymog isə bir çıxar uçicisi qə vaə 2016-ci ilgi keli bəsə agrobrawo-koqnasis qə ayalandı.
-[00:40.12 - 00:42.98] Bu yol qız məni meynətim deyişim notörü.
-[00:42.98 - 00:45.10] Mənin oylədə en kişik farzanman.
-[00:45.10 - 00:48.82] Azamakəm işimizinə asıl eqələri dəsək teorıroq bulərdı.
-[00:48.82 - 00:54.94] Qullarınə qızmadları bilən bu Qorkona hazır bir kunda 250 tonla qətçəs süt məxsotları qaytə işlər
-[00:54.94 - 00:58.34] və 100 tonla qətçə musqamı oqslab çıxarış imkona təki ega.
-[00:58.34 - 01:03.66] Məxsotlarımız nəfəqat bütün özbik stonya bəlqi Qöşni davulatları qəhəm ekspor qılıç yörgə qoyganmız.
-[01:03.66 - 01:08.02] Mən qə iştinoyu tarmaqlarına səhəfəmdə faul yürütüş qoyasi tuxaldı
-[01:08.02 - 01:11.50] və bu işdə asor orbulan hamqorlə qılıçını kelişdik.
-[01:11.50 - 01:16.62] Bu işdən məqsadımız şu vaxtqətə ilgələgən təcilibə və bilimlərimizini siz bilən bölüşür.
-[01:16.62 - 01:19.38] Bizini qorulab, qovaqlab turəsizdə deyən umiddəmiz.
+# DTdFxX3iNEw.m4a | lang=uz p=1.00 | dur=81.6s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.34 - 00:30.34] agar menga ham yoshligimni kimdir bu gaplarni aytganda, balki ishonmagan bo'lardim. samarqandda otasidan sakkiz yoshida yetim qolib, maktab davrida muzqaymoq sotib yurgan oddiy qishloq bolasi akalari bilan birga qattiq mehnat qilib, bir necha million dollarlik kompaniyasiga aylanishi mumkinmi? agar men menga ha'm yoshigimni kiyimdir bu gaplarini aytganida, bvalki ishonmagam bo'ladim. ismim alisher, agrobiroq korxonasining asoschilaridan biri va rahbariman. onamdan 500 so'm olib boshlangan
+[00:30.34 - 01:00.34] bu yolg'iz meni mehnatim deyishim noto'g'ri. men oilada eng kichik farzandman. azam akam ishimizni asl egalari desak to'gʻriroq boʻlardi. ularning xizmatlari bilan bu korxona hozir bir kunda 250 tonnagacha sud mahsulotlari qayta ishlash va 100 tonnakacha muzqamoq ishlab chiqarish imkoniyatiga ega. mahsullarimiz nafaqat butun oʻzbekistonlik mavjud olib boriladi.
+[01:00.34 - 01:19.76] balki qo‘shni davlatlarga ham eksport qilish yo‘lga qo'yganmiz. menga ijtimoiy tarmoqlarni, sayfamda faol yuritish g‘oyasi tug‘ildi va bu ishda asror bilan hamkorlik qilinishini kelishdik. bu ishdan maqsadimiz shu vaqtgacha yig‘ilgan tajriba va bilimlarimizni siz bilan bo‘lishish bizni qo'llab-quvvatlab turasiz degan umiddamiz.
 ```
 
 ## DTNmfz-jTsz
@@ -1756,37 +911,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DTNmfz-jTsz.m4a | lang=az p=0.17 | dur=102.7s
-[00:00.00 - 00:06.00] İnstagramda Qorotkin kandentlərimizi psiquologege hənə qətasar qılıçdır nəmək məsələmdi, Qorsizbölədi.
-[00:06.00 - 00:09.92] Rəkimdə cəngəri kandentli QOP çıxotkəri üçünləni baxısa başlı artım.
-[00:09.92 - 00:14.24] Videonu baxışıdan bir qətasar basbəkəri konaqa qətotkərinə korsizbölədi.
-[00:14.24 - 00:19.20] Kimi yiqirmə altınçı yerimləm, en qidiyyəl yiqiliş bilkən sportunun təzəlməyələkəm, yələkəm isəmbəm idi.
-[00:19.20 - 00:25.08] Nəbə ki, Boxsterlə deyindisiniz, zəldə fəqət trali qamət, borışı munkumbusi, biyadə iki təsivirdir.
-[00:25.08 - 00:29.84] Həm qamət, həm oz izə, hərxil xalət üçün girli davam edir, təhürlə barsez bolir.
-[00:29.84 - 00:32.12] Ləkən, həyad bəqət sporta ebar etməs.
-[00:32.12 - 00:36.00] İçləşəm kəri Boxsterlə çıxıqqəb ki, istədən, artı, adamı arasıdır.
-[00:36.00 - 00:39.28] Məxsus, dəsimiz yutu agən, o xüçrəramı zəbədən, çövətə umbar edir.
-[00:39.28 - 00:43.12] Buradan uçraşı Instagram salda olanı açırışı bu iki dərs otdi.
-[00:43.12 - 00:45.42] Bu insorla olay dərslarımız idi.
-[00:45.42 - 00:46.96] Harqlı vuraliyyətlə də oxışdı.
-[00:46.96 - 00:50.82] Uçraşı uçu net 200 km basbqə ilişkəni bəsə taxsində səzə o.
-[00:50.82 - 00:53.06] Qurturgan izdi, kopçililər yoşqottı,
-[00:53.06 - 00:55.42] odan borçlar yaxarımızdan, ozlar nəsidir.
-[00:55.42 - 00:57.42] Şiləşdən oxışdan xaləyən toxtışməgən.
-[00:57.42 - 00:59.82] Mənə mükəmdən qeyləri yonbələdən dəməni,
-[00:59.82 - 01:01.30] mənəm orqən ardından dıp,
-[01:01.30 - 01:06.38] Otursuz bu ləqiləkən bınımı yoşkiq qarab, urqəndilməsli günə mənimcə yaxşı düşünüşə.
-[01:06.38 - 01:10.62] Da, aslanı çıqqanda ki, səyumki yiqəttik, abrofekə bilək, başqa gənimizdə gəm.
-[01:10.62 - 01:11.92] İki o içibub qaldı.
-[01:11.92 - 01:15.54] Şəmizə ki, ozu bəraki birək, bizi qutmaya nəticəli bu attı.
-[01:15.54 - 01:17.74] Bu, abrofekə nəuzlar ki, mənimcə,
-[01:17.74 - 01:21.78] mativətsi birək, təxsi instagramlarını rojnətir ki, yenə yalxıxıqdır o var.
-[01:21.78 - 01:26.28] Siz dəyəm, şun qoşaşlara buldədi Instagramı, yürük ki, şi başqa gənizdə kegən seyizəsiz bundə və sanat.
-[01:26.28 - 01:31.52] Gürləyəm odamını başqa çədirayf belədi, bitdir başqa gənində ki, çox raq rəşibiyyət bu, gəniz seyizməyəm qalas.
-[01:31.52 - 01:33.30] Şunaraq qalab bu qungqa qunumuz, çox xəxminə.
-[01:33.30 - 01:35.56] Şunaraq qut, bir oya qəntinitlərimdir.
-[01:35.56 - 01:37.56] Instagram, səm varəli, raq hayatdır.
-[01:37.56 - 01:40.76] Yəni, yaxşı kimiyyə qəma altıncə ilinmə quzətə baş seyizbələm.
+# DTNmfz-jTsz.m4a | lang=uz p=1.00 | dur=102.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] instagramda ko'rayotgan kontentlarimizni psixologiyaga qanaqa ta'sir qilishini men misolimda koʻrsangiz boʻladi. lekin jangari kontentlik koʼp chiqayotgani uchun mana boksni boshlab yubordim, videoni boshidan ikkita layk bosib qoʻysangiz bir kuni qanaxta oʻtayotgandan koʘrsatib bermoqchiman. 2026-yilimni eng ideal yil qilishi uchung sportni muntazam yoʻli qo'ymasam boʼlmaydi. nimaga boks tanladigan desangiz, zalda faqat chiroyli qomat bo'lishi mumkin boʠsa, bu yoqda ikkitasi birda ham qomat, ham oʼzingizni har xil holati uch
+[00:30.00 - 01:00.00] lekin hayot faqat sportdan iborat emas. ishlash ham kerak, boksdan chiqib, ki ustidan ortiq odamni orasida maxsus darsimizda yutib olgan o'quvchilarimiz bilan uchrashuvim bor edi. ular bilan urushlashib, instagram savdolarini ochirish bo'yicha dars o'tdik. bu insonlar onlayn darslarimizda har xil viloyatlardan o'qishdi. uchra shu uchun necha yuz kilometr bosib kelishgani bo'lsa taqsimga sazovor. ko'rib turganingizdek, ko'pchiliklar yoshi katta, odam bo'lishlariga qaramasdan, o'zlarini ustida ishlashi tan, oʻqishdan hali ham to'xtashmagan. e meni uk
+[01:00.00 - 01:30.00] deb oʻtirishsa boʻlardi, lekin bilimni yoshga qarab oʼrganilmasligini menimcha yaxshi tushunishadi. darsdan chiqqandan keyin syomkaga ketdik, abror aka bilan ish boshlaganimizga ham ikki oychi boʼlib qoldi. ishimizga oʘzi baraka berib biz kutmagan natijalar boʠlyapti. bu abror akani o'zlariga ham menimacha motivatsiya berib shaxsiy instagramlarini rivojlantirishga yana ham qiziqtirib yubor. sizda ham shunga oʙxshashroq boʙladi, instagrammi yuritishni boshlaganingizdan kelgansangiz-as, bu narsani judayam odamga boshqacha drive beradi. bitta b
+[01:30.00 - 01:42.70] ishib ketib qolganingiz sezmay ham qolasin. shularni qilib bugungi kunimiz taxminan, shunaqa oʻtdi, buyogʻiga kontentlarimda instagram, samaraliroq hayot va eng yaxshi 2026-yilimni kuzatib borsangiz boʻladi. hozir shunaqi deb oʼylayapman.
 ```
 
 ## DSxFrs_jUVT
@@ -1803,22 +932,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DSxFrs_jUVT.m4a | lang=az p=0.57 | dur=78.9s
-[00:00.00 - 00:06.70] 2015-ci ilə, priori üçüncü dəm qobq məxtsətlə qoyga nidim deyəkən ulanı ən çəkinəsə qoxşəmədir.
-[00:06.70 - 00:08.62] Qatı ictimarlı bilən səsdəyəm şunə xəboga gən,
-[00:08.62 - 00:15.12] mənumcə bu nərməl, satisqi qəqi qora ortəcə adamla qoyga məxtsətlərinə 8x10 faizdə gini,
-[00:15.12 - 00:21.94] amal qoşar ki, əgər sizdəki faizdə bundan bələr rabosu demək qobc eləyəyədən yaşarasızdə gən.
-[00:21.94 - 00:32.18] ki, otkən 2026-li ozum üçün ideal yil qilişki hərəkətqı maqciman sağlı, ayləvi imnasabətli, iştəmələmə en qəxşib estəyəm gələm maqciman.
-[00:32.18 - 00:42.74] Bu otkən yılların orasıdır ki, en keyinə bu işinə, bu üçün qottıcə sonra et, məxnət, hətiyyət, kəri ilgini seyiz olman deyik ki, bunu nəticəsi, mənəxorsan qilişinə çünkturum.
-[00:42.74 - 00:47.98] 2016-ci yıldır İngiliz sələnə zor orqan işə, daimii sport münaşqurləni işə,
-[00:47.98 - 00:50.86] ayləvi işə raət və ulaqi etibarruq çətir işə.
-[00:50.86 - 00:54.58] Şimdə koddur Oz Gəruş və Ozış bol işini rejələşdirək,
-[00:54.58 - 00:57.98] ideyəl 2016-ci yıldr çələncəni başlamak çimi.
-[00:57.98 - 01:01.50] Mumu məcəryondə nə və qoddqənə, Oz Gəruşəm, Ozışı muçun,
-[01:01.50 - 01:04.62] nə və yordan bir voddqənəni kontentlərinin de korsalatı varamı.
-[01:04.62 - 01:07.10] Və bu gəryon siz gəni faydəliyi bolədədir, böyle olmayı?
-[01:07.10 - 01:15.70] Sizdən sonra ideji onun buası videolarım çıxdəndə like bası, mən qəqət, mətivətcə bir turist və o zizi ideyəl ilə izə kuruşqəxərəgət qılıçbələ.
-[01:15.70 - 01:18.90] Yolması çələncımız başləndı. Yengi videolədi, qoruş quicci.
+# DSxFrs_jUVT.m4a | lang=uz p=1.00 | dur=78.9s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] 2025-yil ham tugayapti. bu yil uchun juda ham ko'p maqsadlar qo'ygan edim, lekin ularni anchagina narsa o'xshamadi. katta ehtimol bilan sizda ham shunaqa bo'lgan. menimcha bu normal. statistikaga ko'ra o'rtacha odamni qo'shgan maqtadlarini 8-10%igina amalga osharkan agar sizdagi foizlar bundan balandroq bo'lsin, demak, ko'ptilikdan yaxshiroqsiz degan. kelayotgan 2026-yilda o'zim uchung ideal yil qilishga harakat qilmoqchiman. sog'liq, oilaviy munosabatlar, ish tomonidan
+[00:30.00 - 01:00.00] eng yaxshi versiyamga aylanmoqchiman. bu oʻtgan yillarim orasidagi eng qiyini boʻlishni, bu uchun katta jasorat, mehnat, taʼtiqat kerakligini sezyapman, lekin buni natijasi meni xursand qilishini tushuntiraman. 2026-yilda ingliz tilini zoʻr oʼrganishi, doimiy sport bilan shugʻullanishi, oilaviy sharoit va ularga eʼtiborni kuchaytirishi, ishimda ham katta oʘzgarish va oʜsish boʼlishini rejalashtirib ideal 2026 yil chellenjini boshlamoqchimi? umumiy jarayonda nimalar qilyotganim
+[01:00.00 - 01:18.92] o'zgarishim, o'sishim uchun nimalar yordam berayotganini kontentlarimni ko'rsatib boraman. va bu jarayon sizga ham foydali bo'ladi deb o'ylayapman. sizdan so'raydiganim bo'lsak videolarim chiqqanida layk bosib menga motivatsiya berib turish va o'zingizni idealingizni urushga harakat qilish bo'ladimi? yo moscha chellenjimiz boshlandi keyingi videolarda ko'rishguncha!
 ```
 
 ## DSnD_ZsDf1Q
@@ -1839,33 +956,25 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DSnD_ZsDf1Q_02.m4a | lang=en p=0.35 | dur=6.4s
-[00:00.00 - 00:02.00] you
+# DSnD_ZsDf1Q_02.m4a | lang=uz p=1.00 | dur=6.4s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.00 - 00:00.59] o‘zbek tilini qo‘shmoqda.
 
-# DSnD_ZsDf1Q_03.m4a | lang=en p=0.36 | dur=7.1s
+# DSnD_ZsDf1Q_03.m4a | lang=uz p=1.00 | dur=7.1s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# DSnD_ZsDf1Q_06.m4a | lang=en p=0.36 | dur=29.4s
+# DSnD_ZsDf1Q_06.m4a | lang=uz p=1.00 | dur=29.4s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# DSnD_ZsDf1Q_09.m4a | lang=en p=0.36 | dur=20.6s
+# DSnD_ZsDf1Q_09.m4a | lang=uz p=1.00 | dur=20.6s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# DSnD_ZsDf1Q_10.m4a | lang=en p=0.36 | dur=21.0s
+# DSnD_ZsDf1Q_10.m4a | lang=uz p=1.00 | dur=21.0s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# DSnD_ZsDf1Q_11.m4a | lang=fa p=0.71 | dur=33.7s
-[00:00.00 - 00:04.20] این چاده برمت تو چکنه که کسا لبک بگیم
-[00:04.20 - 00:06.44] خاصم برمت نقصه دیجاکی که سم
-[00:06.44 - 00:08.34] بیت ده او چکتشه
-[00:08.34 - 00:09.84] حاخلی من
-[00:09.84 - 00:12.42] البت تاگر بو چکور مگه امو سیستیست کتو کوریم
-[00:12.42 - 00:13.50] ایمو تسلاره
-[00:13.50 - 00:15.30] واشش باشکتش
-[00:15.30 - 00:25.83] اوه انتظرد
-[00:25.83 - 00:28.21] حاضی امیس
+# DSnD_ZsDf1Q_11.m4a | lang=uz p=1.00 | dur=33.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:28.33] mana shu o‘yinchoqda bir marta uchgandan keyin kasal bo‘lib qolganman. har safar mana shunaqa suvli joyga kelsam, bittadan uchib ketishni xohlayman. albatta agar uchun ko‘rmagan bo’lsangiz tez-to‘kib ko’ring emotsiyalar vapshe boshqacha.
 
-# DSnD_ZsDf1Q_13.m4a | lang=en p=0.36 | dur=25.4s
+# DSnD_ZsDf1Q_13.m4a | lang=uz p=1.00 | dur=25.4s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 ```
 
@@ -1883,45 +992,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DSSl4REjVDR.m4a | lang=az p=0.48 | dur=148.5s
-[00:00.00 - 00:07.32] Bundan səlkməm turiyal aldın, şu sohaqə qırotya vaxtında əslar dostum mən qə telefon pədəriqə yəməyədim.
-[00:07.32 - 00:08.32] Umr pro max.
-[00:08.92 - 00:15.56] Şu telefonu şuna xəngi barəkəlikə yəməngi işlərimi, yürüşü qə işlərimi də yaxslarə işlərinə şəbəb çabab çabab qələ.
-[00:15.56 - 00:17.56] Qərdın uzadına vaxt yerlədi, buyun yəmət.
-[00:18.68 - 00:20.08] Telefon aldım ortamım, gə.
-[00:20.08 - 00:22.08] Razıq, qırıb, reaksasını qor amız.
-[00:22.08 - 00:35.08] Acıq nəyə təmən, bunakə kərimi 30 dolarlı telefonunu, on tələb alışqə ozunu qurb etədə, ləki, yəqdim da uyaldır, yəni başlı işləri var, şunun xısa haqqı, telefon uçum azərətmə etədə.
-[00:35.08 - 00:37.48] Alıqsa amim əndatıdır.
-[00:37.48 - 00:39.88] Nəmə qulədən haqqaya da damdır, quralasın.
-[00:57.17 - 01:06.36] Çoxu açın, çoxu açın.
-[01:06.36 - 01:07.36] Fəngal değil.
-[01:09.36 - 01:10.36] Çizili altarə istərim elə.
-[01:11.36 - 01:12.36] Çizili altarə istərim elə.
-[01:13.36 - 01:14.36] İtə qor.
-[01:14.36 - 01:15.36] İtə aç qor.
-[01:15.36 - 01:16.36] Mən də məqla evlətif ol.
-[01:16.36 - 01:17.36] Azə ləsinəyən mən.
-[01:17.36 - 01:18.36] Ya, kəni elə səngir.
-[01:18.36 - 01:20.36] Ya, bu elə, mən deyik.
-[01:20.36 - 01:22.36] Çizili altarə istərim elə, mən deyik.
-[01:22.36 - 01:23.36] Azə məqla istərim elə.
-[01:23.36 - 01:24.36] Havər xarıq korinçir istərikim.
-[01:25.36 - 01:26.36] Kitera bəydə, qiq.
-[01:26.36 - 01:28.93] Çizili altarə istərim elə.
-[01:28.93 - 01:29.93] Telefon da.
-[01:29.93 - 01:33.14] Şəbə.
-[01:33.14 - 01:35.14] climbing progresses
-[01:35.14 - 01:36.44] nəyəi islətmir bir patient
-[01:36.44 - 01:37.22] is predictions
-[01:37.22 - 01:38.88] me ii islətmir gəti
-[01:38.88 - 01:40.32] ma'mın islətmir
-[01:40.86 - 01:42.96] ə kəsi bir opt
-[01:42.96 - 01:46.48] struggled
-[01:46.48 - 01:47.98] alətən kiti neg Culture
-[01:47.98 - 01:52.70] ne wildly
-[01:52.70 - 01:58.25] bah parlamentounded
-[01:58.25 - 01:59.97] nəbə mə daftin tarq olamə
-[01:59.97 - 02:01.97] ksəxol bilə lagal deyiddir
+# DSSl4REjVDR.m4a | lang=uz p=1.00 | dur=148.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bundan salkam to'rt yil oldin shu sohaga kirayotgan vaqtimda asror do'stim menga telefon padalari kelgan edi. 11 pro max. o'sha telefon, shunaqangi barakali kelgan menga ishlarimni yurishiga, ishilarimni yaxshiroq ishlashimga sababchi bo'lgan. qarindan uzadigan vaqt keldi deb o'ylayman. telefon oldin o'rtoqimga hozir kirib reaksiyasini ko'ramiz. ochig'ini aytaman, bunaqa yarim yuz 3000 dollarlik telefonni 10 talab olishga o'zini qurib yetadi. lekin yaqinda uy oldi.
+[00:30.00 - 01:13.28] yana boshqa ishlari bor, shuni hisobiga telefon uchun pul ajratmayotgandi. oldingizmi? yo'q hozir olmayman deyapti-da. nima bo'ladi, nima qo'yadi? davomida ko'ra olasizlar.
+[01:13.28 - 01:52.40] yo'q, meni nima qilamanlar telefonni? hazilasini hamman. yo'g' kelaman senga. yo bo'lganman lekin. ikki yuz ellik oltalik sirmaydimi ana keyin? hammasi biladi. avarxaro ko'rinchilik ishdan ekan. ikkita rabayda-ku. shunaqa nima g'ildirma telefonni. tushunamizmi? nima yoqdi? yo'rtoq-da, sen miya ishlab nimaga oldingiz? men ishlatishimga oldim. men ishlatmagan-u aytdim. mana bu yerda ishlata olmadim-ku...
+[01:52.40 - 02:02.70] ha. bahonaga bilan ancha bo'ladi-da, tushunib yuboraman unaqa qilib olaman. texnologiya bilan oldingiz aytaylik-chi? mana bu...
 ```
 
 ## DRXkGIIDWB0
@@ -1938,23 +1013,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DRXkGIIDWB0.m4a | lang=pt p=0.81 | dur=73.9s
-[00:00.00 - 00:04.16] Na festa do fim de semana, só o Le Bon
-[00:04.16 - 00:08.20] Ela chega e desencana com o passo bem soo
-[00:08.20 - 00:09.76] Lá, lá, soo bem soo
-[00:09.76 - 00:14.02] Lá, lá, soo bem soo
-[00:14.02 - 00:18.14] Na festa do fim de semana, só o Le Bon
-[00:18.14 - 00:22.18] Ela chega e desencana com o passo bem soo
-[00:22.18 - 00:23.74] Lá, lá, soo bem soo
-[00:23.74 - 00:27.94] Lá, lá, soo bem soo
-[00:27.94 - 00:28.46] Lá, lá, soo bem soo
-[00:28.46 - 00:32.50] Na festa do fim de semana, só o Le Bon
-[00:32.50 - 00:35.44] Ela cheia e desencanda a culpa
-[00:35.44 - 00:38.00] Subem Sul, a Subem Sul
-[00:38.00 - 00:42.14] A Subem Sul
-[00:42.14 - 00:44.14] A Subem Sul
-[00:44.14 - 00:46.14] A Subem Sul
-[00:46.14 - 00:49.14] Não cessa do fim de semana
+# DRXkGIIDWB0.m4a | lang=uz p=1.00 | dur=73.9s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.00 - 00:33.10] narsa esa dofim jismona, so'g'ullay bo'lm.
+[00:33.10 - 00:49.20] shaydali jizning qanaqa opasi u beysu.
 ```
 
 ## DRXSivFiAF7
@@ -1986,22 +1047,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DRXSivFiAF7.m4a | lang=fa p=0.34 | dur=77.2s
-[00:00.37 - 00:07.81] اسمم ابرار، کمی اونالتین چیل ده ادمله من اچون جدو قطة بیزنس شو بلن برگه جدو قطة مسولیت خم اتکلتله.
-[00:07.81 - 00:14.65] بزن آیله اولدن دن میخند که اش دیخوایل آیله سبولب دادمله یاشلیکتن تبرکارلی بلن شخللنب،
-[00:14.65 - 00:17.89] ادملن ام اکیم لن اخم بیزنس ساقصی یا لفقر گرله.
-[00:17.89 - 00:22.17] ایدیگیله من و ایکی توکی امنه دای میخند تو استرشکن سخم بولده.
-[00:22.17 - 00:28.97] کمینین چیل ده احمد جان دو دمل باش بوله کچک بزنسفت ده سالن یا احمد آلتن جوجه
-[00:28.97 - 00:32.45] کمین اون آلتن چیل دم باش ده باش خره و منگه تابشرند
-[00:32.45 - 00:37.89] رخبرلی تابشره بلدونگه چه یاشلی داورم شویر ده مجازلگی خزمت کرست شبنه او تکن
-[00:37.89 - 00:44.45] بو مسولیتلی وضیفانه اوکلرم و دوسترم بلنبر یا قدم باش چیخره پلاش که لشترشه مز نتیجه سده
-[00:44.45 - 00:50.99] اخمت آلتن جوجه فیلیال برنیت برنیتی یوز کشلیگ جماع بلن برایده
-[00:50.99 - 00:54.61] او چزیلی مین ناارت اخم جزیمت کار سرفی که لیبید.
-[00:54.61 - 00:57.97] یکن کلده انستگرام ساخیپ امن اکتیف یورتش
-[00:57.97 - 01:01.13] و مجازار امت بلن یکن راق بلش آیست دوانده.
-[01:01.13 - 01:05.25] و بو مسالده اصرار منگی یکن نایار دن بیرشیگی کلیشتید.
-[01:05.25 - 01:10.45] سیزو چون خزقرلی، فایدلی و میخرگی تو لکن تینت لنی تیارلش که خرگیت خرم.
-[01:10.45 - 01:13.45] فا آلی اتو مزن خلالب تو رسیدی جن و میتا مز.
+# DRXSivFiAF7.m4a | lang=uz p=1.00 | dur=77.2s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.37 - 00:30.37] ismim abror. 2016-yilda adamlar men uchun juda katta biznes, shu bilan birga juda katta mas'uliyatni ham o'tkazdilar. bizlarni oila oldindan mehnatkash, dehqonli oilasi bo'lib, dodamlar yoshlikdan tadbirkorlik bilan shug'ullanib, odamlarnini, amakimlarnisini ham biznes sohasiga olib kirganlar. uydagilar man va kitukamni doim mehnatda o'stirishgan narsa ham bo'ladi. 2000-yillarda ahmadjon dodamlar bosh bo'ilib, kichik biznes sifatida asos solingan ahmat oltinjoji
+[00:30.37 - 00:30.83] boshqaruv menga topshirildi. rahbarlik topshiriq bugungacha yoshli davrimiz shu yerda mijozlarga xizmat ko‘rsatish bilan o‘tgan. bu mas’uliyatli vazifani, ukalarim va do‘stlarim bilan bir yoqadan bosh chiqarib tashkillashtirishimiz natijasida ahmad oltin jo‘ja filiallari butun shahar bo‘ylab kengaytirib, bir necha 100 kishilik jamoamiz bilan 1 oyda 350 mingdan ortiq mijozlardagi xizmati ko’rsatib kelyapmiz. yaqin kunlarda instagram sahifamni aktiv yuritish va mijozilarimiz bilan yanada yaqindaroq bo’lish
+[01:00.37 - 01:13.65] va bu masalada asror menga yaqindan yordam berishiga kelishdik. siz uchun qiziqarli, foydali va mehrga to‘la kontentlarni tayyorlashga harakat qilamiz. faoliyatimizni qo‘llab turasiz degan umiddamiz.
 ```
 
 ## DRVNG3MDbny
@@ -2018,63 +1067,13 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DRVNG3MDbny.m4a | lang=az p=0.24 | dur=127.5s
-[00:00.24 - 00:11.84] Baş yada korup turuqə nərsələri ilə bitti yenge dəyərli, vəli bu priməri pulə Instagram-gi projsenal kontensiyon kez xaçıqə çüşünə şu videoda bilə və aləsələ.
-[00:11.84 - 00:13.44] Ok, nərsələrinə bitti səndə verin.
-[00:13.44 - 00:15.84] Mikrofonu nəm başlayıldik? Adi Rang.
-[00:15.84 - 00:17.68] Mikrofon. 500 dolar.
-[00:17.68 - 00:18.64] Argi nələ?
-[00:18.64 - 00:19.36] Şur.
-[00:19.36 - 00:20.32] Şur.
-[00:20.32 - 00:21.20] DJ.
-[00:21.20 - 00:22.80] 350 dolar.
-[00:22.80 - 00:24.08] Kamerə?
-[00:24.08 - 00:25.36] Kamerə 8x3.
-[00:25.36 - 00:26.16] A-ha.
-[00:26.16 - 00:27.36] 3-4 000 dolar.
-[00:27.36 - 00:28.16] Bodis?
-[00:28.16 - 00:30.16] Abiktiv alaqıda min dolarım.
-[00:30.16 - 00:32.16] Abiktiv alaqıda min dolarım.
-[00:32.16 - 00:34.16] Kəmpilək üçün də?
-[00:34.16 - 00:38.16] Kəmpilək 5-10 kişi təkladə bilən 6 min gelə nədir.
-[00:38.16 - 00:40.16] Bu nasıl ki?
-[00:40.16 - 00:42.16] Bu yəm bu düşünəkə.
-[00:42.16 - 00:44.16] Bu keçik nə rəqə.
-[00:44.16 - 00:46.16] Abiktiv, fəqət timatra.
-[00:46.16 - 00:48.16] Yəhitəli, bu rəqki,
-[00:48.16 - 00:50.16] bu kimi ədəktiv,
-[00:50.16 - 00:52.16] primərin ənə qarqsa bunu
-[00:52.16 - 00:54.16] 26 isk.
-[00:54.16 - 00:56.16] O pişi üşəndə?
-[00:56.16 - 00:58.16] Bu, bələm 5.000 ibaradır.
-[00:58.16 - 00:59.16] 5.000 ibaradır.
-[00:59.16 - 01:01.16] Zor. Bu, çəxorqınçıdır.
-[01:01.16 - 01:02.16] Bu, qorqınçıdır.
-[01:02.16 - 01:07.16] E, qatr, mütükləgə, aslanlı, anladıya qəntidlərimizi şunda alanıq.
-[01:07.16 - 01:09.16] Bu, bu, aslanlı, reklamə qişətətəsədir.
-[01:09.16 - 01:12.16] Bu, bu, və bizin oza 70 dolar.
-[01:12.16 - 01:15.16] Abiti və bərimi 600, bərimi 500 atrafdır.
-[01:15.16 - 01:19.16] Bu, vətədəkəsə, yəni, 400-500 dolar.
-[01:19.16 - 01:23.16] Və, e, bunu, miyəsə, suleşəsə varadır.
-[01:23.16 - 01:30.16] Mən şu qor satışımı xoxun. Mən şu leşkə 500 dolar, üzdüq kəm satırət?
-[01:30.16 - 01:33.16] Wow! Leşkə nə ozı 5 çıxtiat qaliniyəm.
-[01:33.16 - 01:35.16] Ha, traularınız?
-[01:35.16 - 01:37.16] Traularınız. Nə alayqtınız?
-[01:37.16 - 01:39.16] 250 dolar.
-[01:39.16 - 01:40.16] Stativ?
-[01:40.16 - 01:41.16] 250 dolar.
-[01:41.16 - 01:43.16] Bəm də anaqə?
-[01:43.16 - 01:46.16] Diffusorə 200 dolar, axta box.
-[01:46.16 - 01:47.16] 250 dolar.
-[01:47.16 - 01:51.16] Orqas otur qəm Godox-ı 1000 dolar.
-[01:51.16 - 01:54.52] 19.000 doldur da studiyanı saqadli arindəsi
-[01:54.52 - 01:56.32] 250.000
-[01:56.32 - 01:57.80] 250.000
-[01:57.80 - 01:59.88] nəcbul obşeyi çıqqara ne kəmin tarədi?
-[01:59.88 - 02:00.72] Asıq pasiyiz bolədə
-[02:00.72 - 02:02.88] İnstagram ni profesyonal nisi yoxun ki
-[02:02.88 - 02:05.24] taxminə şunaxı aparatladı
-[02:05.24 - 02:07.44] və taxminə şunaxı naxtı bolədə
+# DRVNG3MDbny.m4a | lang=uz p=1.00 | dur=127.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.24 - 00:30.24] mana shu yoqda ko'rib turgan narsalaringlar bitta yangi deyarli, malik bu premyera puli instagramga professional kontent syomkasi qanchaga tushishini shu videoda bilib olasizlar. aka narxlarni bitta sana bering. mikrofondan boshlaylik oddiyroq. mikahon 500 dollar. original-a? shur. shur? dji? 350 dollar. kamera? kamera fx3 3000 dollar. vodiysi o'zi obyektiva alohida
+[00:30.24 - 01:00.24] dollar. obyektiv alohida 1000 dollar, komplekt shunda... komplek beshga-beshga ishtirokchiklari bilan bir 6000 ga aylanadi. oho, bunisi ichi? bu ham xuddi shunaqa, faqat bu kichkinalar, kichkinalar og'ayu. obyektivni faqab qimmatroq. bunda yigitali gruppaga o'sha eng qimmat obyekti so'miniki. primerno narxda buni 1600 ga. obshiy ushanda? bodisi bilan 5000, 5000 ga boradi. 5500. zo'r.
+[01:00.24 - 01:30.24] bu qo‘rqinchilik.
+bu qo'rqinchiligi o'sha eng katta yutuqlarga, osnovnoy oladigan kontentlarimizni shundoq olamiz. o'zi buni osnovno reklamaga ishlatishadi. uvisini o'zida 7000 dollar, voh, obyektiva 1600-1500 atrofida. bu batarekasi ya'ni 400-500 dollar va eng buni miyasi fleshkasi bo'ladi. mana mana shu ko'rsatishim mumkin, mana shuni flesheka 500 dollar juda kam sotiladi.
+[01:30.24 - 02:00.24] xo'p, chiroylarimiz. chiroylaringiz meni aytamiz. 250 dollar. shtati? 150 dollar. mana bu anaqa? diffuser 200 dollar, oktoboks. 150 dollar orqasi turgan godoxni 1000 dollar turadi. godoxi 1000 dollarni turadi studiyani soatli arendasi? 450 000-500 000. 450 000 500 000. necha pul obshiy chiqqanini kommentariyada yozib qo'ysangiz
+[02:00.24 - 02:07.47] siz bo‘ladi, instagramga professionalniy so‘mki taxminan shunaqa apparatlarda va taxminani shunaqi narxda bo’ladi.
 ```
 
 ## DQ9uwyWjcPM
@@ -2089,23 +1088,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DQ9uwyWjcPM.m4a | lang=kk p=0.17 | dur=87.3s
-[00:00.00 - 00:06.00] Швейцар, еңе ортауалапын үлі, қолбаны аш, гише, хичті тасы орқыққуға үрген мүсілі?
-[00:06.00 - 00:10.00] Аға бүргі бүргің дейзерай үңүршті, әва ад үшасығы бүсіті.
-[00:10.00 - 00:13.00] Дейзерге бүті лайк баспайым бізі сіле көрсті бейрамызы.
-[00:37.90 - 00:44.62] Остан поэтому, бұл жаше өзі бұл ба бізің.
-[00:44.62 - 00:48.82] Сонайсы halls жұстан пөз жаше көмкің бұл жаше көмкің.
-[00:48.82 - 00:51.92] Сонайсы trousers жаше көмкің.
-[00:52.92 - 00:56.42] Сонайсы medium өзі ұйпті, бұл жаше көптің.
-[00:56.42 - 00:58.92] Рустай өзі үтіпің олағы күйнен.
-[00:58.92 - 01:00.92] Сонайсы нуу жаптатың.
-[01:00.92 - 01:02.92] Сонайсы EUF 2018-СНУЛ.
-[01:02.92 - 01:07.08] Мүшіңі шынықы, үмедаңы, атмосфері айт.
-[01:07.08 - 01:11.92] Айтмосфері ді, бұнық аш ешоз гешті башқықық.
-[01:11.92 - 01:15.32] Бұнықы дағрыды бұсын дінің башқықық.
-[01:15.32 - 01:22.72] Видео еқғам бұсы, лайк басып, чағар әдашлык ебарпыйілі битті меңі үйакқықықықықышы шығыңығық шағайды битті ешкері.
-[01:22.72 - 01:24.12] Бұда ұлысы.
-[01:24.12 - 01:26.92] Жүл үді қорышадығыйдың үйсалығынашы.
+# DQ9uwyWjcPM.m4a | lang=uz p=1.00 | dur=87.3s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:37.90] shvetsariyaga o'rtoqlar bilan kelib, qo'lbola osh yeyishni hech tasavvur qilib ko'rganmisizlar? agar bu derzina guruchda va vodichasiga bo'lsachi videoga bitta like bosib qo'min biz sizlarga ko'rsatib beramiz.
+[00:37.90 - 01:07.90] osh tayyor bo'ldi, bazasini endi ko'ramiz. to'g'rimiz qani? mazasi muhim emas. muhimi shunaqa demakda anavi atmosferamiz.
+[01:07.90 - 01:27.30] atmosferada bunaqa osh yeyishni o‘zgashdi boshqacha. bunaqadag‘rida, unaqa davrada bo‘lsa undan ham boshqi-chi? video yoqqan bo’sak, layk bosib, shohonadoshlik yuborib qo‘yinglar, bitta niyat qilib qo'ysa, shunga o’xshash joyda bitta ish kerak-a? xudo xohlasa. xudo haqida shu kunlarda ko’rishaylik sizlar bilan shunchalarda. nasib.
 ```
 
 ## DQUZk3ujSF9
@@ -2122,51 +1108,13 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DQUZk3ujSF9.m4a | lang=az p=0.58 | dur=151.6s
-[00:00.00 - 00:06.60] 2020-i yıl torta ortağı karantində iştəm boşab, bəri yarana 1000 dolarından kulitəşəşi biznesi başlarik.
-[00:06.60 - 00:10.12] Bu ortağılədən fəqət məndə bu biznes hazır dağım etmətə.
-[00:10.12 - 00:11.36] Səbəbən şuntə biləm.
-[00:11.36 - 00:15.68] Branc ortağımız oza lasturçiydi və bu yaqı tikanpuliyəm,
-[00:15.68 - 00:19.08] bu hətta alışı mümkün pulam qızıb olmadı və bu işini dağım etmət.
-[00:19.08 - 00:21.92] Kim ki, ortağımız ortağımız ortağında bir tə qızbələn şerəkliydi.
-[00:21.92 - 00:23.84] Bu iş başla gənid, ozu çüşünməsi.
-[00:23.84 - 00:28.48] O qız bu işə həbsəli qəmə gəni uçu, şun çəki ulanı fauliyyətə tüqət.
-[00:28.48 - 00:32.12] Uçun üçünki ortaxam bəna antişlədik, iki il çişlə gəni mizdən ki,
-[00:32.12 - 00:35.02] o ortaxamda haxşlı özgərdə.
-[00:35.02 - 00:39.14] Ulayam şəri içiləyə dişlərdir, şəri ki, belə az gini çıxışaməyə qalışdır.
-[00:39.14 - 00:42.62] Və şuna nəticəsdir, o dostumə bu iştən çıxıqət.
-[00:42.62 - 00:46.06] Və mən bu işdir, hazırgaça qal qəni miz həbəbə,
-[00:46.06 - 00:52.56] Mən də başı deyəm, ortasında deyəm, ahradayam. Bu iştən başıqqa çək işqorış vəriyyənti bu masif.
-[00:52.56 - 00:57.66] Mən bu bizneski, yəni digital marketing service-larını, xorsatış biznesini qeyt, şuna qəqirən yedim ki,
-[00:57.66 - 00:59.78] uşa vaxtda kimi yiqirmət çəyirlədir.
-[00:59.78 - 01:01.38] Yopan, yoprapan.
-[01:01.38 - 01:07.50] Aqər bu işməni qulumda kəməsi üdəgilə mən ki, işanışmiydi, maşına alışım qəpuliyo,
-[01:07.50 - 01:10.30] üvlənişim qə ujı keç bulədir.
-[01:10.30 - 01:13.92] Ve orzu uyumdur ki, hayat orzu ləgi çox xolardır.
-[01:13.92 - 01:15.56] Agər mənəm və oz keçəlmdir.
-[01:15.56 - 01:17.22] Agər sizəm hayat izdir.
-[01:17.22 - 01:21.68] Qanacaqdur oylili iştən çıxıb bizznsqlişkə kırmaqçı bəsək təfsəkəm.
-[01:21.68 - 01:24.58] O xıxşətə olmasilik varəntəsizdir.
-[01:24.58 - 01:28.08] Varəntləri orasından çıxıb kətkunçə yaxşılaf rejəsini tüzüb.
-[01:28.08 - 01:31.10] Har qanacaq yiyinçiliyə təyor bəqən xalətdir.
-[01:31.10 - 01:32.52] Bu işək irşi iz təfsəkələm.
-[01:32.52 - 01:35.80] Bənə xalətimdə bərinç bir girliydi, çılabat kənimizdə,
-[01:35.80 - 01:40.88] mirli tavamlədə, abəti iş vizə həllətimizdə bəramı bu gən.
-[01:40.88 - 01:43.08] Xarın açı kəndi, idəmurab vab çıxıb yürdü.
-[01:43.08 - 01:45.60] 5 girli və 3 girli idi səkən,
-[01:45.60 - 01:50.28] bəramız qişamaq teşək və tortinçə 5 girli idi,
-[01:50.28 - 01:52.80] əncə yaxşı meyə vasını koruşub başlam.
-[01:52.80 - 01:54.52] Və şündüm ki,
-[01:54.52 - 01:57.36] biznes ozu adəttə şunə qəbolədir.
-[01:57.36 - 02:03.24] və siz bərançı uç yirliydik ki, ençilik ki, razı bolub qırşı iskəriyik.
-[02:03.24 - 02:06.98] Demi, bu cədəxulasaq su, nə məqəb buzəyən bunu oxşətəmə,
-[02:06.98 - 02:09.98] yəni oxşətə alıməslik vəriyyəmdən aptəşiyiməs,
-[02:09.98 - 02:14.14] yaşı şərikdəliyiməs, şi başləşkə,
-[02:14.14 - 02:19.46] və bəranç uç yirliydik ki, uyqsı stüllə və cüdəyəm kop kekən asabləmi
-[02:19.46 - 02:21.50] hazırm qırışı qərişkə razı bolub qıransı.
-[02:21.50 - 02:25.66] Ləkən şu uçilləyidən otvogenizdə, uyağaq e,
-[02:25.66 - 02:29.00] 22 kat tə imkan etləyə qeygəbə uçilətəsiz.
-[02:29.00 - 02:31.50] Uyağaq uçilətəsiz hədə, səhəm bələn.
+# DQUZk3ujSF9.m4a | lang=uz p=1.00 | dur=151.6s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] 2020-yil to'rtta o'rtoq karantinda ishdan bo'shab, bir yarim ming dollardan pul tashlashib biznes boshladik. va u o'rtog'lardan faqat manda bu biznes hozir davom etyapti. sababini tushuntirib beraman. birinchi o'rdag'imiz o'zi dasturchiydi va bu yoqqa tikkan pulni ham bu yerdan olish mumkin pul ham qiziq bo'lmadi va bu ishni davom ettirmadi. ikkinchi oʻrtogʻimiz oʼsha paytda bitta qiz bilan sherikchilikda bu ishi boshlagan edi, oʘzi tushunmas edi. u qiz bu ishlaga xapsalar qilmagani uchun shunchaki ularni faoliyati tugaydi. uchinchi o
+[00:30.00 - 01:00.00] ikki yilcha ishlaganimizdan keyin u o'rtog'imda xoh ishlar o'zgardi. ular ham sherikchilik deyishlardi, sherigi bilan ozgina chiqisha olmay qolishdi va shuni natijasida u do'staman bu ishdan chiqib ketdi va men bu ishti hozirgacha qolganimni sababi menda boshida ham, o'rtoqlarda ham oxirida ham bu ishdan boshqacha ish qilib ko'rish varianti bo'lmas edi. man bu biznesga ya'ni digital marketing servislarini ko'rsatish biznesiga shunaqa kirgan edim-ku, o'sha vaqtda 2020-yillarda
+[01:00.00 - 01:30.00] yo pan, yo propan. agar bu ishmani qo'limdan kelmasa uydagilar menga ishonishmaydi. mashina olishimga pul yo'q. uylanishimga kech bo'ladi va orzuyimdagi hayot orzuligicha qolardi, agar men ham voz kechganimda. agarda siz ham hayotingizni qanaqadir oyliklik ishdan chiqib biznes qilishga kirmoqchi bo'lsangiz tavsiyam, o'xshata olmaslik varianti sizni variantlaringiz orasidan chiqilib ketguncha yaxshilab rejasini tuzib har qanaqi qiyinchiligi
+[01:30.00 - 02:00.00] tayyor bo'lgan holatda bu ishga kirishingizni tavsiya qilaman. meni holatimda birinchi, bir yillikda ishlayotganimizda anavi milliy taomlardan obed yeyish bizani holatimizda bayram bo'gan. qoronga ochganda uydan murabbi olib chiqib yurdik. ikkinchi yilligi va uchinchi yildagi sekin bag'rimizga shamol tegishicha va to'rtinchi-beshinchi yilida ancha yaxshi mevasini ko'rishni boshlab oldim. va tushundimki, biznes o'zi odatda shunaqa bo'ladimi? siz birincha
+[02:00.00 - 02:30.00] demak, bu joydan xulosa qilsa-u. nima qilib bo'lsa ham buni o'xshataman ya'ni o'qshata olmaslik variantini olib tashlaymiz. yaxshi sherik tanlimiz ishni boshlashga va birinchi uch yillidagi uyqusiz turlar va judayam ko'p ketgan asablarni hazm qilishga rozi bo'lib kiramiz. lekin shu uch jillidan o'tib olganingizda, u yog'iga juda katta imkoniyatlarga ega bo'lishni boshingiz.
+[02:30.00 - 02:31.64] tashlanadi, sen bo'ladi.
 ```
 
 ## DPqVfHADady
@@ -2201,38 +1149,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DPqStb1jaQm.m4a | lang=az p=0.77 | dur=96.1s
-[00:00.00 - 00:05.64] Bu qonun çox cəvər toxulayan kunu, toxulayan kunu mu oyləvi şivsiyari toxuları bağradı,
-[00:05.64 - 00:07.32] kutubalışları ecləşdirəkəminiz.
-[00:07.32 - 00:10.46] Mənə təbrikləş və siz uçun,
-[00:10.46 - 00:14.12] atayla video qə oğraqən toxularımını koruş uçun,
-[00:14.12 - 00:17.84] bitti laikbası videonu ahırga kiçi koruşu izlə sorayım ə.
-[00:17.84 - 00:20.56] Irtələ ataylılən çıxışma rasımından kegən,
-[00:20.56 - 00:23.92] toxulaya və şarşaralarını koruş uçun yorgaq çıxdi,
-[00:23.92 - 00:25.20] rentki motion organ idi,
-[00:25.20 - 00:27.36] agər motion organımız idi,
-[00:27.36 - 00:29.84] deyarlıq hiç qayıqını koru oməsa kemimizə,
-[00:29.84 - 00:33.80] agər sizəm kelləri qəmbəsiniz, albət də rent olışınızı təfsəyəqiləməm.
-[00:33.80 - 00:37.08] Yolda xamma cay cüdəyəm çıravalı.
-[00:37.08 - 00:39.12] Qanaqa dur bitti, manzaranı qoruş uçun,
-[00:39.12 - 00:43.24] abizə cəlilə qəddür barış deyarlıq şartması dizəm bolədik
-[00:43.24 - 00:49.32] çünki, har qanaqa cay yəm yaşıl taqladan ibarat və cüdəyəm qoza.
-[00:49.32 - 00:54.12] Bizi şarşaralarını, sunu, keçikini qışla olanı qoruşki barıdır.
-[00:54.12 - 00:58.40] Adamda nəməkə şivitsərin yaş qorub yaxay-qayt-qaytə kelişinəmələm
-[00:58.40 - 01:00.20] kebqorub çündüm açıya etsəm.
-[01:00.20 - 01:01.80] Adamları cüdəyəm xoşmaqamalı,
-[01:01.80 - 01:05.64] üyləri, mexma xonaları cüdəyəm tinc və şinəm.
-[01:05.64 - 01:07.04] Koçarı saad tuğxuzna ki,
-[01:07.04 - 01:09.32] dəyərli adamlı qamiydi,
-[01:09.32 - 01:10.96] maşınələyəm bu məsəkə.
-[01:10.96 - 01:15.20] Xanma cət tinc və çərəli tarıf ki, sozağa açıcı.
-[01:15.20 - 01:17.60] Bu cəqi fəqət yaş qottalanılmaz.
-[01:17.60 - 01:20.00] Miyi yəqidən bir üçün mumi
-[01:20.00 - 01:25.00] Şöğqirli şəhər həyatıda az qenə çıxıb soğub alışcına kəsə bilərkə.
-[01:25.00 - 01:29.72] İyə girməyəşki tolışımı oylan bələn bəriyə təxminə çünə qıtqıbalım.
-[01:29.72 - 01:32.62] Bu videonu şu cələkə bəriyək eləşiniyyətqıya
-[01:32.62 - 01:34.84] əyə yaqə insanlarız qübaraq koyayım.
-[01:34.84 - 01:36.34] Kəməsə elə bu amidələkə.
+# DPqStb1jaQm.m4a | lang=uz p=1.00 | dur=96.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bugun 10-oktyabr tug'ilgan kunim, tug'lgan kunimiz oilaviy shveysariya tog'lari barida kutib olishni rejalashtirganmiz. meni tabriklash va siz uchun ataylab videoga olgan togʻlarimni koʻrish uchunga bitta layk bosib videoni oxirigacha koʼrishingizni soʻrayman. ertalab otellarni chiqish marosimidan keyin tog‘lar va sharsharalarni koʘrishga yoʻlga chiqdik. rentga mashina olgan edi agar mashina olmaganimizda deyarli hech qayerini koʙra olmas ekanmiz
+[00:30.00 - 01:00.00] siz ham keladigan bo'lsangiz, albatta rent olishingizni tavsiya qilaman. yo'lda hamma joy judayam chiroyli. qanaqadir bitta manzarani ko'rish uchun obyazatelno qayergadir borish deyarli shartmas desa ham bo'ladi, chunki har qanaqi joy yam-yashil tog'lardan iborat va judayom go'zal. bizlar sharshalalarni, suvini, kichkina qishloqlarni ko'rinishga bordik. odamda nimaga shveysariyani yaxshi ko'rib bu yoqqa qayta-qayta kelishini men ham kelib ko'rab tushundim ochib aytsam
+[01:00.00 - 01:30.00] odamlar juda ham xushmuomlar. uylari, mehmonxonalari judayam tinch va shinam ko'chada soat 9 dan keyin deyarli odamni qolmaydi, mashinalar ham bo'lmas ekan. hamma joy tinch va chiroyli ta'rifga so'z ochish. bu joyga faqat yoshi kattalanmas, miyaga dam berish uchun umumiy shovqinlik shahar hayotida ozgina chiqib, sovib olish uchuna kelsa bo'lar ekan . 20 yoshga to'lishimni oilam bilan biriga taxminan shunaqa kutib oldim.
+[01:30.00 - 01:36.13] bu videoni shu joylarga birga kelishini yarat qilgan. eng yaqin insonlaringizga yuborib qo‘ying, kemasa bo‘lmaydi lekin.
 ```
 
 ## DPo6QqhjTGP
@@ -2249,34 +1170,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DPo6QqhjTGP.m4a | lang=az p=0.44 | dur=85.6s
-[00:00.00 - 00:01.62] Bugün səqxizin çox cəyabır.
-[00:01.62 - 00:03.96] Aylak qurqəni məki uçil bol idi.
-[00:03.96 - 00:05.80] Aya oğlum bilən bu kununu,
-[00:05.80 - 00:07.42] Raman-Tiknişorləş uçun,
-[00:07.42 - 00:10.22] Barcelona-dan Paris-i ki uçub keçimizdə keri.
-[00:10.22 - 00:11.50] Videonu bağışıdən,
-[00:11.50 - 00:13.26] bitlə like, boss, poysiz,
-[00:13.26 - 00:15.46] Muumi Ceraion Paris-i koçelə arana
-[00:15.46 - 00:17.68] sızgi korusət iş uçun avaqiyən
-[00:17.68 - 00:20.82] dəbdəbəsiz saya xatımız videoları bilən bol işəmin.
-[00:20.82 - 00:24.08] Bu saya xat planı idi, bənd dəyərli aralışmadım.
-[00:24.08 - 00:26.84] Bu saya xat aya oğlumu orzu-sidəyi bol işək uçun,
-[00:26.84 - 00:30.36] Qanaqə plan tüsusə şünqə razıləgəmi etdək, o zəqi tapşırdım.
-[00:30.36 - 00:33.92] At eləyəm, səmələtdəyəm, uçuşu vaxtınəyəm, mexmoxonəm, o zədələdə.
-[00:34.42 - 00:38.20] Pariçqi səmələtdə üçü bar dey, mexmoxonəgi cəhələşdir.
-[00:38.20 - 00:41.82] Arzoratçısının kisi kiynə, hanaç ömürəməxu xıxıbıptır.
-[00:41.82 - 00:45.58] Yox, nərsələrim zədətəşə, pariç qoçalarını ailəşki çıxpətdir.
-[00:45.58 - 00:50.06] Koçalarını, tarixi coilarını, restarallarını 40% dey.
-[00:50.06 - 00:53.66] Şəxə infrastrukturası bəngi cüdəm yoxdur.
-[00:53.66 - 00:57.90] Səvgəransı efil minorası busu yaqınla qara gəndir,
-[00:57.90 - 01:01.18] anca haybətliy və çırolik orunərkə.
-[01:01.18 - 01:03.82] Efil teqidə otura utqan vaxtlanı,
-[01:03.82 - 01:06.26] nəmələni baştan keçirəyəmizdən eslədiyivə
-[01:06.26 - 01:09.42] keləcəyidə kop yaşın arsalarını yətqılı
-[01:09.42 - 01:12.46] təmqi paricdə sarıqalıq kundumu zəntətəyətdir.
-[01:12.46 - 01:17.42] Bu coilanı qurma günümkə od deyibirli qoruşuşu hama barərdə boylardım,
-[01:17.42 - 01:25.58] ləkən kutqanımdən antitroli və qızıcoiləkən sızam niyət qalıp o ilə bir albətdə kelişiyizdir klabq olamın.
+# DPo6QqhjTGP.m4a | lang=uz p=1.00 | dur=85.6s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bugun sakkizinchi oktabr oila qurganimga uch yil bo'ldi. ayolim bilan bu kunni romantik nishonlash uchun, barselonadan parijiga uchib ketishimiz kerak. videoni boshidan bitta layk bosib qo'ysangiz, umumiy jarayonning parij ko'chalarini sizga ko'rsatish uchunga olgan dabdabasiz sayohatimiz videolari bilan bo'lishiman. bu sayohatlarnigi men deyarli aralashmadim. bu salohat ayolimi orzusida bo'lishing uchunaqa qanaqa plan tuzsa shunga roziligimni aytib
+[00:30.00 - 01:00.00] otelda ham, samolyotda ham uchish vaqtini ham mehmonxonani ham o'z tanladi. parijga samolyoti uchib bordik. mehmoxonaga joylashdik. arzonroqchi sinb kichkina xonacha biror o'qib qo'yibdi. yoki narsalarimizni tashlab, parij ko'chalarini aylanishiga chiqib ketdik . ko'nalarini, tarixiy joylarini, restoranlarini kirib ko'rdik. shaha infrastrukturasi menga judayam yoqdi. sevgi ramzi eyfel minorasi bo'lsa yaqindan qaraganda ancha haybatli va
+[01:00.00 - 01:25.56] chiroyli ko'rinarkan. eyfel tegida o'tirib, o'tgan vaqtlarni nimalarni boshdan kechirganimizni eslaydi va kelajakda ham ko'p yaxshi narsalarni niyat qilib, tungi parijda sayr qilib kunimizni tugatdik. bu joylarnini ko'rmagunimcha oddiy eyfelni ko'rsish uchun hamma boradi deb o'ylardim, lekin kutganimdan ancha chiroylik va qizuv joylar ekan siz ham niyati qilib oilaviy albatta kelishingizni tilab qolaman.
 ```
 
 ## DPmNjyajUIK
@@ -2323,29 +1220,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DOi-uuwjaen.m4a | lang=az p=0.30 | dur=94.0s
-[00:00.00 - 00:01.66] Biləsimi, nə bu buludu?
-[00:01.84 - 00:04.68] İnstagramında aboneçlarım sonu
-[00:05.16 - 00:07.42] 100.000 tədən oçdı.
-[00:07.58 - 00:10.98] Manı quzat vədkəniz, odam oradında koru vədkəniz,
-[00:10.98 - 00:13.52] kantenitlarım çıxandı like boss-ıq
-[00:13.72 - 00:15.32] Qorulab quvatlab türkəniz üçün
-[00:15.76 - 00:16.78] rahmət etmək çıma.
-[00:16.78 - 00:19.62] İnstagramımı kimi yıqırman çiilə də adışməsəm
-[00:19.62 - 00:21.20] aktiv yürük üçü başlay qəməm
-[00:21.76 - 00:24.40] və bugün geçirəməni 5 ilgi yəxəm
-[00:24.40 - 00:25.92] vaxt və odkən bose
-[00:25.92 - 00:29.88] 5 ilgi içidəm, 100.000 nə o şura aboneç məndə yığıl qəmə.
-[00:29.88 - 00:42.20] Ağır qə iki ayda yəni, Brizelli Mingi yaqın adam qoşundu və bundan xulasıqıldım ki, adam osuş nuxtası hər daim texsik etmiydi və ozunu qüçli tamanın topqa qunçu,
-[00:42.20 - 00:49.08] qanəqədür vaxt o tüşə və stabil işləş və davamı işləyə alış, muxumləyə gündür çündür.
-[00:49.08 - 00:55.96] Beş yil biadıqi kariyəri və beş yüz minden aşıq insan bu keçik insanəməs.
-[00:55.96 - 01:00.64] Və bu nəticə nə, fəyzə, barəkəsi, hər bitdi abone çəmənəm.
-[01:00.64 - 01:06.14] Bu üçün siz gə, dəxmət etmən, videolə qə like basırdır əsdə ayım, bu üçün əmrəm rəhmət etmən,
-[01:06.14 - 01:11.64] vizə nə qozət əs, adamlə qəqibar əs, vizə dən, sət ol əs, bu üçün ələxdə rəhmət etmən.
-[01:11.64 - 01:17.82] Bu da xaləsə bundan bu yaq qəm, videəm qop faydalı kontentlə tıqarışıqə vədə dərəm.
-[01:17.82 - 01:26.14] Addi studentlidən pasiləngə profil tədbirkarlıqə mutaqə istələgə ders bir ətəpəki keçəyə etikləldi,
-[01:26.14 - 01:29.34] koraması indi aldın dəni mələb olədik.
-[01:29.34 - 01:33.94] Sıza bunların sələni qoğaqı bəqdırışıcərdə qızaçsa davam eti, ahmət.
+# DOi-uuwjaen.m4a | lang=uz p=1.00 | dur=94.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bilasizmi? nima bo'ldi? instagramimda obunachilarim soni 500 ming tadan oshdi. meni kuzatayotganingiz, odam o'rinda ko'rayotganiz, kontentlarim chiqqanda layk bosib qo'llab-quvvatlab turganing iz uchun rahmat aytmoqchiman. instagramimni 2020-yillardan adashmasam aktiv yuritishni boshlaganman va bugungacha mana besh yilga yaqin vaqt o'tgan bo'lsa, besh yerda ichida 300 mingdan oshiruv obunachi manda yig'ilgan bor.
+[00:30.00 - 01:00.00] oxirgi ikki oyda yana 150 mingga yaqin odam qo'shildi. va bundan xulosa qildimki, odam o'sish nuqtasi har doim tekis ketmaydi va o'zini kuchli tomonidan topqoguncha qanaqadir vaqt o'tishi va stabil ishlash va davomiy ishlay olish muhimligini tushundim. besh yil buyodagi karyera va 500 mingdan oshiq son bu kichkina son emas. va bu natijani fayzi barakasi
+[01:00.00 - 01:30.00] uchun sizga rahmat aytaman, videolarga layk bosib turasiz doim. bu uchidan rahmat etaman. bizlarni kuzatas, odamlarga yuborasiz, bizlardan sotib olasiz. bu ichidan alohida rahmat aytyapman. xudo xohlasa bundan buyog'iga ham judayam ko'p foydali kontentlar chiqarish kerak deb beraman. oddiy studentlikdan boshlangan profil tadbirkorligi, mutaxassislarga dars berish etapigacha yetib keldi. ko'ramiz endi oldinda nimalar bo'ladi?
+[01:30.00 - 01:34.01] masalani guvohi bo'lib turish uchun, albatta. kuzatishda davom eting, ahmad.
 ```
 
 ## DNfIlHJKU8L
@@ -2362,18 +1241,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DNfIlHJKU8L.m4a | lang=az p=0.55 | dur=69.4s
-[00:00.00 - 00:06.26] Qopçili damala digan yakışan bu kunaqını kanaxaqalab işte otkizgəni məm bu videoda qorsətə belməxçiməm.
-[00:06.26 - 00:15.12] Ertələ, aylab-i üydən çıqış mərasımını qalab, keçikəti ərgəli qoruş bilən kum başləndi, üdügülə bilən yoldan kofiyalı,
-[00:15.12 - 00:20.58] ayalımla aylabınki meqbongətəşəb, ozun şaşılır, səyumki eikəttim.
-[00:20.58 - 00:25.02] Eng yaş qorqən videozlarımdan bürə, ustazım deyibox boga insan.
-[00:25.02 - 00:29.42] Xar səfər qoruşkəndə fikirlərdən qoç olədir ki, energi ki,
-[00:29.42 - 00:33.38] tolub qaytədir ki, adamım baxraməkə bilənsiyom qəmizə bağır idi,
-[00:33.38 - 00:39.46] əkəmələ bilənsiyom qəmizə bağır idi, rəslı sahan qəni idi, məzəqlıb, xəm qəpləşdir, xəm ışlədir.
-[00:39.46 - 00:45.42] Uyadan çıxıb, abət qoalıb, az qəni kofi içə, kitabı qoxıb, dəməvalıb,
-[00:45.42 - 00:50.50] Ofiski işləşki keldə, aldığında qat-tə və binəramıza barliq uçun,
-[00:50.50 - 01:01.54] cəmavi dəyəliyə xəmə, iəkşəmə bol şək, qarəməstən ofisə bol iştə və təxmi nən ondan o şəkən də iəkşəmədə ki, iş qunumla tüqəttim.
-[01:01.54 - 01:09.34] Nəmədə bol işsələ, bunaq ə intensiv işləş normalmı yox ki, yox fikriyizə izahladıq, aldırayım.
+# DNfIlHJKU8L.m4a | lang=uz p=1.00 | dur=69.4s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] ko'pchilik dam oladigan yakshanba kunini qanaqa qilib ishda o'tkazganimi bu videoda ko'rsatib bermoqchiman. ertalab oilaviy uydan chiqish marosimini qilib, ketishga tayyorgarlik ko'rish bilan kun boshlandi. uydagilar bilan yo'ldan kofe olib, ayolimni oylariniki mehmoniga tashlab, o'zini shoshilib, syomkaga ketdim. eng yaxshi ko'rigan videolarimdan biri ustozimday bo'lib qolgan inson har safar ko'rinishganda fikrlardan kuch oladigun, energiyaga to'liq payt
+[00:30.00 - 01:00.00] qaytadigan odamim, bahrom aka bilan syomkamiz bor edi. akamlar bilan siyomkani rosa sog‘ingan edi, maza qilib ham gaplashdik, ham ishladik. u yoqdan chiqib obidqu olib, ozgina kofe ichib, kitob o‘qib, dam olib ofisga ishlashga keldim. oldinda katta vebinarimiz borligi uchun jamoaviy deyarli hamma yakshanba bo‘lishiga qaramasdan ofisda bo’lishdi va men taxminan undan oshganda yakshambiligi
+[01:00.00 - 01:09.40] ish kunimni tugatdim. nima deb o'ylaysizlar bunaqa intensiv ishlash normalmi yoki yo'q, fikringizni izohlarda qoldiring.
 ```
 
 ## DNZvy0WKVTu
@@ -2388,35 +1259,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DNZvy0WKVTu.m4a | lang=kk p=0.27 | dur=72.9s
-[00:00.00 - 00:02.62] Бұл қум менге жуде мүхұм күн бөгеніутчін,
-[00:02.62 - 00:05.12] қайсырыңдыгін ас кейне кеішке
-[00:05.12 - 00:06.46] ұлас-иткеланды,
-[00:06.46 - 00:08.30] мен ді, қок, қзы
-[00:08.30 - 00:10.44] өлі орың варіентлі баріді.
-[00:10.44 - 00:11.72] Баңыдаға дәмуаңтыжы
-[00:11.72 - 00:13.04] әгі ўші көтген,
-[00:13.04 - 00:14.56] татбрырымыз бөгеніутчін,
-[00:14.56 - 00:16.52] өйден озым яқарап,
-[00:16.52 - 00:17.60] ћргіі тғті.
-[00:17.60 - 00:19.60] хайіжаң біля табіріңізге бұрдың,
-[00:19.60 - 00:20.68] өгілген,
-[00:20.68 - 00:22.56] дәміңіңіңіңіңіңіңіңіңің,
-[00:22.56 - 00:23.92] хайіжаңың тарқап кетті,
-[00:23.92 - 00:26.60] ән бұрт ен емкопро енерге үгеті ұлдым.
-[00:26.60 - 00:27.88] Бұйңін солылы бізіңіңің,
-[00:27.88 - 00:29.52] шақси бірент күрш бөйтші,
-[00:29.52 - 00:31.68] дәрстарымызды оқыген оқучыларымыз
-[00:31.68 - 00:34.06] 100 ке ақы инсуалы татбылдақатны ашы.
-[00:34.06 - 00:37.18] Ашуетің үтің үтің үтің оқу дастурумғыз
-[00:37.18 - 00:40.30] қанақ отипеткені дея ле сезелмедің ашу.
-[00:40.30 - 00:44.30] Окучларымызығе кейінге иш жарайонларды муфақатлатылап,
-[00:44.30 - 00:48.60] азгені оын кулгі қылып, сери типеттіларын тапшырып, окуйылтылап,
-[00:48.60 - 00:52.10] окударсымызы битрумар аосымыны, отықыз бей.
-[00:52.10 - 00:58.42] Агар сіз әмкен үйін кейінгі үрғуғларымызыды оқшы, шақси бірентізі рожландыр шырыя жақы бірген бөсіз.
-[00:58.42 - 01:02.48] 2-2-2-1-і ағуст күлару бол өредіғөн интенсивіміңізіді.
-[01:02.48 - 01:07.04] Катнашы пластарымыз хақты бұт афсыл ұлыму тұлып кошылу асіз бол өр.
-[01:07.04 - 01:12.76] Интенсивіміңізі өткізіліне деңігіті телеграмканал линкені шабкапрофилге ұп койгені.
+# DNZvy0WKVTu.m4a | lang=uz p=1.00 | dur=72.9s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bugun menga judayam muhim kun boʻlgani uchun qaysi rangdagi naskiyni kiyishga rosa ikkilandim. menda koʻk, qizi va olovrang variantlar bor edi. men va jamoamiz ancha kutgan tadbirimiz boʼlganing uchundan uydan oʻzimga qarab yoʻlda chiqdim. hayajon bilan tadbirimga bordim va yigʻilgan jamoani koʼrganimdan keyin hayajondan tarqab ketdi. naoborot, yana ham koʘproq energiya yetib oldim. bu insonlar bizni shaxsiy brend qurish boʠyicha darslar
+[00:30.00 - 01:00.00] o'qigan o'quvchilarimiz yuzga yaqin insonlar tadbida qatnashdi. ochiq aytaman, uch oylik o' qu dasturimiz qanaqa o'tib ketgani deyarli sezilmadi men uchun. o'iquvchilaringizga keyingi ish jarayonlarida muvaffaqiyatlar tilab, ozgina o'yin kulgi qilib, sertifikatlarni topshirib, o'qi yo'l tilab o'gu darsimizni bitiruv marosimini o'tkazdik. agar siz ham keying guruhlarimizda o'xishni shaxsiy brendingizni rivojlantirish reja qilib yurgan bo'lsangiz 20-21-
+[01:00.00 - 01:12.88] avgust kunlari bo'ladigan intensivimizda qatnashib, darslarimiz haqida batafsil ma'lumot olib, qo'shilib olsangiz bo'ladi. intensivomiz o'tkaziladigan telegram kanal linkini shartga profiliga qo'yib qo‘yganman.
 ```
 
 ## DMqBzL3Kq59
@@ -2437,10 +1283,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DMqBzL3Kq59_02.m4a | lang=en p=0.85 | dur=14.5s
-[00:02.51 - 00:13.94] I just woke up from a dream
+# DMqBzL3Kq59_02.m4a | lang=uz p=1.00 | dur=14.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:02.51 - 00:14.46] i just want god from a dream.
 
-# DMqBzL3Kq59_04.m4a | lang=en p=0.36 | dur=15.2s
+# DMqBzL3Kq59_04.m4a | lang=uz p=1.00 | dur=15.2s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 ```
 
@@ -2458,9 +1304,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DMQLANgqKYS.m4a | lang=hy p=0.32 | dur=32.1s
-[00:00.37 - 00:04.37] դությում այմ զոր բունչ հատունածի այմսկը բի շիլ մրինք էտտտտտ.
-[00:04.37 - 00:09.21] Նոզին տնվ էղպլը, չելնենճին խալիոթ ախրգ է ճեյտ հտը բառամագամվուսինք է.
+# DMQLANgqKYS.m4a | lang=uz p=1.00 | dur=32.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.37 - 00:30.37] judayam zo'r. buncha obuna chig'ishga besh yil umring ketdi-da. o'zingda nima gaplar? chellenjing qalay o'tdi, oxirgacha yetib borolmagan bo'lsin kerak? yo'q, lekin unaqa deysan, yetkazdik. mana ko'rsang bo'ladi-a? rostdan bo'lib daladimmi? nakrutka emasmi? ha, qo'ysangcha bir oyda bunaqa qilib bo'maydi. nakrut qurgansan. nimaga unaqada deysa 100% arganiki. sen shunaqa ishonmay o'tirur. men davom etaman.
+[00:30.37 - 00:32.09] men yaxshi.
 ```
 
 ## DLnL7eLKjEj
@@ -2477,25 +1323,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DLnL7eLKjEj.m4a | lang=az p=0.49 | dur=87.2s
-[00:00.00 - 00:08.20] Bugün yakışanbı taqı çıxik bir çimkiri, ləyəkən atali məcburyətlərim ənbar, şunun üçün kulumu şundan başlayışım kiri.
-[00:08.20 - 00:12.88] Nəmələ qalışqul qurgiyanım və dətcədə, xanaqı yığıl yanımızdanı video dağımıdır qorstaməm.
-[00:12.88 - 00:20.88] İrtələ, üdən çıxik bir çimcimizdanı ozunu vittə mərasım edisi bolədə belməyim və nəmə qalışadır, ləyəkən çıxıqıq, ketkunumuz qeç ozu əbət bolədə.
-[00:20.88 - 00:24.34] Üdən çıxıb, emrəni çişimiz kofiyalışı böldü.
-[00:24.34 - 00:29.20] Onda ki, bazar güçlü, bazardan az qınar oz qarqılıb, adam güləni kək etdi.
-[00:29.20 - 00:35.30] Adam Mustafa Anabarışımqə bəs səndi susu ulan toldırıb, aşıqıb, tərgəli korpturga nəkəlidir.
-[00:35.30 - 00:37.54] Ulan ətəşəb, ozım şiqanı kək etdi.
-[00:37.54 - 00:42.54] Üya da az qinişlərimi bitirəb, torbəşli qiyaqan, səkə, böldə bilən telefolləşi pəqək etdi.
-[00:42.54 - 00:45.82] Tadıq yətməs fiyara haqdı, qob qəprəməsəməm boladı,
-[00:45.82 - 00:52.42] çünki, biadıq adamlədə çıxot ki, en iğri qə o qətlərin, dətçədərin, qoru qopro adamı qüç birədir.
-[00:52.42 - 00:56.82] Dəçəki, yıqılışını dənə səbəbə, xurusən çiləyə, biadıq inisalləməl o qoçlarım.
-[00:56.82 - 01:01.78] Həməli ki, səvuzınız haqasını, süsələri asasən, mutaqasiz və tədbirkələyə yıqılışkəm.
-[01:01.78 - 01:07.10] Bu yüksal ilə gəmən, kərimayı da umudur, şəxsibriyət quruş boyu çədər səkəri gəməm.
-[01:07.10 - 01:09.18] Və ahır qi darsımızdan da tadı otqızı umudur.
-[01:09.18 - 01:14.34] Ballabilən xəm dərs otub, xəm dəmalıb, həməliyi umatiləb quzət var deyil.
-[01:14.34 - 01:16.58] Şubu, dəmalışqunum zəyəm otdu.
-[01:16.58 - 01:22.50] Nəsib bu, şu adı korupdurga adamlar iləni, hələk koob instagramdə YouTube-də korasılır.
-[01:22.50 - 01:27.06] Çünki, enq zor blog eqəlarını yetiştirət çıqarəyəmiz.
+# DLnL7eLKjEj.m4a | lang=uz p=1.00 | dur=87.2s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bugun yakshanba toqqa chiqib ketishim kerak, lekin otali majburiyatlariman bor. shuning uchun kunimni shundan boshlashim keraksin. nimalar qilishga ulgurganim bir datchada? qanaqa yig'ilganimizni video davomida ko'rsataman. ertalab uydan chiqish ketishimizni o'zini bitta marosim desa bo'ladi. bilmayman nima qilishingizda, leking chiqqan ketgunimizgacha o'zi obed bo'ladimi. uydani chiqilib, eng birinchi ishimiz kofi olish bo'ldi. undan keyin bozorga tushdik, bozordan ozgina ro'zg'or qilib, adamgilarnikaga ketdik.
+[00:30.00 - 01:00.00] borib yuborishimga, basseynni suv-suvlarni to'ldirib, oshiq qilib tayyorgarlik ko'rib turgan ekanlar. ularni tashlab, o'zim shixonaga ketdim. u yoqda ozgining ishlarimi bitirib 4-5ligiga yaqin sekin bolalar bilan telefonlashib topa ketdik. tog'dagi atmosfera haqida ko'p gapirmasaman bo'ladi. chunki bu yoqdagi odamlardan chiqayotgan energiya ovqatdan ham, dachadan ham ko'ra ko'proq odamga kuch beradi. dachaga yig'ilishimizni sababi xursandchilik, bu yoqudagi insonlar meni o'quvchilarim. hammaligi si o'zin sohasini ustalari asosan
+[01:00.00 - 01:27.21] mutaxassis va tadbirkorlik yig'ilishgan. bu insonligi men ikki yarim oy davomida, ijtimoiy tarmoqlarda shaxsiy brend qurish bo'yicha dars berganman va oxirgi darsimizni tog'da o'tkazyapmiz-da. bolalar bilan ham dars o'tib, ham dam olib, hammaligiga omad tilab kuzatvordik. shu bilan dam olish kunimiz ham o'tdi. nasib bo'lsa, shu yoqda ko'rib turgan odamlaringlarni hali ko'p instagramda, youtubeda ko'rasizlar chunki eng zo'r blok egalarini yetishtirib chiqarganmiz.
 ```
 
 ## DIJZUmJqPnz
@@ -2514,49 +1345,14 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DIJZUmJqPnz.m4a | lang=az p=0.60 | dur=248.9s
-[00:06.99 - 00:10.99] Dəmr-künkilət kimi dur ruhlan trawliyi məndət, hiçəm o iləmə gəndir.
-[00:10.99 - 00:14.19] Hazır Qopçili məndəgi həyat keqərə gəndir.
-[00:14.19 - 00:19.49] Trawliy maşini, muxsarləs-sıxayat, trinnglədə çıxışlə və yeri imicazlarını qoruşir.
-[00:19.49 - 00:24.69] Ləkən, bu davar qiçib o ilə yol haqqıdır gürdəyəm, kəmçili qızıxıqdur.
-[00:24.69 - 00:30.19] Adıqın etsəm vlogum bir ürküşü başlayıqən vaxtlarımda, kameraya qəbriştə qaptıq uyulamın.
-[00:30.19 - 00:44.69] Cidəyən qobb dostlarımız durumdan qoluşuq ya, başlayıqən vaxtımda bu iş üçün àlaq dəcərətilgən, pulumən, bombaqən, az gini bu iş belə şüxurlərin qorqəlimdən ki, bu iş mən qəbəzə gəndi, həyarləmkəyən, ləyikən vaxt otub, həməs özgəl.
-[00:44.69 - 00:51.69] nəni koruqələmdən ki, bu iş bən qəbəzə gəndəyən, həyələm ki, ləkin vaxt otub həməs özgəl.
-[00:51.69 - 00:58.39] Bərimi 1998-ci yıl paskəndi, 80-çil ailəsdə təxolun.
-[00:58.39 - 01:04.39] Yaşlıgımda adam təbbir korbuq eləbə, bizə nəxişinəmədən kəmqəməkə qottadaq elədə forq məyətə adıyım.
-[01:04.39 - 01:08.39] Ləkin yaşlıgımızdən məxnətdə o sışımıza qətti məqtivar bir şey.
-[01:08.39 - 01:13.71] Yaş esnəyim ən 13-14 yaşlı vaxtında işləp çıqarız, zəvata deşilərdim.
-[01:13.71 - 01:17.51] Şikayətləp 9-da bağırıb keçikə 18-20 doldur da qaytar.
-[01:17.51 - 01:22.63] Uycaidə xuddışu iş bilə, 15 yirləm verişəq olan vaqqə adamləli korub,
-[01:22.63 - 01:27.63] umurları xuddı təqrarlan vaqqə, xoşaqı de otvatqəni müdür vaqqədə.
-[01:27.63 - 01:58.96] Bu xayat kurdu mu bən kopro işələlişəm kəri ediyinə?
-[01:58.96 - 02:03.84] Umurum tort da devar içədə, bit deşi təqrarləp otpik etməstik ki, kəri?
-[02:03.84 - 02:08.76] Yəni, qəni, qəni, bu mənə xayatımdır ki, en qotluoz qətşi oxtəsindir.
-[02:08.76 - 02:12.56] O zaman tapış üçün, Ciddiqob işlədir, bırın etçiləri davamıdır işləp qordun
-[02:12.56 - 02:16.92] və 2019-ci yolda digital marketing sağa qasigi qırqpa aldım.
-[02:16.92 - 02:23.12] Bələmi aldım və agənimi işlətdəm, işlətgənimi adəmləbənə bolə şiqəxar xalqaldım.
-[02:23.12 - 02:26.32] 8 nəsitə o zamanı blogumu yurtuşu başladım.
-[02:26.32 - 02:28.32] Bu nəqənə xıqalışı bilməsiydim,
-[02:28.32 - 02:33.78] Ləkət bu, istiyaqınma aldıdır, tosq bolamadı, deyəri onunla ortaya kursa da o qıdır.
-[02:33.78 - 02:40.16] Videoları alışı başladım, kəmvyrədən videya qorqardım, kəmvyrə yaqılışı belə sözə müyaqatıq olalım.
-[02:40.16 - 02:47.48] Keyin bilsəm, bu deyəri xərbər ozunu blogunu yürgözüşə başlayan adamdır, boləri ya momo yəkəm.
-[02:47.48 - 02:53.40] Blogun bir ürçüşü başlayanında, atrafımda ki, yaqın adamlarımla kopla legiyatifikirlə aldım,
-[02:53.40 - 02:56.56] ləkin xazır ulanı, kopçuləgi mən bilən təxərləlişədə
-[02:56.56 - 02:59.92] və yox ki, bu iş qanaqə klişməkuləgini soruşət.
-[02:59.92 - 03:04.88] En qəsasi isə içimdə gönvod kən aloqya rüfsəd bir şarkali
-[03:04.88 - 03:07.92] bugün oşa vaxtı qozum arzıqın ya xəyət deşə olma.
-[03:07.92 - 03:11.64] İşimdə joy vaxt və maləvi tamanda irkim bən
-[03:11.64 - 03:13.52] hən qəslərin xurumət qəlişədə və
-[03:13.52 - 03:17.80] en qəsasi isə bırxıl təkriləvə və od kən həyəttə məsəməm.
-[03:17.80 - 03:24.16] Şubul əmbir gəliydə, kantenc stemor kloucə eməs bəlki kantenc yətkəz buçu fəzi cəs edən.
-[03:24.16 - 03:33.52] O zəyolumda artırqiyan tədribəmə minqləp nisalləgi bolişikələm və bu arqa ularınıyam hayatları da qan qədur öz qərişlə bolişikə,
-[03:33.52 - 03:36.28] səbəfcə bu genəmdən xarda en fahirləni və.
-[03:36.28 - 03:40.00] Agər bu, kçik xikayəmdə o zizə koruqəm bəsiz.
-[03:40.00 - 03:43.28] Hayat izgi gəngirəng alıb kristəxaxalabat gəm bəsiz.
-[03:43.28 - 03:50.16] İngəs azizə, kantent, stemal kləuçəyəm bəsiz, bəlki kantent yaratı uçəyə pazizəsizdə bəsiz.
-[03:50.16 - 03:54.20] Manı dərslərim və malumatlarım, aynət siz üçün.
-[03:54.20 - 03:57.88] Şəxsi bren bu, şuncə ki, marketing instrumentimiz.
-[03:57.88 - 04:02.40] Bu xisi bəalanış, şanç və qurumət.
+# DIJZUmJqPnz.m4a | lang=uz p=1.00 | dur=248.9s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:06.99 - 00:36.99] men bir kun kelib, kimnidir ruhlantira olaman deb hech ham o‘ylamagandim. hozir ko‘pchilik mendagi hayotga qaraganda chiroyli mashina, nuqsonlarsiz hayot, treninglarda chiqishlar va yirik mijozlarni ko’rishi. lekin bu davrgacha bo‘lgan yo‘lda haqida judayam kamchilik qiziqib turadi. shu dizayner bo’lmagan odam-da. mana shunaqa bittasizmi? bitmagansiz-da nima? meditek it school. maslahat berilgan shu inson bilan. ochig‘ini aytsam, blogimni yuritishni boshlagan vaqtlarimda kamera gapirishdan qattiq uyalamiz.
+[00:36.99 - 01:08.69] judayam ko'p do'stlarimiz turmadan kulishgan. boshlagan vaqtimda bu ish uchun alohida ajratilgan pulim ham bo'lmagan, ozgina bu ishi bilan shug'ullanib ko'rganimdan keyin, bu ishe menga bazagan degan xayolanib kelgan. lekin vaqt o'tib, hammasi o'zgaradi. 1998-yil toshkentda o'qituvchilar oilasida tug'ildi. yoshligimdan adam tadbirkor bo'lib olganlar va bizni hech nimadan kam qilmay katta qilganlar deb forqmay ehtiyoq deyman. lekim yoshlikimizdan mehnatni o'sishimizga qattiq yetib yubor berishdi.
+[01:08.69 - 02:05.82] yaxshi eslayman, 13-14 yoshlar vaqtimda ishlab chiqarish zavodida ish berdim. ishga ertalab to'qqizta borib ketishga 18-000 dollar qaytardi. uy joyida xuddi shu ish bilan 10-15 yildan beri shug'ullanyotgan odamlarni ko'rib, umrlari xudda takrorlanayotgan qo'shig'da o'tyotganini guvohi bo'ldim. bu hayotni ko'rdimmi? men ko'proq ish qilishim kerakligini. umrim to'rtta devor ichida bitta ishni takrorlab o'tib ketmasligi kerak degan qarorga keldim va
+[02:05.82 - 02:35.82] o'zimni topish uchun juda ko'p ishlarda bir necha yil davomida ishlab ko'rdim va 2019-yilda digital marketing sohasiga kirib qoldim. bilim oldim va olganimni ishlatdim, ishlayotganimmi odamlar bilan bo'lishishga qaror qildim. sekin asta o'zilma blogimni yuritish boshladim. buni qanaqa qilib qilishni bilmas edim, lekin bu ishtiyoqimni oldida to'siq bo'la olmadi deyarli 10 dan ortiq kurslarda o'qidim. videolar olishni boshladim.
+[02:35.82 - 03:05.82] kameradan judayam qo‘rqardim. kamera yoqilishi bilan sozimni yo‘qotib qoyaldim. keyin bilsam, bu deyarli har bir o‘zini blogini yurgizishni boshlagan odamda bo‘ladigan muammo ekan. blogimga yuritishi boshlaganimda atrofimdagi yaqin odamlarimdan ko‘plab legatiy fikrlar oldim, lekin hozir ularni ko’pchiligiman bilan faxrlanishadi yoki bu ish qanaqa qilish mumkinligini so’rashadi. eng asosiysi ichimda yonayotgan olovga ruxsat berish orqali bugun
+[03:05.82 - 03:35.82] ishimda joy, vaqt va moliyaviy tomondan erkinman. hamkasblarim hurmat qilishadi va eng asosiysi bir xil takrorlanayotgan hayotni emasman. shu bilan birgalikda kontent iste’mol qiluvchi emas, balki kontent yetkazib uchun pozitsiyasidaman. oz yo‘limda orttirgan tajribamni minglab insonligi bo‘lishib keldim va bu orqali ularni ham hayotlarida qanaqadir o‘zgarishlar bo’lishiga sababchi bo”ganimdan har doim faxrlanmaydi.
+[03:35.82 - 04:02.57] agar bu kichik hikoyamda o'zingizni ko'rgan bo'lsangiz, hayotingga yangi rang olib kirishni xohlayotgan bo'sangiz. eng asosiysi kontent iste'mol qiluvchi emas, balki kontentsiy yaratuvchi pozitsiyasida bo'lasangiz meni darslarim va ma'lumotlarim aynan siz uchun. shaxsiy brend bu shunchaki marketing instrumentimiz. bu hissiy bog'lanish ishonch va hurmat.
 ```
 
 ## DG7WlbLKKy6
@@ -2575,38 +1371,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DG7WlbLKKy6.m4a | lang=az p=0.62 | dur=114.7s
-[00:00.00 - 00:06.58] Bu Qungi yetibəyə günçə, nəmələdən vasıqə çikayarım xaqda o iləpqaldım və açığına etsəm cüdyəm təsirləndim.
-[00:06.58 - 00:13.72] 2019-ci ildə YouTube kantentlə qilişi başlayıqəm və dəyərili bir yərimi il dən aşıq vaxt otkəndə yəni kəyən,
-[00:13.72 - 00:18.28] bərin çi mində abunacı yığıl yəni, pizza belə nişarlə belə yəniyindim.
-[00:18.28 - 00:23.88] YouTube kanalımız 10-15 kəndə kanalada YouTube kəyə, abunacını sağ olun, hazır yəni mində böldü.
-[00:23.88 - 00:30.20] məhub uzun məvrəsi xüsusamak, üçələk bir yəharə qətləriniz uzun insanlarız bir qorsa qottu.
-[00:30.20 - 00:34.88] Şurada mən bəri yarım bir umrum məhub minta abunacıyı xışıq üçün baxışlayayım.
-[00:34.88 - 00:38.56] Bundan kimi YouTube-tan başa platformaladığı kantenitlə qılıçışı başladın.
-[00:38.56 - 00:42.36] Bərinç yiili ozudan 100.000 gəlbiyin sehala abunab olub quzacışı başlaştın.
-[00:42.36 - 00:46.20] Bu davarda buz-i yaqrlərin dostlara tutumdan qılıçdı,
-[00:46.20 - 00:50.90] Anə blogerki otda, o zə bitti sən yetməyətməyətdir internet gəlirəkəkə gəpləni gəpirəkdir.
-[00:50.90 - 00:52.78] Şu da orada məndi, iki yol bar idi.
-[00:52.78 - 00:57.20] Yakınlara, ortaulara, sünnə kulməsliq uçun blogerinin toxtətəş,
-[00:57.20 - 00:59.42] yox ki, o lani gəpmə eşitməsliq.
-[00:59.42 - 01:00.82] Məhikin çəkəli, təlləb.
-[01:00.82 - 01:04.26] Ozum kutma qəxolla hayatımda öz gəlşli bolişi boşlədir.
-[01:04.26 - 01:07.08] Və rəni cə, kiçik elə bu bolşləngə biznesimizi,
-[01:07.08 - 01:09.56] kottaləşi, bozar, giyengi biznesləni,
-[01:09.56 - 01:16.64] Aqqrışı, yaxsı xəyatı, turmuş tarzımdəyə öz gərşli payda bu işə mənə qeymətə mərtı barışı başlət.
-[01:16.64 - 01:18.20] Azır-i yaşım bir girmə altıdır.
-[01:18.20 - 01:19.88] Aləliyimə bitti oğlum var.
-[01:19.88 - 01:22.00] Və Allah onu izin edilən xəyatımdır.
-[01:22.00 - 01:24.40] O zə gerişi ütü ilə gerişdimdir bu ilə yəni.
-[01:24.40 - 01:28.24] Azır qorq məzəliyi talimək ki, uşa oğularaq usubunəq bilgəngin isarlı,
-[01:28.24 - 01:29.88] bugün uşa davrdı.
-[01:29.88 - 01:32.72] Qəgən, işim genisbətən fikirlər umma başqıcı.
-[01:32.72 - 01:37.52] Poğrətmə gəlim səbəbə də Instagram-da, o bunu çılarım, 300.000 də aşıptı.
-[01:37.52 - 01:41.44] Sızmələn, bu nəticələyə giriş vatkarımdan güdəyər qursəməm.
-[01:41.44 - 01:43.08] Bugün sizi yəmişizlənmədir.
-[01:43.08 - 01:46.04] Blog izib boşlaşı ki, bunda vatkan bol işəliyikə,
-[01:46.04 - 01:50.48] ətrafizdəki qaystur bombalı sızı xarəkətdə doğdatdırgan bol işə qımq.
-[01:50.48 - 01:54.68] Bu videoyum sizəki az qini mətivətsi bosun, dıbtəhirlədim.
+# DG7WlbLKKy6.m4a | lang=uz p=1.00 | dur=114.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bugungi kunga yetib kelguncha nimalardan voz kechganim haqida o'ylab qoldim va ochig'ini aytsam judayam ta'sirlandim. 2019-yilda youtubeda kontentlar qilishni boshlaganman va deyarli bir yarim yildan oshiq vaqt o'tgandan keyin, birinchi mingta obunachi yig'ilganini pitssa bilan nishonlab bergan edim. youtube kanalimizdan asror ishkan dard kanalida youtubedagi obunachilar soni hozirgina mingda bo'ldi. men o'zim ham rosa xursandman, ko'chada qilgan harakatlarimiz o'zinni samarasiga ko'rsatyapti.
+[00:30.00 - 01:00.00] shu joyda men bir yarim yil umrimni minta obunachi yig'ish uchun bag'ishlaganman. undan keyin youtubedan boshqa platformalarda kontentlar qilishni boshladim. birinchi yilda o'zidan 100 minglab insonlar obuna bo'lib kuzatishni foshlashdi. bu davrida bo'lsa, yaqinlarim, do'stlarim ustimdan kulishdi. ana bloggerga o'tdi, hozir bitta sen yetmayapti-ku deydi internetga degan gaplarni gapirishdi . shu davrda manda ikkita yo'l bor edi. yaqinda ham, o'rtoqlar ham ustimda kulmasligi uchung blogerlikni to'xtatish yoki ularni gaplar eshitmaslik.
+[01:00.00 - 01:30.00] o'zim kutmagan holda hayotimda o'zi garishlar bo'lishni boshladim. birinchi, kichkina bu boshlangan biznesimizni kattalashishi, bozorga yangi bizneslarni olib kirishishi, yaxshi hayoti turmush tarzimida ham o'zingizgarishlar paydo bo'linishi va meni qiymatim ortib borishi boshlanadi. hozir yoshim 26 da oilalayman, bitta o'g'lim bor va allohning izini bilan hayotamda ovoziga erishdi, uy-tuvlarga erishdim deb o'ylayman. hozi qo'rqmasdan ayta olaymanki, shu vaqtlar ustidan kulgan insonlar bugun o'sha davrda
+[01:30.00 - 01:54.70] qilgan ishimga nisbatan fikrlarim umuman boshqacha. to'xtatmaganim sababida, instagramda obunachilarim 300 mingdan oshibdi. siz bilan bu natijalarga erishayotganimdan juda ham xursandman. bugun sizni ham chizda nimadir bloggingizni boshlashiga undayotgand bo'lishi lekin atrofingizdagi qaysidir muammoli sizni harakatda to'htatib turgan bo'lishing mumkin. bu videoyim sizga ozgina motivatsiya bo'lsin deb tayyorladim.
 ```
 
 ## DGlDbxNKSNS
@@ -2627,7 +1396,7 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DGlDbxNKSNS.m4a | lang=en p=0.36 | dur=12.3s
+# DGlDbxNKSNS.m4a | lang=uz p=1.00 | dur=12.3s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 ```
 
@@ -2659,9 +1428,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DFxmQCzKcqq_2.m4a | lang=tr p=0.64 | dur=56.5s
-[00:00.00 - 00:03.36] Allah diyor.
-[00:15.49 - 00:16.81] Allah.
+# DFxmQCzKcqq_2.m4a | lang=uz p=1.00 | dur=56.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:28.75] yo'q. yiqilasizlar-da, ketdi. bu anaqa. o'ladi. zo'r, zo'rt, zoir, zoart, zoar, zort, so'rt! o'h orqaga ko'rsatishni o'rganardingizmi? to'g'riroq ham. chapga, chapga. hammasi juda kelib beraman.
 ```
 
 ## DEbzegwKU5S
@@ -2678,8 +1446,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DEbzegwKU5S.m4a | lang=en p=0.29 | dur=47.1s
-(no speech detected)
+# DEbzegwKU5S.m4a | lang=uz p=1.00 | dur=47.1s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.00 - 00:01.10] o‘g‘li.
 ```
 
 ## DESZ3OMq34j
@@ -2720,47 +1488,17 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DDuHoszqQqM.m4a | lang=az p=0.86 | dur=132.7s
-[00:00.00 - 00:02.64] Güzellimi Buryz 60,000 dolar lena sottur.
-[00:02.64 - 00:05.08] Taxməyinən, toru 150,000 dolar. Kəmədədir.
-[00:05.08 - 00:09.58] Riyalini tədbır korna və zahıq eqələ aranı Instagram orqali kanakla sovda qotkan,
-[00:09.58 - 00:11.88] ozlardan soru yəməzə ozı biyoddan rostan.
-[00:11.88 - 00:14.28] Bu, tapılədim. Yoxu yoxamır, yəni, soval gəcəbəbələ.
-[00:14.28 - 00:17.24] Instagram profili zizə kan çabaqdən bəri yürütəs.
-[00:17.24 - 00:18.60] İki ilə var nəyə?
-[00:18.60 - 00:21.72] Bugün qeçə neç pülləyə sovda qıldır və nəmə sottur?
-[00:21.72 - 00:25.84] Bu yıllə ozda güzellimi 360-mini dolda linas soktu.
-[00:25.84 - 00:30.40] Və ya, hər gedləniyə qoşub soqlayan ozunma profilindir 50-50 linas soktu.
-[00:30.40 - 00:33.72] Fahalətmə ozda biznes, bu Instagramda yaratılma yəni biznes var,
-[00:33.72 - 00:35.64] mən sizə bu biznes yürükdürədi.
-[00:35.64 - 00:38.40] Instagramı yürəqəsüşün brillinə saloştadə, adışmətən.
-[00:38.40 - 00:40.88] Taxminən, toriz 500-mini doldur. Kəmədə bu?
-[00:40.88 - 00:42.60] Toriz 500 bu abarot.
-[00:42.60 - 00:43.00] Qabarot?
-[00:43.00 - 00:44.08] Qəmət gəmməs, abarot.
-[00:44.08 - 00:45.08] Fahadəməs, abarot.
-[00:45.08 - 00:51.88] İnstagramda 6 ilə emrək işləyəm, yama, duğun kündə 10 milion doldur da işəvı sovdaqldıq.
-[00:51.88 - 00:52.72] Aqmiy, nə?
-[00:52.72 - 00:55.08] Bizəni işimiz umu-u marketing strategism.
-[00:55.08 - 00:57.76] Sus bəri, mucaz apkəlib, ulaqə sovdaqdan aşır bəriyəm.
-[00:57.76 - 00:59.40] Qusabla quorma qəmi.
-[00:59.40 - 01:01.08] Tori ilə emrək soddaqımızda,
-[01:01.08 - 01:04.16] ahor qi Brely Statistikaniye taliyyəm, 5-20 milion doldur daq.
-[01:04.16 - 01:06.84] əqələ tori ilə qusabla zə amcı bır-bırdan aşsa kəri.
-[01:06.84 - 01:09.20] Bizi məbirlini fornuyu torəs aqharız namız.
-[01:09.20 - 01:13.40] Zəbkəsininə malum bəq qısımını işləp çıxanamız, malum bəq qısımını imprtqanamız.
-[01:13.96 - 01:21.08] Fəvrəlində Instagram yoruxuşu vaşına yəni bəsəm, orta çəxisabda 7-8-1 əxşibəs 3-3-2 sorda boludur.
-[01:22.20 - 01:25.16] Şunda 1 il içədə 1 milyon doldur ətrafıda Instagramda.
-[01:25.36 - 01:27.04] Instagram ozudan sorda bolur.
-[01:28.04 - 01:30.28] Bu yil fəvrəl aydan başlayan bir qısım başlardır.
-[01:30.28 - 01:33.64] Instagramdan sordaqın ingələnə qəxisablısı 1 milyon tipəsir.
-[01:33.64 - 01:40.76] Tori iləm bəri, o şimdi medjim arqət keçiklə işləpki olmam, tori iləm bəri, o 40-dan 10-u prehiklə bilən işləpki olmam.
-[01:40.76 - 01:44.06] Aqmi inə xusaplar yandı 10 milyonlə tipir.
-[01:44.06 - 01:45.56] 10 milyon doldur də tipəm.
-[01:45.56 - 01:47.22] 10 milyon doldur də tipir, o keçəsə bilərsin.
-[01:47.22 - 01:54.84] Azırməli ozi ilə işitiklə ilədi, biyadı Instagramda ozi bir topsa bolədəmə, biyadı soğudur qisi bolədəmədi, yəni savalınca,
-[01:54.84 - 02:05.84] Fəqat ahəmətli bolamızı yada qavad kəshaf haydəməs, yəki ballı etkəniyə fəqat ozu tapkiyəm pulməs, bərin eştə prəyəklədi, aylə antrilyəni summa şubuləm bürəyəlidir. Bu, fəqat abarot.
-[02:05.84 - 02:12.84] Bunlar qançədir qısma oz digidə xalədir ya, yox ki, xizmətək çoğ onları ya, pul bol işin mümkün şunərsən xusapqab qoyarız.
+# DDuHoszqQqM.m4a | lang=uz p=1.00 | dur=132.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] 150 ming, 160 ming dollarlik narsa sotdi. taxminan 400-500 ming dollar kamida bu. realniy tadbirkorlar va soha egalarini instagram orqali qanaqa savdo qilayotganini o'zlardan so'raymiz, o'zi bu yoqdan rostdan pul topiladimi yoki yo'qmi degan savolga javob bo'ladi. instagram profilingizni qancha vaqtdan beri yuritasiz? ikki yildan birini yutaman. bugungacha necha pullik savdoda qildingiz va nima sotdingiz? bu yilda o'zingda 150 mng, 160 000 dollarlilik narsa soldim. agar targetlarni ham qo'shib hisoblaganman. o'zinma profilimda 50 minglik narsa
+[00:30.00 - 01:00.00] faoliyatim o'zi biznes, bu instagramda yoritilmagan biznes bor. men siz ham u biznes yurib turadi. instagramni yurg'ish uchun bir yildan sal oshdi adashmasam taxminan 400-500 ming dollar kamida bu?
+400-500 bu oborot qilyapti. qavodga ham pul emas, oboroti qilib. foyda emas oborotsa.
+instagramda olti yildaymi ber ishlab kelyapman. bugungi kunda 10 milliondan oshi... 10 million dollardan oshi savdo qildik.
+taxminan?
+bizlarni ishimiz umumiy marketing strategisini tuzib berib, mijoz olib kelib, ularga suvidasini oshirib beraman.
+va hisoblab ko'rmaganman.
+[01:00.00 - 01:00.70] oxirgi bir yil statistikani ayta olaman, pasti yarim million dollar-da. agar to'rt yilligini hisoblasangiz, ancha bir birdan oshsa kerak. bizlar mebelniy furnitura sohasidamiz, zapchastlarni ma'lum bir qismini ishlab chiqaramiz, ma'lim bir qisini import qilamiz. xo'p, fevraldan instagram yo'riqishni boshlagan bo'lsam, o'rtacha hisobda 73000-80000 yaxshi bo'lsa 10000 gacha savdo bo'ldi. shunda bir yillichida 1 million dollar atrofida, instagramdan, instagramni o'zidan savdo bolalarda. demak u yil fevrari oyidan boshlab yuborishib...
+[01:30.00 - 01:30.42] instagramdan savdo qilinganini agar hisoblasa million tepasiz. shunaqa. to'rt yildan beri o'sha media marketingda ishlab kelyapman, to'g'ri yildandan beri uje 30-40 dan oshi proyektlar bilan ishlash kelmaydi. taxminan hisoblaganda 10 milliondan tepib... 10 million dollardan teplami? 1 million dollarlardan tepilib o'tkazish. hozir mana o'zinglar eshitganinglarda bu yoqda instagramdan o'zi pul topsa bo'ladimi, bu yo'lda savdo hissa bo'lladimi degan savolga qisqacha javob. faqat ahamiyatli bo'lamiz-u, bu yerda qavatga sof foyda emas yoki bolalar aytgani ham faqati
+[02:00.00 - 02:12.74] o'zi topgan pul emas. bir nechta proyektlarda aylantirilgan summa va shu bilan birgalikda bu faqat oborot. bundan qanchadir qismi o'zligida qoladigan yoki xizmat uchun olinadigan pul bo'lishi mumkin, shu narsani hisobga olib qo'yapmiz.
 ```
 
 ## DDE3V35qnZF
@@ -2779,25 +1517,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DDE3V35qnZF.m4a | lang=az p=0.46 | dur=84.6s
-[00:00.00 - 00:05.42] Yakışabıq ununu ortalarımına çoxana da yoki kontrda xiçbama gəndi uyudur,
-[00:05.42 - 00:08.58] kina korvot qışı müqun idi, ləki müəlkecə sağot.
-[00:08.58 - 00:10.18] Bər qeçə işte buldum.
-[00:10.18 - 00:12.92] Kimdur da nəməki bunu çəli ozunuq inəbişlidir?
-[00:12.92 - 00:15.88] Şunu çəli pulgün muxtacmı deyən, soğol buluşu müqun.
-[00:15.88 - 00:18.88] Şunu anlayat aliməki bu mantarlı ol.
-[00:18.88 - 00:24.14] Cidəyən pulgün müxtacma da bətəmimə, alxamdələx ozum qə ailəmki yetərli pul tapımı.
-[00:24.14 - 00:29.76] Lakin xayat digi məxsədlərim və kelecə edə gəriyəcələrim uçun şunəq işləşim kəri.
-[00:29.76 - 00:31.06] Yəni, bir tətamana bağır.
-[00:31.06 - 00:37.32] Toru, şu iqşan bu konu mənə, cüdyum qob energem kebkən boluşum umunqun, lakin mən bu cərayondu.
-[00:37.32 - 00:38.72] Uzun məzəqləmən.
-[00:38.72 - 00:43.98] Yaşlıgımdən, adam bizəni mexnətdir qottak gelər uçun, xazırma uçun, munaqə işləş,
-[00:43.98 - 00:48.28] adad-i xaldajı cərayondu uzun məzəqlə bir yənə uçqid olumun.
-[00:48.28 - 00:57.44] Mən oxtu üç mən bu işimdə pəxirlənəməməm, çünki oxtu üç elə təllənədə yəni kəsməs bu, Allah tamamına birləri yəni nəmətdir buylayım.
-[00:57.44 - 01:04.76] Mə ozum ki, təstəz, şu səvalı bərimən, hazır yaşaman, küçüm, enerjiyəm, qob, nə qə bu vaxtı bəkar odqızı orşum kəri?
-[01:04.76 - 01:13.56] Aynə şu davarda mənə faydəli iş kəvfisəyəntim bələn, bu vaxtdı mən işdə adamla qə faydəli bolub odqızı işi haqlayım.
-[01:13.56 - 01:20.88] Kinakorış, kontrolünəş qaçmidə, daxaləsə bu xərəklətlə ozanı meyvasını yaxın kelləcə edə bəriyədə,
-[01:20.88 - 01:24.56] bunəm nəsəbəsə sələbənə bolş barışı niyət qiyəmə.
+# DDE3V35qnZF.m4a | lang=uz p=1.00 | dur=84.6s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] yakshanba kunini o'rtoqlarim bilan choyxonada yoki kontrda, hech bo'maganda uyda kino ko'rib o'tkazishi mumkin edi. lekin men kecha soat birgacha ishda bo'ldim. kimdur-da nimaga bunchalik o'zini qiynab ishlaydi? shunchalik pulga muhtojmi degan savol bo'lishi mumkin. shuni aniq ayta olaymanki, bu man tanlov. juda ham pulga muxitajman deb ayta olmayman. alhamdulillah o'zi menga oilamga yetarli pul topaman. leking hayotdagi maqsadlarim va kelajakdagi rejalarim uchun shunaqa ishlashim kerak.
+[00:30.00 - 01:00.00] yana bitta tomoni bor. toʻgʻri, shu yakshanba kuni meni judayam koʻp energiya ham ketgan boʻlishi mumkin, lekin men bu jarayonda oʻzim maza qilaman. yoshligimdan adam bizni mehnatda katta qilganlari uchun hozir men uchunga bunaqa ishlash odatiy hol daje jarayonida oʼzimla mazza qilib, yana ham kuchga toʼlaman. men oʘqituvchiman va bu ishimdan faxrlanaman. chunki oʙqituvitelik tanlanadigan kasb emas, bu alloh tomonidan beriladigan neʼmat deb oʜylayman? men o'zimga tez-tez shu savollar beraman
+[01:00.00 - 01:24.58] hozir yoshman, kuchum, energiya ham ko'p. nega bu vaqtni bekor o'tkazib yuborishim kerak? aynan shu davrda meni foydali ish komsentim baland. bu vaxtaman, ishda odamlarga foydalik bo'lib o'tgazishi xohlayman. kino ko'rish, kontrol o'ynash qochmaydi. xudo xohlasa bu harakatlar o'zini mevasini yaqin kelajakda beradi. buni ham nasib bo'lsa sizlar bilan bo'lishib borishni niyat qilganman.
 ```
 
 ## DC9K4MQoCPW
@@ -2814,16 +1537,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DC9K4MQoCPW.m4a | lang=hy p=0.26 | dur=98.1s
-[00:00.00 - 00:11.00] Արդդյս կենտի կակայստի բինասը, ենք բալան բինալը դամ բիդ տես, բմբրդան կատիրը սատովալի շնախն ես բույստրոշըն բլաստրամ ը բայմ երք գզու, Բյասի կատիրը սբառատամ մոզ ։
-[00:41.00 - 00:44.00] Հատան հանս հանս աղղրի պայդ ասասան կորոլի չիչտի իրվսը սվ.
-[00:44.00 - 00:50.28] Հախտաշտ տաշկեն իչտի, այբ պետամանդը, ապարտատել այբ ում այբ գաստիսել է դյութուկոբի շլը կասակյս,
-[00:50.28 - 00:54.62] մում եմ աշվահանձրի գրոլի շիտ կապիտալի ձեսյն ինդ հանչի ոտըքի.
-[00:54.62 - 00:59.48] Նենդ մում են աղալը տորսում սկուվ կապրգին կեվի ինդ հայմ է տախմին է այդմշ եթմիշ միլյույն.
-[00:59.48 - 01:29.48] Բառդանշտտիգ լայիխ սերնա։ ԴՒդանշտիգ լայգ այդ համ՝ այս աքննակ խիասում կորորդ նե ձովնը դրյությեն իմ դհազայնը, այներ երյելիք եթորբյգ այծի հայույն այս են ձ այս այս ենք այդ հայույն �
-[01:29.48 - 01:33.64] Եսր տարդան պեռ վտիհամ այմրը այնա շուկ խատենդ է, այմը ույմ այմրը մեծ մեռմը, այմրը ընվոյմ է.
-[01:33.64 - 01:36.28] Կոշբնզը հապտանալ մուրխ բազարյը ույաէ գզէսյել տեշ..
-[01:36.28 - 01:59.96] Հապարնհու լետը ու օ՞մվստոշտոյվկ, հու՞յատ նույը Ատյուն է, դնստ բՃանապետ աավովեղքնե
+# DC9K4MQoCPW.m4a | lang=uz p=1.00 | dur=98.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] toshkentdagi akasiti binosi, eng baland binolardan bittasi va buyodan kvartira sotib olish narxini ish pul turishini bilasizlarmi? menga ham qiziq. bu buyonli kvarti bor odamni o'zlaridan so'raymiz-da. a, buyodani kvarta olish necha pulga tushadi aka bizga? taxminan shu 2000 dollardan 3000 dollargacha joylashuviga qarab endi remontiga qaramaydi. kvadrati 200-300 ming pul uchun ilis bo'lar ekan, tepalarni. endi mengacha narxidan ham birin shu balandligi va joylanishuvi yaxshiligi, menga funksional
+[00:30.00 - 01:00.00] yoʻq boʻlgani uchun. shunaqa hozircha, ilhom kelar ekan-da tepada koʻrdim. ilhomi oladigan, zaryad oladigani joyi oʻtdi qilmoqchi, multitabdurkor. koʼp yoʼnalishda bizneslarga ega boʼlgan va adashmasam hozira oxirgi paytda asosan qurilishi ichida yuribsiz. oq toshda, toshkentni ichida, oybek tomonidan, apartatelar, umuman gazetsiyalar juda koʠp ishlar qilyapsiz aka. umumiy mana shu hozirdagi qurilish kapitalizatsiyasini bahosi qancha bu otdaki? endi bunaqa bahola toʻgʻrisidus kub gapirgim kel
+[01:00.00 - 01:30.00] yoshligi loyihamiz. shunaqa qiziq, kurortniy zonada judayam foydali joyda ili energiya to'li joyda. yoki bizlar yaxshi emas, investitsiya qilib ko'chmasmi-ku olib 1 million dollar li sosteynaga chiqishimiz uchun, qancha vaqt ketadi? nimalar qilishimiz kerak? bu savolga javob yo'ling, ofisga chiqinglar, o'sha yerda o'tirib bir suhbatlashamiz ham. shuni hammaga aytdinglar faqat menga emas. albatta bo'lishamiz, foydaligi o'zimizni tajribadan kelib chiqib, ko'rgan ishlarimiz bilan albatto bo'lishinglarmiz. pulga ham topib bo'lmaydigan ilmlarni bulardan onam
+[01:30.00 - 01:38.12] aynan shu kontentlarni odamlarga men o'zim beraman. albatta, ko'chmas mulk bozoriga qiziqsanglar obuna bo'lib qo'yinglar. tushunarli.
 ```
 
 ## DB2ywUeqx7n
@@ -2840,12 +1558,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DB2ywUeqx7n.m4a | lang=tr p=0.63 | dur=17.5s
-[00:00.00 - 00:02.00] İki de yürü bu arada.
-[00:02.00 - 00:05.00] Yok yok da yok yok da mendidim uçamandı.
-[00:05.00 - 00:06.00] Mendidim uçamandı.
-[00:06.00 - 00:08.00] Karı karı oğlumları çoğunum.
-[00:08.00 - 00:12.05] Bu lütfen ona komşu oldum.
+# DB2ywUeqx7n.m4a | lang=uz p=1.00 | dur=17.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:12.88] ikkita yo‘l bor edi. yop-yoqqa, yop yoqqan men dedim uchaman dedi. men dedim o‘chaman dedim. qoniqariga odamlar uchog‘ida ulug‘dan anaqa kam uchag‘ildi.
 ```
 
 ## DB0RP6dqCJJ
@@ -2862,11 +1576,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DB0RP6dqCJJ.m4a | lang=hy p=0.19 | dur=84.8s
-[00:00.00 - 00:05.00] Հեջսին ինում ուս էտտի ատամբելավ այմ գլը համամղս դախդրիշտը.
-[00:05.00 - 00:08.44] Նինտը ուզտի գսությում կյասիր գավաղ կելը մանչվը,
-[00:08.44 - 00:14.86] Հազ խոլմդ ադամտը այմ գեզ, ոմրը գյում է մտրութը ազ բար բերը եմությաս եմնի կորամըս,
-[00:14.86 - 00:50.11] Մայշ Հնս դագամը բախում ես դիմաժսվատ էն ուովնը ուվնում եմ ասիս էվատքանիՍնած իմ է ասիս այս տաման ուվնում, գնս դակաման դ ավականին եմ ավնում ես եմ այք ավնում ես դիմած եմ էն ուրավ դիս այս �
+# DB0RP6dqCJJ.m4a | lang=uz p=1.00 | dur=84.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:32.14] kecha singlimni uzatdik. adam bilan oyimgilar hammamizdan qutulishdi. endi o'zligisi uchun yashaydigan vaqt keldi menimcha, hozir qo'limda adam bilon oyimga umraga yo'llanma turibdi. hozib borib berib emotsiyaligini ko'ramiz. menimchi ishlarimiz yaxshi ketayotganini eng asosiy sabab uyidagilarni duoligini olayotgarimiz bo'lyapti. hozi yana bitta duolarini olamiz.
+[00:32.14 - 01:07.04] ha. bo'ldi, bo'lmadi.
+[01:07.04 - 01:24.77] eng baxt yo‘qolmadim, yoshdek bo‘llab turing. boshimdan nuram sochib qolaman-mana-mana. mehribonim onam, beosorim onan, belovonim ona!
 ```
 
 ## DBQpFm8Kwq2
@@ -2888,27 +1601,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DBQpFm8Kwq2.m4a | lang=az p=0.73 | dur=80.8s
-[00:00.00 - 00:05.00] Proparası 6 ay oldu. Instagram profilizyəyir, çürük çürbaşdım bir 40.000 nə oşqdır.
-[00:05.00 - 00:08.72] 50.000 dolarında o şüphürlə Instagram izgəli, sarıflı var deyik.
-[00:08.72 - 00:13.80] Kançəli dərəcədə ozunu oqladı və bu qəl özgəl özgələ qıspeç et bir alismik.
-[00:13.80 - 00:17.08] Bəreni su şu başdıq eləşkəndir, bəniqə patbişikləsə sonu var.
-[00:17.08 - 00:21.88] Şöyle ozum qəliyəyə, VIP, QoF-saqad qələyəri gəlirə, qurubini yə qoş yə.
-[00:21.88 - 00:23.88] Kəri-kəri adamları azrətə oz?
-[00:53.88 - 00:54.88] Ana qədər Torix.
-[00:54.88 - 00:56.88] Torix ki, o zişi bu ol.
-[00:56.88 - 00:59.88] İyi dikən pul izə o zənaqlədə...
-[00:59.88 - 01:00.88] Yərim aydı, aqlədə gəniyədə.
-[01:00.88 - 01:01.88] Yəfi, okey.
-[01:01.88 - 01:02.88] Xizor.
-[01:02.88 - 01:05.88] Şəxsi bəri entir vacilətirəş, bu güncü deyəm aqqıda,
-[01:05.88 - 01:08.88] quratkəni ilə deyə, elimin doldurlar, tekiliyəndə ya,
-[01:08.88 - 01:12.88] bu o zənaqləyədə yəni cərəyəm, həçəxan ki, bu pul ilə toğra,
-[01:12.88 - 01:15.88] əqlbələ sarıfları, əqlbələ işəqrın gəni.
-[01:15.88 - 01:17.12] Rahmət okey?
-[01:17.12 - 01:18.12] Sağ olə.
-[01:18.12 - 01:19.32] Rosu Böləyim?
-[01:19.32 - 01:20.84] Zəəz və Rosu Məzər. Rahmət.
+# DBQpFm8Kwq2.m4a | lang=uz p=1.00 | dur=80.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] roppa-roq siz olti oy oldin, instagram profilingiz yuritishni boshlaydi. 40 000 dan oshdi. 50 000 dollardan oshiq pullar instagramingizga sarflab yubordik. qanchalik darajada o'zini oqladi va bo'lgan o'zi yarashilarni qisqacha aytib bera olasizmi? birinchisi shu boshida kelishgandek menga podpischiklarni soni emas, shu o'zingga eip ko'p sayohat qiladilar-da, krugini yeg'ib yuborishinglar. kerak-kerak odamlarda ajratyapti. da, o'shandan menga 20 ta o'ziniga top klientimni yana 20 taga oshirdim. yerimdan ham...
+[00:30.00 - 01:00.00] 20% ba'zan 80% foydani beradigan-da. shularni birinchisi yig'ib oldim. ikkinchisi o'zini o'zi meni sayohat qilishga motivatsiya oldim, ha. bahonada podpischiklar ko'rsatmadi, o'zingiz ham uch yozsangiz? o'g'rimi? o'sha o'zin kontent qilib, xudo xohlasa keyinchalik ham to'xtashinyapti deyapti. ishdagi umumiy o'sishda agar son bilan aytadigan bo'lsak, kimni 2 yarimmi 3 yarim qanaqadir 4x. 4xga o'sishi bo'ldi. i tikkan pulingizda o'zilni oqladida...
+[01:00.00 - 01:20.80] shaxsiy brendni rivojlantirish, bugun judayam aktyor. ko'rayotganinglarda 50 000 dollarlar tikilganda ham bu o'zini oqlaydigan jarayon. qachonki bu puli to'g'ri aql bilan sarflari, aqllar bilan ish qilingan deb. rahmat aka. sog' bo'ling. rozi bo'lding. siz ham sizdan rozimizda.
 ```
 
 ## DA6pwu8sfg3
@@ -2927,11 +1623,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DA6pwu8sfg3.m4a | lang=en p=0.86 | dur=28.7s
-[00:00.00 - 00:19.41] I ain't chasing bitches I'm chasing that money for what she can't do that if I ain't go fuck
-[00:19.41 - 00:23.07] They know they can't touch it like I was the wimpy can't make it enough because I'm selling them large
-[00:23.07 - 00:26.67] I see that they hate them for pushing my spot probably cuz it ain't just selling their rocks
-[00:26.67 - 00:28.67] I'm already know anymore for the finish with
+# DA6pwu8sfg3.m4a | lang=uz p=1.00 | dur=28.7s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.00 - 00:00.70] i aint chasin business, im chasina. money for what u can't do that if i ayn go far. they know they can't touch ya like i was the wimpie. can't make it n up book as i sellin in lars. i see that they hate him for pushin my spot. probably because it aint yo'q sellin and ruxs. i'm already no need one for good things to...
 ```
 
 ## DA0xhVjM-8W
@@ -2952,8 +1645,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DA0xhVjM-8W_02.m4a | lang=en p=0.90 | dur=33.5s
-[00:00.21 - 00:03.49] I am the only one who possibly can.
+# DA0xhVjM-8W_02.m4a | lang=uz p=1.00 | dur=33.5s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.21 - 00:18.10] i am the only one who possibly
 ```
 
 ## DAnK6Tksm9A
@@ -2970,40 +1663,13 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DAnK6Tksm9A.m4a | lang=az p=0.66 | dur=157.8s
-[00:00.00 - 00:03.28] İnstagram gəl, prasenani kontent qılıçdırəcələştirəyələştirəyələk
-[00:03.28 - 00:06.80] Bu video siz üçün, bəze yaxqın da yengi tekniklə o qəni edik
-[00:06.80 - 00:09.88] hazır bulanı bitti-bitti avzorqlıb naqlarını etəmək
-[00:09.88 - 00:13.52] Fəqət, yaxşıləb gələşim olub, qurşi izitəvsiyaqlaman
-[00:13.52 - 00:16.76] künki naqlara az qini pas-tələləntir poeşim olqu
-[00:16.76 - 00:18.28] Yar oluq yəkələdi gəmbosu
-[00:18.28 - 00:21.12] nanlaik, trahəli şiskəri, e-nə aptiməni suşu
-[00:21.12 - 00:23.60] və bunu bugün kundigi narxı
-[00:23.60 - 00:30.72] Maşnaqa bırmətirliyisi, taxminən 350 litre olyadır, atrafıdır, kəmədə 2 talas, 1 taladan, 1-2 kontor neqoyuşki.
-[00:30.72 - 00:35.02] Abəkti ozanı tolqda artı 1-3 üçün amaran çıraq yeri boladır.
-[00:35.02 - 00:37.60] Bu, taxminən çünaxı korun iştə boladır.
-[00:37.60 - 00:41.86] Və bunu abəkti ozaqə torunan torun çıraq xaydələnə amaz.
-[00:41.86 - 00:45.32] Akta box bunge dəpələndə işləkə yeri boladır.
-[00:45.32 - 00:47.60] Bu, taxminən çünaxı korun iştə boladır.
-[00:47.60 - 00:49.82] Bunu hazır ki, amaranın ısləgi orna təs.
-[00:49.82 - 00:53.26] Və bunu Qotarruf turuşuşku qoşum çərabiştə, işte etif olamızı.
-[00:53.26 - 00:56.54] Ananı unuləkəyəkən video aparat getikləmizi,
-[00:56.54 - 01:01.42] bugünkü kunda top-daracada sıfat bilən kantenilə olamayan videom bu söz,
-[01:01.42 - 01:06.38] son iğne ffx3-də gəmədə elə bor, şunu olişizi təfsəyəqləmən,
-[01:06.38 - 01:09.30] sizdə ki, kanten başqa da dəərili bomiydi.
-[01:09.30 - 01:11.90] Yəndə, bunu ozanı üçə aram yəngi aldıysınız,
-[01:11.90 - 01:13.50] ləki şu bilən işiz bitmiydi,
-[01:13.50 - 01:15.54] branç orundadır, bun qə bataryaq oğlas,
-[01:15.54 - 01:22.34] Flaşda olasız qadrını, məksiməlilə sifatliq oruç üçün xuddışınıqı oxşəgən manitor olışız kəri boladır.
-[01:22.34 - 01:35.34] Abjektiv və baz visi yıqırmı torqə bu 105 deyilədir və bunu organize-dən kegən videolar ilə ucə olış inkoniyyatı eq bolas xuddışını ozub elə.
-[01:35.34 - 01:44.02] Ləkən, video sıfatını yəniyəm kütülüyü haqqılama, uzağdan qadırlanır, uğrama, orkanı rəzmiyitiq təşimə diri qanbəsəyiz,
-[01:44.02 - 01:50.10] sız ki, 72 dügyən, bana şunaraqa korunış digi abiktiv kereyi boladır,
-[01:50.10 - 01:58.90] ən de-filter digən, nərsəbor, bu koçelikə quyoşşı, yoxot bir iş uçun, bulutlanır, korusat bir iş uçun, xızmaqlar.
-[01:58.90 - 02:03.70] Bu texnikələni işlətişi uçun, bizəki, runin kereyi boladır.
-[02:03.70 - 02:13.94] Rune imzədə videonu sifat yoxalmaqə xaldı, kaltraməqə xaldı, bitdə sosu bələ yetkəndə stabilizabın ne xalətdə səyumkələ təşkiləştirəşir üçün xızmaqları.
-[02:13.94 - 02:24.06] Bunu aparatıda, bunu ornət əsas və ornət kənizdə yəkək, Rune-in ordu-da səyumkəqə gənizdə kaltraşla, qoçla yoxaladı və video sifatləyə çıxad.
-[02:24.06 - 02:33.50] Şunakə, komplektivək instagramı ki, kontent çəkliyəməndi gələdən bitələk və bu videonu instagramı ki, kontent qotqən yaqirləriz yubar pəsis da xalisi keləcə edədə.
-[02:33.50 - 02:37.38] Şunaka, teknikalisi, anca kontentlardır. Oz qərçi bolədə.
+# DAnK6Tksm9A.m4a | lang=uz p=1.00 | dur=157.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] instagramga professionalniy kontent qilish rejalashtirayotganda, bu video siz uchun. bizlar yaqinda yangi texnikalar olgan edik. hozir bularni bitta-bitta afzor qilib narxlarni aytaman. faqat yaxshilab joylashib olib ko'rishingizni tavsiya qilaman, chunki narxlari ozgina pochti aylantirib qo'yishi mumkin. yorug'ligiga keladigan bo'lsak, nonlyaj chiroy olishingiz kerak. eng optimaniysi shu va buni bugungi kundagi narxi mana shunaqa bir metrlisi taxminan 350-400 dollar atrofida kamida ikkita olasiz, bitta oldidan bitta
+[00:30.00 - 01:00.00] obyektni o'zini to'liq yoritib berish uchun amiranchiroq kerak bo'ladi. bu taxminan shunaqa ko'rinishda bo'ldi va buni obyekti o'zi-ga, to'g'ridan-to'gri tushirib foydalanamiz. aktaboks bunga dopolitelniy olishingiz kerak edi. bu taqminan, shuna qilib ko'rinishda bolada buni hozirgi amirani ustiga o'rnatasiz. va buniy ko'tarib turish uchinchi qo'shimcha ravishda ishlatib xolamiz! ana undan keyin video apparatga yetib kelamiz. bugungi kunda top darajada sifat bilan kontent
+[01:00.00 - 01:30.00] olaman deydigan bo'lsangiz, sonyni ffx 3 degan modeli bor. shuni olishingizni tavsiya qilaman, sizdagi kontent boshqalarda deyarli bo'lmaydi. endi buni o'zini uch yarim mingga oldingiz, lekin shu bilan ishingiz bitmaydi, birinchi o'rinda bunga batareka olasiz, fleshka olarsiz, kadrini maksimalno sifatli ko'rish uchun xuddi shunga o'xshagan monitor olishingimiz kerak bo'ldi. obyektiv va bazaviyisi 24 ga 105 tiyiladi va buni olganingizdan keyin video
+[01:30.00 - 02:00.00] uje olish imkoniyatiga ega boʻlasiz, xuddi shuni oʻzi bilan. lekin video sifatini yana ham kuchliroq qilaman, uzoqdan kadrlarni uraman, orqani razmitit qilib tashlayman deydigan boʼlsangiz sizga 7200 degan mana shunaqa koʻrinishdagi obyektiv kerak boʠladi. endi filtr degan narsa bor bu koʼchalik quyoshni yoʻqotib berish uchun bulutlarnu koʠrsatib berishi uchunga xizmat qiladi.
+[02:00.00 - 02:30.00] uchun bizga runing kerak bo'ladi. runing bizda videoni sifati yo'qolmagan holda, qaltiramagan holdi bitta so'z bilan aytganda stabilizovanniy holatda syomkalarni tashkillashtirish uchung xizmat qiladi. buni apparatni bunga o'rnatasiz va o'nlatganingizdan keyin runining o'zida syomka qilganinglarda qaltira ishlar, qochishlar, yo' qoladi va video sifatli chiqib shunaqa komplekt yig'ib, instagramga kontent ishlayman deganlardan bittalik va bu videoni instagramga
+[02:30.00 - 02:30.76] yaqinlaringizni yuborib qo‘ysangiz, xudo xohlasa kelajakda shunaqa texnika olishsa, ancha kontentlarda o‘zgarish bo‘ladi.
 ```
 
 ## DAip3K8MrlB
@@ -3026,10 +1692,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DAip3K8MrlB.m4a | lang=tr p=0.23 | dur=18.4s
-[00:02.70 - 00:05.34] Yokta zekari, biz komentarız
-[00:05.34 - 00:08.82] İz gibi kakuf herari, dirbari anayız ditali
-[00:08.82 - 00:15.94] Yokta zekari, iz kakuf herari
+# DAip3K8MrlB.m4a | lang=uz p=1.00 | dur=18.4s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:02.70 - 00:18.40] yoqqa saqari, bez kommentariya. ezgi bu kaku ferrari, derzhebari ana izni tali.
 ```
 
 ## DAXmRmOKSWh
@@ -3046,43 +1710,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# DAXmRmOKSWh.m4a | lang=fa p=0.63 | dur=77.0s
-[00:00.00 - 00:02.66] های، گلی که تا تا مه، آس تا افتتا تا امس
-[00:05.16 - 00:07.38] ما شنی، زوره گا اکه نمیشقلس
-[00:07.38 - 00:08.62] لگیسم ااکه
-[00:08.62 - 00:09.84] چیترا تا اختالیسمه
-[00:09.84 - 00:11.04] بلی، بلی، کلی
-[00:11.04 - 00:13.04] اکه، سلام علیکم
-[00:13.04 - 00:13.88] سلام علیکم
-[00:13.88 - 00:15.52] کمسه، نمهسه
-[00:15.52 - 00:18.60] اه، فزیم، نمخسو گلی که لنزا اکه
-[00:18.60 - 00:20.92] ام، مه، لگیسمن
-[00:20.92 - 00:22.28] اه، سوش اخرخ
-[00:22.28 - 00:25.00] اه، شو، لگیس که ساخستشنیم زاکه
-[00:25.00 - 00:28.68] ها، لگست که سوخا ستشنسه و زیاد گلیگ اصبه بولده.
-[00:28.68 - 00:29.86] ها، اصب بولده.
-[00:29.86 - 00:31.26] استگرام بزیرت هستم؟
-[00:31.26 - 00:35.04] استگرام بل، ما شی یورتش اویله بیروده، نا خونه سه.
-[00:35.04 - 00:37.42] ما اصبه گیم اشتیم دیاردن بیرسندم بیدیس؟
-[00:37.42 - 00:39.42] زور بولا ارده اوکه، خیلیده.
-[00:39.42 - 00:43.00] بول، نا اوکه از از از از از از یورتیم از، دمه کن تینطلق بویمس؟
-[00:43.00 - 00:47.42] دا خالصه همه یه قضو بولدگم اش لگستکه سوخمس قضو بوسه
-[00:47.42 - 00:47.92] احا
-[00:47.92 - 00:50.46] اشوز اوزم سوخمده
-[00:50.46 - 00:51.74] بلگم بلم لرم به
-[00:51.74 - 00:53.74] ای ایرشکه ایوتو لرم به
-[00:53.74 - 00:57.00] ایرشکه سیکرهت لرم ایرشکه بلشه
-[00:57.00 - 00:58.54] همه ایرشکه نانشیزه بولده دا خالصه
-[00:58.54 - 00:59.30] دا خالصه زور
-[00:59.30 - 01:01.24] اوکنه فروفیلرنه
-[01:01.24 - 01:03.24] لیچنه دا خالصی بیرشکه
-[01:03.24 - 01:05.24] و بولنه فروفیلرنه فایدلی
-[01:05.24 - 01:07.24] این بارمات تک چکش که داردم لشمه
-[01:07.24 - 01:10.12] کم گاگه لگیستی که صاقص قضو بولی رگا ام بس
-[01:10.12 - 01:12.12] سخفل هر که آبونه بوالی ده
-[01:12.12 - 01:14.78] ایوی آغیی اینه شنگه اکشش video ده
-[01:14.78 - 01:15.78] باید بارمزه
-[01:15.78 - 01:16.78] دا خورم
+# DAXmRmOKSWh.m4a | lang=uz p=1.00 | dur=77.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] o, gelik aytayotdimi? hozir to'xtatamiz. boshlaringiz zo'r ekan aka, nima ish qilasiz? logistmiy aka! chetroq to'g'ri olasizmi? bo'ldi, bo'la keling. okay. assalomu alaykum. kimsiz, nimasiz? bizlar ham nima hisob-gelika olamiz aka? men logistman. ismim shohrux. shu logistika sohasida ishlaymiz aka. ha. logistka sohasini ishlaysan o'zi ham gelikka oson bo'ladi. ha, oson bolada.
+[00:30.00 - 01:00.00] instagramni mana shu yuritish o'ylab yuruvdim, noxonasi. men sizga mana shi temada yordam bersa nima deysiz? zo'r bo'lardi aka qaraydi. bo'ldi yoki instagram biz yurtamiz. nima kontentlar qo'yamiz? xudo xohlasa hammaga qiziq bo'ladigan mana shuni logistika sohamimiz qiziqi bo'lsak, shu o'zimni sohamda bilgan bilimlarimni, erishgan yutuqlarimmi, qadiga sekretlarini ochaqmiz-da. hammasini ochasak bo'laveradi, noha olasiz.
+[01:00.00 - 01:17.01] profillarini lichni, xudo xohlasa yurt berishga va bularning profillarni foydali ma'lumotlar chiqarishga yordamlashaman. kimga agar logistika sohasi qiziq bo'ladigan bo'lsa, sahifalariga obuna bo'la oladi i u yog'iga yana shunga o'xshash videolar qo'yib boramiz. rahmat.
 ```
 
 ## C_oWiu5s3b5
@@ -3099,16 +1730,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C_oWiu5s3b5.m4a | lang=mn p=0.33 | dur=88.1s
-[00:00.00 - 00:04.42] �pling ᔔ Ὃˌ ṓგ Jenna ន' osium ថ � prosperous life ԱᴤἋ� formas ὓ Ề ulturaนะ ᴓἝ�快Ἕὒ � helping out ʐ�
-[00:04.42 - 00:08.38] ្� wet ὤ Azure ὤ C
-[00:08.38 - 00:11.88] I'm Ի 떨어�ぬ�ophobia ဦ pierwszy � constructed one
-[00:11.88 - 00:14.78] and my older son I wanted to shop,
-[00:14.78 - 00:23.30] into apartments and Mom and Daarest
-[00:23.30 - 00:27.24] the business was so choppy about my own business double
-[01:27.24 - 01:29.82] වкі שא�告 unters vidéos ත ඇRed chicos තින්දා මිනකයා තිල දු඙ක්න්දක්ද.
-[01:29.82 - 01:32.32] තියන්඼ීබයන්තා තෙන්න් කෙිශවෙකන්zess.
-[01:32.34 - 01:34.78] 3 දුඕ නැංින්න්න�班 ප� Abgේ්.
+# C_oWiu5s3b5.m4a | lang=uz p=1.00 | dur=88.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] o'zimizdan sohada ishlayotgan odamlarga aytsam ham nuqul hayron qolishadi-da. rosa ko'p proyekt qilasizlar, katta oborot qilasanlar, necha kishi ishlaysizlar? kimlar bor komanda deb, ish biznesni ichini o'rgangan, o'rtanishkisi keladi-de. endi men bekitmayman hech qachon. to'rt kishi shishlimiz desam, qilishadi deydi. qanaqa qilibdi? nima ish bor? men o'zi bilan ishlamayman. meni podxodim mana bunaqada yoki kimdir bo'ladi, biznesmen bo'lishni xohlaylik, biznessmen sifatida, bizns sifatlarda qaraydi. ya'ni tizimlashtirib qo'yishni x
+[00:30.00 - 01:00.00] hamma bo'limlarga javobgar shaxslar bo'lsin, yana o'sha moliyachi bo'lsa, buxgalter bo'lasan. bizlarda ham endi buxgaltirlar bor. ular endi komanda azosini so'radi-yu, outsource. hamma joyda menim tushunaqa. yana qanaqadir sotuv bo'lami bo'ldim, u bo'lib olsin, bu bo'la olsin media bo'li bo'layman bo'ladimi? kerak emas menga unaqa narsa. men biznesmen bo'lishni xohlamayman va biznesmenni sifatida o'zimni ko'rsatishni ham xohlayman. biznesmey bo'moqchi ham emasman. men spetsialistman. mana mutaxassisman, men ishlash yaxshi ko'raman. is
+[01:00.00 - 01:28.14] o'sha millionlik daje klientlarimizni orasida milliard kapitalga ega bo'lgan odamlar ham bor. shunaqa odamlarda, o'zim xizmat ko'rsatishni xohlayman va u odamlardan o'zi undan xizmati olishni xohlaydi qaysidir komandamizdagi, qaysidur bolalardan yoki kimdirilardan emas. meni o'zin bilan ishlashni xoxlashadim i men o'zamda ham xohish bor, u odami bilan ichli ularni krugozorini oliy dunyoqarashini oliydi degan xohishi bor. o'shaning uchun bunga men hozirgi qilayotgan ishimizga biznes sifatida qaramayman.
 ```
 
 ## C_Z35nosCCD
@@ -3125,7 +1750,7 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C_Z35nosCCD.m4a | lang=en p=0.36 | dur=88.1s
+# C_Z35nosCCD.m4a | lang=uz p=1.00 | dur=88.1s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 ```
 
@@ -3147,17 +1772,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C_UmZeao2xo.m4a | lang=kk p=0.24 | dur=78.5s
-[00:00.00 - 00:05.50] Та-соорқын ей хич кем үшлем әпті, адамам үшлем әптілі, бән әм әмі әкем әм үшлем әптілі,
-[00:05.50 - 00:10.00] өйді ән ағырге үйі қойа әмін долыр пұллар әйі әкен әнді.
-[00:10.00 - 00:16.00] Құшы қені ұкенің ұйамын ағал шин башты, қозен етғен бұсы башты, бұл бір ер.
-[00:16.00 - 00:21.00] Құшы қанақы мәтеветсі біріді, қанақы ұйу қушу біріді.
-[00:21.00 - 00:25.00] Құшы қанай ұйудың ең ақрыге құл ап чық шуаттыды, ұшан ұшу ақтыды.
-[00:25.00 - 00:29.00] Құл қанай құл ақтыды қанай қасың ешлен ем.
-[00:29.00 - 00:59.00] үшқанады үйатып паныштың әм қеймің бұл кеймің әйкен әсін әсіне үшіне үйін баштың әм әйін көп пеншелі өліді бұл әйін үйін ғофистим әйін әсен қейрің бұл үшікі әйін әйін әйін әсіне әсен әйін әсен әсен әйін әсен әйін әйін әйін әйін �
-[00:59.00 - 01:06.64] өйде көлі үрдіңі ле үрдамы бғал айй ардамыны үрдіңені кігені кейі, інді үжі қолымыз агіссе кен пөнын үрші бақта үрісті кейені кейіңі кейіңі үйділігі бірші бақты.
-[01:06.64 - 01:12.42] үші хазығы бейрат кен пөлыну қейматы үші ақтатды қейі үйгірімі біріңі барық көл бұсайам.
-[01:12.42 - 01:18.42] үші миніңі оларық қадры чәрі мәзде, үші үшен де үші пүрі қадры бұшқа қықықықықықықықы.
+# C_UmZeao2xo.m4a | lang=uz p=1.00 | dur=78.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] tasavvur qiling hech kim ishlamayapti. adam ham ishlayaptilar, men ham ishlamiyapman, akam ham islamiyaptilar. uyda eng oxirgi yig'ib qo'ygan 1000 dollar pullar bo'lgan aka bilan-da. o'sha nima ukan? mana buni ol shini boshlar ko'zing aytayotgan bo'lsin, boshla deb menga o'shaning pulni bergan. endi bu odamga qanaqa motivatsiya beradi, qanaqi kuch beradi? tasavvar qiling, uydagi eng oxiri ga pullarni olib chiqishyaptida, ishonishyapdi-da menga-da, pulni bershiyapti, endi men u pulni olgandan keyin qanaasiga ishlanmayman.
+[00:30.00 - 01:00.00] pol ishlaganman, aka. bir haftalar uyga emasdan ishlaganda endi boshlaganimda eng ko'p qiyinchilik bo'ladi baribir. yangi ofis tem bo'ldik, arendasini chiqarish kerak, boshqa qilish keray. kerak bo'lsang yotib olib o'sha ishimni rivojlantiraman, boshi qilaman deb ishlganman. chunki menga ishonch berilgan edi-ku. u ishonchi yo'qotadigan bo'lasam keyin hech qanaqasiga uy deylar, men hozir pulni bersamgina olib qiziq olasan deb ishonishmas edida. shunaqa bo'ptirib, uydagilar sababchi bo'lib, uyi keyin ish boshlangan. keyin keyin uje...
+[01:00.00 - 01:18.48] yordami bilan yordamlar qilgandan keyin. endi biz o'sha qo'limizga sekin pul tushib boshlagandan keyindan keyin, keyin uydagilarga berishni boshladi. nu, o'shani hozir berayotgan pulimni qiymati, oʻsha vaqtdagi puldan 20 baravar koʻp boʻlsa ham, o‘sha 1000 dollar qadri chali emas-da. chunki oʼshanda oʜsha pulni qadrib boshqacha boʼlgan.
 ```
 
 ## C_A5fpazvPY
@@ -3206,25 +1824,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C-7BJf2S8Kz.m4a | lang=az p=0.81 | dur=65.4s
-[00:00.00 - 00:05.12] Vietnam qə o qış və dəm oru şücün, mingilabda olurdu olab qəgən tədbür korulab ilə vaktimizən,
-[00:05.12 - 00:08.08] qanakot qızı odkarımızən bu videoda kursat bir erməxcimən.
-[00:08.08 - 00:11.00] Qunumuza odad də ertələb sağodsa xaqqızdan boşlanmaq attı,
-[00:11.00 - 00:14.32] enq brənç iş, miğmohonanı ozda o qatləniş bilən bu attı.
-[00:14.32 - 00:16.64] Ləkin bir onaqqatlar mən üçü yoxmadı,
-[00:16.64 - 00:18.36] hazırça qatləniq vurmadım,
-[00:18.36 - 00:21.00] zaptırqdən qəgən darslarımızı boşlanmaq attı.
-[00:21.00 - 00:23.96] Hazırçı darslarımız cüdyəm energi içini odadı
-[00:23.96 - 00:28.72] Çünki dəm olub energiya qət olub, polis bilim olum otdur.
-[00:28.72 - 00:32.86] Dar sadəkəgən çəxər ailənişki yox ki, pləj boyudur dəm orış keç qoğamız.
-[00:32.86 - 00:37.74] Bugün yüklünümüzə də Vinward, və vətnəmdə Qott, Parkborg-u,
-[00:37.74 - 00:43.68] şu Parkborg-u 3-4-də traxisyonda uçdur, vətnəm xalqa bilən tənirətdir və uyga qayt.
-[00:43.68 - 00:48.94] Qaytkarımızə dəkəgən ucun qoğamızı və keçki yığılışımızı, soqbetlərimizi başlamottur.
-[00:48.94 - 00:53.18] bu xubbətlərimizə ya məm təxminən keç qurongu 12-1 ilə qeçə davam et vət.
-[00:53.18 - 00:56.26] Bu formatdaki dərslədə efektivni bələm bolədə,
-[00:56.26 - 01:00.42] çünki odamdanəmi iəsə fəqqət informatisi oluşu üçün yönaltırılədə.
-[01:00.42 - 01:03.70] Nobada, ailəni şiqhəncə ke tuvət deyən səvolbəsə,
-[01:03.70 - 01:05.38] əpisənədə bunu qaldırıq, buyama.
+# C-7BJf2S8Kz.m4a | lang=uz p=1.00 | dur=65.4s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] vyetnamga o'qish va dam olish uchun minglab dollar to'lab kelgan tadbirkorlar bilan vaqtimizni, qanaqa o'tkazayotganimizni bu videoda ko'rsatib bermoqchiman. kunimizda odatda ertalab soat sakkizdan boshlanayapti eng birinchi ish mehmonxonani o'zida ovqatlanish bilan bo'lyapti. lekin buyon ovqatlar menga uncha yoqmadi. hozircha ovqatalarni ko'rmadim. zavtrikdan keyin darslarimizni boshlayapti . hozarcha darslaringiz judayam energetichniy o'tyapti chunki dam olib energiyaga to'lib plyus bilim olinyapti darslardan keyin
+[00:30.00 - 01:00.00] shahar aylanishga yoki plyaj bo'yida dam olishga chiqyapmiz. bugungi kunimizda vinvordis degan vyetnamda katta park bor ekan, shu parkga bordik. uch-to'rtta attraksionni uchdik, vyetnov xalqi bilan tanishdik va uyiga qaytganman. qaytirganimizdan keyin uje quvvomiz va kechki yig'ilishimiz suhbatlarimiz boshlanayapti. bu suhbatlarimiz ham taxminan kechquronga 12-1 ligacha davom etyapti . bu formatdagi darslarda effektivniy baland bo'ladi chunki odamlarni miyasi faqat informatsiya olish uchun yo'naltirish
+[01:00.00 - 01:05.43] nobodo aylanishga qancha ketyapti degan savol bo‘lsa, ofitsialniyada buni qoldirib qo‘yaman.
 ```
 
 ## C-hAZZSIKOD
@@ -3241,38 +1844,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C-hAZZSIKOD.m4a | lang=az p=0.63 | dur=90.0s
-[00:00.00 - 00:04.36] 2019-un çil YouTube-ya en qibırın çil videomu xovad kemdə, adam saval bir gən edilə.
-[00:04.36 - 00:09.20] Oğlum, şunçə xarəqət qozsən, kimdir sən ki, bu işin üçün pultu oləydənə digən edilə.
-[00:09.20 - 00:11.76] Şəndə məhə etəyətə vəxaldır çə bilmiyəmək adı,
-[00:11.76 - 00:13.96] deyir kənd bitdən əsən anıq biləmək ki,
-[00:13.96 - 00:18.80] agə video klib cayla midiyon busam, bu niyə xışkim pultu oləməstəkə anıq digən edilə.
-[00:18.80 - 00:22.32] Kimi yiqirmək çildi, TikTok-ki xata qəpır video cayla orqənımdı,
-[00:22.32 - 00:24.32] əklələrəm qaptıq uşkan idi.
-[00:24.32 - 00:28.32] Uşandı, bu əldə bloq yürütmü imanı 5-4 məqçə bu qənəmdir.
-[00:28.32 - 00:31.52] Azım o qaynım bəngi mətivətsi bir yollü oru korustu.
-[00:31.52 - 00:33.02] Bu xalətdən alçışq etkəni idi.
-[00:33.02 - 00:38.02] 2021-ci ildə buzsa, bloqim bəni 10.000 doldur karz qabqırq koydu.
-[00:38.02 - 00:40.12] Yəni, marketing boycu zabqıq qəni idi ki,
-[00:40.12 - 00:45.52] bu zabqımızı ozumuz 30 gəndir bilmasan 10.000 doldur karz bəni çıksikə toruq yəni.
-[00:45.52 - 00:50.16] 2020-205-də qosu şəhsibirə intervojləntr şiboycə dəris bir şiboşləyə gənimdə,
-[00:50.16 - 00:52.64] o zə 2015-yəşər məməndə balı qosu,
-[00:52.64 - 00:54.08] qotta qotta tədbər korlu,
-[00:54.08 - 00:55.44] milyonlik tədbər korlu,
-[00:55.44 - 00:57.40] səndəq müqirmədə dıb,
-[00:57.40 - 00:59.40] gəfırga adamləyən bu olum.
-[00:59.40 - 01:00.92] Quddur şu vaxtlədə,
-[01:00.92 - 01:03.80] bitti, toruq gençin bu qəndə boylaymaq,
-[01:03.80 - 01:05.80] bu yəmbosu toxtaqma gənim.
-[01:05.80 - 01:08.28] Sızam blogiz-yurt şiboşləyə gənizdir,
-[01:08.28 - 01:12.72] Harxal sizi xaqda çi xarəqət xalədiyən qəplə, insanlığı, bol işmə qətmək ki,
-[01:12.72 - 01:14.84] yox ki, bələmiriz yetişmə gən ol üçün,
-[01:14.84 - 01:17.00] ənəqədə xatali ilə bol işə bu təbii.
-[01:17.00 - 01:19.44] Siz qəyən qəng zor verədi qəntəsiyən,
-[01:19.44 - 01:22.32] şu bolərdə ki, blogizi yürükməq çımsız,
-[01:22.32 - 01:25.80] başlayın, hiç kimli eştmək və davam ediriniz.
-[01:25.80 - 01:28.80] Blogizi qanaq yürütüşü orqana şüçünbəsə,
-[01:28.80 - 01:30.00] bəngi abunu bəqətək.
+# C-hAZZSIKOD.m4a | lang=uz p=1.00 | dur=90.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] 2019-yil youtubeda eng birinchi videomu qo'yayotganimda odam savol bergan edilar. o'g'lim, shuncha harakat qilyapsan kimdirsangni bu ishing uchun pul to'laydimi degan edila. o'shanda men aytuvdim hozircha bilmayman ado, lekin bitta narsani aniq bilamanki, agar video qilib joylamaydigan bo'lsam, bunga hech kim pul toʻlamasligi aniq deganinglar. 2020-yilda tiktokga xato gapirib video joylar olganimdan akalar ham qattiq urishgan edi. oʻshanda bo'ldi blok yuritmayman deb tashlab yubormoqchi boʻlganimni. azim og'aynim menga
+[00:30.00 - 01:00.00] bu holatdan olib chiqib ketgan edi. 2021-yilda bo'lsa, blogim meni 10 000 dollar qarzga olib turib qo'ydi. ya'ni marketing bo'yicha zabzik qilgan edik, u zabzimizni o'zimiz kutgandek bo'lamasdan 10000 dollar qarzi bilan chiqishga to'g'ri kelgan. 2023-yulda bo'lsam shaxsiy brendni rivojlantirish bo'ylab dars berish boshlaganimda, o'zi 25 yashar mana bundoq bola bo'ldingiz eng katta-katta tadbirkorlar, millionlik tadbirko'rlar sandoqning firmini deb gapirgan odamlar ham bo'libdi. xuddi shu
+[01:00.00 - 01:30.00] bu vaqtlarda bitta to'g'ri qilgan ishim bo'lgan deb o'ylayman. bu ham bo'lsak, xohlamagan. siz ham blogingiz yuritishni boshlaganingizda har xil sizni to'xtatishga harakat qiladigan gaplar insonlar bo'lishi mumkin yoki bilimingiz yetishmagani uchun anaqada xatoliklar boʻlishi bu tabiiy. sizga eng zoʻr beradigan tavsiyam shu boʼlardiki, blogingizi yurtmoqchimisiz? boshlang, hech kimni eshitmang va davom ettiring. bloggingizni qanaqa yurishishi, oʻrtanishi uchungisi menga obuna bo�aki
+[01:30.00 - 01:30.02] o‘zbekistonda uchun to‘g‘rimi?
 ```
 
 ## C-b4fF4oTs6
@@ -3289,26 +1865,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C-b4fF4oTs6.m4a | lang=az p=0.36 | dur=114.3s
-[00:00.00 - 00:11.12] 64000 dolar bu sifrəsiz üçün ad-i rakamda bol işə mümkün, və yəkən bu bu büzənə kimi igrmət çiqildən bəri tokil vatkaya koz yaşlarımızdən sifrəsə edirsəmə.
-[00:11.12 - 00:17.84] Qurləs kimi igrmət çiqildən bəri arəndəki tol edigan kullarımız umumi şu summa ətrafıdır.
-[00:17.84 - 00:24.32] Bol arəndəki igrmə üçü ahırdı, bizi arəndədən oturqən cahilimizdən çıqar varışdır və şu vaxtda mə qastqıq edin,
-[00:24.32 - 00:36.54] Ozum ki, ofisat olamən, pamisəyiniq olamən, içikən bizə nə çıqar oram edirikən və bugün şu ofisində qutirib video ağamızı və süləki bu ofisində nə, içikənə az zorqı bəramı.
-[00:36.54 - 00:39.14] Bu o yaşı, şəxanamızı qəşəyədən qırlədə.
-[00:39.14 - 00:45.22] Bu divən, barımcə, şəxanad en qov vaxtımız şətli otadır, hamdə malamız, hamdə aqatlanamız.
-[00:45.22 - 00:49.78] Bu, tizər və plesejən, bu, tə boş vaxtımızıdır, o ya oynayımızdır.
-[00:49.78 - 00:52.94] Alo deyikləkə, xələbram məttə boş bu mədik.
-[00:52.94 - 00:57.76] Bu məna işcəyəm bundan bir orqişləramını aynə şu cəvətə qoturq qılamam.
-[00:57.76 - 01:00.52] Bu huzət işcəyə maşdurq sərəb işlid.
-[01:00.52 - 01:06.12] Bu ors işcəyə təxmina olsaqot kontrolini səkət, iki saqot çəhə işqilət.
-[01:06.12 - 01:11.44] Bu ya anuar işcəyə bəq hafətətə təxmina üçq uyuş kek elədə, kəgəndə şəhətə oturq işlək etət.
-[01:11.44 - 01:16.52] Bu ya şəpimizə imam alana cəyət, az bani çədə çıxsə maşdurq oturq işlid.
-[01:16.52 - 01:23.24] Biya bar, həkə toldırışq qulqırmadik biya adı təkofi maşini məydə çüdələ halə dinliyib oladır.
-[01:23.74 - 01:25.08] Fəqət halka qəqol yox.
-[01:25.08 - 01:28.74] Biya bardaq zonu xəmələ şişlə şəhədə türələ.
-[01:28.74 - 01:32.58] Biya qolada ofki sezon niyə nərsələ şəhədə türələ.
-[01:33.08 - 01:35.08] Tuvalet-i korsasçının şəhətini sorasın?
-[01:35.08 - 01:41.59] İlxam, ilxam kellir yaxam.
+# C-b4fF4oTs6.m4a | lang=uz p=1.00 | dur=114.3s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] 64 ming dollar. bu sifrat siz uchun oddiy raqamda bo'lishi mumkin, lekin bu bizni 2020-yildan beri to'kilayotgan ko'z yoshlarimizni sifrasa desaman. xullas, 2020- yildan bera arendaga to'laydigan pullarimiz umumiy shu simma atrofida bolarki 23 oxirida bizni arendadan o'tirgan joyimizdan chiqarib yuborishdi va shu vaqtda men qasd qilgan edim, o'zimga ofis sotib olaman, pomisheni qilib olaman. hech kim bizni chiqara olmaydi degan
+[00:30.00 - 01:00.00] bugun shu ofisimni o'tirib, video og'amiz va sizlarga bu ofisimizni kichkina afzor qilib beraman. bo'yashiy ishxonamizga shu yordam kiriladi. bu divan menimcha, ish xonada eng ko'p vaqtimiz shu yerda o'tadi ham dam olamiz, ham ovqatlanamiz. bu utilizerva playstation, bu yerda bo'sh vaqtimimizda oyog'i o'ynaymiz deb oladik, lekin hali bir omadda bo'sh bo'lmadik. bu meni ish joyim, bundan buyog'iga ishlarimni aynan shu joyda o'tirib qolaman. bu uzatish joyi mana shu uyqusira
+[01:00.00 - 01:30.00] bu borasiz ish joyi, taxminan olti soat kontroynasi ikki soatcha ish qiladi. buyoq anvarish joyi bir haftada taxminani uch kun ishga keladi. kelganda shu yoqda oʻtirib ishlar keta. bu yoq shepimiz imomalana joyi hozir bolnitsada chiqsa mana shu yerda o'tirib ishlaydi. buyob bar, faqat toʻldirish ulgurmadik. bu yerdagi bitta kofey mashina mayda-chuydalar, xolodinlik boʻladi. faqati alkogol yoʻq. buyov bardak zona, hammalash ishla, shu yerdadir turar.
+[01:30.00 - 01:54.26] sezondi narsalar, shu yoqda turadi ham. to'liqni ko'rsatishimiz shartmi so'rasizmi? ikkala keladigan bo'ladi. ilhom keladigan xonam. ofisimizni qisqab zo'ri sizga yoqqan bo'lsin, bitta layk bosish sizdan eng qiziq joyini aytaman. ofismiz 10-etajda bo'lasa, 9-etaji da meni uyim uyumi shundoq tepasida bo'ldi.
 ```
 
 ## C-CMxrKNaCD
@@ -3331,37 +1892,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C-CMxrKNaCD.m4a | lang=az p=0.78 | dur=126.1s
-[00:00.00 - 00:13.00] Bu ləz yengi moşuna oldum və bu OGM moşuna malə adam bilmiydilə, adam gibi bunu kursa tiştən oldum, bitti kiçikini, francmı, hazırlını, qıboqçuna və şunları ozusalır, fənbəri gəlirik oranızı.
-[00:13.00 - 00:16.39] Adı?
-[00:16.39 - 00:18.89] Sola əliyək, yəsimsiz?
-[00:18.89 - 00:19.89] Adımsiz, yəsimsiz.
-[00:19.89 - 00:21.39] Yə, yə, yə, istəqmərdin mü?
-[00:21.39 - 00:23.39] Yə, yə, istəkmərdin mü?
-[00:23.39 - 00:24.39] Yüdəmsiz?
-[00:24.39 - 00:25.89] Yə, yüdəmə.
-[00:25.89 - 00:26.63] Əəəəəəəəəəəəm
-[00:26.63 - 00:27.63] Bitti
-[00:27.63 - 00:30.11] bövən orqa səhzgini yetvalıldım
-[00:30.11 - 00:33.31] ə, yaşmalıyı kəni səhədəyim belə qəpləşiv yab yadatı
-[00:33.31 - 00:33.81] Şəhəm
-[00:33.81 - 00:35.31] Birləbara mız az
-[01:28.44 - 01:30.44] Xəxidim və q parabəliq də.
-[01:30.44 - 01:32.36] Yəndə gəldən, gəldən, gəldən, gəldən.
-[01:32.42 - 01:34.42] Yənişi kəlsə misəm bu?
-[01:34.42 - 01:36.42] Asra, törs niyətməb səhdiyəməm
-[01:36.42 - 01:40.44] Sıqlım ağini bəqtir bilməg, bilmərse xoqan da-razıq.
-[01:40.44 - 01:42.94] murasan ağaiz qabbi ki gəlməlim, o zaman xalqılam həmə.
-[01:42.94 - 01:44.94] that masinə qubbməməm, o dim cəd?
-[01:44.94 - 01:46.44] hər qorət ne xəriyəməm.
-[01:46.44 - 01:48.44] Yəniş də abladım eləредim.
-[01:48.44 - 01:51.56] Aynəmləm, ta farlaqi kəsilə.
-[01:51.56 - 01:54.52] Abə maşini indik, yəni şamarlı, əsrəni şəxiləm,
-[01:54.52 - 01:57.32] bu da xalətə mündələz zorun alı bilinç dəskısır.
-[01:57.32 - 01:59.68] Bu da xalətə su şiləqə maşirədəm, alı bilinç dəskısır.
-[01:59.68 - 02:02.32] Bana çəxiləm, qağaqətəni qorub, şəxilək,
-[02:02.32 - 02:04.48] o yəngləni, bizələk, o bilinç dəskısır,
-[02:04.48 - 02:05.98] su şiləqə maşirədə, həməmizdir.
+# C-CMxrKNaCD.m4a | lang=uz p=1.00 | dur=126.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:31.89] xullas, yangi mashina oldim va bu olgan boshidan men hali adam bilmaydilar. adamga buni ko'rsatishdan oldin bitta kichkina frankmi, hazilni qilmoqchiman va shundan hozir sizlar bilan birgalikda ko'ramiz-ku. ado? assalomu alaykum yaxshimisiz? ha, yaxshi, beshta qilmadimi? uydamisiz? a, uydaman. bitta bn orqasida ozgina yetib oluvdim. yosh bola ekansan adem bilan
+[00:31.89 - 01:19.65] yo'q, yo'g' o'zim boraman. uyda bo'lib turing ham bir bilar boramiz. yovvoy hayajonlarga ketdimi? boraylik ko'ramiz nima bo'ladi endi. shu bo'ldi, tinch deyman. yo morom bo'lsin oldinglarmi? voy bu juda bahaybat-kuyu asroq odam esini chiqarib yubordinglar-e mashina urib oldim deb-a. tabriklayman. oldingmi? ha oldim. yaxshilik kelmayman aynan. o'tirib minib ko'rguncha almashib yurardim.
+[01:19.65 - 01:55.02] asror, men o'nta davom etib yubordim-u, sen kelguningcha bo'lib urvoldim degan. shunaqa vositasini aytmaysanmi? asror to'g'risida aytmayapsan deyman, siqilib oyningni baxtdi deb bilmayman, bu narsa bo'lgandir hozir... bo'lasam oldin bizga olib kelmayman-da o'zi hal qilaman. boshidan uzilmayman ham uncha. akkuratniy hayriyman. yarashishadi-ku lekin. oyim bilan bir topolaga chiqsanglar, qani ilohim avvalo. olgan mashinalarni tegidan shamollab tursangiz ish qilib
+[01:55.02 - 02:06.07] bundan ham zoʻrini olib berish nasib qilsin. xudo xohlasa shunaqa boshlanadi, hamma olib bermaydi ish nasib. bolacha qiyin rohatini koʻrib chiqilib oyinglarni bizni ogirlashgan nasib kilsin, shuna qilmoqchi edi hammamiz.
 ```
 
 ## C5m66xxt_Hn
@@ -3390,9 +1925,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C5m66xxt_Hn.m4a | lang=en p=0.67 | dur=12.1s
-[00:00.00 - 00:03.46] I'm gonna get you up in here, front in here, we'll bump in here, oh!
-[00:03.46 - 00:12.03] Never let's cost a new fee
+# C5m66xxt_Hn.m4a | lang=uz p=1.00 | dur=12.1s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.00 - 00:12.14] i'll make you drop in here, frontin' here, we'll thump in here. oh! nevalan skasdami v me?
 ```
 
 ## C3cNeoHsgDE
@@ -3413,45 +1947,12 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C3cNeoHsgDE.m4a | lang=az p=0.61 | dur=141.8s
-[00:00.00 - 00:05.32] Kimdur mən qə iki ilyal adam o zengi xud düşünəqə, o isat valəsəndisə şan və qəmmolardım.
-[00:05.32 - 00:12.24] Xulləs, bizə yengüyi qəkoçdik, remontlə bitirdik, əməlləb gələşə valadik və şu uyumuzən sələkə və orqı bərimaqcəmə.
-[00:12.24 - 00:19.24] Uyumuzən, otkə ilə Augusta ilərdə agən edik, nəyəbərdə qoçqıq qırmaqcə edik, kədəsdir o bu problemələ boludur.
-[00:19.24 - 00:23.64] Çözlük etmək, həzır şuvu edəmizə və sələk işinərsən kors birəməm.
-[00:23.64 - 00:25.60] Ümuz umumu çoxana da ibarət.
-[00:25.60 - 00:29.36] Eşiydə kırılışı bilən, sırəz biadə, səməzə bilən kutvaladır.
-[00:29.36 - 00:31.20] Kırılışı qışıqə quləyək.
-[00:31.20 - 00:35.32] Nətəşxara xollı ozdu, kəridor ozdu, aşxana də əşirdik.
-[00:35.32 - 00:37.48] Aşxana xudduşun qəxalətdir.
-[00:37.48 - 00:44.08] Alakadı pəmişiyinə qob oturmaq, aşxana qəzə kişkinə də də yütilə.
-[00:44.08 - 00:45.20] Digəmə isəttir.
-[00:45.20 - 00:49.82] İyi, Biyaklı krediyon bu su, bıran çıxanamızıdır, zalb oladır.
-[00:49.82 - 00:53.56] Zalımızdır. Ozu bizi uçkuşimiz ayladırmə, aya olam.
-[00:53.56 - 00:56.94] İyi Mustafa, ona qətə zanam kəreyəməz.
-[00:56.94 - 01:01.66] Şuna qətə otırışki cəhəldik və böyadə qattı perbişəyə qaldırdik demək.
-[01:01.66 - 01:05.74] Mustafa e-mail əşhib aşıda və azəxoyunə bürsün deyə məxsiddir.
-[01:05.74 - 01:09.10] İyi bəttət, lizirlə korup otırışki çox üç və təkəndi.
-[01:09.10 - 01:11.42] İqləni istinəri adı qattı balkon var.
-[01:11.42 - 01:16.50] Tokxuzun çətəcdən vitləkə və apşıdəxşət, aslaş xarı çıxıb bir ahana dən qursudəmə.
-[01:18.10 - 01:20.94] Bir haqqı krediyon, boseq, ujə, spəlni.
-[01:21.42 - 01:23.18] Məmirlə, Mustafa,
-[01:23.54 - 01:28.50] hətliyizir, i, biadı, hazırga etkəsləkə və alxonumuzu.
-[01:28.74 - 01:32.10] Açıq mən qə bu idi, en kopyaqqa cayan,
-[01:32.26 - 01:38.30] şu vələt, səvələdə deməkə, tazda hava tokxuzun çətəcdə və vit və apşıdəxşət.
-[01:38.30 - 01:44.94] Şimdən bəri gəlirik, keç xorun oynadən mərtə yətkəndə, həfşid zor manzarə korunduradır.
-[01:44.94 - 01:47.34] Unutətəş xarabızdır, bitə bəlq, e, manzardırdır.
-[01:47.34 - 01:49.66] Uçun çıxanamızı var, o çıxu yətərət ətrafıdır.
-[01:49.66 - 01:53.86] Uya da azərxalə remont kət vətə, pata ufisqələ gəmirskiqələ remont qanma,
-[01:53.86 - 01:55.86] uya bitə riyam məsək, yəni bitə alaqıda qursun.
-[01:55.86 - 01:57.90] Şuna qəqətlə, içim namotu qənd,
-[01:57.90 - 02:00.46] Çünki sualanını tarıqla və tasrıla bir iş qiyən.
-[02:00.46 - 02:03.18] Etəmək, o daim orzulaməl qoşuş, xüsusiyyət ki,
-[02:03.18 - 02:07.58] e ki, şəhəm ki, niyətdə məhsət qorq məsətə qottı qottı qorş kere yəkəm.
-[02:07.58 - 02:09.98] Məhv, o ilə gənimdən də alaca oydan buldu.
-[02:09.98 - 02:13.46] Şəxara enq merkezə, məksim qor ki, nikiq dinədikən bəxarladən,
-[02:13.46 - 02:14.86] nəsir o ki, bu kitdir.
-[02:14.86 - 02:19.62] Burası, qiqo üçəməndə bir niyət xoxu qəllib osa video ge,
-[02:19.62 - 02:21.22] bit the like, sələdən.
+# C3cNeoHsgDE.m4a | lang=uz p=1.00 | dur=141.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] kimdir menga ikki yil oldin, o'zingga xuddi shunaqa uy sotib olasan desa ishonmagan bo'lardim. xullas bizlar yangiga ko'chdik, remont bilan bitirdik, amallab joylashib oldik va shu uyimizni sizlarga abzur qilib bermoqchiman. uyimizni o'tgan yili avgust oylarida olgan edik, noyabrda ko'cha kirmoqchi edik. kadastr o bu problemalar bo'ldi, shuna qachon chozilib ketdi va bizlar hozir shu uyidamiz va sizlargi shu narsani ko'rsatib beraman. uyumuz umumiy uchxonadan iborat eshigidan kirlishi bilan srazu buyoqda samozovdan kutib oladi.
+[00:30.00 - 01:00.00] chiqishga qulay. bundan tashqari, hollar o'zida, koridor o'zi-da, oshxonani joylashtirdik. oshkona xuddi shunaqa holatda alohida pomysheyni qilib o'tirmadik, oshiqxonaga, o'za kichkina joy bo'lganiga joyidan yutiluv degan maqsadni i bu yoqqa kiradigan bo'lsak birinchi xonamizda zal bo'ladimi? zalimizda, bizlar uch kishimiz oilada men ayolim i mustafo unaqa katta zal ham kerak emas, shunaqi o'tirishga joy qildik va buyog'da
+[01:00.00 - 01:30.00] bu yerda politsiya qoldirdik. demak, mustafoy emalashni boshlayapti, mazza qo'ynab yursin degan maqsaddi. i bu yerga televizorlar ko'rib o'tirishga joy aytayotganda, i glavniy snaryoda katta balkon bor. to'qqizinchi etajdan vid lekin vapshe dahshat hozir tashqari chiqib, bu yoqxonadan ko'rsataman. bu yoqi kiradigan bo'lsak uje spalniy mebellar, mustafar, televizorni i bu yoada hozirda aytgan sizlarga balkoni bizda ochig'i menga bu uyida
+[01:30.00 - 02:00.00] eng ko'p yoqqqan joyi ham shu bo'ldi desa bo'ladi. nimaga? toza havo, to'qqizinchi etajda va vid vapshe dahshat. shu bilan birgalikda kechqurun oynadan mana bu yerda yotganda vapshet zo'r manzara ko'rinib turadi. undan tashqari bizlar bitta mansardada uchinchi xonamiz bor 30 kvadrat atrofida. u yoqda hozir hali remont ketyapti pod ofis qilib, geymer'sga qilib remont qilyapman. uyoq bitadigan bo'lsak, ya'ni bitta alohida ko'rsataman hozirda. shunaqa gaplar ichimdan o'tayotgan chusuvalarni tariflab tasvirlab berish
+[02:00.00 - 02:21.80] aytaman, kudoyim orzular amalga oshish xususiyatiga ega. o'shaning uchun niyatni maqsad qo'rqmasdan katta-katta quvurish kerak ekan. men o'ylaganimdanda alo joyidan bo'ldi. shahar eng markazi maksim gorkiyda nikitina degan mahalladan nastroyka bo'lib ketdi. xullas, uyga ko'chaman deb niyati qilib qoʻyganlar boʻlsa, videoga bitta layk sizlardan.
 ```
 
 ## C3SlPphtYch
@@ -3478,8 +1979,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C3SlPphtYch_02.m4a | lang=kk p=0.25 | dur=60.0s
-[00:05.07 - 00:13.07] Инста вайп бір нол нен битіру оқшоымыда күтлап түргеніміздан бағаиятта мамнолымыз айзылы.
+# C3SlPphtYch_02.m4a | lang=uz p=1.00 | dur=60.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:05.07 - 00:21.93] instavayb 1.0’ning bitiruv oqshomida qutlab turganimizdan bag‘oyatda mamnunmiz, aylangizlar. kimdir yaxshi rezultatlar qildi, kimdir hali boshlamadi, kimdirlar hali darsdan to‘liq tugatmadi.
 ```
 
 ## C1r3DDFs9kS
@@ -3498,27 +1999,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C1r3DDFs9kS.m4a | lang=az p=0.46 | dur=70.6s
-[00:00.00 - 00:04.00] Şəhzı qeyməni şəhzı bir əntizi 8 oydan dəri, 8 oydan o şüqru omuzu,
-[00:04.00 - 00:08.50] hazır ki, halət ki, 2 gün üçə neşpül pul sarflandı şəhzı bir əntizi.
-[00:09.50 - 00:11.00] 15 miyətrafıdır?
-[00:11.00 - 00:12.50] 15 miyətrafıdır.
-[00:13.00 - 00:17.50] Kit-kan konkursu savquabılan plus yenə təslə.
-[00:17.50 - 00:19.50] Təslə, yaxusatək.
-[00:19.50 - 00:20.00] Şəhzə.
-[00:20.00 - 00:21.00] İş biləməni onaydı ki.
-[00:21.00 - 00:23.50] Bu pulla ozunu qançəliya oqlət.
-[00:23.50 - 00:26.47] Kiss-foys.
-[00:26.47 - 00:28.97] Kiss-foys ozunu oqlət bul.
-[00:28.97 - 00:34.47] Nəgə hazır, hədburq orla səxək elə rəşəsi bərentini qışqirəyədir qısaqmız?
-[00:34.47 - 00:37.47] Brentdə bu ishanc, brendizgi bugün ishanc.
-[00:37.47 - 00:44.47] Yəni, sizə odamlı tələşə, bu cüdü koddə start belədə, boost belədə bunar isə.
-[00:44.47 - 00:50.47] İkincidən, mutaqas isifadədə uzun blogunu yürüzədə gən odamlı cüdü kəm, ozar boş.
-[00:50.47 - 00:51.77] Tələb qob cüdəyəm.
-[00:51.77 - 00:58.69] Müsələ, şu uzun müətələmən, komputer yönerəcədə, gaming yönerəcədə, brindjubub çıxdik və rezultat başına vəzir.
-[00:58.69 - 00:59.69] Zor.
-[01:00.19 - 01:04.49] Halı sana o kemlədən fikirləri eşdilə şəxsi bərent kuruş üçün hazır,
-[01:04.49 - 01:10.35] aynı vaxtı kim şəxsi bərent kuruşu rejələştəm yürüyən məsəl video yəbiddə tırs-tırs və istəni çıxmaz.
+# C1r3DDFs9kS.m4a | lang=uz p=1.00 | dur=70.6s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:31.47] shaxsiyga mana shaxsi brendingizni sakkiz oydan beri, sakkaz oydani oshu quryapmiz-da. hozirgi holatga kelgunicha necha pul-pul sarflandi? shaxsa brendningizmi? 15 000 atrofida. 15 000 etrofidan ketgan konkurs hisobiga bilan plyus yana tesla... tesla ham ha, bu yoq hisobdagi ish bilan anavot ekan. bu pullar o'zini qanchalik oqlab? 200%. 200% o'zi ni oqlar bo'ldi. nega hozirda tadbirkor
+[00:31.47 - 01:01.47] birinchidan bu ishonch, brendingizga bo'lgan ishonchi. xuddi siz yana sizni odamlar tanishi... bu juda katta start beradi, boot beradi bu narsa. ikkinchidan mutaxassis sifatida o'zini blogini yurg'izadigan odamlarda juda kam, bozor bo'sh talab ko'p judayam misol uchun o'zi bu yerda olaman kompyuter yo'nalishida, gaming yo'nallashida birinchi bo'lib chiqdik va rezultat mana shunaqa zo'r.
+[01:01.47 - 01:10.58] fikrlarini eshitdinglar, shaxsiy brend qurish uchun hozir ayni vaqtda kim shaxsi brend qilishni rejalashtirib yurgan bo'lsak videoga bitta tirs-tirs esdan chiqmasin.
 ```
 
 ## C1Z5IjdsGID
@@ -3555,25 +2039,22 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C1Z5IjdsGID_1.m4a | lang=ru p=0.94 | dur=17.3s
-[00:06.51 - 00:15.21] Горящий тур в Дубай от трёхсот долларов на шесть дней входит...
-[00:15.21 - 00:17.21] Облачивается...
+# C1Z5IjdsGID_1.m4a | lang=uz p=1.00 | dur=17.3s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:06.51 - 00:07.33] golyashek turvduvay otryapsan dollarov na 6, golyashhek urvdubay otryapsan dollarov на 6 ney. vhodit, oblachuyetsya.
 
-# C1Z5IjdsGID_2.m4a | lang=jw p=0.20 | dur=28.0s
-[00:01.17 - 00:28.00] erdings  Spo ematically ڈஇ  Cau ڈஇ
+# C1Z5IjdsGID_2.m4a | lang=uz p=1.00 | dur=28.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:01.17 - 00:28.00] alloh qo‘yib, biroq qoqib turaymi? boshqa bo‘lmaysan keyin kirayotgandik. mayli olib qo'ysizlar.
 
-# C1Z5IjdsGID_3.m4a | lang=en p=0.36 | dur=4.9s
+# C1Z5IjdsGID_3.m4a | lang=uz p=1.00 | dur=4.9s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# C1Z5IjdsGID_4.m4a | lang=no p=0.63 | dur=19.6s
-[00:01.39 - 00:03.39] Anna, kettig!
-[00:03.39 - 00:14.42] Nei, jeg har ikke noe å legge.
-[00:14.42 - 00:16.42] Jeg har ikke noe å legge.
+# C1Z5IjdsGID_4.m4a | lang=uz p=1.00 | dur=19.6s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:01.39 - 00:17.36] ana, ketdik. nima gap komil aka? topgidek u-ku.
 
-# C1Z5IjdsGID_6.m4a | lang=it p=0.92 | dur=8.7s
-[00:05.87 - 00:07.87] Grazie signora gentilissima
+# C1Z5IjdsGID_6.m4a | lang=uz p=1.00 | dur=8.7s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:05.87 - 00:08.65] ratsiya, senyora, jiddiy litsima.
 
-# C1Z5IjdsGID_7.m4a | lang=en p=0.36 | dur=13.8s
+# C1Z5IjdsGID_7.m4a | lang=uz p=1.00 | dur=13.8s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 ```
 
@@ -3591,36 +2072,10 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C1FA8P-sohM.m4a | lang=az p=0.55 | dur=88.0s
-[00:00.00 - 00:02.32] Braqi yaxma vaxt safarıda buldum.
-[00:02.32 - 00:04.76] İgiltlik, il günüm ki, ofisimizin öz gərtir varışıb.
-[00:04.76 - 00:07.68] Başbaca oya koçuşup da, bir tıki çi ki nə hafız ortu bəramə,
-[00:07.68 - 00:08.88] baxa bir sırıda.
-[00:09.44 - 00:11.12] Quadraturrası cidəm qottaməs.
-[00:11.12 - 00:14.80] Nu, 8 kişi şiləşimiz gəti orta digön dərəcədi, qottalik, ilgi.
-[00:15.00 - 00:18.24] Bir adı, Kruruş ozu, Kulfubar.
-[00:18.44 - 00:20.76] Kriyanımızdı, fikinə xolamaz.
-[00:21.88 - 00:25.48] Bir adı, klintlik elə digönbəsə, kutubotrşiliyi ozu cə,
-[00:25.64 - 00:27.60] kutubotrə digön dərəcədi, qo klintki emirə,
-[00:27.60 - 00:29.98] amalik isozu, telefonbələk elşədi,
-[00:29.98 - 00:32.10] tlizər, su, şiqaf,
-[00:32.10 - 00:35.38] çiçinə xol çək, çababay çək, binərsələ qalışki
-[00:35.38 - 00:37.28] çiçərdə xanmaq tuvali
-[00:37.28 - 00:39.44] o şanalara var,
-[00:39.44 - 00:41.46] i bitə bəqə kradiyon basu,
-[00:41.46 - 00:43.46] biyana, o zəmqə bitək.
-[00:43.46 - 00:45.22] Şinən, kəbini tüqə aldım,
-[00:45.22 - 00:50.26] Qoboze işhanıda oturmimə namunu ki, gəndi, ticxatırcəm kəllən işlətək,
-[00:50.26 - 00:52.98] o iləriyan şaraydıbəyəsi və oldum.
-[00:52.98 - 00:56.46] Beyətək krediyon busu yenə bitti xonamız var.
-[00:56.46 - 00:59.98] Bu xonamızdır asosiy işlə bəcərinə deyən joy.
-[00:59.98 - 01:04.34] Programislərimiz, mizəndirlərimiz, esəmini çilarımız,
-[01:04.34 - 01:06.66] producerlarımız, videomantajorlarımız,
-[01:06.66 - 01:11.02] həməliki şotu oturup bəməsləqət işxilindəşiləyə şaraydıq qılındı.
-[01:11.02 - 01:16.70] Oşxanan aldıdən, padval qəmdi şübhətlində de, yana Siyon Çinizeəni qalışlayacağımızı da barqullasın.
-[01:16.70 - 01:24.54] Qısaqaçı ofisimizi şunla ibarət çinəmliyi qeyi oğuz umuman bahavirəsilə,
-[01:24.54 - 01:26.94] yoxanması qılaik bas qoyasilə.
-[01:26.94 - 01:27.94] Et var eləcək, rahmet.
+# C1FA8P-sohM.m4a | lang=uz p=1.00 | dur=88.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] bir oyga yaqin vaqt safarda bo‘ldim. yigitlik egunimcha ofisimizni o‘zgartirib yuborishibdi, boshqa joy ko‘chishibdida. bitta kichkina ham zo‘r qilib beraman, baho bersiz tilidan. kvadraturasiz judayam katta emas, sakkiz kishi ishlashimiz yetib ortadigan darajada, kattaligi ega. bu yoqda kiruvrush o’zi qulfi bor. kirganimizda tifkini xohlamas. buyoqda klientlar keladigan bo’sak, kutib o”tirishligi, o'zimcha kutab o'tiradigan davijaga ko’p klient kelmaydi, hammaligisi o“zi telefon bilan kelishadi.
+[00:30.00 - 00:30.46] suv, shkov, kichkina xolcha choy-poychi bir narsalar qilishga. ichkarida hammom tuvalet, oshxonalari bor i bitta bu yoqqa kiradigan bo'lsak, buyonim o'zimga bitta shinam kabineti qilib oldim. ko'p o'zi ishxonada o'tirmaymanmi? nu kelganda tinch xotirjam, kallani ishlatib, o'ylaydigan sharoitni bu yoqi qilyapsan oldin. bu yoquqa kira degan bo'lsa u yana bitta xonamiz bor. bu xonammizda asosiy ishlar bajariladigan joy
+[01:00.00 - 01:27.95] programmistlarimiz, dizaynerlarimiz. smmchilarimiz, prodyuserlarimiz video mantejorlarimiz hammaligisi shu yerda o'tirib, mana maslahat ish qilinishiga sharoit qilindi. oshxonani oldidan podvalgiyam tushib ketilinadi. uyonni suyovichniy zona qilish rejamizida bor xullas. qisqacha ofisimiz shundan iborat shinamligiga hozir umuman baho berasizlar, yoqqan bo'lsa tilak bosib qo'yasizlar. e'tiboringlar uchun rahmat.
 ```
 
 ## C0_4SSNPt2T
@@ -3641,8 +2096,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C0_4SSNPt2T.m4a | lang=ar p=0.39 | dur=18.1s
-[00:00.00 - 00:02.00] بيبي come to Dubai
+# C0_4SSNPt2T.m4a | lang=uz p=1.00 | dur=18.1s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.00 - 00:05.04] a bebe konti dubay.
 ```
 
 ## C0659fAMdDf
@@ -3669,7 +2124,7 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C0659fAMdDf_2.m4a | lang=en p=0.36 | dur=16.5s
+# C0659fAMdDf_2.m4a | lang=uz p=1.00 | dur=16.5s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 ```
 
@@ -3693,14 +2148,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# C0b5jlaM06y_1.m4a | lang=en p=0.96 | dur=7.5s
-[00:00.00 - 00:07.00] Monday, Tuesday, Wednesday, Thursday, Friday.
+# C0b5jlaM06y_1.m4a | lang=uz p=1.00 | dur=7.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:07.47] monday, tushuzday, wensday, thursday, friday.
 
-# C0b5jlaM06y_2.m4a | lang=az p=0.24 | dur=23.4s
-[00:00.72 - 00:02.72] Ha, manzaran xarəli.
-[00:02.72 - 00:09.48] Şunu çəxəli, oldum nöç vədədi orku.
-[00:09.48 - 00:15.96] Şiir adıq yaşıbətə.
-[00:15.96 - 00:20.70] Şiir başıqətə.
+# C0b5jlaM06y_2.m4a | lang=uz p=1.00 | dur=23.4s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.72 - 00:20.75] ha, manzarani qaranglar. shundoq chaqalaylik-da. oldimga uchyapti devor-ku! xiyoli quyosh bo'lishi... o'sha boshqacha.
 ```
 
 ## CxqT0FuMahi
@@ -3722,9 +2174,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CxqT0FuMahi.m4a | lang=hy p=0.20 | dur=64.7s
-[00:00.00 - 00:09.48] Հազիզլաստանամալեղիկում շասիբրենդը կրուշբոյությմ եմ մի ակուս եմ ինարկոմ եմ մի դտեկորը ույմ մոմ հայվ խոյությին ։
-[00:09.48 - 00:43.24] Գսն հանիս բայս Ա�吸 դն որ մանումբսածն է, Բջոսն այս գյում ստեփանիրը։
+# CxqT0FuMahi.m4a | lang=uz p=1.00 | dur=64.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:54.74] azizlar, assalomu alaykum. shaxsiy brendni qurish bo'yicha yoki seminar qilyapmiz-da, atmosferani bitta ko'rib o'zinglar baho berib qo'yishinglar deb mumkin. meni maqsadim 32 yoshimdan keyin pensiyaga chiqdi. bizlarni yaxshi inson bo'lishimiz, kuchli inson bu ishimiz, zo'r qanaqadir muvaffaqiyatlarga erishishimizni xohlashadi. faqat degan moment bor ulardan kuchlikroq bo'lib ketishimizini xohlashmaydi.
+[00:54.74 - 00:54.90] o‘zbekistonda uchun to‘g‘rimi?
 ```
 
 ## Cv7mzKFMk3I
@@ -3747,13 +2199,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Cv7mzKFMk3I_2.m4a | lang=en p=0.36 | dur=13.4s
+# Cv7mzKFMk3I_2.m4a | lang=uz p=1.00 | dur=13.4s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# Cv7mzKFMk3I_5.m4a | lang=fa p=0.50 | dur=28.1s
-[00:00.72 - 00:04.44] کیو بولت کارلی تبرگلی مزخدا قوات برسن
-[00:04.44 - 00:07.60] پایزو برکلی بستن اولی جوالی
-[00:07.60 - 00:11.28] خانه سوزند خانند کرنی سرن شوخدن اونب چل
+# Cv7mzKFMk3I_5.m4a | lang=uz p=1.00 | dur=28.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.72 - 00:11.31] yo bolalar qarli tabriklaymiz, xudo quvvat bersin. fayzu barakali boston ovalli jovalli g‘ani sozanda xonanda karnaysurni shohidan o‘ynab chal.
 ```
 
 ## Cvur-ewgIYt
@@ -3780,26 +2230,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Cvur-ewgIYt.m4a | lang=fa p=0.29 | dur=59.4s
-[00:00.00 - 00:03.92] شخصی برایمت روزاتش بویچه این برایمت شاشم بی کمیلن باشلی گا نم بلسنم
-[00:03.92 - 00:07.16] کب چلی بلده بو میجو نگیش محمد بوللد
-[00:07.16 - 00:09.80] اوکی بویچه حنگر سقد درالیس
-[00:09.80 - 00:13.52] شخصی برایمت باشلی رواتکن برایمت بولد
-[00:13.52 - 00:16.52] میتی زور بولی شکیره چونکه اینوان سو شاورتیمس
-[00:16.52 - 00:18.72] میتی زور بولیو که یه جلالی گی سبابلی
-[00:18.72 - 00:21.36] بزان شخصی برایمتیمس حاضرگه دراجگه چکتن
-[00:21.36 - 00:26.00] لیکن بنا توصیق لما چونکه حربیت دی کارخانه اگه سه نمه خزمت کورساتیش
-[00:26.00 - 00:29.36] یوکی اشلاب چکرشتن قرین نظر اون مخصولت که بغلن وقت ده
-[00:29.36 - 00:36.92] چونکه اچتماعی ترموخته ایف لالاسمه تیسلاله و ناسمه خممسه اونه اگه سه شخصی برندگه اصوصدنگرلی گی سبغلی
-[00:36.92 - 00:39.76] خم میلگه شخصی برندگی لانه، کوترشی لانه
-[00:39.76 - 00:44.56] اینم اجتماعیت هر مختر بیمان مخصولات کمیت ایجشلیگنه بلشلیگه زرلد بلما.
-[00:44.56 - 00:45.56] عالت.
-[00:45.56 - 00:48.72] اگر مخصولات ایجیسن عودم دی اشکولری گنبسی
-[00:48.72 - 00:51.32] اشه مخصولات ساتو لیگو لده برمجی کفید.
-[00:51.32 - 00:51.92] عالت بند ده.
-[00:51.92 - 00:56.44] شرسی بریند ده رول دارتش خوکلی گرین و بنه اناکن شویلی گرین بسیده.
-[00:56.44 - 00:57.76] او بنه بوشتن اخسی خناص.
-[00:57.76 - 00:58.56] سلام.
+# Cvur-ewgIYt.m4a | lang=uz p=1.00 | dur=59.4s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] shaxsiy brendni rivojlantirish bo'yicha eng birinchi ishimni kim bilan boshlaganimni bilasizlarmi? ko'pchilik biladi, bu videolikga ish muhammad bo'ladilar. aka, bu bo'ynicha qanaqa maslahat bera olasiz? ha, shaxsi brendda boshlanayotganimdan birincha bo'lib niyatingiz zo'ri bo'lishi kerak. chunki aynan shu shogirdimiz niyati zo'r bo'lab kelganligi sababli bizlarni shaxsa brendimiz hozirgi darajaga chiqqan. lekin buni tavsiya qilaman, chunka har bitta korxona egasi nima xizmat ko'rsatish yoki ishlab chiqarishidan qat'iy nazar u mahsulotga bog
+[00:30.00 - 00:59.41] ijtimoiy tarmoqdagi eplar olasizmi, testlari olasmi? hammasi uni egasi shaxsiy brendiga asoslanganligi sababli hamma yiliga shaxsi brendinglarni ko'tarishinglarnimi va ijtimoy tarmoxda nima mahsulot kimga tegishligini bilishligi zarur deb bilaman. albatta. agar mahsullatni egasi navodanida yaxshi qo'yiladigan bo'lsak, o'sha mahsumot sotib oladiganlar birmuncha ko'payadi-a? albatto. shaxsan brendni rivojlantirishni xohlab yurgan va buni qanaqa qilib ish o'ylab yurgansanglar, obuna bo'lish narsa yaqinamiz. salom.
 ```
 
 ## CvFVi4csqK5
@@ -3816,7 +2249,7 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CvFVi4csqK5_2.m4a | lang=en p=0.36 | dur=45.2s
+# CvFVi4csqK5_2.m4a | lang=uz p=1.00 | dur=45.2s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 ```
 
@@ -3837,33 +2270,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CsjGbKZqJyZ.m4a | lang=az p=0.58 | dur=100.7s
-[00:00.00 - 00:04.22] Yaşını yətqılışda, orzulqılışda fitxə çox mutmasın kereyəkə,
-[00:04.22 - 00:05.92] koktasını soru vuruş kereyəkə,
-[00:05.92 - 00:08.32] bəri iki qolda maqacondan beri,
-[00:08.32 - 00:12.18] o iləşəmin yətqılıq qoyunum qətqif qoyu qəhmoşləmlə vəri yaxam odamınız,
-[00:12.18 - 00:14.54] deyələyi sokata ardı dəmənt qətəli yəri oradılır,
-[00:14.54 - 00:16.30] oz qoşu odam kimi dəkinik orsutəmək.
-[00:30.00 - 00:36.48] Bu adam Qubqiliqili yakın-yarqında tanışı başlayıq, şəxbətəki bu ləli, uzaraqı yeni maşağı qəni gəlir,
-[00:36.48 - 00:40.44] fəslələlərə iki o edən bir minülmi çəngbəzi yutqıq yəni gəlir.
-[00:40.44 - 00:44.36] İyi qəptən qəbt çıxqaq oldu, minqis kesə olindir, şuna veri ordaqdır.
-[00:44.36 - 00:50.28] Oturqıq xayraq oldu, içimdə yaşı adamla harayan barə gəndir ki, çıstı vərdir.
-[00:50.28 - 00:51.96] Şəxsıq ki, bitti mən yeməz.
-[00:51.96 - 00:55.96] Manı instagram digi abonacılarım uçunam həna qadırsaq Qubayralisiyim?
-[00:55.96 - 00:57.96] Qubayrali, malbətə, nə məxəbəriyim?
-[00:57.96 - 01:06.96] Bitə poli komplekt, qiğrove kəmpi turbosu, mani turu, şö, pratisr, nişkəs, kləyit turası, qiğrove sturları,
-[01:06.96 - 01:09.96] iyi anaxız, kresloları vələndir.
-[01:09.96 - 01:12.96] O qəm adam azaxsız duvaq olışlı təriqələ nərsəbəsim, o kəm.
-[01:12.96 - 01:13.96] Qabboloşu mümkünəməs,
-[01:13.96 - 01:15.96] Abdusyi çökt keqilə, Qubayramzı,
-[01:15.96 - 01:18.96] Obun acilərimizi 50 minti ki, yetkəndə,
-[01:18.96 - 01:24.96] məşə obun acilərimizi ən üçədə bir tekişində təlləb random tarzda çört keqiləb soğuk qəbir amizi.
-[01:24.96 - 01:28.96] Zor bu əldə, texniki xızıqadə yəni adamla şəhsəkə gən profilariyə,
-[01:28.96 - 01:31.96] pəbhət səsi təşəp bu ilyə, uzu, rosa-qızu qəntində çıxara omuzu,
-[01:31.96 - 01:33.96] bu da xoruz 50 minti bu əlişibələ,
-[01:33.96 - 01:36.96] cəri onu uzun haqqat neşəmə, bəri gəli bir da odamını təlləb,
-[01:36.96 - 01:39.76] Təllət təsənə, soqa qəlamıq da xarız.
-[01:39.76 - 01:40.76] Kətdiyəməsə.
+# CsjGbKZqJyZ.m4a | lang=uz p=1.00 | dur=100.7s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] yaxshi niyat qilishdan, orzu qilichdan hech qachon qo'rqmaslik kerak ekan. katasini so'rab urish kerak ekan. bir-ikki kun oldin men qachondan beri olishni niyati qilib ko'nglimga tugib qoʻygan mashinamni bir yaqin odammiz deyarli sovgʻa tarzida menga berib yubordilar. hozir o'sha odam kimligini koʻrsataman.
+[00:30.00 - 01:00.00] bu odam ko'pchiliginglar yaqin-yaqindan tanishni boshlagan shahzodaga bo'ladilar. o'zlariga yangi mashina olgan ekanlar, festivalari ikki oydan beri minulmiy chang bosib yotgan ekin va gapdan-gab chiqib qoldi. mingiz kelsa oling deb shunaqa berib yubordilar. ochig'ini hayron qoldim i ichimda yaxshi odamlar hali ham bor ekan degan chustu! shaxsligi bitta meng emas, meni instagramdagi obunachilarim uchun ham qanaqadir sovg'a qilib bera olasizmi? qilib berolayman albatta yoki nima qilib bermang.
+[01:00.00 - 01:30.00] igrovoy kompyuter bo'lsa, monitori, o'sha protsessori, nechkasi, kleturasi, igroviy stollar i anaqasida kreslovlar bilan bitta odam. olgan odam mazza qilsin juda guvoh qilib ishlatadigan narsa bo'lsin aka? gap bo'lishi mumkin emas. abdushi cho'tka qilib qilib beramiz-da. obunachilarimiz 50 000 tagiga yetganda mana shu obunatchilarimizni ichida bitta kishini tanlab, random tarzda cho'tga qilib sovg'a qilib biramiz. zo'r bo'ldi. texnikaga qiziqadigan odamlar shart tugani profilariy podstati tashlab
+[01:30.00 - 01:40.70] o'zinglar, o'zi oson qiziq kontentlar chiqaryapmiz-da. xudo xohlasa 50 000 ta bo'lishi bilan jarayonda o'zim ham qatnashaman. birga bitta odamni tanlab, bittasini sovg'a qilamiz xudoxonasi. ketdi yo'qmasa?
 ```
 
 ## CqNparfMX3W
@@ -3880,15 +2291,14 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CqNparfMX3W_3.m4a | lang=en p=0.36 | dur=12.1s
+# CqNparfMX3W_3.m4a | lang=uz p=1.00 | dur=12.1s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# CqNparfMX3W_4.m4a | lang=en p=0.36 | dur=11.6s
+# CqNparfMX3W_4.m4a | lang=uz p=1.00 | dur=11.6s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# CqNparfMX3W_7.m4a | lang=ar p=0.51 | dur=40.9s
-[00:00.00 - 00:02.00] حبيبي كنت دبي
-[00:39.13 - 00:41.13] حبيبي كنت دبي
+# CqNparfMX3W_7.m4a | lang=uz p=1.00 | dur=40.9s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:40.86] habibiy konti dubay.
 ```
 
 ## CpaUXJQsw79
@@ -3905,11 +2315,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CpaUXJQsw79_4.m4a | lang=kk p=0.19 | dur=60.0s
-[00:00.08 - 00:05.36] Құл женің берегенің үшінұғыз дегетал ұл жеңталқың мүнді Тріж АЕТИЗ.
-[00:05.36 - 00:45.68] Күл үрмін үл Гендің бүргің ымаңсың үшінұғыз үсін.
-[00:45.68 - 00:55.18] Ағыр үм үл ымаңсың ымаңсың ымаңсың ымаңсың үморед қүлсің.
-[00:55.18 - 00:57.16] Хамыды үмайыңмыңығыңығығыз!
+# CpaUXJQsw79_4.m4a | lang=uz p=1.00 | dur=60.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.08 - 00:57.07] biz faxrlanamiz, agar davlat bir yil rivojlanaman bo'lsa ko'chat ekishsin. agar, davlat o'n yil revojlanman desa imorat qursin.
 ```
 
 ## Cj3AVlbMn3P
@@ -3930,12 +2337,11 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# Cj3AVlbMn3P_2.m4a | lang=en p=0.36 | dur=46.6s
+# Cj3AVlbMn3P_2.m4a | lang=uz p=1.00 | dur=46.6s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# Cj3AVlbMn3P_3.m4a | lang=az p=0.40 | dur=16.5s
-[00:00.66 - 00:02.66] Ya tarix yazamız
-[00:03.66 - 00:05.66] Ya ki, tarix ki, ailənamız
+# Cj3AVlbMn3P_3.m4a | lang=uz p=1.00 | dur=16.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.66 - 00:06.48] yo tarixiyozamiz, yoki tarixga aylanamiz.
 ```
 
 ## CgPP_O4Mwcy
@@ -3958,23 +2364,20 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CgPP_O4Mwcy_02.m4a | lang=mn p=0.65 | dur=15.8s
-[00:00.00 - 00:05.99] owser జింకాన నీన ర్లిన ళిలారారినాన నీ మారినీళింద నిధికీతిం నానిం కికిమాసంని సిలి మధస్ప్ మారిసంనిలూ సికికిం మాసరిలినూ స్ంనాచ
+# CgPP_O4Mwcy_02.m4a | lang=uz p=1.00 | dur=15.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:05.99] mana bu adrenalin deyiladi, boshqacha.
 
-# CgPP_O4Mwcy_04.m4a | lang=en p=0.36 | dur=10.1s
+# CgPP_O4Mwcy_04.m4a | lang=uz p=1.00 | dur=10.1s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# CgPP_O4Mwcy_06.m4a | lang=en p=0.36 | dur=7.9s
+# CgPP_O4Mwcy_06.m4a | lang=uz p=1.00 | dur=7.9s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# CgPP_O4Mwcy_08.m4a | lang=en p=0.36 | dur=4.8s
+# CgPP_O4Mwcy_08.m4a | lang=uz p=1.00 | dur=4.8s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# CgPP_O4Mwcy_10.m4a | lang=ka p=0.52 | dur=15.3s
-[00:00.00 - 00:06.00] ναsize
-[00:06.00 - 00:10.96] napa
-[00:10.96 - 00:12.78] nash
-[00:12.78 - 00:15.88] nash
+# CgPP_O4Mwcy_10.m4a | lang=uz p=1.00 | dur=15.3s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:15.29] mevas krat, seni hisobroq protoybegada yuvib shug'ulloq ham. keyingi yoqda bir aarchu ular bir-birida sasiyamovnog'ga seyreva. laynerok yaniston chasasdi lekin, mardxenon xiriganovich.
 ```
 
 ## CfboveasyjP
@@ -3995,26 +2398,18 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CfboveasyjP_4.m4a | lang=en p=0.36 | dur=7.1s
+# CfboveasyjP_4.m4a | lang=uz p=1.00 | dur=7.1s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# CfboveasyjP_5.m4a | lang=kk p=0.15 | dur=53.8s
-[00:00.00 - 00:04.00] Қаламу өлейкум хормейлі черчымелсіламы мәне хазырман
-[00:05.00 - 00:10.50] Бұдапамдақы қар адарлиліді тұуану ортасыда тұрып видеогі оымы
-[00:11.00 - 00:16.00] Мәне маше тұрар көмі, бұдты мәне бұрекүкі күндіңерің ерің жүй еше оымыз
-[00:17.00 - 00:20.00] Таш кеніде жәннті еше отыкені мүк қысықылдым
-[00:21.00 - 00:26.00] Дұстыларым, айлы азоыларым, оымы мәй еше отыкен жауым
-[00:26.00 - 00:33.00] Свет, гәз, әкен әлізетсі, бұйғымызды кет дөш, башықы башықы.
-[00:33.00 - 00:40.50] Жұм жән жән әрсаны, проз атык алдыңызды, бұген оқшын, қардыңызды кеяқын бұген оқшын, қатір бөмі қоғыңызды кән,
-[00:40.50 - 00:44.84] Мүдігі ұдамығы көмраия үшерігі асасы.
-[00:44.84 - 00:48.10] 4.000 ашқылын өнедің жауле келінгеніңіңді бүсі,
-[00:48.10 - 00:51.50] үшің иң арсаланы қадыр үйетіп қалар ке ада.
+# CfboveasyjP_5.m4a | lang=uz p=1.00 | dur=53.8s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:30.00] assalomu alaykum, xormanglar. charchamayapsizlarmi? mana hozirman. mana bunaqa qirqadirlilardan tog‘ni o‘rtasida turib videoga olaman. mana mana shu yerda turar ekanman. bu yerda mana bir-ikki kundan beri yashayapmiz. toshkentda jannatda yashaydiganimni his qildim. do‘stlarim, oila a’zolarim, umuman yotgan joyim, yashab otgan joy ham svet, gaz, kanalizatsiya...
+[00:30.00 - 00:51.79] uyimizdagi dush va boshqa-boshqi. shuncha narsani prosta tak oldimizda bo'lgani uchun, har doim bizga yaqin bo'gani uning uchum qadr bo'may qolgan ekan. mana mana bunaqa odamlar kamroq yashaydigan asosan chorvachilik bilan shug'ullaniladigan joylarga kelinganda bo'lsak xuddi shu narsalarni qadriga yetib qolar ekan odam.
 
-# CfboveasyjP_6.m4a | lang=en p=0.36 | dur=5.2s
+# CfboveasyjP_6.m4a | lang=uz p=1.00 | dur=5.2s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# CfboveasyjP_7.m4a | lang=ka p=0.26 | dur=38.5s
-[00:12.94 - 00:19.74] ԱՅՍմՍը ԱՅՍմՍը
+# CfboveasyjP_7.m4a | lang=uz p=1.00 | dur=38.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:12.94 - 00:38.49] shu niyatda nima botganini? tarmovdan buyurtma qilishlar, oka. bisdrogimni. mana bisdorgim, bizlarni bisdlogim. darsroq bilan uy emas. prinsipot aka ketsa. o'shandan beramiz.
 ```
 
 ## CdVxiS2sijM
@@ -4037,8 +2432,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CdVxiS2sijM_3.m4a | lang=en p=0.55 | dur=20.8s
-[00:10.90 - 00:11.90] Ha ha ha ha!
+# CdVxiS2sijM_3.m4a | lang=uz p=1.00 | dur=20.8s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:10.90 - 00:11.98] ha, ha.
 ```
 
 ## CcaiDZSsTOg
@@ -4063,11 +2458,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CcaiDZSsTOg_8.m4a | lang=fr p=0.80 | dur=20.6s
-[00:01.17 - 00:04.97] Donne-moi ton coeur baby, ton corps baby
-[00:04.97 - 00:10.47] Donne-moi ton bon vieux funk, ton rock baby, ta soul baby
-[00:10.47 - 00:15.17] Chante avec moi, je veux une femme like you
-[00:15.17 - 00:18.97] Pour m'emmener au bout du monde une femme
+# CcaiDZSsTOg_8.m4a | lang=uz p=1.00 | dur=20.6s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:01.17 - 00:18.83] yana matn ko'r, baby, tun-ko'l, baby. yana martin bo'ldi, fankton roq, baby tassu, baby! shantavak mojivir infan, like you. pul moma ne u bu dunyom jimfani?
 ```
 
 ## CakROisM3wj
@@ -4088,8 +2480,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CakROisM3wj_2.m4a | lang=en p=0.81 | dur=28.9s
-[00:00.24 - 00:08.31] Just the two of us, we tried just the two of us
+# CakROisM3wj_2.m4a | lang=uz p=1.00 | dur=28.9s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.24 - 00:01.00] just the two of us, we try, just the 2 of us.
 ```
 
 ## CZuXTYyqkFh
@@ -4114,33 +2506,9 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CZuXTYyqkFh.m4a | lang=az p=0.32 | dur=104.6s
-[00:00.00 - 00:03.78] Bugün bürə yaxıq o, həsəkərin instagramda aboneçlarım sonu 100.000 tebəquənə gələk,
-[00:03.78 - 00:05.18] ştəkəm, son qaqılı bilək.
-[00:05.18 - 00:07.12] Azır bunu adam valınar yabar ams,
-[00:07.12 - 00:10.88] və qələrdin üylənsəkəm və basmədə, və s. bu, kətti qorams.
-[00:42.19 - 00:44.07] Bu amsıda 60-70-70.
-[00:44.07 - 00:44.91] Aləkə.
-[00:44.91 - 00:47.11] Rullı qanqə adı, gəzeli ki də imşam?
-[00:47.11 - 00:49.43] Yə, gəzeli.
-[00:49.43 - 00:51.95] Teçli xatırcəm yə, ışıqlıb.
-[00:51.95 - 00:54.11] Aqər masiniyi teqilə şamolə tutusun.
-[00:54.11 - 00:57.33] Yaxşır ikuyunlə gəminlə yaşıqdı. Bu da xalısı.
-[00:57.33 - 00:59.33] Abba səkəm şu qəba maşdələ.
-[00:59.33 - 01:01.33] Abba səkəm.
-[01:01.33 - 01:02.33] Hədur.
-[01:02.33 - 01:03.33] Abba.
-[01:03.33 - 01:05.33] Siz doğruyuzda yürümünüz deyənəştən maşdələ.
-[01:05.33 - 01:06.33] Həyəmək.
-[01:06.33 - 01:15.68] Yəkəsiniz ki, edən şamalı tutursunuz, nələ məxsləri xədə xəsbəsəməməm.
-[01:15.68 - 01:16.68] Allah, hədək.
-[01:16.68 - 01:20.36] sək queen
-[01:20.36 - 01:24.02] diyer
-[01:24.02 - 01:30.04] çuela
-[01:30.04 - 01:33.38] ah
-[01:33.38 - 01:34.58] bu
-[01:34.58 - 01:35.60] empty
-[01:35.60 - 01:37.60] buq onlara gallons
+# CZuXTYyqkFh.m4a | lang=uz p=1.00 | dur=104.6s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:58.19] bugun bir yaqin akam instagram-dobunachilarim soni 100 mingta bo'lganiga, hech qachon sovg'a qiluvdilar. hozir buni adam ollari yuboramiz. nima qilarding? uylasang bo'masmidi? deb asalar bo'ldi. ketdi ko'ramiz. xo'sh! boshidan sotkansan desam yo'q desam. assalomu alaykum. rullar qanaqa edi? gazelikdan imshom? gazeli haqiqiy endi tinchli xotirjam yo'g'i bo'lsin ish qilib olgan mashinaga tegilash ham ola tutib tursin. yaxshilik ikki yilligi mingga chiqadi, xudo xohlasa. abbosga ham
+[00:58.19 - 01:39.12] shunaqa mashinalar. xatroq qildingiz? ha, to'g'rimi? rahmat. sizni o'ringizda yuribmiz-da mana shuna qilib mashinani haydab mazza qildim. bu yerga kelgan shamolini tutibsizmi bilan ham yaxshilarni haydayapsizmi desam-u? alloh aytayaptimi? yo'q bo'ldi. nima gap?! yo'qumaysizlar ekan... uzlarni taomiga borib endi bermaysan-da!
 ```
 
 ## CSw0mlDMlJC
@@ -4163,7 +2531,7 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CSw0mlDMlJC_2.m4a | lang=en p=0.36 | dur=60.0s
+# CSw0mlDMlJC_2.m4a | lang=uz p=1.00 | dur=60.0s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 ```
 
@@ -4183,11 +2551,8 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CQEMOwMlIPj_05.m4a | lang=el p=0.43 | dur=15.5s
-[00:01.17 - 00:03.17] Έρταλα μπήσκη της σλασιάχου όλα.
-[00:03.17 - 00:07.18] Μόσα χωρό τι...
-[00:08.18 - 00:09.18] Δέτο...
-[00:10.18 - 00:11.18] Του μισά μά...
+# CQEMOwMlIPj_05.m4a | lang=uz p=1.00 | dur=15.5s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:01.17 - 00:15.50] ertalab beshgacha ishlashdi ahvoli. bozorda uxlayapti-yu. zad, turmaysanmi?
 ```
 
 ## CNkGJFRJjrU
@@ -4206,19 +2571,17 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CNkGJFRJjrU_2.m4a | lang=az p=0.45 | dur=15.2s
-[00:00.78 - 00:05.70] Asıl amur, yəni xarın elə, lazır mənə bizi videonu qədülə, əncəmən getə olən bizi.
-[00:05.70 - 00:12.08] Bu da xalası saat 10 vərdə, əncəmən dəvrət universitetədə biləmiz, həm yüklətə oçlarımız həni.
-[00:12.08 - 00:14.50] İnşallah, o şətəp kutuq aləmiz. Sağolun var elə.
+# CNkGJFRJjrU_2.m4a | lang=uz p=1.00 | dur=15.2s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.78 - 00:15.22] assalomu alaykum, xormanglar. lozim mana bizni videonaga bilan anjom ketyapmiz-da. xudo xohlasa soat 11 da andijon davlat universitetida bo'lamiz ham yurtdoshlarimizni inshaalloh o'sha deb kutib qolamiz. sog' bo'linglar.
 
-# CNkGJFRJjrU_3.m4a | lang=en p=0.36 | dur=14.5s
+# CNkGJFRJjrU_3.m4a | lang=uz p=1.00 | dur=14.5s | model=yuldashev222/whisper-small-uz-v1-ct2
 (no speech detected)
 
-# CNkGJFRJjrU_4.m4a | lang=tr p=0.29 | dur=32.7s
-(no speech detected)
+# CNkGJFRJjrU_4.m4a | lang=uz p=1.00 | dur=32.7s | model=yuldashev222/whisper-small-uz-v1-ct2 | (low quality)
+[00:00.21 - 00:32.68] xoʻp, toʻgʻri.
 
-# CNkGJFRJjrU_5.m4a | lang=nn p=0.26 | dur=8.1s
-(no speech detected)
+# CNkGJFRJjrU_5.m4a | lang=uz p=1.00 | dur=8.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.11 - 00:08.12] bu yerda mana shartlaringiz berildi.
 ```
 
 ## CIcpVNXpzep
@@ -4235,17 +2598,12 @@ Video posts found: 114 · transcribed: 114 · generated 2026-12-13
 **Transcript:**
 
 ```
-# CIcpVNXpzep_2.m4a | lang=fa p=0.59 | dur=16.0s
-[00:00.00 - 00:04.96] این چکنه خزیگه بین اخرای سیلین خرم بیرامی بیرامی بیزاتی
-[00:04.96 - 00:08.34] چکه شهر نوربرم اوش ماشتنه مخلومه اتابیت
-[00:08.34 - 00:13.00] تس بود که اخو روز خوروه تیلیفه خورته اگه بات بزکی دنمزشتنه
-[00:13.00 - 00:14.84] بخد بیرامی بیزاتی
-[00:14.84 - 00:15.84] سفره امشنیر بلدر
+# CIcpVNXpzep_2.m4a | lang=uz p=1.00 | dur=16.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:16.02] hech qanaqasiga men nima qilib bersanglar ham, faqat bera olmaymiz, faxat bura olmaymiza. chunki shahar 01 uje mana shu yerda nima xil olyapman? bittasi bugun axirroq so'ralibdi telefon bo'lib yuborsa agar bizga ketamiz ishlamadi. faqatsa, bera olmaymiza kerak. saqlanishni berdilar.
 
-# CIcpVNXpzep_3.m4a | lang=fa p=0.77 | dur=15.1s
-[00:00.00 - 00:08.00] و نده بزا خازه یولگی چکتی قار وشی و ما یا قاته خم و جا قار خازه ناروزی نگه نگه از تا به
-[00:08.00 - 00:14.20] شاوال بلن بله یا قاته خماروزی همه
+# CIcpVNXpzep_3.m4a | lang=uz p=1.00 | dur=15.1s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:15.11] mana biz hozir yo‘lga chiqdik, qor vapshe yomon yog‘yapti. hamma joy qor, hozirdan o‘zilgan ko‘rsataman. shavol bilan birida yog’iyapti-ku baribir o’zi.
 
-# CIcpVNXpzep_4.m4a | lang=fa p=0.36 | dur=16.0s
-[00:00.00 - 00:16.00] بنا خازر پیرمید دمس چار وابیرمید داده چیز گیاقن تتبور کارله همه از ایغلی هم بیاده بطور از بیکستان بایله خازر همه لیگیسه پیفی کنسلتن گروب فلاگی بلن یعنی بایر اقبلن راسیم چیش خرگیت داده
+# CIcpVNXpzep_4.m4a | lang=uz p=1.00 | dur=16.0s | model=yuldashev222/whisper-small-uz-v1-ct2
+[00:00.00 - 00:16.02] mana hozir piramidadamiz, chorvo piramida-da. 300 ga yaqin tadbirkorlar hammasi yig‘ilgan bu yoqdan butun o‘zbekiston bo‘ylab. hozirda hamma haligi pepe konsalting group flagi bilan, ya'ni bayrog‘u bilan rasmga tushishi harakat edi.
 ```
