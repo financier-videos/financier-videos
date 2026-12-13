@@ -1,0 +1,87 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    24.6 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 44100Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.4 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -2.7 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.4 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 9.4 Mbit/s, 22.0s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "ts crumbs. Sir, just let me into your computer. Sure, let me into your computer first. That's not how this works. Real security warnings never ask you to call a number. Wait, don't close the window! Closed, crumbs are safe. [BL\"\n}\n/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (2 tokens for 0.41 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens."
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "s a toaster. It only gets crumbs.\n 3   7.27s range=10.4 st  gap=0.24  ok  | [smug] Sir, just let me into your computer.\n 4   9.45s range=20.6 st  gap=0.36  ok  | [innocent] Sure! Let me into YOUR computer first.\n 5  12.07s range=20.9 st  gap=0.28  ok  | [confused] ...That's not how this works.\n 6  13.75s range=12.2 st  gap=0.13  ok  | [calm] Real security warnings never ask you to call a number\n 7  16.87s range= 5.2 st  gap=0.25  ok  | [panicked] Wait, don't close the window!\n 8  18.55s range=12.7 st  gap=0.29  ok  | [cheerful] Closed. Crumbs are safe.\n{\"median_f0\": 260.2, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/rocco/r34/rocco_rc34_fake_virus_popup_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "WARN",
+  "note": "FAIL  0.76  (layout 0.89, palette 0.51, tone 0.87)  vs rocco_rc32_fake_charity_text_backfires.mp4\nok  0.69  (layout 0.80, palette 0.52, tone 0.74)  vs rocco_rc33_toll_text_no_car.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "18 hard cuts (ffmpeg scene>0.22) in 22.0 s = 1.2 s/cut (need >= 11); engine planned 18"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "NOTE: rc_render 2D dialogue - footage share not applicable (drawn sets)\nrc34.json                          words  58 scenes 18 broll 18 look rc2d      line2 \"my\" end \"safe\"\nrc31.json                          words 109 scenes 31 broll 31 look rc2d      line2 \"ooh\" end \"holidays\"\nrc32.json                          words  70 scenes 24 broll 24 look rc2d      line2 \"toys\" end \"donated\"\nrc33.json                          words  17 scenes  7 broll 7 look rc2d      line2 \"which\" end \"sidewalk\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 7% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "WARN",
+  "note": "{\"luma0\": 0.65, \"motion1\": 0.148, \"title_block\": 0.67} | WARN: WARN a flat title block covers the centre of frame 1"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.316  hist 0.770  luma_jump 0.212  (22.0 s)"
+ },
+ "19_opening_sameness": {
+  "status": "WARN",
+  "note": "{\"/home/user/financier-videos/rocco_voice_test2.mp4\": 0.36, \"/home/user/financier-videos/rocco_voice_test.mp4\": 0.41, \"/home/user/financier-videos/rocco_rc32_fake_charity_text_backfires.mp4\": 0.48, \"/home/user/financier-videos/rocco_rc28_safe_account_backfires.mp4\": 0.35, \"/home/user/financier-videos/rocco_rc27_charity_giftcard_backfires.mp4\": 0.36} | WARN: opening similarity to previous videos max 0.48 - same template; change the first shot (no fixed title block, mascot in a different place/pose/size, different first picture type)"
+ },
+ "15_competitors": {
+  "status": "PASS",
+  "note": "2 fresh benchmark(s) ['Df2KuhziOWZ', 'Dgam0SoontE'] + own winner(s) [] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.20 vs our 'Level 1: Beat the Scam Boss' (83 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: rocco-3d-cast, viral-hooks, viral-youtube-shorts, rejissor; ishlatilmadi: viral-captions (tavsif shablon bor)"
+ },
+ "verdict": "PASS"
+}

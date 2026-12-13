@@ -1,0 +1,320 @@
+{
+ "speed": 1.1,
+ "id": "RC-34",
+ "title": "Fake Virus Pop-Up Called the Wrong Guy",
+ "tail": 2.0,
+ "grade": "cool",
+ "hot": [
+  "VIRUS",
+  "CALL",
+  "COMPUTER",
+  "TOASTER",
+  "WARNINGS",
+  "NUMBER",
+  "CLOSED"
+ ],
+ "lines": [
+  [
+   "S",
+   "[urgent] [fast] Virus detected! Call this number now, or lose all your files!"
+  ],
+  [
+   "R",
+   "[confused] My laptop? It's a toaster. It only gets crumbs."
+  ],
+  [
+   "S",
+   "[smug] Sir, just let me into your computer."
+  ],
+  [
+   "R",
+   "[innocent] Sure! Let me into YOUR computer first."
+  ],
+  [
+   "S",
+   "[confused] ...That's not how this works."
+  ],
+  [
+   "R",
+   "[calm] Real security warnings never ask you to call a number."
+  ],
+  [
+   "S",
+   "[panicked] Wait, don't close the window!"
+  ],
+  [
+   "R",
+   "[cheerful] Closed. Crumbs are safe."
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "Virus",
+   "name": "impact",
+   "gain": 0.3
+  },
+  {
+   "line": 1,
+   "word": "toaster",
+   "name": "boing",
+   "gain": 0.3
+  },
+  {
+   "line": 4,
+   "frac": 0.0,
+   "name": "scratch",
+   "gain": 0.3
+  },
+  {
+   "line": 5,
+   "word": "number",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 7,
+   "word": "Closed",
+   "name": "wahwah",
+   "gain": 0.35
+  }
+ ],
+ "sources": "FTC consumer advice 'How To Spot, Avoid, and Report Tech Support Scams': real security warnings and error messages from tech companies never ask you to call a phone number or click a link; don't call the number in a pop-up and never give remote access to someone who contacts you. Report at ReportFraud.ftc.gov. Dramatization: the pop-up and the caller are fictional.",
+ "benchmarks": [
+  "Df2KuhziOWZ \u2014 @tema.na.lyam 2-character scheme dialogue, 6,919 likes (knowledge_base H)",
+  "Dgam0SoontE \u2014 @reelztema character + hidden scheme (knowledge_base F)"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "insert",
+   "bg": "/home/user/financier-videos/work/rocco/r34/popup_bg.jpg",
+   "who": "r",
+   "rx": 0.74,
+   "r": "shock",
+   "circle": [
+    0.5,
+    0.505,
+    0.36
+   ],
+   "circle_at": 0.35,
+   "label": "RED FLAG"
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_kitchen.jpg",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.3,
+    "push": 0.1,
+    "fy": 0.47
+   },
+   "line": 0,
+   "from": 0.28,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 0,
+   "from": 0.55,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_van.jpg",
+   "bright": 1.1,
+   "r_peek": true,
+   "s": "sly",
+   "r": "sideeye",
+   "msg": "\"CALL NOW!\"",
+   "msg_at": 0.1
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_kitchen.jpg",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.3,
+    "push": 0.1,
+    "fy": 0.47
+   },
+   "line": 0,
+   "from": 0.78,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_kitchen.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_van.jpg",
+   "r": "smug",
+   "cam": {
+    "z": 1.15,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true,
+   "bright": 1.1,
+   "s": "panic"
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_van.jpg",
+   "bright": 1.1,
+   "r_peek": true,
+   "s": "angry",
+   "r": "sideeye"
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_kitchen.jpg",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.3,
+    "push": 0.1,
+    "fy": 0.47
+   },
+   "line": 2,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_kitchen.jpg",
+   "blur": 1,
+   "r": "sideeye"
+  },
+  {
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_van.jpg",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.15,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true,
+   "bright": 1.1,
+   "s": "angry"
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_van.jpg",
+   "bright": 1.1,
+   "r_peek": true,
+   "s": "panic",
+   "r": "sideeye"
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_kitchen.jpg",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.3,
+    "push": 0.1,
+    "fy": 0.47
+   },
+   "line": 4,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_kitchen.jpg",
+   "blur": 1,
+   "r": "happy"
+  },
+  {
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_van.jpg",
+   "r": "happy",
+   "cam": {
+    "z": 1.15,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true,
+   "bright": 1.1,
+   "s": "sly"
+  },
+  {
+   "line": 6,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_van.jpg",
+   "bright": 1.1,
+   "r_peek": true,
+   "s": "sly",
+   "r": "sideeye",
+   "msg": "\"DON'T CLOSE IT!\"",
+   "msg_at": 0.1
+  },
+  {
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_kitchen.jpg",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.3,
+    "push": 0.1,
+    "fy": 0.47
+   },
+   "line": 6,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 7,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon/penny_kitchen.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon/slick_van.jpg",
+   "r": "smug",
+   "cam": {
+    "z": 1.15,
+    "push": 0.06
+   },
+   "line": 7,
+   "from": 0.79,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true,
+   "bright": 1.1,
+   "s": "panic"
+  }
+ ]
+}
