@@ -248,3 +248,11 @@ KO'RISH: ma'lumot yo'q — vidIQ 4 kr (channel_videos 5 kr; yangilanish 21-dek),
 
 ### 2026-12-14 A (vazifa, 04:5xZ)
 KO'RISH: ma'lumot yo'q — vidIQ video_stats 5 kr (balans 4), Studio faqat chatda. Buffer: RC-33 13-dek 20:00Z sent; 4qLpgdpXTFs 48 soati 15-dek 16:00Z (o'shanda qoldi % → EP-03/06 qarori, 15-dek A). Failed 0.
+
+### 2026-12-14 ~15:00 Toshkent (chat, Studio SRM brauzerida o'qildi ~09:55Z)
+| Sana (Toshkent) | Video | Yoshi | Ko'rish | Lenta | Qoldi % | Ketdi % | Layk | Izoh |
+|---|---|---|---|---|---|---|---|---|
+| 2026-12-14 14:55 | 'Every Step Is a Drawer' (4qLpgdpXTFs) | ~18 soat | 1,268 | 25% (75% YouTube qidiruv) | 44.3 | 55.7 | — | Harakat bilan ochilish ishlayapti (EP-02b 15.9% dan 3 barobar). Qidiruvdan ko'p kelyapti → sarlavha/kalit so'z kuchli |
+| 2026-12-14 14:55 | EP-02b (suJ1JnDH-Yw) | ~42 soat | 541 | 91% | 15.9 | 84.1 | — | Harakatsiz ochilish — tasdiqlandi, takrorlanmaydi |
+| 2026-12-14 14:55 | EP-01 108 sq ft (-JxU41f9kpc) | ~2.5 kun | 1,536 | — | (49.7 avval) | — | — | Sekin o'syapti |
+XULOSA (BOSS uchun): 4qLpgdpXTFs qoldi % 44.3 ≥ 35 → EP-03 cut 16-dek va EP-06 cut 17-dek rejadagidek chiqsin (ochilishi harakatli recut bo'lsa).
