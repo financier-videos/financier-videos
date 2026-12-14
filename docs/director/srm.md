@@ -18,3 +18,6 @@ Faqat interyer: kichik xona 3D build-up (Blender). Buck/moliya HECH QACHON. Bata
 4. Tekshiruv: dup_check, `engine/empty_check.py` ≤20%, opening_check (oxirgi 5), kontakt varaq ko'z bilan → BOSS tekshiruvi.
 5. Metadata: sarlavha (kv. fut + odam + yechim) + #shorts; tavsif oxirida `#smallroommath #smallroom #roomdesign #<mavzu>`; teglar 10–14.
 6. Yuklash: Buffer (SRM Buffer'ga ulangan bo'lsa, `BUFFER_API_KEY`, `channels` bilan id ni top) — aks holda `queue/` (≤3.6 MB) + `docs/upload_queue.md` qatori, chat Studio'da rejalashtiradi. `state.md`.
+
+## AI BELGISI
+HA — Buffer'ga `--ai` bilan (Shohjahon 13-dek: "Ha deb belgila"). Oldin `--ai`siz rejalangan postlar chiqqach chat Studio'da "Ha" qo'yadi.

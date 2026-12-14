@@ -9,7 +9,7 @@ Faqat shu kanal. Batafsil: `docs/rocco.md`, `docs/visual_hook.md`, `docs/studio_
 | Hajm | kuniga 1 (BUYURTMA 19) | kuniga 1, oraliq ≥20 soat |
 
 ## FORMAT (o'zgarmas)
-Firibgar yozadi → Rocco anqovlik qiladi (kulgi) → 1 ta rasmiy himoya qadami (FTC/FBI/CFPB/AARP). ≤30 s. 0-kadr = firibgarning aniq jumlasi (oq tasma yoki ekran). Ovoz: Rocco `eYibgGvZyWzJUi8HBmQM` + dialog eleven_v3. isAiGenerated false, kategoriya 27, madeForKids false.
+Firibgar yozadi → Rocco anqovlik qiladi (kulgi) → 1 ta rasmiy himoya qadami (FTC/FBI/CFPB/AARP). ≤30 s. 0-kadr = firibgarning aniq jumlasi (oq tasma yoki ekran). Ovoz: Rocco `eYibgGvZyWzJUi8HBmQM` + dialog eleven_v3. AI belgisi HA: Buffer'ga `--ai` bilan (Shohjahon 13-dek: "Ha deb belgila" — barcha AI videolar), kategoriya 27, madeForKids false.
 
 ## HAR ISHGA TUSHISH (A 09:17 asosiy; B/C — faqat tayyor video yuklash va o'lchov)
 1. `state.md` Rocco qatori: bugun chiqqanmi? Chiqqan bo'lsa — faqat o'lchov (BOSS.md 3).
@@ -19,6 +19,9 @@ Firibgar yozadi → Rocco anqovlik qiladi (kulgi) → 1 ta rasmiy himoya qadami 
 5. Metadata: sarlavha ≤60 belgi + #shorts; tavsif: himoya qadami + manba havolasi + "Send this to someone who..." + heshteglar `#redflagrocco #scamalert #<mavzu>` (3–5); teglar 8–12.
 6. `dont_do.md` "Red Flag Rocco" + "Hamma kanallar" bo'limlari bilan solishtir → BOSS tekshiruvi → yuklash → `state.md`.
 7. C ishida: redfrocco Instagram Reel (YouTube havolasidan, `engine/ig_caption.py`, AI belgisi) — video YouTube'da ochiq bo'lsa.
+
+## MA'LUMOT (Studio, 14-dek ~10Z, chat o'qidi)
+11–12 s lik videolar yutyapti: RC-33 'Toll Scammer Texted a Guy With No Car' (0:11) 437 ko'rish ~13 soatda; 'QR Code in a Box' (0:12) 1,101. 30–43 s lik 'Backfires' seriyasi 0–151. Keyingi 3 video ≤15 s (hook → 1 burilish → punchline → himoya qadami 1 jumla). Sinov natijasini results.md ga yoz.
 
 ## HECH QACHON
 Hujum usuli/skript, real brend logotipi, aldanganni masxara, panika thumbnail, musiqa.

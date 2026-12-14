@@ -11,8 +11,8 @@ environment's network settings (done 2026-11-21).
   Certified Idiots (own Buffer account): add  --key-env BUFFER_CI_API_KEY --org auto --channel <id> --category 23 --ai
 
 Limits (Buffer free): 3 channels, 10 scheduled posts per channel at a time; the free plan appends #PoweredByBuffer
-to the caption; no custom Shorts thumbnail. YouTube category 27 = Education. Rocco is an original cartoon -> not
-"realistic altered content" -> isAiGenerated false.
+to the caption; no custom Shorts thumbnail. YouTube category 27 = Education. Owner decision 2026-12-13 ("Ha deb belgila"):
+every AI-made video on all 3 channels is declared -> always pass --ai.
 """
 import json, os, subprocess, sys, argparse
 
