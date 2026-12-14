@@ -4,8 +4,9 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 
 | kanal | topic | sarlavha | holat |
 |---|---|---|---|
+| rocco | pet_deposit | Fake Puppy Seller Wanted $300. Had to Bark Himself 🐶 | rejalashtirilgan RC-35, Buffer 6b1f75ae4e5641fbcc03e721, 15-dek 20:00Z |
 | rocco | tech_support_popup | Fake Virus Pop-Up Wanted 1 Call. Got a Toaster | rejalashtirilgan RC-34, Buffer 6b1e27aa2efac0defcf8e5dc, 14-dek 20:00Z |
-| rocco | toll_text | Toll Scammer Texted a Guy With No Car 💀 | rejalashtirilgan RC-33, Buffer 6b1d9e69466ad54a07875526, 13-dek 20:00Z |
+| rocco | toll_text | Toll Scammer Texted a Guy With No Car 💀 | chiqdi RC-33 (Buffer 6b1d9e69466ad54a07875526 sent 13-dek 20:00Z) |
 | rocco | charity | The Fake Toy Drive Text Scam Backfires | public RC-32 |
 | rocco | refund_recovery | The 'Get Your Money Back' Scam Backfires | public RC-31 |
 | rocco | federal_agent | The Fake Federal Agent Scam Backfires | public RC-30 |

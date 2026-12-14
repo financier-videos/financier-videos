@@ -245,3 +245,6 @@ KO'RISH: ma'lumot yo'q — statistika faqat Studio orqali (BUYURTMA 21), vazifad
 
 ### 2026-12-13 C (vazifa, 18:3xZ)
 KO'RISH: ma'lumot yo'q — vidIQ 4 kr (channel_videos 5 kr; yangilanish 21-dek), YouTube ommaviy sahifasi vazifa tarmog'ida yopiq, Studio faqat chatda. SRM 4qLpgdpXTFs 'Every Step Is a Drawer' 13-dek 16:00Z chiqdi (Buffer 6b1ec1df = Studio rejasining aksi, externalLink youtube.com/shorts/4qLpgdpXTFs — dublikat EMAS). 48 soatlik qoldi % — 15-dek 16:00Z dan keyin; EP-02b (suJ1JnDH-Yw) 48 soati 14-dek 16:00Z. Rocco RC-33 20:00Z da chiqadi. Buffer failed 0.
+
+### 2026-12-14 A (vazifa, 04:5xZ)
+KO'RISH: ma'lumot yo'q — vidIQ video_stats 5 kr (balans 4), Studio faqat chatda. Buffer: RC-33 13-dek 20:00Z sent; 4qLpgdpXTFs 48 soati 15-dek 16:00Z (o'shanda qoldi % → EP-03/06 qarori, 15-dek A). Failed 0.
