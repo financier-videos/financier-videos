@@ -1,0 +1,87 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    16.7 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.2 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -3.1 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.2 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 8.9 Mbit/s, 15.7s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "\"woof woof\"\n ],\n \"extra\": [\n  \"wuff wuff\"\n ],\n \"heard\": \"Cute puppy! Just send $300 for shipping first! Video call first. I want to hear him bark. He's shy, and my camera's broken. Then you bark. Wuff, wuff, that puppy smokes!\"\n}\n/project/sherpa-onnx/csrc/offline-whisper-greedy-search-decoder.cc:Decode:307 Warning: the decode stopped at the token limit (14 tokens for 2.47 s of audio, max_tokens_per_second=6, max_context_tokens=224) rather than at an end-of-text token. The text may be truncated. Set the per-stream options 'max_tokens_per_second' and/or 'max_context_tokens' to allow more tokens."
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "1   0.00s range= 6.5 st  gap=0.22  ok  | [sweet] [fast] Cute puppy! Just send three hundred dollars f\n 2   3.35s range=12.4 st  gap=0.38  ok  | [curious] Video call first. I want to hear him bark.\n 3   5.96s range=10.8 st  gap=0.3  ok  | [nervous] ...He's shy. And my camera's broken.\n 4   8.51s range=20.6 st  gap=0.33  ok  | [deadpan] Then you bark.\n 5  10.00s range=14.1 st  gap=0.02  ok  | [flatly] [loud] Woof. Woof.\n 6  12.07s range=18.8 st  gap=0.16  ok  | [deadpan] That puppy smokes.\n{\"median_f0\": 243.9, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/rocco/r35/rocco_rc35_puppy_shipping_fee_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "SKIP",
+  "note": "no --prev videos given (pass the last 4 videos of this channel)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "9 hard cuts (ffmpeg scene>0.22) in 15.7 s = 1.7 s/cut (need >= 7); engine planned 11"
+ },
+ "12_script": {
+  "status": "SKIP",
+  "note": "no --prev-specs (pass the last 4 specs of this channel)"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 6% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.57, \"motion1\": 0.108, \"title_block\": 0.3} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "SMOOTH  seam 0.109  hist 0.185  luma_jump 0.009  (15.7 s)"
+ },
+ "19_opening_sameness": {
+  "status": "PASS",
+  "note": "{\"/home/user/financier-videos/rocco_voice_test2.mp4\": 0.33, \"/home/user/financier-videos/rocco_voice_test.mp4\": 0.38, \"/home/user/financier-videos/rocco_rc32_fake_charity_text_backfires.mp4\": 0.35, \"/home/user/financier-videos/rocco_rc28_safe_account_backfires.mp4\": 0.32, \"/home/user/financier-videos/rocco_rc27_charity_giftcard_backfires.mp4\": 0.34} | PASS: opening similarity to previous videos max 0.38"
+ },
+ "15_competitors": {
+  "status": "PASS",
+  "note": "2 fresh benchmark(s) ['Df2KuhziOWZ', 'Dgam0SoontE'] + own winner(s) [] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.20 vs our 'How a Fake '50% Off' Tag Is Made' (83 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: rocco-3d-cast, viral-hooks, viral-youtube-shorts, viral-captions-and-ctas; ishlatilmadi: musiqa (format qoidasi)"
+ },
+ "verdict": "PASS"
+}

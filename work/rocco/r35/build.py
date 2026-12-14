@@ -6,7 +6,7 @@ lines=[
  ["R","[curious] Video call first. I want to hear him bark."],
  ["S","[nervous] ...He's shy. And my camera's broken."],
  ["R","[deadpan] Then you bark."],
- ["S","[reluctant] [quietly] ...Woof."],
+ ["S","[flatly] [loud] Woof. Woof."],
  ["R","[deadpan] That puppy smokes."]]
 S=lambda **k:k
 shots=[

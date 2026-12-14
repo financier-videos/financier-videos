@@ -1,7 +1,7 @@
 {
  "speed": 1.1,
  "id": "RC-35",
- "title": "Puppy Scammer Had to Bark Himself",
+ "title": "Fake Puppy Seller Wanted $300. Had to Bark Himself",
  "tail": 2.0,
  "pause_before": {
   "4": 0.4,
@@ -34,7 +34,7 @@
   ],
   [
    "S",
-   "[reluctant] [quietly] ...Woof."
+   "[flatly] [loud] Woof. Woof."
   ],
   [
    "R",
@@ -63,7 +63,8 @@
  ],
  "sources": "FTC consumer alert 'Get a dog or cat \u2014 not a scam' (Nov 2021): don't pay up front for a pet you haven't met in person or on a live video call; scammers ask for 'shipping' or other fees by gift card, wire transfer, crypto or payment apps. Report at ReportFraud.ftc.gov. Dramatization: the seller is fictional.",
  "benchmarks": [
-  "knowledge_base F/H \u2014 character + hidden scheme step-by-step wins; RC-33 white-band meme format"
+  "Df2KuhziOWZ \u2014 @tema.na.lyam 2-character scheme dialogue, 6,919 likes (knowledge_base H)",
+  "Dgam0SoontE \u2014 @reelztema character + hidden scheme (knowledge_base F)"
  ],
  "shots": [
   {
@@ -77,6 +78,24 @@
    "r": "sideeye"
   },
   {
+   "line": 0,
+   "from": 0.33,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "blur": 1,
+   "r": "sideeye",
+   "_auto": true
+  },
+  {
+   "line": 0,
+   "from": 0.67,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "bright": 1.05,
+   "s": "sly",
+   "_auto": true
+  },
+  {
    "line": 1,
    "from": 0,
    "kind": "cu_r",
@@ -85,12 +104,30 @@
    "r": "sideeye"
   },
   {
+   "line": 1,
+   "from": 0.5,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "bright": 1.05,
+   "s": "panic",
+   "_auto": true
+  },
+  {
    "line": 2,
    "from": 0,
    "kind": "slick",
    "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
    "bright": 1.05,
    "s": "panic"
+  },
+  {
+   "line": 2,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "blur": 1,
+   "r": "smug",
+   "_auto": true
   },
   {
    "line": 3,
