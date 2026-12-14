@@ -23,3 +23,8 @@ Ovoz: finalistlar A Witty McGee `R9RZPy40Zzy1wNxrgQpj`, B Arthur `sfJopaWaOtauCD
 4. Ovoz (ElevenLabs) → render `engine/certified/render_ep.py` → ASR ≥0.95, raqamlar to'g'ri → kontakt varaq → BOSS tekshiruvi.
 5. Metadata (HESHTEG QOIDASI): sarlavha + #shorts; tavsif oxirida `#certifiedidiots #funnyhistory #historyfails #<mavzu> #<davlat>`; teglar; manbalar; altered content = HA.
 6. Yuklash: Buffer `--key-env BUFFER_CI_API_KEY --org auto --channel 6b1c651d5ead0a865d9cb047 --category 23 --ai`, slot 10:00–12:00 ET. Mahkamlangan izoh: "Higher or lower than {oldingi}? Drop your score 👇" (pin hozircha yopiq). `state.md` + reyting jadvalini certified_idiots.md da yangila.
+
+## MA'LUMOT (Studio, 14-dek ~10Z, chat)
+EP-01 v3 (1:41) 2 kunda 4 ko'rish, Shorts lentasidan 0. Rocco/SRM da 11–60 s lik videolar lentaga tushyapti. EP-02 dan boshlab asosiy versiya ≤60 s (hook + 3 burilish + baho), uzun matn keyingi uzun video uchun saqlansin.
+EP-02 rasmlari: Flow bepul limiti 14-dek ~10:30Z da tugadi; tayyor kadrlar 0–7, 9, 11 (8-kadr kontent filtri, qayta yoziladi). Qolganlari limit tiklangach. Flow'dan repoga o'tkazish yo'li HALI YO'Q (tarmoq flow.google.com ni ochmaydi).
+

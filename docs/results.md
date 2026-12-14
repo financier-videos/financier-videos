@@ -256,3 +256,7 @@ KO'RISH: ma'lumot yo'q — vidIQ video_stats 5 kr (balans 4), Studio faqat chatd
 | 2026-12-14 14:55 | EP-02b (suJ1JnDH-Yw) | ~42 soat | 541 | 91% | 15.9 | 84.1 | — | Harakatsiz ochilish — tasdiqlandi, takrorlanmaydi |
 | 2026-12-14 14:55 | EP-01 108 sq ft (-JxU41f9kpc) | ~2.5 kun | 1,536 | — | (49.7 avval) | — | — | Sekin o'syapti |
 XULOSA (BOSS uchun): 4qLpgdpXTFs qoldi % 44.3 ≥ 35 → EP-03 cut 16-dek va EP-06 cut 17-dek rejadagidek chiqsin (ochilishi harakatli recut bo'lsa).
+
+### 2026-12-14 ~15:10 Toshkent (chat, Studio)
+- CI EP-01 v3 'Australia Lost a War. To Birds.' (YJBvC-ZEc-k, 1:41): 2 kunda 4 ko'rish; manba 75% kanal sahifasi, 25% to'g'ridan — Shorts lentasi 0. Lenta 1:41 lik videoni tarqatmadi → EP-02 dan ≤60 s versiya ham (yoki faqat) kerak.
+- Rocco: RC-33 'Toll Scammer Texted a Guy With No Car' (0:11) 437 ko'rish ~13 soatda; 'QR Code in a Box' (0:12) 1,101; 30–43 s lik 'Backfires' 0–151 → qisqa format yutyapti (rocco.md MA'LUMOT).
