@@ -260,3 +260,6 @@ XULOSA (BOSS uchun): 4qLpgdpXTFs qoldi % 44.3 ≥ 35 → EP-03 cut 16-dek va EP-
 ### 2026-12-14 ~15:10 Toshkent (chat, Studio)
 - CI EP-01 v3 'Australia Lost a War. To Birds.' (YJBvC-ZEc-k, 1:41): 2 kunda 4 ko'rish; manba 75% kanal sahifasi, 25% to'g'ridan — Shorts lentasi 0. Lenta 1:41 lik videoni tarqatmadi → EP-02 dan ≤60 s versiya ham (yoki faqat) kerak.
 - Rocco: RC-33 'Toll Scammer Texted a Guy With No Car' (0:11) 437 ko'rish ~13 soatda; 'QR Code in a Box' (0:12) 1,101; 30–43 s lik 'Backfires' 0–151 → qisqa format yutyapti (rocco.md MA'LUMOT).
+
+### 2026-12-14 23:18 Toshkent (vazifa C)
+- O'lchov: ma'lumot yo'q — vidIQ 4 kr (yangilanish 21-dek), youtube.com vazifa tarmog'ida yopiq (403). SRM EP-04 cut 16:00Z chiqdi (Buffer sent); 48 soati 16-dek 16:00Z. 4qLpgdpXTFs 48 soati 15-dek 16:00Z — chat Studio'da o'qisa shu yerga.
