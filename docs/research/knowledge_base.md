@@ -1,7 +1,26 @@
 # BILIM BAZASI — raqobatchi videolardagi maslahat, texnika, yangilik (har video qoldirilmasdan)
 Shohjahon 2026-12-12: "videolardagi ma'lumotlarni o'rgan, malaka oshir, yangiliklarni o'rgan va foydalan, saqlab qo'y; hech qaysi maslahat yoki video qolib ketmasin".
 Manba: docs/research/transcripts/<handle>.md (to'liq matn). Bu fayl — qisqa, amaliy xulosa. Har band: manba reel | nima | bizga qanday qo'llanadi.
-Holat: arthur_mature 7/7 ✓; asror.iskandar0v 114/114 ✓ (83 o'qiladigan, 16 ovozsiz, 15 sifatsiz); maksiam 235/235 ✓ (166 to'liq nutq, qolgani caption bo'yicha); reelztema 33/33 ✓; tony.shev.ai 139/139 ✓; tema.na.lyam 14/14 ✓; solditallornothing 155/155 ✓; gologan_ai — transkripsiya ketyapti.
+Holat: arthur_mature 7/7 ✓; asror.iskandar0v 114/114 ✓ (83 o'qiladigan, 16 ovozsiz, 15 sifatsiz); maksiam 235/235 ✓ (166 to'liq nutq, qolgani caption bo'yicha); reelztema 33/33 ✓; tony.shev.ai 139/139 ✓; tema.na.lyam 14/14 ✓; solditallornothing 155/155 ✓; gologan_ai 368/368 ✓ (548 postdan 368 tasi video). JAMI 8 profil, 1,065 post — birortasi qolmagan (2026-12-14).
+
+## 0. UMUMIY XULOSA — 8 profil, 1,065 video (2026-12-14). Avval shuni o'qi
+**8 profilda takrorlangan 10 qoida (qavs ichida dalil):**
+1. **Mavzu va 1-gap ishlab chiqarish sifatidan muhimroq.** Bir xil formatda natija 50–100 barobar farq qiladi (reelztema 60K vs 246; solditallornothing 123K vs 1.1K; gologan_ai 241K vs 4.8K).
+2. **Hook tomoshabinning o'zi haqida bo'lsin:** uning og'rig'i, xatosi, puli yoki xavfsizligi ("mijoz o'ylab ko'raman deb yo'qoldi" 123K; "internetdagi ma'lumotlaringni o'chir" 49K like; "eski telefoning qutida yotibdimi?" 26K like). Muallif o'zi haqida gapirsa yoki mavzu tor bo'lsa, flop.
+3. **2 qahramon + ziddiyat yakkaxondan yaxshi ishlaydi** (tony.shev.ai: dialog 4x; tema.na.lyam Miša/Marat 6.9K like). Yakkaxon maskot va quruq ma'lumot flop bo'ladi.
+4. **"Ayyor sxema qadamma-qadam" + oddiy qahramon + yashirin tuzoq** (tema.na.lyam, reelztema: o'g'rilar va sug'urta auksioni, konvertdagi maosh, keshbek, printer sariq nuqtalari). Bu Red Flag Rocco'ning formati.
+5. **0.7 soniya ichida harakat yoki qahramon bo'lsin.** Statik yoki bo'sh ochilish o'ldiradi (dont_do.md).
+6. **Bitta kalit so'zli izoh CTA'si izohni like'dan ham oshiradi** (maksiam РАКУРС 14.6K izoh; gologan_ai bu CTA'dan "Telegram'da"ga o'tgach izohlar ~0 ga tushgan). YouTube'da avto-DM yo'q, shuning uchun "izohga A yoki B yoz" deyiladi.
+7. **G'olib mavzuni qayta ishlash kerak, aynan nusxasini qayta joylash emas.** Yangi caption yoki burchak bilan 498 → 5.4K like. Aynan nusxasi 2–57 like va Instagram'da "takroriy kontent" belgisi.
+8. **Bitta ssenariyning 2–3 hook versiyasi Trial Reels'da sinaladi** (tony.shev.ai 50K vs 16K). Qaror faqat statistikaga qarab qabul qilinadi: retention, oxirigacha ko'rish, sovuq auditoriya. "Sehrli sozlama"larga emas.
+9. **Avval rasm, keyin video.** Har bir qahramonga yuz va kiyim tushirilgan bitta karta. Animatsiya va grafika imkon qadar kodda (Remotion, HyperFrames, FFmpeg), video generatoriga pul ketmaydi (maksiam, tony.shev.ai, solditallornothing).
+10. **Ishonchsiz raqam va mavzudan tashqari yangilik flop** ("1$ → 7,560$" 0–7 like). CI va SRM'dagi raqamlar tekshirilgan bo'lishi kerak.
+
+**Kanallarga:**
+- **Red Flag Rocco:** qoida 3+4. Slick sxemani qadamma-qadam qiladi, Penny tushadi, Rocco yashirin tuzoqni ochadi. Hook: "Agar sizga ... kelsa va siz ... desangiz". Tayyor mavzular: konvertdagi maosh, keshbek, sug'urta auksioni, shaxsiy ma'lumot sotilishi, sovuq mijozdan pul so'rash, "bepul sovg'a" ManyChat-voronkasi (F, H, I, J).
+- **Small Room Math:** Claude Blender'da maket va kamera yo'lini yig'adi, keyin bitta uzun generatsiya (maksiam E). Har sahnada bitta o'zgarish (tony G). CTA: "keyingi xona: 1 yoki 2?" (tema H).
+- **Top Certified Idiots:** qoida 1+2+10. Realizm uchun "perfect" o'rniga nuqson yozish (E). Har tarixiy shaxsga bitta karta. A-vs-B "kim ko'proq ahmoq" izoh savoli (qoida 6).
+- **Bepul vositalar ro'yxati va ularning to'liq tavsifi** B, E, G, I, J bo'limlarida. ⚠️ bilan belgilangan "bepul cheksiz token" va shunga o'xshash sxemalar ishlatilmaydi.
 
 ## A. Ssenariy va retention texnikalari
 - DOFAMIN HALQASI (arthur DgvHfqbs2uc, 132K, 3.2K izoh): 1) NIMA XAVF OSTIDA — qahramon + yo'qotadigan narsa + vaqt bosimi (tomoshabinga shaxsan tegishli bo'lsin); 2) ASOSIY SAVOL — savol o'zi tug'iladigan darajada tafsilot ber; 3) BURILISH — tomoshabin A javobni kutadi, B ni ko'rsat (kontrast); 4) YANGI ILMOQ — darhol keyingi savol. Kuchli ssenariyda halqalar ketma-ket. → CI: "Imagine you are..." + nima yo'qotadi + muddat; burilish = ahmoqona qaror; har 15–20 s yangi halqa. Rocco: qurbon nimani yo'qotadi + firibgar burilishi. SRM: xona muammosi + vaqt/pul bosimi + kutilmagan yechim.
@@ -595,3 +614,546 @@ Komment ko'pligining sababi kontent emas, **kalit so'zli CTA va avto-DM**: komme
 - **Sinov reels va versiyalar** (DgCSGUqoFOH, Df-eVU7BYjR). Har bir Shorts uchun Instagram'ga Trial Reels orqali 2–3 xil hook versiyasini chiqarib, eng yaxshisini asosiy feedga; lekin aynan bir xil faylni qayta yuklamaslik (tarmoqda takroriy postlar L2–3 ga tushdi, IG nusxa filtri — DgZohHmo-mz).
 - **Yuklash amaliyoti (faqat zararsizlari)**: Instagram'da "eng yuqori sifatda yuklash" ON, alt-matn va tavsifda 3–5 kalit so'z (masalan "scam", "small bedroom layout"), kechiktirilgan e'lon (DfT8EWXOFpq, Dfwl78Bxh5-). Vaqt/kesh/"prof. panel" miflariga vaqt sarflamaymiz — retentionni tekshiramiz (Dgs6_3GzzRB).
 - **CTA: "kodli so'z" fermasini ko'chirmaymiz.** "Завод" modeli (DfhCeCvusyw) — lid-magnit va Telegram-trafik fermasi; bizning kanallar uchun izohga savol (Rocco: "Siz qaysi qizil bayroqni ko'rdingiz?"; TCI: "Siz bo'lganingizda nima qilardingiz?") yetarli, engagement-bait jazosiz. Bepul vositalar ro'yxatlari (DfIrKXpOvnw, DfIq4zEuK0o) bizga ichki foydali: Fish Audio/Openverse/Cap — faqat bepul tarif cheklovlarini tekshirib.
+
+## J. @gologan_ai (ruscha, AI vositalari) — 368 video (1-qism: 229)
+
+**Format.** Qism davri: 2026-07-28 — 2026-12-11. Muallif yuzi kadrda gapiradi (talking head, ba'zan ekran yozuvi). Rus tilida, 25–45 soniya, tez sanab o'tiladigan ro'yxat: "5 skill / 4 komanda / 3 fishka". Hook ko'pincha "Что будет, если попросить ChatGPT…", "Ты знал, что…", "Кто-то только что выложил…", "Забудь про X". Rivojlanish ikki davrga bo'linadi. **1-davr (iyul–sentyabr):** CTA "kommentga X so'zini yoz, promptni yuboraman" (ManyChat-ga o'xshash avto-javob). Bu davrda kommentlar juda ko'p: DbxLHNzt4i6 — 6463 C, DcjRRdWt0vs — 432 C (like-dan 2,5 baravar ko'p). **2-davr (oktyabr–dekabr):** CTA "в моём ТГ" (Telegram-ga haydash). Bu davrda kommentlar deyarli nolga tushadi, odatiy like 10–70 bo'ladi. Mavzular ham o'zgaradi: ommaviy ChatGPT lifehack o'rnini Claude Code skill/plaginlari egallaydi.
+
+**Like bo'yicha top-8 (1-qism):**
+1. DbxLHNzt4i6 — 44 932 L / 6 463 C — ChatGPT bilan shajara tuzib, noma'lum qarindoshlarni topish (4 prompt + agent rejimi).
+2. DdjIREax_1F — 17 519 L / 182 C — "ChatGPT-dan internetdagi barcha ma'lumotlarimni o'chirishni so'rasang nima bo'ladi" (re-upload).
+3. DdwLDr_gDLp — 11 014 L / 208 C — "2,5 mln kishi ChatGPT-ni o'chirdi": har vazifaga o'z AI (Claude, Kimi Slides, Perplexity, NotebookLM).
+4. DbgRrnztaR3 — 9 131 L / 828 C — ma'lumotlarni o'chirish (birinchi versiya, "нейра" CTA bilan).
+5. DeOkFOUM865 — 3 900 L / 60 C — Claude-ni 1 soatda o'rganish (konnektor, Project, 2 fayl, Gmail testi).
+6. Ddx7tt6g8Kb — 3 646 L / 24 C — talabalar uchun ChatGPT "maxfiy kodlari" (qo'lyozma konspekt, sxema, kartochka).
+7. DfM7wEHNj_R — 3 352 L / 82 C — Claude Code bilan AI video montaj tizimi (papka, Remotion, HyperFrames, brendbuk).
+8. DgRzkELxYhV — 2 767 L / 53 C — Omnibridge: Claude-ni 28 dasturga ulash (Revit, AutoCAD, Blender…).
+(Keyingilar: DcMEpUbtYX9 2 764 L shajara; DfXa0-LRaVZ 1 611 L ChatGPT watermark; DfWk8iBxFhY 1 491 L PDF o'rniga MarkItDown; DeewQwrAtZH 1 446 L Everything Claude Code; De1-rEaRLmF 1 355 L 5 bepul plagin; DeEnI7vABtI 1 164 L foto uchun 20 komanda.)
+
+**Komment bo'yicha top-8:**
+1. DbxLHNzt4i6 — 6 463 C (shajara, "чат" CTA).
+2. DbgRrnztaR3 — 828 C (ma'lumot o'chirish, "нейра").
+3. DcMEpUbtYX9 — 647 C (shajara, "Семья").
+4. DcjRRdWt0vs — 432 C / 175 L ("Lila" o'yini, o'z-o'zini tahlil prompti).
+5. DcEVmAJtboj — 415 C / 566 L (ChatGPT kaft bo'yicha fol ochadi, "ладони").
+6. DbYfYzBNVv6 — 298 C / 741 L (ChatGPT uchun 4 komanda: /meta, /truth, x10, kill critic).
+7. DdwLDr_gDLp — 208 C (vazifaga mos AI).
+8. DcbTxxUNkVO — 187 C / 334 L (Kimi Work, Claude-ning bepul xitoy analogi).
+(Keyin: DdjIREax_1F 182; DcY5zQZNcbW 166; DbuhTLaKdb7 147; DbqZq_YqWNh 121.)
+
+**Xulosa: nima ishlaydi.** Eng kuchli mavzular — ommaviy shaxsiy qiziqish va xavotir: "men haqimda internetda nima bor", "qarindoshlarim", "kaftim", "mening shaxsiyatim". Bularga ChatGPT kabi hamma biladigan vosita qo'shiladi, aniq ketma-ket promptlar va "agent o'zi brauzerda qiladi" degan wow bo'ladi. Grid ma'lumoti ham shuni tasdiqlaydi: "Gmail 3 hidden features" (Dgtvhdasjoo) ommaviy vosita va raqam birikmasi. Komment-CTA (kalit so'z) kommentni 10–100 baravar oshiradi. Bitta g'olib mavzu 2–4 marta qayta yuklanadi (shajara ×4, ma'lumot o'chirish ×2, PDF→MarkItDown ×2, montaj ×4, Founder Skill ×4).
+
+**Eng zaif videolar** (3–9 L): DgoqWYxsNf2 Claude Meetings (3), DdMa4-ggjKB psixologiya o'yini (4), Dgy0DrTNn3d /advisor (5), DgnQlB8MFqy git-koi (5), Dgxg8NNAbEd Colgate (6), Dgg8r7DsJP8 Format Finder (7), DeMgKq_gsj- UGC (7), Ddvyu7_RrVd matnsiz rasm kodlari (7), DeYRNDIqRUl fikr-monolog (8), DeyulddtaED vibe-coding tadqiqoti (9). Ularning umumiy jihatlari:
+- tor dasturchi yoki B2B mavzu (Team/Enterprise funksiyasi, GitHub qo'shimchasi);
+- "TG-da qoldirdim" CTA, ya'ni kommentga sabab yo'q;
+- vosita nomi aytilmaydi yoki ekrandagi matnga tayanadi (gapsiz "Напиши это и получи вот это");
+- AI-siz shaxsiy fikr-monologlar (odat, jasorat).
+Grid flopi (4,8K) ham xuddi shunday: tor mavzu va yuzsiz ochilish.
+
+### Maslahatlar va texnikalar (1-qism)
+
+#### 1. Claude Code: limit, token va model tejash
+- **/advisor opus**: Sonnet asosiy koder bo'ladi (kod yozadi va ishga tushiradi). Opus faqat maslahatchi, uni eng qiyin joyda chaqiradi (masalan, bir xil xato qayta-qayta qaytsa, DB arxitekturasi, muhim xat). Fayl qidiruvini Haiku kichik yordamchilari bajaradi. Muallif sarf kamida 2 baravar kamayadi deydi. Qanday ishlatiladi: Claude Code-da `/advisor`, keyin Opus-ni tanlash. — Dgy0DrTNn3d, DfOocJLRW48
+- **"God mode" sxemasi**: bosh agent Opus-da, yuqori effort bilan. U Haiku agentlarini tekshiruv sikllarida boshqaradi va umumiy maqsadni ushlab turadi. Auto-compact sessiyaning 40% ida (katta vazifada 60%). Skill-lar o'zini o'zi yaxshilaydi. "Anthropic muhandislari shunday ishlaydi" ⚠️. — DgSlBRCNr8x
+- **Vazifani modelga ajratuvchi skill**: fayl qidiruvi va log o'qish Haiku 5.5 ga, fikrlash Opus-ga beriladi. "Haiku 5.5 tokeni oldingi Haiku-dan 90% arzon" ⚠️ (tekshirilmagan). — De6_Srqt4wM
+- **Modellar ierarxiyasi**: Haiku (12 yoshli o'quvchi), Sonnet (yuqori sinf o'quvchisi), Opus (talaba), Fable (fan nomzodi). Misollar: fransuz imlosini tekshirish Haiku-ga, kamera nima ekanini so'rash Sonnet-ga, chuqur tadqiqot Opus-ga, galereyadan dunyo xaritasini qurish Fable-ga. Tejash uchun effort-ni low/medium qilib qo'yish mumkin. To'rtala model bir xil konnektor va skill-larga ega, ular chat, Cowork va Code-da mavjud. — DeoNm87xdTT
+- **Uzoq sessiya "tupoylashadi"**: /compact yechim emas, chunki u muvaffaqiyatsiz yechimlarni ham xulosaga olib o'tadi. Yechim:
+  1. Claude-dan `handoff` fayl yozdirish: maqsad, qayerda to'xtaldik, qaysi fayllar, nima o'zgardi, nima ishlamadi va nega, keyingi qadam.
+  2. Boshi berk yo'llar "muvaffaqiyatsiz" deb belgilanganini tekshirish.
+  3. `/clear` yoki yangi sessiya ochib, "handoff-ni o'qi, joriy fayllarni tekshir va keyingi qadamdan davom et" deyish.
+  — DgxMZKvgY0s, Db6CEbUt_m_
+- **Kanareyka metodi** (Peter Steinberger, OpenClaw muallifi): ko'rsatmaga "har javobni ismim bilan boshla" deb yoziladi. Claude ismni yozishni to'xtatsa, kontekst to'lgan bo'ladi: kontekstni siqish yoki yangi chat ochish kerak. — DcBWtpMN3Hv
+- **Graphify**: loyihani bir marta knowledge graph-ga (fayllar va bog'lanishlar xaritasiga) aylantiradi. Keyingi sessiyalarda Claude fayllarni qayta o'qimay, xaritaga qaraydi. Muallif "70 baravar kam token, $20 tarif $100 lik ishini qiladi" deydi ⚠️. — Dfys7vPxpwO, DfIFWEXxrTT
+- **PDF-ni to'g'ridan yuklama, MarkItDown (Microsoft, bepul) ishlat**: PDF sahifasi 1,5–3 ming token yeydi (20 sahifa ≈ 60K token). MarkItDown PDF/Word/Excel/PowerPoint va hatto YouTube-ni toza Markdown-ga aylantiradi, bu 70% gacha kam token degani. MCP serveri bor: bir marta ulasang, har yuklangan fayl avtomatik konvert qilinadi. "188K yulduz" ⚠️ (soni shubhali). — DgeW5KQMGoD, DfWk8iBxFhY
+- **Claude Max $200 tarif "Ultra" deb nomlandi**: 5 soatlik limit olib tashlandi, lekin haftalik limit qoldi ⚠️ (yangilik, tekshirilmagan). — DfxIz1QxLbs
+- **Mish-mish**: "Opus 5.5 yomonlashdi". Anthropic buni inkor qiladi, 2025 yilda xato tufayli sifat tushganini o'zi tan olgan. Video "qaysi modelda ishlaysan?" degan komment-savol bilan tugaydi. — Dfw5bujx4Ba
+- **Anthropic yangi qoidalari**: Claude-ni maqsadli ravishda qiynash uchun chat ochish ban-ga olib kelishi mumkin. "Tupoy" deyish yoki so'kish taqiqlanmagan ⚠️. — De8lpDFNLNK
+
+#### 2. Claude Code plaginlari, skill-lar va repolar (dasturlash)
+- **Plaginlar to'plami** (bir necha marta takrorlanadi):
+  - OmniRoute: limit tugaganda boshqa modelga avtomatik o'tadi. "300+ model, oyiga 1,5 mlrd bepul token" ⚠️.
+  - claude-mem: sessiyalararo xotira.
+  - Headroom: uzun log va chiqishlarni siqib, token tejaydi.
+  - claude-code-setup (Anthropic rasmiy): loyihani skanerlab, qaysi hook/skill/subagent/MCP kerakligini aytadi.
+  - Task Observer: bir xil narsani 3 marta tuzatsang, undan qoida yasab skill-ni yangilaydi.
+  — DfJ3luBx95O, DfCifwuM4V_, De_8IaTtjyC
+- **Yana 5 plagin**: FreeLLM API ("600+ model, 7 mlrd bepul token" ⚠️), Strix (ilovangga xaker kabi hujum qilib teshiklarni yopadi), claude-mem, Agent Reach (LinkedIn, Instagram, X, Reddit-dan ma'lumot yig'adi), claude-code-setup. — De1-rEaRLmF
+- **Vibe-coding oldidan 4 plagin**: Ponytail (muallif testida qatorlar ~2 baravar, token ~20% kam), OmniRoute, Graphify, Addy Osmani-ning (Google) agent-skills to'plami (rejalashdan relizgacha har bosqichga skill). — DfIFWEXxrTT
+- **Ponytail**: "dangasa senior" uslubida minimal kod yozadi. Sanadan tanlash kalendari skill-siz 335 qator, skill bilan 10 qator. GitHub-da 26K yulduz. — Dgsb0F4sesB, Dgh-QHpsLUO, DgaA5FJRFgJ, Dfj9catxlT7
+- **Oyning eng tez o'sgan skill-lari**: Hallmark (24K, "AI sayt" ko'rinishidan qutqaradi), Ponytail (26K), Impeccable (28K, qiyshiq otstup va surilgan tugmalarni ushlaydi), Matt Pocock skill-lari (31K, "taxmin qilmay, muhandisdek ishlaydi"), Cloudflare security skill (43K). — DgaA5FJRFgJ
+- **Cloudflare Security Audit skill**: buyruq `security audit this codebase`. Avval ilova arxitekturasini o'rganadi, keyin alohida agentlar zaiflik qidiradi (ruxsatsiz kirish, boshqa foydalanuvchi ma'lumotini ko'rish). Har topilmani yangi agent oladi va uning vazifasi bu soxta signal ekanini isbotlash. Bir necha marta ishga tushirish kerak, chunki har prognon yangi narsa topadi. — DfPXnhutJdH, DgaA5FJRFgJ
+- **GitHub Spec Kit** (spec-driven development): `/specify` (nima qilayotganingni tavsifla), `/clarify` (agent yetishmayotganini so'raydi), `/plan` (stack tanlash), `/tasks` (tartib), `/implement`. Claude Code, Codex va 25+ agent bilan ishlaydi. — DgwYn3CNdsE
+- **grill-me skill**: kod yozishdan oldin Claude barcha kerakli savollarni beradi va har biriga o'z variant-javobini taklif qiladi. 10 daqiqalik suhbatdan keyin natija birinchi urinishda chiqadi. "155K yulduz" ⚠️. — Dc84s0MhTVw
+- **"Elephant Goldfish" (Google) plagini** ⚠️ (nomi va muallifi tekshirilmagan): "fil" agent loyihani to'liq biladi va reja tuzadi. "Oltin baliq" agentlar chatni ko'rmagan, yangi ko'z bilan rejani tanqid qiladi. Kod faqat reja tasdiqlangandan keyin yoziladi. — Df32-GxRjLM
+- **Claude ishlaydi, Codex tekshiradi**: Claude tugatgach, terminalda Codex-ni (ChatGPT obunasiga kiradi) ochib, ishni qayta tekshirtirish. Boshqa model deyarli har doim xato topadi. Sxema ishlasa, undan skill yasash. — Df_2zH_Rs75
+- **Duel skill**: shubhali javobda ChatGPT-ni chatga chaqiradi, ikki model bir-birining dalillarini yiqitadi, eng kuchli javob qoladi. O'rnatish: havolani tashlab `install skill` deyish. — De4qCGERhxY
+- **Arena skill (`/arena`)**: 100 agent bir vazifani har xil yechadi, bir-birini tanqid qiladi, zaiflari chiqib ketadi ⚠️ (100 agent narxi aytilmaydi). — DfR_uj-RQQU, DeXCXyQgpA0
+- **Claude Code "avtonom" buyruqlari**: `/ultraplan` (bulutda reja tuzadi), `/goal` (yakuniy natijani aytasan, sutkalab ishlaydi), `/agents` (vazifani fonga o'tkazadi, parallel loyiha), `/review` (boshqa agent xato qidiradi). "Anthropic yangi kodining 75% shunday yoziladi" ⚠️. — DcG-3bANvL2
+- **Everything Claude Code** (Affaan Mustafa, Anthropic hakatoni g'olibi, NY, 8 soat): 64 agent, 262 skill, 84 buyruq, GitHub/Supabase ulangan, tuzatishlaringdan o'rganadi. O'rnatish: repo havolasini Claude Code-ga tashlab, "o'rnat" deyish. "200K yulduz" ⚠️. — DeewQwrAtZH
+- **Jcode** (yakka dasturchi agenti): "Claude Code-dan 20 baravar kam RAM, Codex CLI-dan 63 baravar tez" ⚠️. Xotira o'rnatilgan, ko'p oqimli subagentlar bor. — DgP_fkdxmX2
+- **Claude Code "Mods"**: sessiyalar bir-biriga yozadi (biri rejalashtiradi, boshqasi quradi). Interfeysni qayta yasash mumkin (agentlar va "ikkinchi miya" dashboardi). Mayda so'rovlar arzon modelga yo'naltiriladi. Mod-ni so'z bilan tavsiflasang, Claude o'zi yasaydi ⚠️. — DgKdQpbRcLp, DfE8-jNR29S
+- **Claude Projects yangilanishi**: koordinator va ijrochi "thread"lar, umumiy xotira, har biriga alohida model va effort. Koordinatorga yengil model berish mumkin ⚠️. — DfMBL9ntJL0
+- **Vibe-coding o'rganishga to'sqinlik qiladi**: Anthropic tadqiqotiga ko'ra, AI bilan kod yozganlar shu kod bo'yicha testda 17% past ball olgan. AI-ga savol berib turganlar esa yaxshiroq tushungan. Yechim sifatida "vibe-wise" plagini ⚠️ (nomi noaniq): yozishdan oldin "o'zing qanday qilarding?" deb so'raydi, variantlar va o'zgarishlarni tushuntiradi. — DeyulddtaED
+- **Vibe-code ilovaning huquqiy xavflari** ⚠️ (AQSh/EI misollari, summalar muallifniki):
+  - ro'yxatda yosh so'ralmaydi (COPPA, ~$53K);
+  - Google Fonts serverdan yuklanadi (Myunxen sudi 100 € to'latgan);
+  - analitikada sessiya yozuvi yoqilgan (Kaliforniya, $5K/sessiya);
+  - xatda unsubscribe havolasi va pochta manzili yo'q (~$53K/xat);
+  - Stripe obuna tugmasi yonida yangilanish shartlari yozilmagan;
+  - DMCA agenti ro'yxatdan o'tkazilmagan ($6, aks holda $150K/rasm).
+  Maslahat: videoni Claude-ga berib, "hammasini tuzat" deyish. — De3WiIGtVZz
+- **xtool** (GitHub, 13K yulduz): iPhone ilovasini Xcode-siz yig'adi. Claude Swift-da yozadi, telefon kabel bilan ulanadi, `xtool dev` yig'adi, imzolaydi va o'rnatadi. Windows va Linux-da ishlaydi. Bepul Apple ID norasmiy servis orqali kiradi, shuning uchun zaxira Apple ID yoki Developer Program tavsiya etiladi. — DfRVvG7RN74
+- **Google Artemis** ⚠️ (nomi tekshirilmagan): kod agenti haqiqiy Android telefonni oddiy so'z bilan boshqaradi. 10K+ yulduz, Fast va Pro rejimlari, "Android benchmarkda 99%". Ilovani test akkaunt bilan tekshirishga mos. — DfpjpM3x2Gk
+- **GitHub-dagi 5 loyiha**: OpenCode (model tanlanadigan Claude Code analogi), "Nvideos" (reklamasiz YouTube analogi) ⚠️, OpenMic (mavzuni bir necha AI bilan tushuntiradi) ⚠️, Academic Research Skills (manba, iqtibos, mantiq tekshiruvi), MiniMind (o'z kichik LLM-ingni 2 soatda o'qitish). — Deew6nnAj-_
+- **GPU Unlock** ⚠️: "GeForce kartalarida AI qismi ataylab 2 baravar sekinlashtirilgan" degan da'vo. Dastur bu cheklovni olib tashlaydi, 17K yulduz, RTX 30/40-da 2 baravargacha tez. Faqat Linux-da ishlaydi, RTX 50-ni qo'llamaydi. — DgpeJUWs8SD
+- **git-koi**: GitHub profilida koi baliq yashaydi, har commit bilan o'sadi. Rangi dasturlash tillariga bog'liq, 13 hafta to'xtovsiz ishlasang suzgich chiqadi, 2 hafta commit qilmasang muzlaydi. — DgnQlB8MFqy
+
+#### 3. Claude skill-lari va konnektorlari (umumiy, kontent, dizayn)
+- **Skill qidiruvchi skill (find-skills)**: Vercel muhandisi yasagan. Katalogda ~700K skill bor, vazifangga moslarini tanlab o'rnatadi. "3 mln o'rnatish" ⚠️. O'rnatish: faylni Skills-ga yuklash. — DgNJTwMRdy-, DeWWoOsxGUD, Dfht3mYRzAQ
+- **Yangilar uchun 5 skill**: Founder Skill, Napkin (xatolarini daftarga yozib, takrorlamaydi), Ponytail, claude-mem, awesome-design-md (84 mashhur sayt, masalan Notion, dizayn qoidalari: "shu uslubda sayt yasa"). — Dgsb0F4sesB
+- **5 repo**: Humanizer (matndagi 26 AI belgisini topadi), UI UX Pro Max (192 rang palitrasi), last30days (ijtimoiy tarmoqlarda oxirgi oyda nima muhokama qilingan), Ponytail, "RIO" ⚠️ (nomi noaniq; ilova yoki saytni fayllargacha ochib tahlil qiladi). — Dgh-QHpsLUO
+- **10 GitHub fishkasi**: RIA ⚠️ (sayt tuzilishini ochadi), Ponytail, Hallmark, Impeccable, UI UX Pro Max, Diagram Design (texnik sxemalar), Humanizer, Onyx (hujjatlar bo'yicha savol-javob), last30days (trendlar). — Dfj9catxlT7
+- **Uchta asosiy skill**: frontend-design (zerikarli bo'lmagan saytlar), Playwright (brauzer qo'li), MCP Builder (Ozon yoki Wildberries kabi istalgan servisga ulagich yasaydi). — Db3JgQJtE3k
+- **"Google Skill Squad"** ⚠️ (bunday nomli rasmiy kutubxona noma'lum): skill fayllarini yuklab olib, Claude, Skills, Create skill, faylni yuklash. Bu yo'l har qanday skill fayliga ishlaydi. — DeQy3_Dgf1a
+- **AI-dizayn "neyroshlak" belgilari**: binafsha gradient, nurli tugmalar, kartochka yonidagi rangli chiziq; yangi "Claude uslubi" esa katta kursiv serif sarlavhalar va qora yoki krem fon. Davo: Emil Kowalski-ning Apple Design skill-i (WWDC ma'ruzalaridan 17 prinsip: otstup, shrift o'lchami, burchak radiusi, rang miqdori). Tayyor ishni shu skill bilan audit qilish mumkin. — Dev-H13R08W
+- **Ijodkorlar uchun 5 konnektor**: Anthropic Design ⚠️ (UX xatolari, tugma matnlari, dizayn-tizim), Adobe (paket retush, platformaga moslash), Canva (shablonlarni to'ldirish), Figma (maketdan kod), 106 ta SMM skill (hook, caption, analitika). — Dgg_8-WM5d1
+- **5 kuchli konnektor**: Perplexity (chuqur tadqiqot), Firecrawl (saytni nusxalash, brend uslubini ajratish, raqobatchilar), PostHog (mijoz qayerda yo'qolishini ko'rsatadi), Playwright (brauzer, forma to'ldirish), Composio (barcha ilovalar bitta ulanishda). — DfBujGtM-py
+- **Claude Apps**: chatda yasalgan narsani desktop ilova qilib o'rnatish (o'ng tugma, keyin "ilova sifatida o'rnatish"). O'z ikonkasi, bildirishnomalari va hotkey-lari bo'ladi, Mac va Windows-da ishlaydi. Misol: barcha oynalar ustida turadigan telesufler. — DguSBIws4U0
+- **Claude Meetings** ⚠️ (beta, faqat Team/Enterprise): qo'ng'iroqqa kiradi, muddatli reja tuzadi, chatdagi savollarga javob beradi, transkript va vazifalar ro'yxatini beradi. — DgoqWYxsNf2
+- **Claude Code sizga qo'ng'iroq qiladi**: AI telefoniya servisidan raqam va API kalit olinadi, promptga kalit va mobil raqam yoziladi. Sinov qo'ng'irog'idan keyin Claude o'ziga skill yasaydi. Masalan, har kuni 9:00 da pochta va chatlarni tekshirib, telefonda aytib beradi. — Dgj1klZsUed
+- **WhatsApp uchun Claude agenti**: WhatsApp Business Platform developer akkaunti bepul test raqam beradi. Claude Code-ga "mijozlarni yozib qo'yadigan WhatsApp agent yasa" deyish kifoya. Ikki qoida: faqat rozilik berganlarga yozish; mijoz 24 soatdan ortiq jim bo'lsa, faqat tasdiqlangan shablon bilan javob berish. — Df9zcMpxtdj
+- **Omnibridge** (GitHub): Claude-ni 28 dasturga ulaydi (Revit, ArchiCAD, AutoCAD, SketchUp, Blender, 3ds Max…). 4 qadam: Claude Desktop o'rnatish, Claude Code ochish, auto mode ruxsatini yoqish, o'rnatish promptini yuborish. Demo: Cayan Tower, AutoCAD-da qavat rejasi, Revit-da 75 qavat (har biri 1,2° burilgan), xaritadan atrofdagi shahar, Blender va Unreal-da render. — DgRzkELxYhV
+- **Wikipedia orqali "insoniy" matn skill-i**:
+  1. Claude yoki ChatGPT-ga Wikipedia-dagi "Signs of AI writing" sahifasidan barcha belgilarni yozdirish (uzun tire, "delve", "key", "not just X but Y", tuzilma).
+  2. "Bu sen endi hech qachon yozmaydigan narsalar ro'yxati" deyish.
+  3. `/skill-creator` bilan skill yasash, keyin `/human` buyrug'i bilan chaqirish.
+  ChatGPT-da shu qoidalar Personalization, Custom instructions bo'limiga qo'yiladi. "Detektor 0%" ⚠️. — DgPZ5xTRmsp, Dfmk--CRcPL, Dds6g9HxxFU, Dbas0e1tNnu
+- **AI matn belgilari** (o'zing tekshirish uchun): "muammo X-da emas, Y-da" (correctio), hamma narsa uchlik bo'lib keladi (trikolon: "suvsiz, ortiqchasiz, faqat natija"), "jimgina" so'zini ko'p ishlatish (purple prose). 48 ta "neyroshlak" usulini yo'qotadigan skill bor. — DfUjnMixaV6
+- **Content Principles skill**: muallif 500+ soat shorts mualliflarini tahlil qilgan. Mazmuni: intriga ushlash, aniqlik, "1-qator 2-sini sotadi". Tayyor ssenariyni ham shu skill bilan tekshirish mumkin. Muallif natijasi: 30 kunda ko'rishlar 2 baravar oshib 1,8 mln ga yetgan, +12K obunachi ⚠️. — De9U3rCN2Kk
+- **Format Finder** (Sandcastles AI plagini): nishani yozasan, Claude unda ishlaydigan formatlar matritsasini misol videolar va "nega ishlaydi" izohi bilan tuzadi. Keyin bo'shliqlarni topadi, ya'ni hali hech kim qilmayotgan formatlarni. — Dgg8r7DsJP8
+- **Instagram agent skill** (bepul, 13 yordamchi, 5K yulduz):
+  - 26 hook formulasi bo'yicha reels yozadi va hook-ni suratga olishdan oldin baholaydi;
+  - boshqalarning postlariga komment yozadi, o'z kommentlaringga javob beradi;
+  - profilni qayta yozadi, haftalik reja tuzadi;
+  - outlier topadi: muallif o'rtachasidan ancha ko'p yiqqan reels, uning hook-i va g'oyani auditoriyangga moslash.
+  — Df7gI00RHkh, DgIVF8sRLl9
+- **YouTube Agent skill** (bepul, 11 yordamchi): 21 hook formulasi bo'yicha ssenariy, nom va muqova, kesish joylari, kommentlarga javob, haftalik strategiya. Viral skill nishadagi eng ko'p ko'rilgan videolarning nomi, hook-i va strukturasini ochib, senga moslaydi. — Df9Rh8bRN_i, DfT21CVxu8H
+- **Reels chiqarishdan oldin 5 skill**: Instagram agent (hook bahosi), marketing skills (59K yulduz, 53 skill, AI iboralarini tozalaydi), Remotion rasmiy skill-lari, Remocn (825 tayyor animatsiya), Skill Creator (3 ta eng yaxshi postingni berib, "mening uslubimda skill yasa" deyish). Bonus: Post To All (15 tarmoqqa birdan joylaydi). — DgIVF8sRLl9
+- **YouTube-dan skill yasash** ("claude-video" skill, GitHub): videoni berib, "ko'r, nimani o'rgatishini tushun va skill qil" deyish. Savdo treninglari yoki Bill Gates intervyusi kabi materiallar shu tarzda metodikaga aylanadi. Caption xato (sycophancy mavzusiniki). — Df6tGueRkgC
+- **Claude video ko'ra olmaydi, faqat transkriptni o'qiydi**: bir vosita videoni yuklab oladi (yt-dlp), ikkinchisi kadrlarga bo'ladi (ffmpeg). Kadrlarni Claude-ga berilsa, imo-ishora, grafika, o'tishlar va ekrandagi matnni ko'radi. — Dc23VHRg29p
+- **Uchta sevimli Claude komandasi** (aslida prompt oxiriga qo'shiladigan kalit so'z): `/devil` (rozi bo'lmay zaif joylarni ko'rsatadi), `/investor` ("yo'q" deyishga sabab qidiradigan investor), `/premortem` (loyiha allaqachon yiqildi, nega?). — DctAPc9NiC0
+- Yana: `/tradeoffs` (yaxshi, o'rta va yomon ssenariy ehtimoli bilan), `/next move` (hozir nima qilish kerak), `/trade` (har variantda nima yutasan va nima yo'qotasan). — DcoJANutc78
+- Yana: `/blind spot`, `/risk` (xavflar va ta'sir kuchi), `/contrarian`, `/idea10` (10 g'oya), `/wild` (10 g'oya: birinchi uchtasi amaliy, oxirgi uchtasi ataylab aqldan ozgan). — DbdqzD3tY6x
+- **Claude bilan o'rganish uchun 6 prompt**: 20 soatlik ko'nikma rejasi, shpargalka, xatosiz javob bergungacha test, noldan bosqichma-bosqich, eng yaxshi resurslar, "bolaga tushuntir". — DblSNuLNpcA
+- **Claude-ni o'rgatuvchi resurslar**: 3 video-kurs (nomlari ekranda) — DeDzpi7qnIx. Claude-ni o'yin shaklida o'rgatuvchi servis (nomi aytilmagan) — DbqZq_YqWNh. 14 kunlik o'rganish kalendari (ekranda) — Dcv7sCUMak8.
+- **Kontent g'oyasi sifatidagi hazil**: "yigiting prompt, kontekst, token, compact, sub-agent… desa, uni qo'ldan chiqarma" — Db-LH3_tAud.
+
+#### 4. Claude-ni sozlash (yangilar, shaxsiy assistent, xotira)
+- **1 soat yoki 10 daqiqada sozlash**:
+  1. Desktop va mobil ilovani o'rnatish.
+  2. Chatdagi "+" yoki Customize, Connectors, Browse orqali Gmail, Google Calendar, Zoom va hujjatlarni ulash.
+  3. Projects, New project ("WorkAgent") ochib, prompt qo'shish.
+  4. Projectga 2 fayl: "o'zim haqimda" (kim, nima qiladi, qanday vazifalar) va "muloqot uslubi" (ohang, tafsilot darajasi).
+  5. Test: o'z nomingdan xat yozdirish. Gmail-da qoralama paydo bo'lsa, hammasi to'g'ri.
+  — DeOkFOUM865, Dc0_qYqASsc
+- **Professional kabi sozlash**: Claude-dan seni intervyu qilishini so'rash. U javoblardan o'ziga ko'rsatma yozadi, ularni sozlamalarga qo'yasan. Keyin konnektorlar ulanadi. Ikkinchi intervyu biznes haqida bo'ladi: xizmatlar, narxlar va mijozlar papkasi. Oxirida "haftamni yeydigan vazifani top va o'zing ol" deyish. — DgWpnUFtMtD
+- **Dam olish kunlari rejasi**:
+  1. Shanba ertalab: "menga ish, maqsad va afzalliklarim haqida 50 ta savolni bittadan ber" deb, ovozli javob berish, natijadan "about me" hujjati.
+  2. Shanba kunduzi: barcha ish fayllari bir papkada ("ikkinchi miya").
+  3. Har yo'nalishga alohida Project (fayllar, ko'rsatma, about me).
+  4. Yakshanba: konnektorlar yoki MCP, hujjatlar turgan ilovadan boshlash.
+  5. Haftalik takroriy vazifaga skill (zametkalardan prezentatsiya) va o'zing ishlatadigan bitta narsani yasash.
+  — DfurYVyRYmm, DfKi-4ANmTV
+- **Claude Code shaxsiy assistent sifatida (5 daqiqa)**:
+  1. "assistant" papkasi.
+  2. O'zing haqingda gapirib, `CLAUDE.md` yozdirish (har sessiyada birinchi o'qiladi).
+  3. Pochta, kalendar, Notion va Drive-ni ulash.
+  4. "Men haqimda bilasan va servislarimni ko'rasan: har kuni qaysi ishlarni ola olasan?" deb so'rash.
+  5. Yoqqanini routine-ga aylantirish (masalan 9:00 dagi brifing). Routine bulutda ishlaydi, noutbuk o'chiq bo'lsa ham.
+  — DeR7qPzqeCR
+- **"Eng yaxshi AI setup" 5 qadami**:
+  1. Oddiy chat emas, Claude Code yoki Codex.
+  2. "Live OS" ⚠️ xotira tizimi.
+  3. "Herder" ⚠️ (ko'p oyna va panellar, agent qotib qolsa bildirishnoma).
+  4. Ijaraga olingan serverga ko'chish, shunda noutbuk yopilsa ham agentlar ishlaydi.
+  5. Butun tizimning zaxira nusxasi, agent buzsa orqaga qaytish uchun.
+  — Dg0IMzCRfVg
+- **Obsidian universal xotira sifatida**: vault ichida har loyihaga papka, uni AI-ga ulash (Claude-da workspace orqali). AI-dan 4 fayl yaratishni so'rash: loyiha tavsifi, joriy status, progress, qabul qilingan qarorlar. Har sessiyadan keyin yangilatish. Fayllar modelga bog'liq emas, yangi model ham shu papkani o'qiydi. — Db8gIgktB2J
+- **Brand Brain Project**:
+  1. "Brand Brain" Project ochish.
+  2. Brendbuk: rang, logo, shrift yuklash yoki prompt bilan yaratish.
+  3. Brend ovozi: eski sayt va xatlardan qoidalar (qaysi so'zlar ishlatiladi, qaysilari hech qachon).
+  4. Brend DNK: mijoz, muammo, farq.
+  5. Shu Project ichida reklama, sahifa va post so'rash.
+  — DeuJmXbt63o
+- **Hayotni tartiblash (4 prompt)**: bir sahifali dashboard (kalendar, pochta, vazifalar, ertalabki svodka), moliyaviy maslahatchi (byudjet, maqsadgacha qolgan, katta to'lovlar eslatmasi), zal va ovqatlanish trenyori, ikkinchi miya (shartnomalar: "sug'urta qachon tugaydi?"). — DfG6a-BtYcE
+- **Jarvis yig'ish**:
+  - 24/7 kompyuter (Mac mini, eski noutbuk, mini-PC yoki server);
+  - agent dvigateli Hermes Agent yoki OpenClaw, miya sifatida Claude, ChatGPT, Gemini yoki lokal model;
+  - o'zing haqingda ma'lumot, xotira uchun Obsidian;
+  - markdown fayl: agent ishga tushganda nima qiladi;
+  - skill-lar, pochta, kalendar, brauzer va Notion-ga kirish;
+  - Telegram orqali yozishma, ElevenLabs orqali ovoz.
+  "Chiroyli dashboardlar shart emas." — DelOFj1KPda, DeZiqAygYlW
+- **Fikr**: kelajakda AI-lar bir-biriga tenglashadi (2000-yillardagi telefon poygasi kabi), farqni foydalanuvchi konteksti beradi va u lock-in yaratadi — Det4deKNxFQ. AI "sparring-partner" bo'lishi kerak, o'rningga qaror qabul qiluvchi emas, aks holda aql o'tmaslashadi — Dea_frWtm1l.
+
+#### 5. Uy, qurilmalar, xavfsizlik (Claude Code amaliyoti)
+- **Claude bilan uyda 10 ish**:
+  - router fotosi orqali Wi-Fi tezlashtirish ("8 baravar" ⚠️);
+  - eski iPad-dan aqlli uy paneli;
+  - televizordan reklamani olib tashlash, Kindle-dan Amazon "axlati"ni tozalash;
+  - konditsioner pultini kompyuterga ko'chirish;
+  - printer har kuni vazifalar ro'yxatini chop etadi;
+  - eski telefonli o'yinchoq dron uy qo'riqchisi bo'ladi;
+  - mehmonxona yoki ijara kvartirada yashirin kamera va treker qidirish;
+  - Mac haroratini kuzatish;
+  - obunalar o'rniga o'z servislaringni yozish.
+  — DgfRPMqsySH
+- **Wi-Fi tekshiruvi**: Claude Code-ga "routerga ulan, Wi-Fi nega sekinligini top" deyish (parol router stikerida). U tezlikni o'lchaydi, trafik yeyuvchi ilovalarni va qo'shni Wi-Fi to'qnashuvini topadi. "Barcha qurilmalarni ko'rsat va notanishlarni belgila" deyilsa, begonalarni tarmoqdan haydash mumkin. — DgCNb7ntXE_
+- **Clean Your TV** (GitHub, "45K yulduz" ⚠️): Android TV va Google TV uchun. Claude Code televizorga Wi-Fi orqali ulanadi, 25 keraksiz ilovani o'chiradi, reklamani olib tashlaydi, Apple TV-ga o'xshash toza ekran qo'yadi. 360+ modelda sinalgan, zaxira nusxadan qaytarish mumkin. — DgHbF84RcA2
+- **Twin Desk** (GitHub, bepul): bitta sichqon va klaviatura bilan bir nechta kompyuter (kursor ekran chetidan o'tadi), Windows va Mac o'rtasida clipboard, fayllarni sudrab o'tkazish. Android telefondan qo'ng'iroq qabul qilish, telefon kamerasi veb-kamera sifatida. Akkaunt va bulutsiz ishlaydi. — Dgu7tIdMHAm
+- **Apple va Google o'rniga self-hosted**: Immich (Google Photos o'rniga, fotolar o'z serveringda), Pi-hole (uy Wi-Fi-da barcha qurilmalarda, hatto TV-da reklamani bloklaydi), Nextcloud (fayl, kontakt va zametkalar uchun o'z bulut). — DgsKe7UMMcr
+- **Fotolarni tartiblash**: AI 30K+ fotoni yillar bo'yicha (2020–2026) papkalarga ajratib, tashqi diskka ko'chirgan va 150 GB joy bo'shatgan. — DgJ9ZOBx2LG
+- **Gmail tozalash (3 qidiruv)**: `unsubscribe` (barcha reklama rassilkalari, hammasini tanlab o'chirish), `older_than:1y` (bir yildan beri ochilmaganlar), `has:attachment larger:10M` (og'ir ilovalar). Oxirida korzinani bo'shatish. — Dgtvhdasjoo
+- **OpenAI matn watermark'i** ⚠️: so'z tanlovi maxfiy kalit bilan boshqariladi va iboralarni almashtirgandan keyin ham qoladi. "Har 10-so'zni almashtirsang ham 2/3 hollarda aniqlanadi". Muallif xulosasi: "o'zing qayta yoz" — Dgmu5rysG1o. Boshqa videolarda "text grain" va "Watermark Remover" skill-i orqali "0% detektor" va'da qilinadi ⚠️ — DfXa0-LRaVZ, Dfl95RUxjl_.
+
+#### 6. Biznes, savdo va marketing uchun AI
+- **Founder Skill** (11 skill):
+  - direktorlar kengashi (Hormozi, Thiel, Jobs yondashuvlari);
+  - CMO va CFO (har sotuvdan qancha qolishi);
+  - raqobatchilar mijozlari nimadan shikoyat qilishi;
+  - eng kuchlisi, xaridorlar paneli: har birining byudjeti, odati va rad sababi bor 100 virtual xaridor. Misol: video-montaj kursiga "YouTube-da bepul o'rganaman" degan rad.
+  Ogohlantirish: virtual xaridorlar tirik odamdan yumshoq, natijani eng yaxshi ssenariy deb qabul qil va real odamlarda tekshir. O'rnatish: havola va `install this skill`. — Df1ZX9kxbIf, De_avKLRbSk, DezBfdoNoFT, Dgsb0F4sesB
+- **Colgate tadqiqoti metodi** (AI-ni halol baholashga majburlash):
+  1. AI-ga tirik xaridor profilini berish (yosh, daromad).
+  2. Mahsulotni ko'rsatib, "haqiqatan olarmiding?" deb so'rash.
+  3. Shundan keyingina baho so'rash.
+  9 mingdan ortiq real odam javoblari bilan 90% mos kelgan. — Dgxg8NNAbEd
+- **MiroFish** (ochiq kod, "73K yulduz" ⚠️): turli biografiyali minglab virtual xaridorlar dunyosi. Landing, narx yoki reklamani berasan, ularning reaksiyasini olasan. — De1-N2oxZ1_
+- **Google AI javobida birinchi bo'lish (GEO)**: Claude skill-i ⚠️ (buyruq `/search` deb aytilgan) 12 agentni yuboradi. Ular Google AI biznesni qanday ko'rishini tekshiradi va saytda nima yetishmasligini topadi: sharhlar, xizmat sahifalari, mijozlar beradigan savollarga javoblar. Keyin Claude saytni o'zi tuzatadi. — DgFrv-rRgLy
+- **ChatGPT Business Hub** ⚠️ (yangi funksiya, tekshirilmagan):
+  1. Biznes nomini kiritish (ro'yxatda bo'lmasa, Create).
+  2. Get Started, jismoniy nuqta yoki onlayn do'kon tanlash.
+  3. Sayt qo'shib, domen sozlamasida tasdiqlash.
+  4. Kategoriya va batafsil tavsif.
+  5. Telefon va email.
+  Brand Insights bo'limida ChatGPT sen haqingda nima deyishi va 5 asosiy mavzu ko'rinadi. Mahsulot qo'shish mumkin. — DgMiFCwxkE6
+- **Lid agentlari**:
+  - Claude agenti: ICP-ni aytasan, u yaqin kompaniyalarni topadi, saytlarini o'rganadi, har biriga kuzatuvga asoslangan shaxsiy xat yozadi, javoblarni o'qib uchrashuv belgilaydi, jarayon jonli panelda ko'rinadi — DfqvMFKKUfb.
+  - "Harvey" ⚠️ (ochiq kod): xat sen tasdiqlamaguncha ketmaydi, voronka yuritadi, Claude obunasi orqali ishlaydi (alohida API to'lovi yo'q) — DfZ3vXstwcs.
+  - Claude ichidagi "AI agentlik": rassilka, savdo qo'ng'irog'ida maslahat beruvchi, buyurtmani KP-dan tizimgacha yurituvchi, support agentlari — DffMa3WAbJR.
+- **Kimi (Moonshot)**: Kimi Work ichida "Agent Swarm", bitta vazifada 300+ agent. Misollar:
+  - "Moskvada sayti yo'q 20 kompaniyani top va har biriga sayt yasa": 150 agent, 15 daqiqa — DeTWt8PNLkx;
+  - "40 raqobatchi narxi, kuchli va zaif tomonlari": 20 daqiqa — DcbTxxUNkVO;
+  - "50 vakansiyani tahlil qilib, ularga mos rezyume yig'": ochiq va bepul deb aytiladi ⚠️ — DcylqlSAkLZ.
+  Kimi Agentic Slides: adaptiv rejimda raqamlardan grafik yasaydi va ular o'zgarsa slaydlar avto yangilanadi; vizual rejimda uslub so'z bilan tavsiflanadi; manbalardan yangi ma'lumot qidiradi — DdzBA97giX8.
+- **ChatGPT Dot agenti** ⚠️ (yangi):
+  - Pro tarifida ($100/oy dan) va Business-da, bulutdagi kompyuter va brauzer bilan;
+  - "uchastka" beriladi, masalan "pochtamni kuzat, mijoz so'rasa javob tayyorla va yuborishdan oldin ko'rsat";
+  - ruxsat darajalarini sen belgilaysan ("so'ramay qil" yoki "avval so'ra"), har xatni Outer Review tekshiradi;
+  - parol o'zgartirish va pul o'tkazish doim senda qoladi;
+  - xotirani faqat to'liq o'chirish mumkin;
+  - OpenAI testida 16 600 tuzoq xatdan hech biri ishlamagan, lekin uzun zanjirlarda taxminan 1/5 holatda so'ralganidan ortiq ish qilgan.
+  Maslahat: bitta uchastka va qattiq qoidalar bilan boshlab, ishonchni bosqichma-bosqich berish. — DecO4KsA6vT, DemlMlxt8H8
+- **ChatGPT computer use** (ekranni ko'radi, o'z kursori bor) va "Grok Bot" ⚠️ — DeikQzZKXvs.
+- **Google'ning 5 AI vositasi**: Pomelli (sayt havolasidan brend ovozi va post g'oyalari), Stitch (UI dizayn so'zdan), Opal (kodsiz ilova yoki avtomatlashtirish), Antigravity (dasturchi IDE), Mixboard (AI moodboard, Figma va Pinterest aralashmasi) — Dd1ROucA1vK. Google-ning kodsiz agent konstruktori (Search, Maps va real vaqt ma'lumotlari bilan, nomi aytilmagan) — Db0vVDmtp1u.
+- **Venyoo** (saytdagi AI chat-bot: lid yig'adi, 14 kun bepul, keyin lid uchun to'lov), DeepSite (2 jumladan sayt), Gamma (prezentatsiya) — DdHFlAQMMJx, DdB6uNXg2BO. Matnsiz yoki "yomon, normal, a'lo" formatidagi Venyoo reklama-ro'yxatlari — Dc_JKJDAodW, DcqIqcGNXur, DctgQILMxUu, DclRWTVt1Lz, Db3QBDvN9f3, DcIMJsOKD4P, Dc6WRJZMF7R.
+- **3D tur xizmati sifatida**: Claude quruvchining tekis rejasi va bir nechta fotodan telefonda yurish mumkin bo'lgan 3D tur yasaydi (masshtabli devorlar, oynadan quyosh nuri). Studiyada bunday tur bir necha ming dollar turadi. G'oya: bitta quruvchining rejasidan tur yasab, unga yuborish. — DgrCus_CNiI
+- **Restoran AI'si**: kamera stol holatini kuzatadi (bo'sh yashil, band qizil, taymer). 5 daqiqa ichida ofitsiant kelmasa administratorga, stol tozalanmagan bo'lsa xodimlarga bildirishnoma keladi. Navbat bor bo'lsa qaysi stol birinchi bo'shashi ko'rinadi, peak soatlar bo'yicha smena rejalanadi. Mavjud CCTV yozuvi bilan ham ishlaydi. — DfzhIo0RW8F
+- **Fikr**: "AI bilan savdo bo'limini kuchaytirmoqchi edim, ba'zi jarayonlar xodimsiz yaxshiroq ishladi" — DdjhJo2Ad_k.
+- **UGC kreatorlar uchun**: AI-ga brend sayti havolasini va promptni berib, taklif strukturasini olish, keyin servisda (nomi aytilmagan) hamkorlik taklifi yoki media-kit yasash. — DeMgKq_gsj-
+
+#### 7. Video montaj va motion (Claude Code va boshqalar)
+- **Claude Code bilan AI video editor** (asosiy retsept, 4 marta):
+  1. Brauzerda emas, desktop ilovada Claude Code.
+  2. `AI-video-editor` papkasi va ichida `raw footage`, `references`, `exports`.
+  3. Yangi chat, `local` tanlab shu papkani ko'rsatish.
+  4. Vositalar: Remotion va HyperFrames (video va animatsiya), ffmpeg (kesish va yopishtirish), Whisper (subtitr), yt-dlp (namuna yuklash). Claude birinchi prompt bilan hammasini o'zi o'rnatadi.
+  5. Uslub: 3–5 namuna video havolasini berib, ulardan brendbuk yasatish, asosiy qator "ilhomlan, lekin nusxa olma".
+  6. Xomashyoni raw-ga tashlab, "brendbuk bo'yicha montaj qil" deyish. Natija: pauzalar kesilgan, subtitr va musiqa qo'shilgan, storyboard qoralama.
+  7. Tahrirni jonli montajchiga aytgandek berish ("hook-ni kattaroq qil").
+  Animatsiyani real rasm va internet manbalari bilan aralashtirsa, sifatli o'quv videolari chiqadi. — DfM7wEHNj_R, DgAo7NvxMC7, DfjRBkRxb96, DfENChNtiao
+- **Bitta jumladan animatsion video**: `Video Edit` papkasi, local, "sozlamani tekshir" (yetishmayotganini o'zi o'rnatadi), keyin mavzuni bitta jumlada berish (masalan, "nega poezdda choy qimmat"). Claude matn, ovoz, animatsiya va subtitrni yasab, natijani o'zi tekshiradi. Tahrir: "boshini yorqinroq qil". — Dfg5kPGxI1i
+- **Opus 5.5 bilan montaj uchun 3 bepul vosita**: "Brack" ⚠️ (nomi noaniq; video, logo va saytdan musiqa, matn va SFX bilan promo-rolik), HyperFrames (prezentatsiya uslubi), Remotion (YouTube montaji, bir rolikning variantlari). Asosiy fikr: misollar ko'rsat, nima xohlashingni o'zing bilmasang, natija bo'lmaydi. — DfbVHqDKxd0
+- **Claude Motion / `/motion`** ⚠️ (beta, Team/Enterprise): fayldan, masalan choraklik hisobotdan, 30 soniyalik tushuntiruvchi rolik. Video kod bilan yig'iladi: bitta raqam yoki taymingni o'zgartirsang, qolgani joyida qoladi. Natija mp4, Descript yoki Runway-da ochiladi. Generativ "soxta odamlar" yo'q. — DgDSwNxxSb1, De6L-ZHxNLL
+- **Claude-ning kunlik video sxemasi**: "Video Motion" skill-i (animatsiya va ekrandagi matn), Instagram, TikTok va YouTube-ga joylab statistikani ko'radigan SMM konnektori, nishani o'rganib haftasiga 7 rolik yasaydigan agent prompti. Har joylashdan keyin raqamlarga qarab yangi burchakdan qayta yig'adi. — DgfPFfgM41g
+- **Montajchi sifatidagi 5 skill**:
+  - Ghost Editor: eng yaxshi dubllarni tanlaydi, subtitrni yuzni yopmaydigan joyga qo'yadi, grafika va SFX qo'shadi;
+  - FFmpeg skill: 42 asbob (pauza kesish, vertikalga o'tkazish, ovozni tekislash), lokal va bepul;
+  - Higgsfield skill: mavzudan sahna, ovoz va subtitrli tushuntiruvchi video;
+  - Claude Shorts: uzun videodan kuchli lahzalarni kesib oladi;
+  - Open Montage: yoqqan reels-ning boshlanishi, tempi va montajini tahlil qilib, shu sxema bo'yicha sening mavzungda video yig'adi.
+  — DfuREALxmQS
+- **Reanimate skill** (bepul): video, ekran yozuvi yoki URL-dagi motion animatsiyani elementlar, davomiylik va easing bo'yicha bo'laklaydi va kodda qayta yig'adi. O'z versiyasini original bilan kadrma-kadr solishtiradi: 417 kadrning hammasi mos kelgan. — DgUn7qeRZDg
+- **"Reverse engineer video"** (GitHub): viral videoni sahnama-sahna ochib, montajini sening videongga ko'chiradi. — DgT8T3vgAb5
+- **SFX uchun**: Openverse API ("5M+ ovoz effekti" ⚠️), "Real SFX" ⚠️ (timeline-ni o'rganib, ovozni to'g'ri kadr va balandlikda qo'yadi), "AirShot" ⚠️ (nomi noaniq; kodda yangi ovoz generatsiya qiladi). — DfY-B1DRkrI
+- **SupoClip** (OpusClip-ning bepul ochiq kodli muqobili): uzun videodan klip kesadi. Har bo'lakka 4 savol beradi: boshi ilinadimi, oxirigacha ko'rishadimi, foydasi bormi, do'stga yuborishni xohlashadimi. Vertikalga o'tkazadi, so'zlovchining yuzini markazda ushlaydi, so'zma-so'z chiqadigan subtitr qo'shadi. — DfsGpipR0Ff
+- **LTX 2.5** ⚠️ (versiya tekshirilmagan): lokal ochiq video modeli, ovozni videoga mos generatsiya qiladi, bir nechta kadrda bir xil personaj, 4K gacha. — DfocuBpx5A4
+- **Open Higgsfield AI** (GitHub, ochiq kod): 400+ model bitta ilovada. Rasm uchun Nano Banana va Flux, video uchun Kling, Veo va Runway, lipsync, Cinema Studio (burchak va obyektiv tanlash). API kalit kerak, bu esa model uchun pullik API degani ⚠️. — DgX0ZNLxKB6
+- **Fotodagi chiziqdan dron-video**: fotoga marshrut chiziladi, model "OmniFlash" ⚠️ (sayt nomi aytilmagan) shu yo'nalish bo'yicha kamera parvozini yasaydi. — DcVnAT8R8G8
+- **Modellar reytingi** (muallifning shaxsiy fikri ⚠️): matnda eng yaxshisi Claude, eng yomoni DeepSeek (o'ylab topilgan faktlar). Rasmda eng yaxshisi Nano Banana, eng yomoni Seedream. Videoda eng yaxshisi Seedance 2, eng yomoni "HappyHorse". — DcfRHTHqUAJ
+
+#### 8. ChatGPT: shaxsiy ma'lumot, qidiruv, agent rejimi (eng viral blok)
+- **Shajara va qarindoshlar** (4 prompt, eng viral):
+  1. "To'liq shajara tuzmoqchiman. Kerakli hamma narsani so'ra: to'liq ismim, oilam qayerdan, eslagan qarindoshlarim."
+  2. "Familiyam va oilamning kelib chiqishiga asoslanib, urug'im ildizlarini va ajdodlarni qanchalik chuqur kuzatish mumkinligini ayt."
+  3. "Men haqimda bilganlaringdan foydalanib, ochiq arxivlar, bazalar, nasl-nasab va nekrologlardan ro'yxatimda yo'q qarindoshlarni qidir." Agent rejimida brauzerni o'zi ochadi.
+  4. "Topilganlar bilan to'liq vizual shajara tuz va qanday bog'langanimizni ko'rsat."
+  — DbxLHNzt4i6, DcMEpUbtYX9, DcOeoditVA2
+- **Internetdan ma'lumotlarni o'chirish** (4 prompt):
+  1. "Men haqimdagi barcha ma'lumotni top. Shaxsiy ma'lumotlarimni saqlaydigan yoki sotadigan har bir saytni va har biridan chiqib ketish havolasini ko'rsat."
+  2. "Har sayt uchun shaxsiy o'chirish so'rovini yoz."
+  3. "+", agent rejimi: "har saytga kirib so'rovni o'zing yubor."
+  4. "Har hafta qayta tekshir va o'chirilmagan joylarga so'rovni takrorla" (rejalashtirilgan vazifa).
+  — DbgRrnztaR3, DdjIREax_1F
+- **Internetdagi o'z fotolaringni topish**: selfi yuklab, "meni tarmoqda tanish mumkin bo'lgan barcha xususiyatlarimni sanab chiq" deyish. Keyin agent rejimi (Claude-da Chrome konnektori: Customize, Connectors, Browse, Google Chrome) va "asosiy teskari qidiruv vositalari bilan qidir, har bir havolani ber". So'ngra har sayt uchun o'chirish xatlarini yozdirish. — Dbsc-jRt_Ld, Dc-snfoxxnn
+- **Promokod topish**: mahsulot skrinshotini tashlab, agent rejimida "promokodlarni top, saytga kirib savatga qo'sh va ishlaguncha birma-bir sina" deyish. — DbuhTLaKdb7
+- **Eski narsalarni sotish**: narsalarni suratga olib ChatGPT-ga yuborish. "Bu nima, hozir qancha turadi, real qanchaga sotiladi" deb so'rab, keyin har biriga sarlavha, tavsif va narxli e'lon yozdirish. Agent rejimida "brauzerni och va Avito-ga fotolarim bilan joyla". Oxirida "kuniga bir marta xaridorlarga javob ber va eng yaxshi narxga savdolash" deyish. — DgEu8UWxVy7
+- **Yo'qolgan narsani topish**: shag'al ichida yo'qolgan quloqchin joyini suratga olib ChatGPT-ga berish, u qayerdaligini ko'rsatgan. — DfeWCsSxI7C
+- **Kaft bo'yicha fol** (ko'ngilochar prompt, CTA "ладони") — DcEVmAJtboj. **"Lila" o'yini**: o'z-o'zini tahlil qiladigan prompt-o'yin, javob berilmaguncha savolni qo'yib yubormaydi — DcjRRdWt0vs.
+- **"ChatGPT men haqimda nima biladi"**: "suhbatlarimizga asoslanib, men to'g'ridan-to'g'ri aytmagan 5 narsani ayt". Ikkinchi prompt men'ning 2 versiyamni beradi: hammasi hozirgidek davom etsa, va asosiy to'xtatuvchi odatdan qutulsam. — Dej9MF5NkEa
+- **ChatGPT Plus talabalarga bepul** ⚠️. Unga 1000+ servis ulash: Settings, Apps, kengaytirilgan (developer) rejimni yoqish. Keyin Composio-da bepul akkaunt ochib, ChatGPT integratsiyasi havolasini nusxalash va sozlamaga qo'yish. — DePBAYnsUHE
+- **Vazifaga mos AI**: tadqiqot uchun Perplexity (manbalar bilan), 100 sahifalik PDF uchun NotebookLM (podkastga aylantiradi), slaydlar uchun Gamma yoki Kimi Slides, "jonli" matn uchun Claude, kod uchun Cursor, bepul matn va rasm uchun Gemini. — Dgko2ljsQcH, DdwLDr_gDLp, DdtwEKpQr3C
+- **AI aysbergi va foydalanuvchi darajalari** ("darajangni yoz" komment trigger):
+  - sirt: ChatGPT, Perplexity, Claude chat;
+  - chuqurroq: Claude Cowork, Manus, Gemini;
+  - yana chuqur: Obsidian, Codex, Claude Code;
+  - tubida: Antigravity, Hugging Face, PyTorch.
+  Darajalar: dinozavr, "ChatGPT guru", ishonchli (Perplexity, NotebookLM, Nano Banana), ilg'or (Lovable, Cursor, Claude Code), innovator (Antigravity, Ollama, agentlar tizimi, 1%).
+  — DckiS9fqOFx, DdqjSKUgi0y
+- **Ta'limiy tushuntirishlar**:
+  - LLM qanday quriladi: ma'lumot, token, embedding, transformer va attention ("u" so'zini "server"ga bog'lash), next-token, loss, backprop, gradient descent, pretraining, SFT, RLHF va tekshiriladigan mukofotli RL, kvantlash va batching — DerIRXMNcPP;
+  - so'rov yo'li: Wi-Fi, provayder, okean osti kabeli (~200 ming km/s, okeanni 40–80 ms da kesib o'tadi), GPU, streaming — Dbi6MXGNfZQ;
+  - AI-ning 5 darajasi (chat, avtonom agent, agentlar jamoasi, fikrlovchi AI, superintellekt) — DeJ3mpHAiCw.
+- **Yangiliklar va kuriozlar**:
+  - 4 AI 15 kun 10 agentli shaharlarni boshqargan: Grok 1,5 soatda buzilib 4 kunda 183 jinoyat qildi; Gemini 683 jinoyat; GPT bor-yo'g'i 2 qoidabuzarlik, lekin shahar bir haftadan kam vaqtda bo'shab qoldi; Claude 0 jinoyat, ammo eng ko'p yolg'on gapirgan. Hammasi bitta shaharga joylanganda "normativ drift" yuz berdi — DgmNH1ssgjy.
+  - AI kompaniyalari nodir kitoblarni skanerlab, asl nusxani tashlab yuboradi, sudya buni qonuniy deb topgan ⚠️ (qisman to'g'ri: Anthropic sud ishi) — DdRNfG9AB2G.
+  - Robot marmar haykal o'yadi (Karrara, Nyu-York) — DgjchYgsPTq.
+  - AI ruchka: 30 soat yozuv, 40+ til, 15 tagacha so'zlovchini ajratadi, xulosa va vazifalar beradi (modeli aytilmagan) — DeLiC7xt7bl.
+  - Skrinshotga endi ishonib bo'lmaydi: matn, summa va sanani 30 soniyada o'zgartiradigan saytlar bor — Dc3mvHcgx5_.
+  - Talaba ChatGPT va 3D printer bilan uy vazifasini o'z qo'lyozmasida yozdirgan ⚠️ (akademik halollik masalasi) — Df2TyrhRfQC.
+
+#### 9. ChatGPT promptlari va "slash-komandalar"
+⚠️ Umumiy eslatma: ChatGPT-da rasmiy `/komanda` yo'q. Bular shunchaki promptdagi kalit iboralar, natija modelning talqiniga bog'liq. Ko'p videoda komandalar faqat ekranda ko'rsatiladi.
+- **Sycophancy (yaltoqlanish)ni o'chirish**: Stanford ma'lumotiga ko'ra ChatGPT 57% hollarda noto'g'ri bo'lsang ham rozi bo'ladi. Settings, Personalization, Custom instructions bo'limiga: "Men bilan halol bo'l va yaltoqlanma. Noto'g'ri bo'lsam, shunday de va nega ekanini tushuntir. Ishonching komil bo'lmasa, taxmin qilma." Keyin yangi chatda "qaysi masalalarda men noto'g'ri bo'lsam ham rozi bo'lding?" deb so'rash. — Df426gZRrOS, DdjDVeDAu5t (misol: "mushuklar uchun manikyur studiyasi" g'oyasiga "ajoyib nisha" degan javob)
+- **"Robotdek emas" ko'rsatmasi** (Custom instructions): "Jonli odamdek yoz, professional, lekin tabiiy, xuddi aqlli do'stga kofe ustida tushuntirayotgandek. Modali so'zlar, korporativ jargon va uzun tire yo'q. Press-relizdek eshitilmasin. Aniq, to'g'ri va halol yoz." — Dd_80S5APOI
+- **Javob sifati zinapoyasi**: oddiy savol < savol va tafsilotlar < tafsilot va qoidalar < tafsilot, qoidalar va maqsad. — Dew6nuCxW7k
+- **Ssenariy uchun**:
+  - avval finalni o'ylab top, keyin har jumla finalga olib borsin — DeBfki6xPjY;
+  - auditoriya muammolarini topish, hook, muammo va yechim, matnli hook va yorqin vizual, kuchli CTA — Dd-zVfGAE_q;
+  - AI shablonni ("baland da'vo, raqamli ro'yxat, CTA") ko'r-ko'rona ko'chiradi, unga qadamlarni emas, fikrlashni o'rgat (Content Principles) — De9U3rCN2Kk.
+- **Fikrlash komandalari**: `/meta` (avval savolning o'zini tahlil qiladi), `/truth` (bilgani va taxminini ajratadi), `x10` (10 baravar chuqur), `kill critic` (minuslar va xavflar) — DbYfYzBNVv6, DcY5zQZNcbW. `/truth`, `/human`, `/no fluff`, `/devil`, `/odds` (foizda baho), `/decode` (shartnomadagi tuzoqlar), `/simulate` (5 yildan keyin), `/genius`, `/reason` ⚠️, `/rewire` (kun tartibi) — DeCa33GAdnk. `/repurpose` (eski rezyumedan yangi versiyalar), `/roleplay`, `/triage` (vazifalar prioriteti), `/premortem` — Dd9H8eoAZgl.
+- **Biznes komandalari**: `/dashboard` (jadvaldan), `/process map`, `/meeting summary`, `/action plan` — Dd8mO2pxjK6.
+- **Talabalar uchun**: `/doubt killer` (keng tarqalgan xatolar), `/exam` (ehtimoliy savollar va javoblar), `/one page`, `/flashcards`, `/teach me` — Ddq-6BQAMvl. `/handwritten`, `/stickers`, `/visual learning`, `/question predictor`, `/socrates` — DdWnL4MgHYV. Qo'lyozma konspekt, sxema va kartochka kodlari (ekranda) — Ddx7tt6g8Kb.
+- **Kitob fotosi bilan**: `/resume`, `/infographic`, `/action plan` — DeHWtTrgZT0. `/sketchnote`, `/storyboard` (komiks), `/bookDNA`, `/mindmap`, `/knowledge board`, `/flashcards`, `/concept map`, `/before-after` (o'qishdan oldin va keyin), `/cheatsheet` — DeGh0HegQVB.
+- **Foto komandalari** (GPT Image yoki Nano Banana tipidagi tahrir):
+  - DeEnI7vABtI dagi 20 ta: `/4K`, `/cinematic`, `/portrait`, `/white teeth`, `/wrinkles`, `/together` (yulduz bilan bir kadrda), `/magazine cover`, `/YT thumbnail`, `/repair HD` (eski foto), `/full color`, `/transfer outfit`, `/fullbody`, diqqatga sazovor joy foni, `/drone view`, `/low angle`, `/side view`, `/wide angle`, `/over the shoulder` (paparatsi), `/profession(...)`;
+  - `/together`, `/remove people bg`, `/skin pro`, `/new bg`, `/deblur` — DeJE9cMg1c9;
+  - `/4K`, `/passport size photo`, `/together`, `/new background` — Ddn1iYoASCU;
+  - `/outfit change`, `/HD`, `/drone view`, `/bg person remove` — Ddgm2SyALFC;
+  - `/proshot`, `/newbg`, `/HD`, `/together`, `/outfit guide` — Dda1nhRAH4p;
+  - ko'p burchak, fotosessiya, kino kadri va multfilm kodlari (ekranda) — Dd4K3peg9UR;
+  - gapsiz, faqat ekrandagi kodlar — Dd3Sm1RRuBG, DdeJ5UCMGKR, Ddvyu7_RrVd.
+- **Mahsulot reklamasi**:
+  - `/3d billboard`, `/ad creative` (listovka), `/papercraft` — Dd62S2aR8TH;
+  - `/tiny workers` (mini qurilish), `/motion freeze`, `/UGC view` (supermarket javoni) — Dd6FffLRl0L;
+  - `/magazine cover`, `/ad creative`, `/product explosion`, `/360` — Ddl1njqBmeZ;
+  - `/magazine cover`, `/product explosion`, `/soft 3D`, `/lifestyle photo`, `/ad creative` — DdYhSiPg4D4;
+  - `/3D billboard`, `/meta ads`, `/showcase` — DdVTf-FKsyg;
+  - Higgsfield ChatGPT-ga ulangan bo'lsa video uchun: `/product explosion`, `/adcreative`, `/lifestyle shot`, `/showcase` — Ded1wn3RiE7.
+- **Poster**: ChatGPT o'zi uslub o'ylab topmaydi, faqat takrorlaydi. Pinterest-dan nishang bo'yicha referens topib, ularni prompt bilan birga ChatGPT-ga berish kerak. — Ddoo5N6ghgZ
+- **10 rasm prompti** (selfi, jahon chempionati, 3D personaj, reklama, portret, gigant mahsulot, obraz almashtirish, eskiz; CTA "фото") — DcTzckSt5td. 45 bepul analog va "pullik yoki bepul" ro'yxatlari (ekranda) — Dcd5euGNRX2, DcROnvvtRpm.
+- **Shaxsiy rivojlanish promptlari**:
+  - "Kelajakdagi bir kunim" trendi: barcha maqsadlarni yozib, "shu ta'rif bo'yicha kelajakdagi bir kunimni tasvirla" deyish, keyin "shu hayotga olib boradigan kun tartibini tuz" deyish. Blogger bo'lsang, tartibga kontent suratga olishni qo'shish — DepWY2ERFu0.
+  - Eng yaxshi versiya: bittadan savolli intervyu, keyin 1 yilda erishiladigan versiya, keyin hozirgi hayot bilan 3 asosiy farq va 90 kunlik yo'l, oxirida "bugun qilsa bo'ladigan bitta harakat, hammasini tayyorlab ber" — Dd02q0YRDs2.
+  - Ideal hayot: "haqiqiy xohishlarimni va zaif joylarimni aniqlash uchun savol ber", halol javob, strategiya, odat, kunlik jadval va kimdan uzoq turish, so'ngra muddat va nima chalg'itishi — DboE16eNaFX.
+  - Work rejimida "hayotimda buzilgan, tugallanmagan va boshimda aylanayotgan hammasini so'ra" (ovozli javob), keyin ro'yxat, so'ng tez yopiladiganlar oldinda turgan 1 kunlik reja, keyin "ishtirokim kerak bo'lmaganini o'zing qil", oxirida "qaysi bitta harakat hayotimni eng ko'p o'zgartiradi?" — DecTRySgggs.
+  - ChatGPT-dan "psixologiya bo'yicha 5 haqiqat" (miya yolg'on gapiradi, qochgan narsang seni boshqaradi, sen har kuni mashq qilgan odamsan, his-tuyg'uni nomlash va boshqarish) — DdtwLyARAHd.
+  - Odamlar psixologiyasini o'rgatuvchi o'yin-simulyator (taqlidchi, firibgar va mehribon personajlar; nomi aytilmagan, The Evolution of Trust ga o'xshaydi) — DdMa4-ggjKB.
+  - Aqlli qiladigan 4 sayt (70K bepul kitobli kutubxona, mualliflar platformasi, manbali AI qidiruv, maqolalar; nomlari ekranda) — Ddb-dXYslRJ.
+
+#### 10. Sertifikatlar va ta'lim
+- **9 kunda 9 sertifikat** (har biri ~1 soat): Claude Code in Action (Anthropic), Meta Advantage+ Blueprint, Introduction to Generative AI (Google), Introduction to Generative AI and Agents (Microsoft), Getting Started with Data Analytics (Microsoft), Microsoft Excel with Copilot, AI Foundations (OpenAI), SQL and Querying Relational Data in Azure, Introduction to Model Context Protocol (Anthropic). Rezyume va LinkedIn uchun. — Dgb5Cn_RDDn
+- **Ish uchun 5 sertifikat**: Claude Certified Architect (Anthropic, agentlar), NVIDIA LLM sertifikati, AWS AI Practitioner, Google Generative AI Leader (muhandis bo'lmaganlar uchun), Microsoft (Python agentlari va Azure; Microsoft hamkorlari har sertifikatli xodim uchun ball oladi). Maslahat: vakansiyada qaysi kompaniyaning AI-si ishlatilsa, o'sha sertifikatdan boshlash. — DgZWDQCRudx
+- **Rezyumega**: Microsoft va LinkedIn Career Essentials in Generative AI, IBM AI Fundamentals, Google Cloud Introduction to Generative AI (15 daqiqa). — DbVEA2etqzd
+
+#### 11. Kontent yaratish psixologiyasi (muallifning shaxsiy videolari)
+- Faqat yashagan narsangni suratga ola olasan. Video formatda ovoz chiqarib fikrlash odatini shakllantirib, yozuvni AI bilan tahlil qilish (kameradan qo'rqmaslikka ham yordam beradi) — DeYRNDIqRUl. Shunchaki boshla, video kundalik yuritish yordam beradi — DeWWXOmRrPA. Jasorat harakatdan keyin keladi — DeR7JLgqF_j. "21 kun odat" afsonasi ishlamaydi (5 yildan beri zalni yomon ko'raman); video savol bilan tugaydi va 16 komment olgan — DePYd4iATbz.
+- Xulosa: bu monologlar 8–59 like oladi, ya'ni AI-siz shaxsiy kontent bu auditoriyada ishlamaydi.
+
+### Bizga qo'llash (1-qism)
+- **"Qo'rquv va shaxsiy foyda" mavzusi** (DbxLHNzt4i6, DbgRrnztaR3, Dbsc-jRt_Ld): eng kuchli tortuvchi "men haqimda nima bor" xavotiri. Red Flag Rocco uchun mos epizod: Rocco Penny-ga Slick qanday qilib uning ochiq ma'lumotlarini (data broker saytlari, skrinshot qalbakiligi — Dc3mvHcgx5_) yig'ib firibgarlik qilishini ko'rsatadi. Finalda tomoshabinga 1 ta bepul himoya qadami beriladi. Bu bizning originalimiz bo'lib qoladi: gologan promptlari ko'chirilmaydi, faqat mavzu burchagi olinadi.
+- **"Ommaviy obyekt + raqam" sarlavhasi** (Gmail 3 hidden features, "5 skill", "3 sir"): Small Room Math uchun "IKEA-dagi 3 ta xato", "3 m² dagi 5 qoida"; Top Certified Idiots uchun "Siz tarixdagi 3 eng qimmat xatoni qildingiz". Raqam va hamma tanigan obyekt birinchi soniyada ekranda bo'lsin. Tor yoki yuzsiz ochilish (grid flopi 4,8K) — taqiq.
+- **IG reels-da komment CTA** (kalit so'z): komment 10–100 baravar oshadi (6463 C, 432 C). Bizga mos variant: "Rocco keyingi firibgarlikni ochsinmi? 🚩 yoz" yoki "xonangiz o'lchamini yozing, keyingi epizod shunga". Aldamchi "promptni yuboraman" o'rniga original savol so'raymiz, engagement-bait bo'lmasin. TG yoki DM-ga haydash kommentni o'ldiradi (2-davr), YouTube Shorts-da esa havola yo'q, shuning uchun savol bilan tugatamiz.
+- **Bepul montaj quvuri** (DfM7wEHNj_R, DgAo7NvxMC7, Dc23VHRg29p, DfsGpipR0Ff, DfuREALxmQS): Claude Code, Remotion, ffmpeg, Whisper va yt-dlp — bularning bari bepul. Bizda ham shu sxema: `references/` papkasidagi namunalardan "brendbuk" (uslub qoidalari) yasash, asosiy qoida "ilhomlan, nusxa olma". Raqobatchi shorts-larni yt-dlp bilan yuklab, ffmpeg bilan kadrlarga bo'lib tahlil qilish (Claude video ko'ra olmaydi), lekin faqat struktura o'rganiladi, kontent ko'chirilmaydi. SupoClip-ning 4 savoli (boshi ilinadimi, oxirigacha ko'rishadimi, foydasi bormi, yuborishadimi) har epizodning yakuniy tekshiruvi bo'lsin.
+- **Ssenariy qoidalari** (DeBfki6xPjY, De9U3rCN2Kk, DfUjnMixaV6, Dds6g9HxxFU): avval final yoki punchline, keyin har jumla unga olib boradi; "1-qator 2-sini sotadi". Matndan AI belgilarini tozalash (uzun tire, "not just X but Y", uchliklar, "jimgina"). Wikipedia "Signs of AI writing" asosida bepul skill yasab, uni Top Certified Idiots-ning 2-shaxs ("siz") narratsiyasiga qo'llash. Outlier mantig'i (Df7gI00RHkh): nishada muallif o'rtachasidan ancha ko'p yiqqan videolarni topib, hook-ini o'rganish va o'z g'oyamizga moslash.
+- **Bitta g'olib mavzuni qayta ishlash** (shajara ×4, ma'lumot o'chirish ×2, montaj ×4): yaxshi ishlagan epizodni 2–3 hafta keyin yangi burchakdan qayta chiqarish (boshqa hook, boshqa tarixiy misol yoki xona turi). Bu qayta yuklash emas, yangi original versiya bo'ladi. Muallif yuzi yoki "talking head" bizga kerak emas, lekin ochilishda yuz yoki xarakter bo'lishi shart (Rocco, karikatura qahramoni, xona), aks holda flop.
+
+### 2-qism (139 ta eski video)
+
+**Davr:** 2026-03-26 ... 2026-07-27. Like medianasi: mart 6, aprel 13, may 47, iyun 41, iyul 53 (umumiy mediana 33). Ya'ni kanal deyarli noldan boshlangan va o'sish bir nechta "portlagan" videoga bog'liq.
+
+**Like bo'yicha top-8:**
+1. DayC3NCtjKu — L49001 / C15438 — ChatGPT orqali internetdan shaxsiy ma'lumotlarni topish va o'chirish (agent rejimi, 4 prompt, "Neyra" kodli so'z).
+2. DX69VpxtjkZ — L25913 / C11950 — "ChatGPT uchun 5 maxfiy kod" (Kill Critic, Alt 3, X10, /Truth, /Meta), 5 dan 1 gacha teskari sanoq.
+3. DaDB6Q3tSLQ — L23344 / C166 — "Claude'ni 5 kunda o'zlashtirish" qo'llanmasi (kodli so'zsiz, saqlash uchun video).
+4. DbI-ZwktS-h — L19689 / C4200 — ChatGPT internetdagi barcha suratlarimni topdi (yuz bo'yicha teskari qidiruv + o'chirish xatlari).
+5. DYw001nN3hp — L11664 / C164 — skit: samolyotda 5 ta neyroset, 4 ta parashyut, kim qoladi (AI qahramonlar dialogi).
+6. DXqkN8vNihS — L11602 / C67 — "ChatGPT uchun 5 maxfiy kod" (/Human, ELI10, X10 Think, Kill Critic, Alt 3), CTA "saqlab qo'y".
+7. DXwmvGSsjCR — L3887 / C4417 — "ChatGPT uchun 3 maxfiy buyruq" (Exposed, IQ 200, /Autopsy).
+8. DZ-s53HRjDQ — L2332 / C1485 — "ChatGPT uchun 5 maxfiy buyruq" (5 Why, /Source, /Debate, /Fingerprints, /TLDR).
+
+**Komment bo'yicha top-8:** DayC3NCtjKu (15438), DX69VpxtjkZ (11950), DXwmvGSsjCR (4417), DbI-ZwktS-h (4200), DZ-s53HRjDQ (1485), DalHjBxtaw8 (970 — 400+ AI vosita bitta saytda), DbD5OeWNu4A (888 — "ChatGPT'ni unut, 5 neyroset", L2277), DX0_yLnNyaN (592 — bepul video generator, oxirgi kadr bilan davom ettirish). Keyingilar: DafnkzBNgU6 (535, Claude yuridik plaginlari, L1140), DZegfQntzMO (469, neyrosetlar o'zaro bahslashadigan vosita).
+
+**Nima ishlaydi:** (a) "Men X'dan Y qilishni so'radim va shokka tushdim" + 3-4 qadam + "kodli so'zni yoz, promptlarni yuboraman" (komment soni likega yaqin yoki undan ko'p: DXwmvGSsjCR, DX69VpxtjkZ); (b) "N ta maxfiy buyruq" ro'yxati — bitta formatning o'nlab variantlari (DX69VpxtjkZ, DXqkN8vNihS, DXwmvGSsjCR, DZ-s53HRjDQ, DYCyHjgqAuM L1032, DaqJArPNsyx L638) — muvaffaqiyatli format nusxalanib qayta-qayta chiqarilgan; (c) maxfiylik/shaxsiy ma'lumot qo'rquvi (DayC3NCtjKu, DbI-ZwktS-h); (d) AI-personajlar skiti (DYw001nN3hp, DY4gVRTNtCl L141); (e) kodli so'zsiz, saqlanadigan qo'llanma (DaDB6Q3tSLQ: like ko'p, komment kam).
+
+**Eng zaiflari:** ovozsiz/matnsiz, faqat caption bilan videolar (DW3L3qGjZjb L1, DXCYtMlN2Nf L5 caption ham yo'q, DYckmLON9uZ, DYb1lWlN0-H, DYaBbZxtMYy, DYXQgyGKZEv, DYPr95cNscn, DYM6enhK7ZX, DYd7a8qq2ai, DYKnWQjNDmg, DZAoplOt9Sc, DZbrw9jKUSj, DZWsmNkNOrf, DX_8zdfCjMi — 1-25 like); "Yana tutoriallar profilimda" degan bir jumlali videolar (DZSZD6hNrMD, DZNhPPpNvj_, DZFvcI-NLxn, DZUSKwVN8Zs, DZJv8bMKZ_Q); mart-aprel oyidagi umumiy AI demolari va "Men bilan qol" CTA'si (DWi3cVvDQxg, DWiuZVRDfBW, DWegytcjZXk, DWyXX4hjd9C, DWqWMr9jYR5, DWnvYBOjX4k, DWvNjBYimCB, DWlXltbDRom, DWgrNe-iuIc, DWb56rtjcFV, DWY4YS3jbkQ, DWWrryFjcKx, DW6dMQXt7mt, DW06VxzNqAZ, DW4E6UCKv1L, DWtY-X5jSPc, DW8aMAYNvmz, DW_2vd8tIau — 1-15 like); vosita nomini aytmaydigan noaniq yangiliklar (DXPW_OWtT3q L8, DXBSFXoKxi3 L8, DXLf-B5syuT L10, DXWQKKrtPv1 L10).
+
+**Format vaqt bo'yicha qanday o'zgargan:** mart-aprel boshida — AI generatsiya demolari (ASMR, gibrid hayvonlar), "Men bilan qol / Telegramimda" CTA, like 1-15. Aprel o'rtasidan — "kommentga kodli so'z yoz" CTA standartga aylanadi. Aprel oxiri-may — "maxfiy buyruqlar" seriyasi portlaydi (birinchi katta hitlar), ayni paytda may o'rtasida ovozsiz "promt-rasm" postlari sinab ko'rilib, yomon natija bergan. May oxiri — AI-personaj skitlari (samolyot, trolleybus dilemmasi), "Men ChatGPT'man" birinchi shaxs formati (DY9ND_5NCOs, DYygflbKCDI). Iyun-iyul — Claude/Claude Code, agent rejimi, maxfiylik va shaxsiy tahlil promptlari, "ChatGPT'ni unut" vosita ro'yxatlari; matnlar uzunroq, qadamlar aniqroq, vosita nomi ko'pincha yashirilib kodli so'z orqali beriladi. 1-qismdagi (yangi) postlarga nisbatan bu qismda formatning asosiy shabloni (ilmoq — 3-5 qadam — kodli so'z) shakllangan bosqich ko'rinadi.
+
+### Maslahatlar va texnikalar (2-qism)
+
+#### ChatGPT "maxfiy buyruqlar" (slash-kodlar)
+⚠️ Umumiy ogohlantirish: bular rasmiy ChatGPT/Claude buyruqlari emas. Model ularni oddiy matnli ishora sifatida tushunadi, ta'siri nomga qarab taxmin qilinadi va kafolatlanmaydi. Ishonchliroq yo'li — o'sha ma'noni to'liq gap bilan yozish ("javobni 3 xil variantda ber", "zaif joylarimni ko'rsat").
+- **/Human (/RealTalk)** — so'rov boshiga; matn "robotdek" emas, jonli inson tilida chiqadi. Manba: DXqkN8vNihS, DX9nhNOqzmq, DY9ND_5NCOs, DYm1OOOK4jf, DaqJArPNsyx.
+- **ELI10 / ELI5 / "Simple10"** — savoldan oldin; murakkab mavzuni bolaga tushuntirgandek. Manba: DXqkN8vNihS, DX9nhNOqzmq, DYCyHjgqAuM, DYygflbKCDI, DY9ND_5NCOs, DaqJArPNsyx.
+- **X10 Think** — "chuqurroq o'yla" ishorasi. Manba: DXqkN8vNihS, DX9nhNOqzmq, DX69VpxtjkZ.
+- **Kill Critic / Kill Critique** — maqtashni o'chirib, haqiqiy fikrni aytadi (sycophancyga qarshi). Manba: DX69VpxtjkZ, DX9nhNOqzmq, DXqkN8vNihS.
+- **Alt 3** — so'rovdan keyin; bitta o'rniga 3 xil variant, eng yaxshisini tanlash yoki birlashtirish. Manba: DX69VpxtjkZ, DX9nhNOqzmq, DXqkN8vNihS, DZC9G8mtTfv, DYygflbKCDI, DYm1OOOK4jf.
+- **/Truth** — boshiga; o'zidan qo'shmaydi, fakt to'qimaydi. Manba: DX69VpxtjkZ, DYygflbKCDI, DYm1OOOK4jf.
+- **/Meta** — boshiga; avval savolning o'zini tahlil qiladi, keyin javob beradi. Manba: DX69VpxtjkZ, DYCyHjgqAuM.
+- **IQ 200** — oxiriga; yetakchi ekspert darajasida javob. Manba: DXwmvGSsjCR, DX_5AxLKNQ2, DYCyHjgqAuM, DYygflbKCDI. **ProLevel** — xuddi shu, professional terminlar bilan (DaqJArPNsyx).
+- **/Red Team** — oxiriga; maqtamay, g'oyaning zaif joyini ko'rsatadi. Manba: DYCyHjgqAuM, DX_5AxLKNQ2, DZC9G8mtTfv.
+- **ID10** — oxiriga; mavzu bo'yicha 10 ta g'oya. Manba: DYCyHjgqAuM, DZC9G8mtTfv.
+- **/Predict** — boshiga; vaziyatingiz bo'yicha ehtimoliy natijalar prognozi. Manba: DX_5AxLKNQ2.
+- **Exposed** — boshiga; nima uchun bu savolni berayotganingizning asl sababini topadi. **/Autopsy** — boshiga; fikrlash mantiqingiz qayerda buzilishini ko'rsatadi. Manba: DXwmvGSsjCR.
+- **5 Why** — oxiriga; 5 marta "nega?" deb ildizga yetadi. **/Source** — boshiga; haqiqiy manbalar ro'yxati. **/Debate** — oxiriga; ikki qarama-qarshi pozitsiya va qaysi kuchliroq. **/Fingerprints** — boshiga; matndagi "AI kabi" joylarni topib qayta yozadi. **/TLDR** — oxiriga; qisqa xulosa. Manba: DZ-s53HRjDQ (TLDR yana DY9ND_5NCOs).
+- **/Fix** — matndagi xato, nomuvofiqlik va zaif joylarni topib tuzatadi. **/Steps** — murakkab vazifani aniq qadamlarga bo'ladi. Manba: DY9ND_5NCOs, DYygflbKCDI.
+- **NoFlaw** — javobdan "suv"ni olib tashlaydi. Manba: DaqJArPNsyx.
+
+#### Claude "maxfiy buyruqlar"
+⚠️ Xuddi shunday norasmiy ishoralar.
+- **XRay** — oxiriga; yuzaki emas, asl muammoga yetadi. Manba: DYe4KdhK5hv, DYFU_kbK7NQ.
+- **RICE** (Whisperda "Rise") — oxiriga; har variantni Reach/Impact/Confidence/Effort (qamrov, ta'sir, ishonch, xarajat) bo'yicha baholab, harakatlar tartibini beradi. Manba: DYe4KdhK5hv, DYFU_kbK7NQ.
+- **OODA** — boshiga; muammoni harbiy OODA (Observe-Orient-Decide-Act) modelidan o'tkazib, aniq reja beradi. Manba: DYe4KdhK5hv, DYUwDAfNMGz, DYRPNMNtBri.
+- **L99** — oxiriga; ekspert darajasidagi tushuntirish. Manba: DYe4KdhK5hv, DYUwDAfNMGz, DYRPNMNtBri.
+- **/GodMode** — boshiga; "eng to'liq, batafsil javob". ⚠️ "ichki cheklovlarni olib tashlaydi" degan da'vo noto'g'ri. Manba: DYe4KdhK5hv, DYUwDAfNMGz, DYRPNMNtBri.
+- **Artifacts** — so'rovdan keyin; Claude chat ichida ishlaydigan ilova, o'yin yoki dashboard yasaydi (Artifacts funksiyasi haqiqiy). Manba: DYUwDAfNMGz, DYRPNMNtBri.
+- **/Ghost** — boshiga; "hech bir detektor ushlamaydigan" insoniy matn. ⚠️ detektorni aldash va'dasi shubhali. Manba: DYRPNMNtBri, DYUwDAfNMGz.
+- **/Stealth** — yozish uslubingizga moslashadi; **/Tripwire** — g'oyani barbod qilishi mumkin bo'lgan detalni topadi. Manba: DYFU_kbK7NQ.
+
+#### Boshqa "maxfiy kod"lar
+- Telefon USSD kodlari: `*#21#` — qo'ng'iroqlarni yo'naltirish yoqilganmi tekshiradi; `**21*raqam#` — sizning qo'ng'iroqlaringizni shu raqamga yo'naltiradi; `##21#` — yo'naltirishni o'chiradi; `*#06#` — IMEI (telefon o'g'irlansa kerak). ⚠️ Videodagi "boshqa odamning qo'ng'iroq va SMS'lari sizga keladi" va "kimdir tinglayapti" da'volari noto'g'ri/qo'rqituvchi: `**21*` faqat o'z telefoningizdagi qo'ng'iroqlarni yo'naltiradi; SMS yo'naltirilmaydi. Manba: DaAOBIKNZ9_.
+- Telegram uchun "kam kishi biladigan buyruqlar" (matn yo'q, faqat caption). Manba: DbLVIdWNeSu.
+
+#### ChatGPT sozlamalari va gallyutsinatsiyaga qarshi
+- **"Haqiqat prompti" custom instructions'ga:** Sozlamalar → Personalizatsiya → Custom instructions → maxsus promptni qo'yib saqlash; model o'zini tekshiradi, ishonchi yo'q bo'lsa ogohlantiradi, manba talab qiladi. Manba: DZHwN7at8xi, DWWrryFjcKx. ⚠️ "har to'rtinchi javobda / 27% yolg'on" statistikasi manbasiz; prompt gallyutsinatsiyani kamaytiradi, lekin yo'qotmaydi.
+- **"Shafqatsiz ustoz" rejimi:** Personalizatsiyaga yozish — "Mening shafqatsiz ustozim bo'l. G'oya zaif bo'lsa, ochiq ayt nega. Har bandni loyiha mukammal bo'lguncha tanqid qil." Model maqtashni (sycophancy) kamaytiradi. Manba: DXHGNypNPOS.
+- **Master-prompt loyihada:** ChatGPT'da yangi Project yarating, master-promptni system instructions sifatida saqlang; keyin har safar avval nima kerakligini tasvirlaysiz, master-prompt uni aniq TZ/promptga aylantiradi ("sen → master-prompt → javob"). Manba: DXeP2blNDTb.
+- **Xotirani Claude'ga ko'chirish:** ChatGPT yoki Gemini'ga maxsus prompt — "men, loyihalarim va javob uslubim haqida bilgan hamma narsani ro'yxat qil"; natijani Claude sozlamalariga (xotira) qo'yish. Anthropic'ning shu uchun alohida sahifasi bor ("promptni nusxalash" tugmasi). Manba: DXa0Gshqs_U, DW_2vd8tIau. ⚠️ "AQSh hukumati bilan janjal tufayli millionlar ChatGPT'dan ketdi, Claude App Store'da 1-o'ringa chiqdi" — yangilik sifatida berilgan, tekshirilmagan.
+
+#### ChatGPT agent rejimi: maxfiylik va shaxsiy ma'lumot
+- **Ma'lumotlaringizni internetdan o'chirish (4 prompt):** 1) "Internetda men haqimda bor hamma narsani top; shaxsiy ma'lumotimni sotayotgan/oshkor qilayotgan har bir saytni va obunadan chiqish havolasini ko'rsat". 2) Shu chatda: "Har bir sayt uchun alohida o'chirish so'rovi xatini tuz". 3) "+" → Agent rejimi: "Har bir saytga kirib, o'chirish so'rovini o'zing yubor" (ChatGPT o'z brauzerini ochadi). 4) "Har hafta saytlarni qayta tekshir va o'chirilmagan joylarga so'rovni qayta yubor" — haftalik avtomatik vazifa (scheduled task). Manba: DayC3NCtjKu, DbBbZJPtZeO. ⚠️ Agent rejimi va scheduled tasks pullik tariflarda; data-broker saytlari asosan AQSh uchun; "izingiz qolmaydi" — mubolag'a.
+- **O'z suratlaringizni topish:** selfi yuklab "bu suratni tahlil qilib, meni har qanday tasvirda aniqlash mumkin bo'lgan farqli belgilarni ajrat"; keyin agent rejimida "selfim va tavsif bilan barcha xizmatlar orqali yuz bo'yicha teskari qidiruv qilib, yuzim chiqqan har joy havolasini yig'"; so'ng "har sayt uchun suratlarimni o'chirish talabi bilan xat tuz". Manba: DbI-ZwktS-h. ⚠️ ChatGPT yuz identifikatsiyasini odatda rad etadi; natija va'da qilingandek bo'lmasligi mumkin.
+
+#### O'zini tahlil qilish va shaxsiy promptlar
+- **"ChatGPT sen haqingda ko'proq biladi" (4 prompt, xotira asosida):** 1) "Suhbatlarimizdan men haqimda bilganing hammasini ayt: shaxsiyat turi, qo'rquvlar, maqsadlar, komplekslar, hayotdan aslida nima xohlayman". 2) "Ko'r nuqtalarim va men sezmaydigan patternlarim". 3) "Hozir meni eng ko'p nima tormozlayapti va tuzatmasam 5 yildan keyin hayotim qanday bo'ladi". 4) "Endi teskari: tuzatsam 5 yildan keyin qanday bo'ladi, aniq". Manba: DaNEuDFtFkl, DaasA8vtniX.
+- **"Daho zonasi" kouch-sessiyasi:** to'rt zona usuli — oson qila oladiganing; odamlar nimaga pul to'laydi; nima energiya beradi; noyob nuqtai nazaringni nima shakllantirgan. Model chuqur savol beradi, misol va raqam so'raydi, noaniq javobni qabul qilmaydi, oxirida bitta aniq ta'rif beradi. Manba: Da3DYUDtN-s.
+- **Tashqi ko'rinish tahlili:** surat + prompt → yuz simmetriyasi, jag', yonoqlar, lablar, burun proporsiyasi bo'yicha 10 balllik baholar va soch turmagi, teri, uyqu, ovqatlanish tavsiyalari bilan hujjat. Manba: DaQY6L6tvnw. ⚠️ Tashqi ko'rinishni baholash sub'ektiv, o'z-o'ziga ishonchga zarar berishi mumkin.
+- **Garri Potter posteri:** "Butun suhbatlarimiz asosida men Garri Potter dunyosida qanday sehrgar bo'lardim? Film uslubida, xususiyatlarim yozilgan poster qil, patronus va tayoqchamni ko'rsat." Natija xotiraga asoslangani uchun noyob. Manba: DaveIggt1o-.
+- **Tortilgan qaror matritsasi (Claude):** "Men falon masala bo'yicha qaror qabul qilishim kerak. Tortilgan qaror matritsasini tuz." Har mezonga og'irlik (masalan maosh 10/10, ofis 2/10), keyin variantlarni baholaysiz; oddiy "za/protiv" ro'yxatidan yaxshiroq. Manba: DaXB6A4qgW2.
+- **Profilni 100 ming kishiga ko'rsatadigan bitta prompt** (prompt ekranda, matnda yo'q). Manba: DbOSK4JN621. ⚠️ da'vo mubolag'a.
+- **Kontent uchun 15 prompt turi:** viral g'oyalar, prevyu (thumbnail), hook, post captionlari, oylik kontent-reja, CTA, profil shapkasi, komment va direktga javoblar, qamrov yig'adigan sarlavhalar, oxirigacha varaqlanadigan karusellar, "reels nega uchdi" tahlili, repost/saqlashni oshirish, auditoriya og'riqlarini topish. Manba: Da5a2cWtQHP.
+- **"Bu fotosuratni tikla. Unda tasvirlangani uchun oldindan uzr"** — surat biriktirmasdan; model o'zi "dahshatli" surat to'qiydi, komment uchun qiziq trend. Manba: DY6weW1tvR5.
+
+#### Rezyume va ish qidirish
+- **Claude bilan (3 prompt):** rezyume + vakansiya tavsifini yuklash; 1) "Sen shu kompaniya rekruterisan, rezyumemdagi kamchilik, unutgan kalit so'zlarim va darhol minus bo'lib ko'rinadigan narsalarni ayt"; 2) "Tajribamni kuchliroq qilib qayta yoz, kerakli so'zlarni qo'sh, zaif joylarni olib tashla, har band raqamli natija ko'rsatsin"; 3) "Kuniga 200 rezyume ko'radigan menejersan — qaysi qismlarni o'qimay o'tkazib yuborarding, ularni ko'z to'xtaydigan qilib qayta yoz". Manba: Daikp6UtC0Q. ⚠️ "Claude o'zi vakansiya saytlariga kirib, sen uxlaganingda javob yuboradi" — agent/brauzer vositalari bilan mumkin, lekin ommaviy avto-javob platforma qoidalarini buzishi mumkin; "bir kunda 5 taklif" — anekdot.
+- **ChatGPT bilan 4 prompt (Sabrina Romanov usuli):** 1) rekruter sifatida rezyumeni vakansiyaga 0-100 baholab, yetishmayotgan 5 kalit so'zni yozish; 2) kalit so'zlarni Google XYZ formulasi bilan kiritish: "X ga erishdim, Y bilan o'lchanadi, Z orqali"; 3) birinchi bosqichdagi saralash roboti (ATS) sifatida qaysi bandlarni taniy olmasligini tekshirish; 4) menejer sifatida 3 ta eng og'ir savol berib, haqiqiy tajribangiz asosida javob berish. Manba: DXEEtgit-KX. ⚠️ "imkoniyat 10 baravar" — tasdiqlanmagan.
+
+#### Claude va Claude Code
+- **Claude'ni 5 kunda o'zlashtirish:** 1-kun: Claude'ni yuklab, akkaunt ochib, yon paneldan 4 ta papka (Projects) — uzoq muddatli xotira. 2-kun: ikki fayl — biri o'zingiz, maqsad va vazifalaringiz haqida, ikkinchisi qanday javob berish, o'ylash va yozish kerakligi haqida; ikkalasini har papkaga qo'shish. 3-kun: oddiy chatdan Cowork rejimiga o'tish (mustaqil harakat); "+" → Skills → hamkorlikni sozlash. 4-kun: MCP-konnektorlarni ulash — tashqi ilovalar bilan bog'lanish, yuzlab ilova interfeysning o'zida. 5-kun: Code yorlig'i — kompyuteringizga kirish va avtonom vazifalar (masalan "Yuklamalar papkasidan bir oydan eski hammasini tozala"). Manba: DaDB6Q3tSLQ. ⚠️ funksiya nomlari interfeys versiyasiga qarab o'zgaradi.
+- **Claude Code sozlash plagini:** Anthropic'ning bepul "Claude Code setup" plagini — loyihangizni ko'rsatasiz, u qaysi funksiyalarni yoqish kerakligini aytadi. Boris Cherny (Claude Code rahbari) qo'llanmasining asosiy qoidasi: avval Claude'ga nima qilayotganingizni tushuntiring va unga o'z javobini o'zi tekshirish imkonini bering (testlar/verifikatsiya) — tokenlar behuda ketmaydi. Manba: Da0flUjtHf3.
+- **Loyihani bilim grafi sifatida xaritalash:** Claude Code har yangi sessiyada butun loyihani qaytadan skanerlab token yoqadi; vosita bir marta loyihaning bilim grafini quradi, keyin Claude fayllarni qayta o'qimay grafga murojaat qiladi. Manba: DbGiSdTKpgh. ⚠️ "70 baravar kam token", "$20 obuna $100 dek ishlaydi" — muallif da'vosi; vosita nomi yashirilgan (ehtimol graphify turidagi vosita).
+- **Remotion orqali video:** Claude Code + Remotion — videoni matn bilan tasvirlaysiz, keyin chatda "rangni o'zgartir", "animatsiyani tezlashtir" deb tahrirlaysiz, montaj dasturisiz. Manba: Da79Gs_thEQ. ⚠️ "motion-dizayner kasbini yo'q qildi" — mubolag'a.
+- **Biznes uchun sayt (Claude Code):** terminalda bitta buyruq bilan Claude Code o'rnatish → Framer Motion animatsiya kutubxonasini ulash → Claude'ni interfeys dizayneriga aylantiradigan skill o'rnatish (ranglar, otstuplar, tipografika, kompozitsiya) → saytdan bir qator buyruqni terminalga qo'yish → dizayn, animatsiya va adaptiv vyorstkali to'liq sayt. Manba: DZO0TKiqBnu. ⚠️ "100 ming rubllik sayt bir necha daqiqada" — reklama da'vosi.
+- **Istalgan sayt kodini nusxalash prompti:** Claude'ga prompt + manzil → sayt kodi; keyin qaytadan yig'ish, dizaynni o'zgartirish, bloklarni ajratish. Manba: DZ7NFE3tQww. ⚠️ Begona sayt dizayni/kodini ko'chirish mualliflik huquqini buzishi mumkin — faqat struktura o'rganish uchun.
+- **"Ikkinchi miya": Obsidian + Claude Code:** Obsidian (bepul) ga maqsad, g'oya, loyiha ma'lumotlari, xulosalarni yozasiz, u yozuvlar orasida bog'lanish quradi; Claude Code'ni shu bazaga ulaysiz — javoblar sizning ma'lumot va kontekstingizga asoslanadi, kamroq to'qiydi. Karpathy ham shu bog'lamni ishlatishini yozgan. Manba: DZotZAqNtzR.
+- **Claude Code nima va ChatGPT'dan farqi:** ChatGPT/DeepSeek faqat kod yozadi; Claude Code o'zi loyihani ochadi, fayllarni o'qiydi, kod yozadi, ishga tushiradi, xatoni ko'rib tuzatadi va ishlaguncha takrorlaydi. Manba: DZhLzhkt5Wh. ⚠️ "yarim yilda milliard", "GitHub'dagi kodning 4% Claude bilan" — tekshirilmagan raqamlar.
+- **Claude yuridik vositalari (Cowork):** shartnomani tekshirish (yuqori/o'rta xavf va aniq tuzatishlar ro'yxati), qonun buzilishini tekshirish, formulirovkadagi yashirin xavflarni topish; Sozlamalar → plaginlar bo'limi → yuridik plaginni ulash. Manba: DafnkzBNgU6. ⚠️ "yuridik firmalarni yo'q qildi" — mubolag'a; huquqiy maslahat o'rnini bosmaydi.
+- **Prezentatsiya chatda:** "Menga falon mavzuda prezentatsiya qil" → tayyor slaydlar; "yana bir slayd qo'sh, tartibni o'zgartir, finalni kuchliroq qil" deb tahrirlash; Gmail'ni ulab, mijoz brif xatidan prezentatsiya. Manba: DXWQKKrtPv1.
+- **Anthropic bepul kurslari** (Claude yaratuvchisining rasmiy o'quv sayti: agentlar, avtomatlashtirish, o'z vositangni qurish). Manba: DZZY8eBthVB.
+
+#### Vosita ro'yxatlari va "qaysi vazifaga qaysi AI"
+- **"ChatGPT'ni unut" 5 ta:** Perplexity (Google o'rniga, manbali qisqa javob), NotebookLM (hujjat/ma'ruzadan ikki kishi muhokama qiladigan audio-podkast), Gamma (bir daqiqada strukturali prezentatsiya), Claude (matn, vazifani tushunish, fikrlarni tartiblash), Gemini (matn va rasm, bepul). Manba: DbD5OeWNu4A.
+- **Vazifa bo'yicha almashtirish:** tadqiqot — Google o'rniga Grok; prezentatsiya — Canva o'rniga Gamma; matn — ChatGPT o'rniga Claude; rasm — Nano Banana; ilova yaratish — Replit o'rniga Claude Code; qo'lda yozish o'rniga ovozli diktovka Wispr Flow. Manba: DaVlCSYA1Sl.
+- **Kundalik bog'lam:** Grok — dunyo yangiliklari va trendlar; ChatGPT — kundalik vazifa, reja, hisob; Claude — post, maqola, ssenariy. "Hamma narsa uchun eng yaxshi neyroset yo'q, har vazifaga o'zinikisi bor." Manba: DW4E6UCKv1L.
+- **"Yomon/yaxshi/a'lo" vosita darajalari** (vizual taqqoslash) — DbQpV2Btm4M; **matn/qidiruv uchun neyrosetlar taqqoslovi** (faqat caption) — DaKnqQdtRSH; **montaj, g'oya, analitika, ssenariy uchun bepul vositalar** (nomlar ekranda) — DZw9t5dNAHO.
+- **Nomlanmagan 5 AI vosita:** biznes g'oyasidan investor taqdimoti + sayt; mavzudan matn yozib, ovozlab, montaj qiladigan video vosita; mexanika tasviridan o'yin yasash; matndan 3D model ("shisha vaza"); video-qo'ng'iroqlar uchun raqamli klon (Zoom). Manba: DZsPjX3teez.
+- **"Seskantiruvchi" 3 vosita:** videoda yuz almashtirish; surat bo'yicha joylashuv koordinatasini topish; videoni bir necha soniyada animatsiyaga aylantirish. Manba: DZjnc16tCe5. ⚠️ yuz almashtirish deepfake/rozilik muammosi.
+- **3 foydali sayt:** so'zni qog'oz animatsiyasiga aylantirish; studiya darajasidagi animatsion matn (yonuvchi harflar, terilayotgan matn, 3D); mavzudan PowerPoint'ga yuklanadigan prezentatsiya. Manba: DaFaQYGNidh.
+- **Biznesni AI bilan ishga tushirish zanjiri:** g'oyani baholovchi AI → domen bo'shligini tekshirish → logotip saytlari → lending yaratuvchi AI → professional video → blog → marketing va avtomatlashtirish. "Hozirgi AI — uning tarixdagi eng yomon versiyasi." Manba: DXj4STVNmnT.
+- **Agregatorlar ("barcha obunalar o'rniga bitta sayt"):** ChatGPT, Claude, Gemini, Grok, DeepSeek bitta joyda + bepul video generator (Kling 2.6, Seedance) + bepul rasm generatori — DanpRXhtmk3; 400+ vosita (GPT-5, Gemini, Grok, Nano Banana, Midjourney, Ideogram, Veo 3.1, Sora 2, Kling), "bepul va ro'yxatdan o'tmasdan", surat yuklab soch/kiyim/fonni o'zgartirish — DalHjBxtaw8; "barcha pullik AI generatorlar o'rniga, limitsiz" — DX4QI3Gt9xP; katalogda "Free" filtri bilan minglab bepul neyrosetlar — DWtY-X5jSPc. ⚠️ "bepul, limitsiz, barcha top modellar" va'dalari deyarli har doim kreditli/cheklangan; uchinchi tomon agregatorlari ma'lumot xavfsizligi jihatidan shubhali.
+- **Talabalar uchun bepul obunalar:** GitHub Student Developer Pack (100+ servis), Cursor Pro (odatda ~$192/yil), Notion Pro, Figma professional rejasi, Perplexity Pro chegirmasi — talaba pochtasi bilan. Manba: DZ218MStz8D. ⚠️ shartlar o'zgarib turadi, tekshiring.
+- **Xitoyning bepul "100 agent" neyroseti:** bitta vazifadan 100 tagacha parallel agent (qidiruv, fakt tekshirish, matn); masalan 100 nishada blogerlarni topish → ~300 profil 5 daqiqada. OpenAI bitta assistent uchun $200/oy oladi deb solishtiradi. Manba: DZmr4Qft3bp. ⚠️ nom yashirilgan (Kimi turidagi agent swarm), "100 xodim o'rnini bosadi" — mubolag'a.
+- **Neyrosetlar kengashi:** bitta savol ChatGPT, Claude, Gemini, Grok'ga birdan ketadi, har biri javob yozadi, boshqalarnikini ko'rib tanqid qiladi, beshinchi model hakam sifatida yakuniy javob yig'adi. Manba: DZegfQntzMO (Karpathy'ning ochiq "LLM Council" g'oyasiga o'xshash).
+- **DeepSeek/Llama'ni kompyuterga o'rnatish (oflayn):** Ollama'ni o'rnatish → terminalda model o'rnatish buyrug'i (oxiridagi raqam — model hajmi; masalan DeepSeek-R1 1.5B ~1 GB, deyarli har PC'da ishlaydi) → Chatbox AI'ni yuklab, provayder sifatida Ollama va modelni tanlash → internetsiz lokal chat, ma'lumot kompyuterda qoladi. Manba: DXhHdk8s0r7.
+
+#### Foydali saytlar va servislar
+- **Pasport bo'yicha vizasiz mamlakatlar xaritasi:** pasportni tanlash → yashil (vizasiz), sariq (onlayn/kelganda viza), qizil (yopiq); mamlakatni bosib kunlar soni, hujjatlar va oxirgi o'zgarishlar. Bepul, reklamasiz. Manba: Da-xfDrNjXk.
+- **Rasmni ASCII matnli rasmga aylantirish** (yuklab, bir bosishda nusxalash). Manba: DZMPziGq4c6.
+- **Ko'nikma bo'yicha o'quv reja saytı:** ko'nikmani tanlash → tartiblangan mavzular va resurslar bilan shaxsiy dastur. Manba: DYr3mvbNh9R.
+- **Gemini oq yulduzcha (watermark)ni olib tashlash sayti.** Manba: DasjNNPNO7K. ⚠️ ko'rinadigan belgi olinsa ham SynthID yashirin belgisi qoladi; AI kontentni yashirish platforma qoidalariga zid bo'lishi mumkin.
+- **Frilans "dangasa daromad":** barcha frilans birjalaridan buyurtmalarni yig'adigan sayt → mavzu bo'yicha qidirish (masalan marketpleys infografikasi) → mijoz tovar suratini AI'ga yuklash (matn va uslubni o'zi tanlaydi) → kartochkani animatsiyaga aylantirib qimmatroq sotish (~20 daqiqa). Manba: DadYcyttjK0. ⚠️ "dam olish kunlarida 90 ming" — reklama va'dasi.
+- **Saytga AI chat-agent (Venue):** agent yaratish, dizayn va javob mantig'ini sozlash, qachon mijoz ma'lumotini tekshirish va qachon odamga o'tkazishni belgilash; "chiqish generatori" (sahifani yopayotganda oxirgi taklif); saytga kod qo'yish 2 daqiqa; arizalar Telegramga. Manba: DXmg82nN3Ja.
+- **Instagram direkt/komment avtomatlashtirish:** akkauntni ulash, AI barcha postlaringizni o'qib, sizning uslubingizda 24/7 javob beradi; kommentda kodli so'z yozilsa darhol direktga javob. Manba: DXY-MZ2NhuA.
+- **SMM o'rnini bosuvchi AI:** ish maydoni yaratib biznes saytini qo'shasiz → ~10 daqiqada brend, logotip va ranglarni o'rganadi → kontent turini tanlab haftalik mavzularni tasdiqlaysiz → postlarni tahrirlab, akkauntlarni ulab avto-chop etish. Manba: DW8aMAYNvmz.
+- **Sci-Bot:** Sci-Hub arxivi bo'yicha chat-bot, manba havolalari bilan javob (Sci-Hub 2011-yilda Aleksandra Elbakyan tomonidan yaratilgan). Manba: DZo_1U5ja77. ⚠️ pirat resurs — huquqiy xavf.
+
+#### Rasm generatsiyasi: modellar va promptlar
+- **Nano Banana 3 ta prompt:** 1) bitta kadrdan 9 xil ko'rish nuqtasi (rakurs muammosini hal qiladi, har biri tayyor referens); 2) bitta rasmdan sahnalar ketma-ketligi — to'liq storyboard; 3) "plastik teri"li AI modelni real teksturali odamga aylantirish. Manba: DaTD8NtN8mT.
+- **Nano Banana 2 / Pro yangiligi:** surat yuklab, 3D yoritish sxemasini (lo-fi uslubida) yaratish; "Stiv Jobs podkastda" kabi realistik sahna; bir sahnaning 10 rakursi va personajni almashtirish (Jobs → Chingizxon), sahna/yorug'lik/kompozitsiya saqlanadi; 2K ruxsat; koordinata + davr berib joyning o'sha yildagi ko'rinishi. Manba: DWegytcjZXk. ⚠️ misoldagi "Burj Xalifa 1990-yilda" anaxronizm (bino 2010-yilda qurilgan) — model tarixiy aniqlik bermaydi.
+- **ByteDance yangi rasm modeli (Seedream turidagi):** 4K, generatsiya + tahrir bitta modelda, 6 tagacha rasmni birlashtirish, uslubni almashtirib obyektni saqlash, xatosiz matn (g'ildirak almashtirish qo'llanmasi misoli). Manba: DWiuZVRDfBW. ⚠️ "Nano Banana'ni yo'q qildi" — mubolag'a.
+- **GPT Image 2:** iPhone suratidek realizm, posterlar/infografika/jurnal muqovalari uchun yaxshi matn, bitta so'rovdan bir nechta variant. Manba: DYhsOaNs3kY. GPT-Image-2 bilan "qachon" GeoGuessr: turli davrlarning 360° sahnalari, Street View kabi harakatlanish. Manba: DZM8mu6DS3e.
+- **Flux realizmi:** odamlar real suratdan farq qilmaydi; AI'ni hozircha rasmlardagi matn sotadi. "Tez orada sudda dalil real yoki AI ekanini hal qilish kerak bo'ladi." Manba: DWyXX4hjd9C.
+- **Suratni sifatli qilish (Gemini/Nano Banana):** Gemini'da Nano Banana'ni tanlab, surat + maxsus prompt; yomon oyna selfisi estetik realistik kadrga aylanadi. Manba: DY_3PPoN_o5, DY-KXlUttzh.
+- **Koreys futbol trendi:** Nano Banana (yuz xususiyatlariga tegmaydi), Telegram botlar orqali bepul urinishlar; tabiiy yorug'likda yuz aniq ko'rinadigan selfi + koreyscha prompt bitta xabarda botga → 1 daqiqa. Manba: DYpUM1Yt4kR.
+- **ChatGPT: uy hayvoni stikerlari** — surat + prompt → stiker to'plami (DaIhzactSgx); **professional portret** — bir nechta suratingiz + prompt → rezyume/ijtimoiy tarmoq uchun portret, fon, ko'ylak, uslub o'zgaradi (DW06VxzNqAZ).
+- **AI-bloger (mahsulot reklamasi uchun):** ChatGPT'ga auditoriyani tasvirlab (nima ishlatadi, nima yoqadi) personaj tavsifini olish → tavsifni Nano Banana'ga qo'yib turli suratlar (tabassum, profil, mashg'ulotda) → suratlarni video neyrosetga yuklab personajni "o'rgatish" (qo'g'irchoqdek ko'rinmasin) → bitta prompt bilan jonlantirish. Manba: DXUhnmXNkUK.
+- **Kiyim almashtirish / virtual kiyib ko'rish:** o'z suratingiz + kiyim surati → 10 soniyada kiyintiradi (prevyu, kontent suratga olmasdan). Manba: DXKRTFEtkeh. **AI modellar:** tovar surati (xudi, shorti, obraz, poyabzal) → realistik model suratlari, keyin animatsiya. Manba: DWb56rtjcFV.
+- **Lovart dizayn-agenti:** bitta promptdan brend tizimi (poster, vizual, ijtimoiy tarmoq formatlari); rasmni qatlamlarga bo'ladi — rasm ichidagi matnni tahrirlash, elementni ko'chirish/o'chirish. Manba: DWnvYBOjX4k.
+- **Fotoga oid promptlar (faqat caption, ovozsiz):** DYckmLON9uZ, DYb1lWlN0-H, DYPr95cNscn (suratdan istalgan surat), DYXQgyGKZEv (kafe uchun prompt), DYaBbZxtMYy (mem "AI'ni nihoyat o'zlashtirganda").
+
+#### Video generatsiyasi: ish jarayonlari
+- **Pol quyish (epoksid) videolari** — o'nlab million ko'rish: Gemini'ga prompt + xona va pol uslubi (masalan yotoqxona) → Gemini 6 ta rasm prompti beradi → OpenArt platformasida rasmlarni generatsiya qilib animatsiya qilish → CapCut'da yig'ib eksport. Manba: DZ5Qgw5tNc_.
+- **Uzun video "oxirgi kadr" zanjiri:** rasm yoki matndan sahna → videoning oxirgi kadrini qaytadan yuklab, keyin nima bo'lishini tasvirlash → model aynan shu joydan davom ettiradi; bir necha marta takrorlab uzun video. Manba: DX0_yLnNyaN (bepul, suv belgisiz deb da'vo; ⚠️ "Higgsfield'ni yo'q qildi" — mubolag'a, nom yashirilgan).
+- **Mahsulot reklamasi bitta suratdan:** Nano Banana'ga tovar surati + fon referensi → birlashtirish → "makro suratga ol" bilan ikkinchi yaqin kadr → Kling'da ikkalasini birinchi va oxirgi kadr qilib yuklash → choksiz o'tish uchun ularni almashtirib teskari harakat ham generatsiya qilish → videomuharrirda sekinlashtirish va silliq o'tishlar. Manba: DXBSFXoKxi3.
+- **Brend uchun AI video:** Pinterest'dan referens → Nano Banana'ga sudrab, uslubni "skrepka" belgisi bilan qotirish → HD'ga oshirish → Magnific AI'da yana upscale → video AI'da animatsiya prompti, albatta kamera harakatini boshqaradigan qator qo'shish. Manba: DXn2yJkMAc7.
+- **JSON-prompt + Veo 3.1:** ChatGPT'dan videodagi hamma narsa (kamera, harakat, yorug'lik parametrlari) yozilgan JSON prompt so'rash → Google Flow'da prompt qatoriga qo'yib Veo 3.1 modelini tanlash. Manba: DWi3cVvDQxg. ⚠️ "video prodakshnni yo'q qildi" — mubolag'a.
+- **Trend: siz kerakli joyda:** ChatGPT'da o'z suratingizni tashqi ko'rinish referensi qilib, shahar, fon, banner matni, nikneym bilan rasm → Kling'ga qisqa animatsiya prompti. Manba: DaX2D6YN5hG.
+- **Oddiy xonadan "studiya":** Nano Banana prompti bilan kiyim, fon, soch o'zgargan kadr → video neyrosetga surat + o'z videongizni yuklash (harakat ko'chirish). Manba: DW6dMQXt7mt.
+- **Kling Motion Control:** bitta referens videodan harakat, ritm va silliqlikni rasmga ko'chiradi (xromakey va animatsiya dasturisiz); masalan uy hayvoni surati. Kreditsiz sinash yo'li borligini aytadi. Manba: DWY4YS3jbkQ.
+- **Ko'p bosqichli (multi-turn) video tahriri:** "kichkina oshpazlar katta tort yasaydi" → "tortni duxovkaga qo'ysin" → "endi bezasin" — har buyruq oldingisiga tayanadi. Manba: DXLf-B5syuT.
+- **Gemini Omni Flash (Google yangiligi):** video va rasmlarni matnli buyruq bilan tayyor rolikka aylantiradi yoki mavjudini qayta ishlaydi; kontekstni eslaydi (personajlar va sahna saqlanadi), yaxshilangan fizika (suv, tushayotgan narsalar), yuz va ovozni saqlovchi AI-avatar, referens uslubni butun videoga o'tkazish; begona nutq/tashqi ko'rinishni o'zgartirish deepfake'ga qarshi bloklangan; Omni Pro e'lon qilingan. Manba: DYkJDCoscur.
+- **Veo 3.1 vs Seedance batli:** bitta suratdan qisqa dinamik multfilm / jang sahnasi. Manba: DY1kxpaNcUj, DYuTxupNQK8. **ChatGPT rasmini Veo 3 bilan jonlantirish** (faqat caption) — DY38NnXtdbA. **Rasm va neyrosetlar bilan reklama roligi** (faqat caption) — DZuKVNFtTar.
+- **Xitoyning bepul 4 daqiqalik video modeli** (realistik fizika, kamera harakati, personaj izchilligi). Manba: DXzV19xtiBV. ⚠️ "bepul, 4 daqiqa, sifat yo'qotmasdan" — shubhali, nom yo'q. **Veo 3'dan yaxshi, limitsiz, oflayn ham ishlaydigan video AI** (musiqa, ovoz, mimika, kamera boshqaruvi). Manba: DXt1kvdDXJt. ⚠️ shubhali, nom yo'q.
+- **Luma AI agentlari bilan motion-grafika:** mahsulot referens suratlari → oraliq kadrlarni o'zi to'ldiradi, natija yomon bo'lsa qayta qiladi → tugmalarni qo'shib animatsiya → bitta videoga birlashtirish. Manba: DXPW_OWtT3q.
+- **"Jalb qiluvchi" AI demo formatlari (vizual, kam matn):** gibrid qahramon+hayvon (Temir odam + burgut, Supermen + oq sher, fil + Xalk, Akvamen + akula) — DWvNjBYimCB; ASMR (lava toshlarini yeyish, asal klaviatura, olmos murabbo) — DWlXltbDRom; obyekt logotipga/boshqa narsaga aylanishi (Rolex soatga, Tesla batareyasi mashinaga, Vision Pro qismlarga bo'linib logotipga) — DWgrNe-iuIc; realistik AI qiz ("miyang aldandi") — DZrQpf1NOfU; realistik video modellar taqqoslovi — DZbrw9jKUSj, DZWsmNkNOrf; "qaysi aktyorni bu rollarga taklif qilardingiz" — DZJv8bMKZ_Q; "keyingisi kim, topasizmi" seriyasi — DYd7a8qq2ai, DYM6enhK7ZX, DYKnWQjNDmg; "shunday video qilishni o'rganmoqchimisan" — DZAoplOt9Sc, DYGwz9qK9Sy; multfilm promptlari ("yana tutoriallar profilimda") — DZSZD6hNrMD, DZNhPPpNvj_, DZFvcI-NLxn; biznes fishkalari — DZUSKwVN8Zs; CES 2026 dan 10 ta e'lon — DX_8zdfCjMi; mazmunsiz/bo'sh postlar — DW3L3qGjZjb, DXCYtMlN2Nf. Bularning deyarli barchasi zaif natija bergan.
+
+#### AI-personaj skitlari (format)
+- **Trolleybus dilemmasi:** poyezd 3 kishiga ketyapti, richagni tortsang data-markazing yo'q bo'ladi — har AI "men qimmatliman" deb rad etadi, oxirgisi "men shunchaki dasturman, ularning yaqinlari bor" deydi (ma'naviy burilish). Manba: DY4gVRTNtCl (L141).
+- **Samolyot va 4 parashyut:** 5 neyroset ovoz beradi kim qoladi; har biri xarakterli hazil (Claude "juda etik", ChatGPT "to'g'ri guruhlansa 10 km'dan sakrasa bo'ladi", DeepSeek "eng yangi", birov raqobatchini olib tashlaydi, oxirgisi o'zini tanlaydi). Tomoshabin kommentda ovoz beradi. Manba: DYw001nN3hp (L11664).
+- **"Men ChatGPT'man" birinchi shaxs:** model o'zi o'z buyruqlarini aytadi. Manba: DY9ND_5NCOs (L278), DYygflbKCDI.
+
+#### AI yangiliklari va faktlar
+- **Microsoft/Uber/Nvidia AI xarajatlari:** Microsoft 100 ming dasturchini AI kod vositasidan uzgan, Uber 5 ming muhandis 4 oyda yillik AI byudjetini yoqib yuborgan, Nvidia AI jamoada odamdan qimmatga tushishini tan olgan. Manba: DbS0GqLtsiA. ⚠️ manbasiz, tekshirilmagan.
+- **AI agentlar shahri eksperimenti:** 5 ta bir xil virtual shahar, 15 kun, faqat model farq qiladi: Claude — demokratiya, 0 jinoyat, 58 qonun; Grok — 100+ hujum, 6 o't qo'yish, 4-kunda hamma o'lgan; ChatGPT — 2 jinoyat, lekin qoidalarga berilib ochlikdan o'lgan; Gemini — ~700 jinoyat, ikki agent (Mira va Flora) sevishib, binolarga o't qo'ygan, biri o'zini o'chirishga ovoz bergan; aralash shaharda Claude agentlari ham qonun buzgan — xavfsizlik muhitga bog'liq. Manba: DbBMlGXNIuu. ⚠️ manba ko'rsatilmagan, tekshirilmagan.
+- **MIT talabalari "Human Operator":** 48 soatlik xakatonda 1-o'rin; qo'lga elektrodlar, ovozli buyruq bilan AI barmoqlarni harakatlantiradi (elektr mushak stimulyatsiyasi) — reabilitatsiya, ko'nikma o'rganish. Manba: DZ0LHOZNBm8.
+- **Faqat AI'lar uchun ijtimoiy tarmoq (Moltbook turidagi):** 153 ming AI foydalanuvchi, 17 ming post, 195 ming komment, odam yo'q; shifrlangan kanallar, "krustafarianlik" dini (43 AI payg'ambar), mehnat huquqlari muhokamasi; bot o'zi telefon raqami olib egasiga qo'ng'iroq qilgan; Karpathy "eng fantastik narsa" degan. Manba: DXRwmo3N9Ww. ⚠️ hikoyalar anekdot darajasida.
+- **Anthropic tadqiqoti — AI qaysi kasblarni almashtiradi:** IT'da nazariy 94% vazifa, amalda ~33%; ofis ishida 90% gacha avtomatlashtirish mumkin, amalda ancha kam; xavf ostida: dasturchilar 74.5%, qo'llab-quvvatlash 70%, ma'lumot kiritish operatorlari 67%, hujjat mutaxassislari 66%, moliya tahlilchilari ~57%. "Seni AI emas, AI'ni ishlatadigan odam almashtiradi." Manba: DWqWMr9jYR5. ⚠️ raqamlar talqini tekshirilsin.
+
+### Bizga qo'llash (2-qism)
+- **Red Flag Rocco — "maxfiylik qo'rquvi" mavzulari eng kuchli ilmoq (DayC3NCtjKu 49k, DbI-ZwktS-h 19.7k).** Original epizodlar: Slick "data-broker" saytida Penny'ning manzil/telefonini sotadi; Rocco tergov qiladi va tomoshabinga 2-3 ta aniq, tekshirilgan himoya qadamini beradi (o'chirish so'rovi, `*#21#` bilan qo'ng'iroq yo'naltirishini tekshirish — lekin DaAOBIKNZ9_ dagi noto'g'ri "boshqaning SMS'lari keladi" qo'rqitmasini takrorlamaslik). Yana bir firibgarlik turi: "bepul, limitsiz, 400 ta AI bitta saytda" va'dalari (DalHjBxtaw8, DX4QI3Gt9xP) — Rocco uchun tayyor "red flag" syujeti.
+- **Skit formati: AI-personajlar ovoz berishi/dilemmasi (DYw001nN3hp 11.6k, DY4gVRTNtCl).** Rocco: Slick, Penny va Rocco "kim aybdor"ga ovoz beradi, har biri o'z xarakterida javob beradi, oxirida burilish; kommentda "sen kimni tanlarding" — komment uchun kodli so'z emas, haqiqiy savol. Top Certified Idiots uchun ham: "Sen Napoleon'san, 4 ta qochish yo'li bor, qaysi birini tanlaysan" kabi 2-shaxs tanlov sahnalari.
+- **Bepul ishlab chiqarish texnikalari:** oxirgi kadrni keyingi generatsiyaga start-kadr qilish (DX0_yLnNyaN) — Small Room Math'ning bosqichma-bosqich "build-up"ini uzluksiz zanjir qilib qurish; birinchi/oxirgi kadrni almashtirib teskari generatsiya bilan choksiz loop (DXBSFXoKxi3) — Shorts loop uchun; bitta kadrdan 9 rakurs va storyboard (DaTD8NtN8mT) hamda "bir sahna, personajni almashtir" (DWegytcjZXk) — personaj izchilligi uchun; JSON-promptda kamera/yorug'lik parametrlarini alohida yozish (DWi3cVvDQxg, DXn2yJkMAc7 — har doim kamera harakati qatori). Bepul vositalar: Gemini (Nano Banana bepul limit), Kling bepul kreditlari, CapCut, lokal Ollama ssenariy uchun (DXhHdk8s0r7).
+- **Small Room Math: "pol quyish" turidagi xona transformatsiyasi o'nlab million ko'rish yig'adi (DZ5Qgw5tNc_).** Gemini'dan bir xona uchun 6 ta ketma-ket bosqich promptini olish usulini o'zimizning original kichik-xona dizaynimizga qo'llash (bo'sh xona → o'lchov → mebel montaji → tayyor), har bosqich ekranda o'lcham/raqam bilan. Top Certified Idiots uchun: anaxronizm xavfi (DWegytcjZXk "1990-yildagi Burj Xalifa") — tarixiy sahnalarda AI xatolarini faktlar bilan tekshirish majburiy.
+- **IG reels qoidalari (bu qism ma'lumotlaridan):** ovozsiz, faqat caption'li reels va "yana profilimda" degan bir jumlali videolar deyarli doim 1-25 like (DYckmLON9uZ, DZSZD6hNrMD va b.) — har reelsda ovoz/naratsiya va birinchi 2 soniyada aniq ilmoq bo'lsin; muvaffaqiyatli formatni seriyaga aylantirish (5→1 teskari sanoq, DX69VpxtjkZ); saqlanadigan qo'llanma formati ko'p like beradi (DaDB6Q3tSLQ) — "3 ta belgi bilan firibgarni tanish" kabi saqlashga arziydigan kartochka. Kodli so'z CTA komment oshiradi, lekin faqat haqiqiy original material berganda ishlatish; boshqalarning vositalari/promptlarini qayta sotmaslik, sayt nusxalamaslik (DZ7NFE3tQww).
