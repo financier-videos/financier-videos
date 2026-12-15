@@ -1,0 +1,214 @@
+{
+ "speed": 1.2,
+ "id": "RC-36",
+ "title": "Scammer Offered Penny $300 a Day to Like Videos",
+ "tail": 1.5,
+ "pause_before": {
+  "4": 0.4,
+  "5": 0.3
+ },
+ "grade": "warm",
+ "hot": [
+  "EASY",
+  "$300",
+  "LIKING",
+  "FIFTY",
+  "PAYS",
+  "TOO"
+ ],
+ "lines": [
+  [
+   "S",
+   "[cheerful] [fast] Easy job! Like videos, make three hundred a day!"
+  ],
+  [
+   "P",
+   "[excited] Ooh! I'm great at liking!"
+  ],
+  [
+   "S",
+   "[sly] Now deposit fifty dollars for level two."
+  ],
+  [
+   "P",
+   "[confused] Wait. A job pays ME. Not the other way."
+  ],
+  [
+   "S",
+   "[annoyed] [groans] Ugh. Bye!"
+  ],
+  [
+   "P",
+   "[happy] Ooh! I'm liking that too!"
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "three",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 3,
+   "word": "pays",
+   "name": "boing",
+   "gain": 0.3
+  },
+  {
+   "line": 5,
+   "word": "too",
+   "name": "wahwah",
+   "gain": 0.35
+  }
+ ],
+ "sources": "FTC consumer alert 'How to spot and avoid task scams' (Aug 2025): a 'job' rates or likes videos or products online, shows fake earnings, then asks you to deposit your own money to unlock the next level or get paid. Never pay to get a job or to get paid. Report at ReportFraud.ftc.gov. Dramatization: the recruiter is fictional.",
+ "benchmarks": [
+  "Df2KuhziOWZ \u2014 @tema.na.lyam 2-character scheme dialogue, 6,919 likes (knowledge_base H)",
+  "Dgam0SoontE \u2014 @reelztema character + hidden scheme (knowledge_base F)"
+ ],
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "hope",
+   "r": "sideeye"
+  },
+  {
+   "line": 0,
+   "from": 0.5,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_techdesk.jpg",
+   "bright": 1.05,
+   "s": "sly",
+   "_auto": true
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_techdesk.jpg",
+   "bright": 1.05,
+   "s": "sly"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 2,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "nervous",
+   "r": "smug"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "nervous",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.33,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 3,
+   "from": 0.67,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "r": "smug",
+   "cam": {
+    "z": 1.3,
+    "push": 0.1,
+    "fy": 0.47
+   },
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_techdesk.jpg",
+   "bright": 1.05,
+   "s": "angry"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 4,
+   "from": 0.5,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_xmas.jpg",
+   "p": "happy",
+   "r": "happy"
+  },
+  {
+   "line": 5,
+   "from": 0.6,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_techdesk.jpg",
+   "bright": 1.05,
+   "s": "panic"
+  }
+ ]
+}
