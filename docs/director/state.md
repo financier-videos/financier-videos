@@ -1,5 +1,5 @@
 # HOLAT — 3 kanal (xo'jayin har ishga tushishda yangilaydi)
-Yangilangan: 2026-12-15 05:20Z (vazifa A: RC-36 yasaldi → Buffer 16-dek 20:00Z; IG Reel RC-34 Dg9J2UEBvKK; Buffer failed 0; CI rasmlar 2 kundan oshdi — Shohjahonga xabar)
+Yangilangan: 2026-12-15 10:25Z (vazifa B: video yo'q; Buffer failed 0 — EP-05 16:00Z va RC-35 20:00Z bugun scheduled; CI rasm hali yo'q, xabar 05:20Z da yuborilgan)
 
 | Kanal | Oxirgi chiqqan | Rejada (sana — havola) | Navbatda tayyor | Bloker |
 |---|---|---|---|---|
