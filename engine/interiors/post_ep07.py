@@ -17,11 +17,11 @@ def sticker(text,size,bg,fg=WHITE,tilt=0.0,pad=(36,22),maxw=980):
     return np.array(im)
 def pill(text): return sticker(text,50,NAVY,pad=(26,12))
 HOOK=[(1,92,sticker('BABY IN 6 WEEKS.',104,COR)),(1,92,sticker('100 SQ FT.',96,BLUE))]
-CAPS=[(100,172,'THE BED LIFTS: STORAGE INSIDE','1/5',BLUE,WHITE),(178,252,"A MINI CRIB ON MOM'S SIDE",'2/5',COR,WHITE),
-      (258,340,'THE DRESSER IS THE CHANGING TABLE','3/5',YEL,INK),(346,430,'THE STROLLER PARKS IN THE CLOSET','4/5',BLUE,WHITE),(436,502,'A GLIDER BY THE WINDOW','5/5',COR,WHITE),
-      (508,550,'ALL IN 100 SQ FT',None,YEL,INK),(558,640,'3 AM: FEED',None,BLUE,WHITE),(646,702,'BABY SLEEPS AN ARM AWAY',None,COR,WHITE),
+CAPS=[(100,172,'THE BED LIFTS UP','1/5',BLUE,WHITE),(178,252,"MINI CRIB, MOM'S SIDE",'2/5',COR,WHITE),
+      (258,340,'DRESSER = CHANGER','3/5',YEL,INK),(346,430,'STROLLER GARAGE','4/5',BLUE,WHITE),(436,502,'GLIDER BY THE WINDOW','5/5',COR,WHITE),
+      (508,550,'ALL IN 100 SQ FT',None,YEL,INK),(558,640,'3 AM: FEED',None,BLUE,WHITE),(646,702,'BABY: ONE ARM AWAY',None,COR,WHITE),
       (708,780,'FLOOR FREE: 40% → 43%','+ A WHOLE NURSERY',YEL,INK)]
-CAPI=[(a,b,sticker(t,66,bg,fg),pill(n) if n else None) for i,(a,b,t,n,bg,fg) in enumerate(CAPS)]
+CAPI=[(a,b,sticker(t,76,bg,fg),pill(n) if n else None) for i,(a,b,t,n,bg,fg) in enumerate(CAPS)]
 LB=sticker('BEFORE',56,NAVY); LA=sticker('AFTER',56,COR); E2=sticker('CRIB OR BASSINET?',86,YEL,INK)
 def put(fr,img,x,y,alpha=1.0,sc=1.0):
     if sc!=1.0: img=cv2.resize(img,None,fx=sc,fy=sc,interpolation=cv2.INTER_LINEAR)
@@ -100,7 +100,7 @@ def sfx(path):
     for i,f in enumerate(range(1,NF-10,10)): add(f,pluck(C[(i//2)%4]*(1 if i%16<8 else 1.335),0.35),0.14)   # light pluck bed every 1/3 s
     for f in range(1,NF-10,20): add(f,tap(),0.12)
     add(1,pluck(440,0.7),0.6); add(1,pluck(554.4,0.7),0.45); add(1,chime(1318.5),0.3); add(6,chime(1760),0.25)   # sound + chime at 0.0
-    for k in range(7): add(1+k*7,whoosh(0.25),0.2); add(10+k*7,thud(),0.45)   # baby boxes land on the bed
+    for k in range(7): add(1+k*4,whoosh(0.25),0.2); add(10+k*4,thud(),0.45)   # baby boxes land on the bed
     for f in range(78,95,3): add(f,whoosh(0.3),0.3)
     DROP=[100,178,258,346,436]; POP=[276,290,384,462,470,566,646]
     for f in DROP: add(f+12,thud(),0.5); add(f,whoosh(0.35),0.25)
@@ -130,7 +130,7 @@ if __name__=='__main__':
         sys.exit()
     wav=os.path.dirname(os.path.abspath(dst))+'/sfx_ep07.wav'; sfx(wav)
     dec=subprocess.Popen(['ffmpeg','-v','error','-i',src,'-f','rawvideo','-pix_fmt','bgr24','-'],stdout=subprocess.PIPE)
-    enc=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',wav,'-map','0:v','-map','1:a','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-af','loudnorm=I=-16:TP=-1.5','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',dst+'.tmp.mp4'],stdin=subprocess.PIPE)
+    enc=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',wav,'-map','0:v','-map','1:a','-c:v','libx264','-crf','17','-preset','medium','-pix_fmt','yuv420p','-af','loudnorm=I=-14:TP=-1.5:LRA=11','-c:a','aac','-b:a','160k','-shortest','-movflags','+faststart',dst+'.tmp.mp4'],stdin=subprocess.PIPE)
     f=0
     while f<NR:
         b=dec.stdout.read(W*H*3)

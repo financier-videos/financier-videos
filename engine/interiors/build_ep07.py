@@ -159,7 +159,7 @@ def back(x,s=1.9):
 def u(f,a,b): return clamp((f-a)/float(b-a))
 def pulse(f,a,b,c,d): return sm(u(f,a,b))*(1-sm(u(f,c,d)))
 ST={}
-for i,n in enumerate(HB): ST[n]=(84+i,1+i*7,'fall')          # drop in at f1,8,15.. then fly out with the old room
+for i,n in enumerate(HB): ST[n]=(84+i,1+i*4,'fall')          # drop in at f1,8,15.. then fly out with the old room
 for i,n in enumerate(['m_laundry','m_flat','m_strol','m_arm','m_ns','m_dress','m_ward','m_bed']): ST[n]=(78+i*2,None,'x')
 ST.update({'cpl':(92,1,'stay'),
  'bed':(None,100,'drop'),
@@ -208,19 +208,20 @@ def rock(f): return math.radians(6)*math.sin((f-460)/9.0)*sm(u(f,452,470)) if f>
 def camA(az,el,dist,tgt,lens):
     a,e=math.radians(az),math.radians(el); t=Vector(tgt); return (tuple(t+Vector((math.sin(a)*math.cos(e),-math.cos(a)*math.cos(e),math.sin(e)))*dist),tgt,lens)
 def mix(p,q,t): return (tuple(Vector(p[0]).lerp(Vector(q[0]),t)),tuple(Vector(p[1]).lerp(Vector(q[1]),t)),p[2]+(q[2]-p[2])*t)
-HKa=camA(-24,50,6.4,(1.5,1.3,0.5),28); HKb=camA(-34,54,5.9,(1.5,1.35,0.5),28)
-S1a=camA(-40,30,4.2,(2.24,2.0,0.5),30); S1b=camA(-28,34,3.9,(2.24,2.0,0.6),30)
-S2a=camA(28,22,3.3,(1.14,2.55,0.6),30); S2b=camA(38,26,3.0,(1.14,2.55,0.6),30)
+HK0=camA(6,36,3.9,(1.5,1.45,0.55),24); HKa=camA(-22,46,4.7,(1.5,1.4,0.5),26); HKb=camA(-32,52,5.2,(1.5,1.4,0.5),26)
+S1a=camA(-40,46,3.0,(2.24,1.95,0.35),28); S1b=camA(-30,50,2.8,(2.24,2.0,0.4),28)
+S2a=((0.3,1.15,1.5),(1.2,2.6,0.55),22); S2b=((0.4,1.3,1.4),(1.2,2.6,0.55),22)
 S3a=camA(-78,18,3.0,(0.3,1.4,0.9),28); S3b=camA(-68,22,2.8,(0.3,1.4,0.9),28)
 S4a=((0.35,1.55,1.5),(1.75,0.3,0.6),22); S4b=((0.45,1.4,1.4),(1.7,0.3,0.6),22)
-S5a=camA(70,20,3.2,(0.4,2.35,0.6),28); S5b=camA(80,24,3.0,(0.4,2.35,0.6),28)
+S5a=((1.35,1.15,1.45),(0.35,2.35,0.65),22); S5b=((1.3,1.3,1.35),(0.35,2.35,0.65),22)
 S6a=camA(-150,56,6.2,(1.5,1.55,0.5),30); S6b=camA(-162,62,5.9,(1.5,1.55,0.5),30)
 F1=camA(62,14,2.4,(0.45,2.35,0.75),26); F2=camA(70,18,2.2,(0.5,2.4,0.75),26)
 D1=((0.75,1.0,2.15),(1.65,2.55,0.45),24); D2=((0.85,1.15,2.05),(1.65,2.55,0.45),24)
 TOP=camA(-6,80,7.0,(1.5,1.55,0.3),30); TOPb=camA(0,84,7.3,(1.5,1.55,0.3),30)
 def cam_at(f):
     if os.environ.get('CAMT'): return eval(os.environ['CAMT'])
-    if f<=97: return mix(HKa,HKb,sm(u(f,1,97)))
+    if f<=30: return mix(HK0,HKa,u(f,1,30)*0.85+0.15*sm(u(f,1,30)))
+    if f<=97: return mix(HKa,HKb,sm(u(f,31,97)))
     if f<=175: return mix(S1a,S1b,sm(u(f,98,175)))
     if f<=255: return mix(S2a,S2b,sm(u(f,176,255)))
     if f<=343: return mix(S3a,S3b,sm(u(f,256,343)))

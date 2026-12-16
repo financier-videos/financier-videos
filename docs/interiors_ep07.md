@@ -1,4 +1,4 @@
-# INTERYER EP-07 — "A Baby Is Coming. Our Bedroom Is 100 Sq Ft" (9.3 m², 3.0 × 3.1 × 2.6 m) — skill: small-space-architect
+# INTERYER EP-07 — "Baby in 6 Weeks. No Nursery. 100 Sq Ft" (9.3 m², 3.0 × 3.1 × 2.6 m) — skill: small-space-architect
 Yasaldi: 2026-12-16 vazifa A (BOSS v1, srm.md 3-qadam: 18-dek dan slot bo'sh edi).
 
 GIPOTEZA: kanalda eng yaxshi natija — harakatli ochilish + aniq odam muammosi (4qLpgdpXTFs 44.3% qoldi, EP-02b harakatsiz 15.9%). Mavzu "chaqaloq kelyapti, xona kichik" — keng auditoriya (yosh ota-onalar, homiladorlar) va muddatli garov (knowledge_base A "xavf: qahramon + yo'qotish + muddat"; lessons 2026-12-13 dofamin halqasi), virlo "oila his-tuyg'usi" (EP-06 spec). Bitta yangi o'zgaruvchi: muddat bilan hook ("BABY IN 6 WEEKS."); ochilish harakati 0.0 s dan (qutilar karavotga tushadi).
@@ -26,8 +26,8 @@ OLDIN: queen karavot xona o'rtasida, 2 tumba, keng komod (janub), shkaf (sharq),
 
 ## Video (29 s, 1080×1920, ovozsiz — o'z sfx; −14 LUFS)
 0.0 s: qutilar karavotga birin-ketin tushadi (7 ta, har 0.23 s) + juftlik; "BABY IN 6 WEEKS." / "100 SQ FT." (5 so'z).
-Qadamlar har ~2.6–3 s: 1/5 THE BED LIFTS: STORAGE INSIDE (matras ko'tariladi) · 2/5 A MINI CRIB ON MOM'S SIDE · 3/5 THE DRESSER IS THE CHANGING TABLE (tortma ochiladi) · 4/5 THE STROLLER PARKS IN THE CLOSET (eshik ochiladi, aravacha chiqadi) · 5/5 A GLIDER BY THE WINDOW (tebranadi).
-Hikoya: ALL IN 100 SQ FT · 3 AM: FEED (xona xiralashadi, tungi chiroq) · BABY SLEEPS AN ARM AWAY · FLOOR FREE: 40% → 43% + "+ A WHOLE NURSERY" → OLDIN/KEYIN + "CRIB OR BASSINET?" (bir so'zli javob CTA, lessons 2026-12-12), 1-kadrga loop.
+Qadamlar har ~2.6–3 s (ekran yozuvlari qisqa, katta): 1/5 THE BED LIFTS UP (matras ko'tariladi, ichi saqlash) · 2/5 MINI CRIB, MOM'S SIDE · 3/5 DRESSER = CHANGER (tortma ochiladi) · 4/5 STROLLER GARAGE (eshik ochiladi, aravacha chiqadi) · 5/5 GLIDER BY THE WINDOW (tebranadi).
+Hikoya: ALL IN 100 SQ FT · 3 AM: FEED (xona xiralashadi, tungi chiroq) · BABY: ONE ARM AWAY · FLOOR FREE: 40% → 43% + "+ A WHOLE NURSERY" → OLDIN/KEYIN + "CRIB OR BASSINET?" (bir so'zli javob CTA, lessons 2026-12-12), 1-kadrga loop.
 Ranglar: osmon/shaftoli/asal/to'q ko'k, yong'oq yog'och, fon issiq jigarrang (EP-06 lavanda/olcha, EP-05 sage/rust dan farqli).
 Skriptlar: `engine/interiors/build_ep07.py`, `engine/interiors/post_ep07.py`.
-Sarlavha: `A Baby Is Coming. Our Bedroom Is 100 Sq Ft #shorts`
+Sarlavha: `Baby in 6 Weeks. No Nursery. 100 Sq Ft #shorts` (birinchi variant "A Baby Is Coming. Our Bedroom Is 100 Sq Ft" dup_check FAIL 0.50 — EP-01 sarlavhasi; yangisi PASS 0.33)
