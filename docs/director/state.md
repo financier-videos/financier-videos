@@ -1,5 +1,5 @@
 # HOLAT — 3 kanal (xo'jayin har ishga tushishda yangilaydi)
-Yangilangan: 2026-12-16 05:55Z (vazifa A: RC-35 Buffer 'error' (1 post/24 soat limiti) → 17-dek 20:10Z qayta rejalandi; SRM EP-03/06 slotlari +15/+30 daq; SRM EP-07 yasaldi → 18-dek 16:45Z; CI rasm hali yo'q)
+Yangilangan: 2026-12-16 10:30Z (vazifa B: Buffer 5 scheduled, failed 0; yangi video yo'q — Rocco A asosiy, SRM VO buyurtmasi yo'q, CI rasm hali yo'q)
 
 | Kanal | Oxirgi chiqqan | Rejada (sana — havola) | Navbatda tayyor | Bloker |
 |---|---|---|---|---|
