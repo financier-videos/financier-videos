@@ -4,8 +4,9 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 
 | kanal | topic | sarlavha | holat |
 |---|---|---|---|
-| rocco | task_job_scam | Scammer Offered Penny $300 a Day to Like Videos 👍 | rejalashtirilgan RC-36, Buffer 6b20ccd8116c75075ce43ac2, 16-dek 20:00Z |
-| rocco | pet_deposit | Fake Puppy Seller Wanted $300. Had to Bark Himself 🐶 | rejalashtirilgan RC-35, Buffer 6b1f75ae4e5641fbcc03e721, 15-dek 20:00Z |
+| rocco | rental_listing | Fake Landlord Asked $600 for Rocco's Own Apartment 🏠 | rejalashtirilgan RC-37, Buffer 6b2369d04de1011d29f946ad, 18-dek 20:20Z |
+| rocco | task_job_scam | Scammer Offered Penny $300 a Day to Like Videos 👍 | chiqdi RC-36 eTgxX3pfZYw (16-dek 20:00Z); IG DhCTvLJi4JG |
+| rocco | pet_deposit | Fake Puppy Seller Wanted $300. Had to Bark Himself 🐶 | rejalashtirilgan RC-35, Buffer 6b22113a39263067903f2d28, 17-dek 20:10Z (qayta) |
 | rocco | tech_support_popup | Fake Virus Pop-Up Wanted 1 Call. Got a Toaster | chiqdi RC-34 g585jtXQBOA (14-dek 20:00Z); IG Dg9J2UEBvKK |
 | rocco | toll_text | Toll Scammer Texted a Guy With No Car 💀 | chiqdi RC-33 (Buffer 6b1d9e69466ad54a07875526 sent 13-dek 20:00Z) |
 | rocco | charity | The Fake Toy Drive Text Scam Backfires | public RC-32 |
