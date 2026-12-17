@@ -1,5 +1,5 @@
 # HOLAT — 3 kanal (xo'jayin har ishga tushishda yangilaydi)
-Yangilangan: 2026-12-17 05:45Z (vazifa A: RC-37 Buffer 18-dek 20:20Z; SRM EP-08 Buffer 19-dek 17:00Z; IG Reel RC-36 DhCTvLJi4JG; Buffer failed 0; CI rasm hali yo'q)
+Yangilangan: 2026-12-17 10:25Z (vazifa B: Buffer 5 scheduled — EP-06 17-dek 16:30Z, RC-35 17-dek 20:10Z, EP-07 18-dek 16:45Z, RC-37 18-dek 20:20Z, EP-08 19-dek 17:00Z; failed 0; yangi video yo'q; CI rasm hali yo'q)
 
 | Kanal | Oxirgi chiqqan | Rejada (sana — havola) | Navbatda tayyor | Bloker |
 |---|---|---|---|---|
