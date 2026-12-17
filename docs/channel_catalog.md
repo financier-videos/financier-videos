@@ -49,3 +49,4 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 | srm | dog_shared_95sqft | My Dog Has a Den Under My Bed | navbatda (EP-05, queue/srm_ep05_dog_95sqft.mp4), 15-dek uchun |
 | srm | girl_nook_75sqft | She Asked for a Secret Reading Nook | navbatda (EP-06, queue/srm_ep06_reading_nook_75sqft.mp4), 16-dek uchun |
 | srm | baby_nursery_100sqft | Baby in 6 Weeks. No Nursery. 100 Sq Ft | rejalashtirilgan 18-dek 16:45Z (EP-07, Buffer 6b221dbc1052e0dcc41aece4) |
+| srm | grandma_walker_80sqft | Grandma Moves In Sunday. 80 Sq Ft + Her Walker | rejalashtirilgan 19-dek 17:00Z (EP-08, Buffer 6b2371e14de1011d29fc3875) |
