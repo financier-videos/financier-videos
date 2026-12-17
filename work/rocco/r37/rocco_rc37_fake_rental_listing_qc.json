@@ -1,0 +1,87 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    17.6 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -13.8 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -2.4 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -13.6 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 9.2 Mbit/s, 16.1s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 1.0,\n \"rechecked_ok\": [],\n \"missing\": [],\n \"numbers_missing\": [],\n \"unverified_2word\": [],\n \"extra\": [],\n \"heard\": \"Two bedrooms, 600 a month! Send a deposit today, no viewing! Huh, that's my couch in your photos. Send 1200, I'll mail you the keys. I have keys. I live here. Okay, 500? Deal, I'll pay myself.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "1   0.00s range= 9.8 st  gap=0.34  ok  | [cheerful] [fast] Two bedrooms, six hundred a month! Send a \n 2   3.64s range=19.3 st  gap=0.56  ok  | [curious] Huh. That's my couch in your photos.\n 3   5.89s range= 9.5 st  gap=0.23  ok  | [nervous] ...Send twelve hundred. I'll mail you the keys.\n 4   8.15s range=20.2 st  gap=0.43  ok  | [deadpan] I have keys. I live here.\n 5  10.51s range= 8.8 st  gap=0.41  ok  | [desperate] ...Okay. Five hundred?\n 6  12.58s range=11.7 st  gap=0.37  ok  | [deadpan] Deal. I'll pay myself.\n{\"median_f0\": 248.1, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "rocco_rc37_fake_rental_listing_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "SKIP",
+  "note": "no --prev videos given (pass the last 4 videos of this channel)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "9 hard cuts (ffmpeg scene>0.22) in 16.1 s = 1.8 s/cut (need >= 8); engine planned 13"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "render 2D dialogue - footage share not applicable (drawn sets)\nrc37.json                          words  40 scenes 13 broll 13 look rc2d      line2 \"huh\" end \"myself\"\nrc33.json                          words  17 scenes  7 broll 7 look rc2d      line2 \"which\" end \"sidewalk\"\nrc34.json                          words  58 scenes 18 broll 18 look rc2d      line2 \"my\" end \"safe\"\nrc35.json                          words  33 scenes 11 broll 11 look rc2d      line2 \"video\" end \"smokes\"\nrc36.json                          words  37 scenes 13 broll 13 look rc2d      line2 \"ooh\" end \"too\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 11% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.57, \"motion1\": 0.103, \"title_block\": 0.24} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "SMOOTH  seam 0.115  hist 0.183  luma_jump 0.032  (16.1 s)"
+ },
+ "19_opening_sameness": {
+  "status": "WARN",
+  "note": "{\"/home/user/financier-videos/rocco_voice_test2.mp4\": 0.39, \"/home/user/financier-videos/rocco_voice_test.mp4\": 0.41, \"/home/user/financier-videos/rocco_rc32_fake_charity_text_backfires.mp4\": 0.45, \"/home/user/financier-videos/rocco_rc28_safe_account_backfires.mp4\": 0.4, \"/home/user/financier-videos/rocco_rc27_charity_giftcard_backfires.mp4\": 0.42} | WARN: opening similarity to previous videos max 0.45 - same template; change the first shot (no fixed title block, mascot in a different place/pose/size, different first picture type)"
+ },
+ "15_competitors": {
+  "status": "PASS",
+  "note": "2 fresh benchmark(s) ['Df2KuhziOWZ', 'Dgam0SoontE'] + own winner(s) [] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.20 vs our 'How a Fake '50% Off' Tag Is Made' (83 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: rocco-3d-cast (cast/format), viral-hooks (0-kadr firibgar jumlasi + $600), viral-youtube-shorts (\u226416 s, 1 burilish); ishlatilmadi: viral-captions-and-ctas (tavsif andozasi kanal standarti)"
+ },
+ "verdict": "PASS"
+}
