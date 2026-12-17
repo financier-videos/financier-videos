@@ -269,3 +269,6 @@ XULOSA (BOSS uchun): 4qLpgdpXTFs qoldi % 44.3 ≥ 35 → EP-03 cut 16-dek va EP-
 
 ### 2026-12-16 23:18 Toshkent (vazifa C)
 - O'lchov: ma'lumot yo'q — youtube.com vazifa tarmog'ida yopiq (403), vidIQ kredit yangilanishi 21-dek. SRM EP-03 cut 16:15Z chiqdi (jsxIk4qMZ54); 48 soati 18-dek 16:15Z. EP-04 (Ld6qiFJ88nM) 48 soati o'tdi, EP-05 (YNB1PyJup9E) 17-dek 16:00Z, RC-34 (g585jtXQBOA) 48 soati o'tdi — chat Studio'da o'qisa shu yerga.
+
+### 2026-12-17 23:21 Toshkent (vazifa C)
+- O'lchov: ma'lumot yo'q — youtube.com vazifa tarmog'ida yopiq (403), vidIQ kredit yangilanishi 21-dek. SRM EP-06 cut 16:30Z chiqdi (5k4CV234w_8); 48 soati 19-dek 16:30Z. EP-03 (jsxIk4qMZ54) 48 soati 18-dek 16:15Z, EP-05 (YNB1PyJup9E) va RC-36 (eTgxX3pfZYw) 48 soati o'tdi/o'tmoqda — chat Studio'da o'qisa shu yerga.
