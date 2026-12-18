@@ -4,9 +4,10 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 
 | kanal | topic | sarlavha | holat |
 |---|---|---|---|
+| rocco | utility_shutoff | Fake Power Company Wanted $200. Rocco Has No Power 💡 | rejalashtirilgan RC-38, Buffer 6b24bc1dfe56bf747ceb522c, 19-dek 20:30Z |
 | rocco | rental_listing | Fake Landlord Asked $600 for Rocco's Own Apartment 🏠 | rejalashtirilgan RC-37, Buffer 6b2369d04de1011d29f946ad, 18-dek 20:20Z |
 | rocco | task_job_scam | Scammer Offered Penny $300 a Day to Like Videos 👍 | chiqdi RC-36 eTgxX3pfZYw (16-dek 20:00Z); IG DhCTvLJi4JG |
-| rocco | pet_deposit | Fake Puppy Seller Wanted $300. Had to Bark Himself 🐶 | rejalashtirilgan RC-35, Buffer 6b22113a39263067903f2d28, 17-dek 20:10Z (qayta) |
+| rocco | pet_deposit | Fake Puppy Seller Wanted $300. Had to Bark Himself 🐶 | chiqdi RC-35 (Buffer 6b22113a sent 17-dek 20:10Z); IG DhE7FYEBhCs |
 | rocco | tech_support_popup | Fake Virus Pop-Up Wanted 1 Call. Got a Toaster | chiqdi RC-34 g585jtXQBOA (14-dek 20:00Z); IG Dg9J2UEBvKK |
 | rocco | toll_text | Toll Scammer Texted a Guy With No Car 💀 | chiqdi RC-33 (Buffer 6b1d9e69466ad54a07875526 sent 13-dek 20:00Z) |
 | rocco | charity | The Fake Toy Drive Text Scam Backfires | public RC-32 |
@@ -50,3 +51,4 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 | srm | girl_nook_75sqft | She Asked for a Secret Reading Nook | navbatda (EP-06, queue/srm_ep06_reading_nook_75sqft.mp4), 16-dek uchun |
 | srm | baby_nursery_100sqft | Baby in 6 Weeks. No Nursery. 100 Sq Ft | rejalashtirilgan 18-dek 16:45Z (EP-07, Buffer 6b221dbc1052e0dcc41aece4) |
 | srm | grandma_walker_80sqft | Grandma Moves In Sunday. 80 Sq Ft + Her Walker | rejalashtirilgan 19-dek 17:00Z (EP-08, Buffer 6b2371e14de1011d29fc3875) |
+| srm | college_gym_72sqft | Home for Christmas. Mom Made It a Gym. 72 Sq Ft | rejalashtirilgan 20-dek 17:15Z (EP-09, Buffer 6b24bf9dc0c7ba1de17a45ff) |
