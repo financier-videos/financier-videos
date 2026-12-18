@@ -272,3 +272,18 @@ XULOSA (BOSS uchun): 4qLpgdpXTFs qoldi % 44.3 ≥ 35 → EP-03 cut 16-dek va EP-
 
 ### 2026-12-17 23:21 Toshkent (vazifa C)
 - O'lchov: ma'lumot yo'q — youtube.com vazifa tarmog'ida yopiq (403), vidIQ kredit yangilanishi 21-dek. SRM EP-06 cut 16:30Z chiqdi (5k4CV234w_8); 48 soati 19-dek 16:30Z. EP-03 (jsxIk4qMZ54) 48 soati 18-dek 16:15Z, EP-05 (YNB1PyJup9E) va RC-36 (eTgxX3pfZYw) 48 soati o'tdi/o'tmoqda — chat Studio'da o'qisa shu yerga.
+
+### 2026-12-18 ~08:50 Toshkent (vazifa, 19-dek bahosi uchun tayyorgarlik)
+Bepul vidiq_user_channels (0 kr, 18-dek 03:4xZ; jami ko'rish kechikishi mumkin):
+| Kanal | Video | Obunachi | Jami ko'rish |
+|---|---|---|---|
+| Red Flag Rocco | 35 | 15 | 9,104 |
+| Small Room Math | 7 | 7 | 7,019 |
+| Certified Idiots | — (vidIQ'ga ulanmagan) | — | — |
+19-dek 5 savoli, bugun kompyutersiz:
+1. Haftalik ko'rish/obunachi: faqat jami bor; haftalik farq va har video — Studio kerak.
+2. Eng yaxshi Short va qoldi %: Studio kerak (youtube.com vazifa tarmog'ida 403).
+3. SRM harakatli ochilish EP-03/04/05/06 da ishladimi: chiqdi, raqam Studio'da.
+4. Rocco ≤15 s yaxshiroqmi: RC-34/36 chiqdi, RC-37 (16.1 s) 18-dek 20:20Z; raqam Studio'da.
+5. CI EP-02 ≤60 s lentaga tushdimi: javob yo'q — EP-02 hali chiqmagan (rasmlar Flow'da, Chrome yo'q).
+Xulosa: 19-dek bahosi uchun Shohjahon kompyuter + Chrome'ni yoqsa, Studio'dan 3 kanal 7 kunlik raqamlari 10 daqiqada o'qiladi.
