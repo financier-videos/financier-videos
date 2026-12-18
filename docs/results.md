@@ -287,3 +287,6 @@ Bepul vidiq_user_channels (0 kr, 18-dek 03:4xZ; jami ko'rish kechikishi mumkin):
 4. Rocco ≤15 s yaxshiroqmi: RC-34/36 chiqdi, RC-37 (16.1 s) 18-dek 20:20Z; raqam Studio'da.
 5. CI EP-02 ≤60 s lentaga tushdimi: javob yo'q — EP-02 hali chiqmagan (rasmlar Flow'da, Chrome yo'q).
 Xulosa: 19-dek bahosi uchun Shohjahon kompyuter + Chrome'ni yoqsa, Studio'dan 3 kanal 7 kunlik raqamlari 10 daqiqada o'qiladi.
+
+### 2026-12-18 23:25 Toshkent (vazifa C)
+- vidIQ bepul vidiq_user_channels (18-dek ~18:20Z): Red Flag Rocco 35 video / 15 obunachi / 10,284 jami ko'rish (03:4xZ dagi 9,104 dan +1,180 — RC-35 17-dek 20:10Z chiqqan, ehtimol asosiy ulush); Small Room Math 8 video / 7 obunachi / 7,278 (7,019 dan +259; EP-07 0sNr7XUD52M 16:45Z chiqdi, 48 soati 20-dek 16:45Z). Har video raqami: ma'lumot yo'q (vidIQ kredit 4, yangilanish 21-dek; youtube.com 403) — chat Studio'da o'qisa shu yerga.
