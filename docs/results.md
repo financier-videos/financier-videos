@@ -290,3 +290,14 @@ Xulosa: 19-dek bahosi uchun Shohjahon kompyuter + Chrome'ni yoqsa, Studio'dan 3 
 
 ### 2026-12-18 23:25 Toshkent (vazifa C)
 - vidIQ bepul vidiq_user_channels (18-dek ~18:20Z): Red Flag Rocco 35 video / 15 obunachi / 10,284 jami ko'rish (03:4xZ dagi 9,104 dan +1,180 — RC-35 17-dek 20:10Z chiqqan, ehtimol asosiy ulush); Small Room Math 8 video / 7 obunachi / 7,278 (7,019 dan +259; EP-07 0sNr7XUD52M 16:45Z chiqdi, 48 soati 20-dek 16:45Z). Har video raqami: ma'lumot yo'q (vidIQ kredit 4, yangilanish 21-dek; youtube.com 403) — chat Studio'da o'qisa shu yerga.
+
+### 2026-12-19 ~08:45 Toshkent — HAFTALIK BAHO (Chrome'siz, vidIQ bepul jami)
+| Kanal | 12-dek | 19-dek | Hafta |
+|---|---|---|---|
+| Red Flag Rocco | 31 public video; jami ko'rish yozilmagan | 36 video, 15 obunachi, 10,284 | +5 video; 18-dek bir kunda +1,180 |
+| Small Room Math | 2 video, ~1,480 ko'rish (EP-01 1,361 + EP-02b 122) | 8 video, 7 obunachi, 7,278 | +6 video, ~+5,800 ko'rish (~5x) |
+| Certified Idiots | EP-01 v3 | EP-01 v3 (14-dek: 4 ko'rish, lenta 0) | EP-02 chiqmadi (rasm) |
+Video boshiga: SRM ~910, Rocco ~285 (jami ÷ video).
+QAROR (lean): keyingi hafta kuch SRM'ga — eng yuqori ko'rish/video, 44% qoldi, 75% qidiruvdan; kuniga 1 → sinov sifatida 2 (boss imkon bersa). Rocco: ≤16 s formatda davom. CI: EP-02 59 s chiqmaguncha baho yo'q.
+3 SAVOL: (1) qaysi kanal — SRM; (2) uchalasiga usul — 0.0 s da harakat + aniq raqam/muddat sarlavhada, qisqa (Rocco ≤16 s, SRM ~26–30 s, CI ≤60 s); (3) natija bermayotgan — CI: uzunlik 1:41 → 59 s, rasmlar yetishmaydi.
+STUDIO KERAK: haftalik obunachi farqi, eng yaxshi Short va qoldi %, EP-03..07 harakatli ochilish ishladimi, Rocco ≤16 s vs uzun, 12-dek Rocco jami.
