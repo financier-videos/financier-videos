@@ -4,6 +4,7 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 
 | kanal | topic | sarlavha | holat |
 |---|---|---|---|
+| ci | blockbuster_netflix | They Offered Netflix for $50 Million. Blockbuster Laughed. | rejalashtirilgan EP-02, CI Buffer 6b26cc12425e7504c44ff1a9, 20-dek 15:30Z |
 | rocco | utility_shutoff | Fake Power Company Wanted $200. Rocco Has No Power 💡 | rejalashtirilgan RC-38, Buffer 6b24bc1dfe56bf747ceb522c, 19-dek 20:30Z |
 | rocco | fake_debt_collector | Fake Debt Collector Wanted $900. Rocco Wants Paper 🧾 | rejalashtirilgan RC-39, Buffer 6b260e10a35e6e409d9f13dd, 20-dek 20:45Z |
 | rocco | rental_listing | Fake Landlord Asked $600 for Rocco's Own Apartment 🏠 | chiqdi RC-37 (Buffer 6b2369d0 sent 18-dek 20:20Z); IG DhHdZIOByj4 |

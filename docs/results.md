@@ -307,3 +307,8 @@ Maqsad: 3 kanal birga oyiga 10M ko'rish (~2.3M/hafta). Haqiqat 12–18 dek: Rocc
 TO'SIQLAR: (1) Shorts lentasida swipe — "Продолжили смотреть" yangi videolarda Rocco 11–47%, SRM 18–38% (feed ≥60% da tarqatadi); eng yaxshilari eski formatlar (Rocco dialog 56–62%, SRM 'Fits Everything' 45–51%). (2) Hajm: kuniga 1×2 kanal; CI 12-dek dan beri chiqmadi (EP-02 rasmlari). (3) Obunachi deyarli 0 (Rocco +0, SRM +3).
 O'ZGARISH (19-dek): rocco.md — "≤15 s" bekor, personaj dialog ochilishi 25–45 s; srm.md — xona+o'lcham+"fits everything" ochilishi, qahramon tarixi 2-qadamdan keyin. Bitta o'zgaruvchi, 5 video, maqsad Rocco ≥50%, SRM ≥45%.
 AI belgisi: Rocco 36 Short'ning hammasiga "Ha" (19-dek, Browser 3).
+
+### 2026-12-19 23:35 Toshkent — C ishi (vidIQ channel_stats, 10 kr)
+- Rocco: jami 10,886 ko'rish (+602 oxirgi kunda; 12–19 dek +4,163), 36 video, obunachi 15 (+0). Har video raqami: ma'lumot yo'q.
+- SRM: jami 7,283 (+5 oxirgi kunda — 18→19 dek deyarli to'xtagan; EP-08 bugun 17:00Z chiqdi, kunlik raqam hali kirmagan bo'lishi mumkin), 8 video, obunachi 7.
+- CI: EP-02 20-dek 15:30Z da chiqadi; o'lchov 22-dek C.

@@ -669,3 +669,4 @@ EP-03…06 NI QAYTA ISHLASH (3-kanal ipi):
 
 ## BUYURTMA 27 — CI EP-02 TAYYOR (2026-12-19, chat)
 BOSS: `work/certified/ep02v3/ep02_blockbuster_60.mp4` + `upload.md` tayyor va chat tomonidan ko'rib chiqildi (kontakt varaq, stamp, reyting, AI belgisi). Navbatdagi ishga tushishda dup_check + qc dan o'tkazib, CI Buffer'iga (`--ai`) eng yaqin slotga qo'y. state.md CI qatorini yangila. Natijani shu yerga NATIJA (27).
+NATIJA (27) 2026-12-19 18:35Z, vazifa C: BOSS 10/10 tuzatishdan keyin — 08.png bo'sh nutq pufagi (18.9–20.9 s) to'ldirildi ('...' → 'NICHE BUSINESS.'), 0–1 kadrdagi kesilgan hook matni olib tashlandi, audio 48 kHz → `ep02_blockbuster_60_v2.mp4`. CI Buffer 6b26cc12425e7504c44ff1a9, 20-dek 15:30Z (10:30 ET), --ai, kat. 23. Keyingi epizodlarda pufakli rasm bo'lsa render_ep.py matnni o'zi qo'ymaydi — rasm ro'yxatida pufak so'ramang yoki matnini spec'ga yozing.
