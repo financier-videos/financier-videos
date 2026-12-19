@@ -26,5 +26,5 @@ Ovoz: finalistlar A Witty McGee `R9RZPy40Zzy1wNxrgQpj`, B Arthur `sfJopaWaOtauCD
 
 ## MA'LUMOT (Studio, 14-dek ~10Z, chat)
 EP-01 v3 (1:41) 2 kunda 4 ko'rish, Shorts lentasidan 0. Rocco/SRM da 11–60 s lik videolar lentaga tushyapti. EP-02 dan boshlab asosiy versiya ≤60 s (hook + 3 burilish + baho), uzun matn keyingi uzun video uchun saqlansin.
-EP-02 rasmlari: Flow bepul limiti 14-dek ~10:30Z da tugadi; tayyor kadrlar 0–7, 9, 11 (8-kadr kontent filtri, qayta yoziladi). Qolganlari limit tiklangach. Flow'dan repoga o'tkazish yo'li HALI YO'Q (tarmoq flow.google.com ni ochmaydi).
+EP-02 rasmlari (19-dek, chat): 60 s versiya uchun 19 kadrning HAMMASI tayyor — `work/certified/ep02v3/img/NN.png` (756x1344, 9:16; 00,01,02,03,05,07,08,09,12–22; cut60.md bo'yicha). Flow → repo yo'li topildi (chat Chrome'da to'liq o'lchamni ochib skrinshotdan tiklaydi). 04,06,10,11,23 (to'liq versiya) yo'q — kerak emas. KEYINGI: EP-02 60 s render (cut60.json + vo_A_witty_60.mp3 + img/) → tekshiruv → Buffer (--ai).
 
