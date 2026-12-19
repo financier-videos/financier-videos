@@ -665,3 +665,7 @@ EP-03…06 NI QAYTA ISHLASH (3-kanal ipi):
 - Yopiq turgan eski yuklamalar o'rniga yangi fayl yuklanadi; eski to'rttasini qayta ochmang.
 - Chiqarishdan oldin rejissor ko'rigi (docs/skills/rejissor.md); kuniga 1 ta, 21:00 Toshkent. 4qLpgdpXTFs natijasi (qoldi %) 14-dek ertalab docs/results.md ga yoziladi — ochilish uslubi shunga qarab tanlanadi.
 - 2026-12-13 00:40 chat (rejissor): BUYURTMA 25 ga qo'shimcha — kutib o'tirmaslik uchun EP-03…06 ning QAYTA KESILGAN versiyalari tayyor (qayta rendersiz, `engine/interiors/recut.py`): `queue/srm_ep0X_*_cut.mp4`, 26–30 s. Har biri eng yoqimli harakat bilan ochiladi: EP-04 devor karavoti tushadi, EP-05 it karavotga chiqadi, EP-03 shkaf ochiladi (uch rang), EP-06 parda yopilib burchak yonadi; keyin sarlavha 1.5 s, qadamlar ×2.1, kun sahnalari ×1.6. hook_check harakat 0.08–0.21; ochilishlar o'zaro o'xshashligi ≤ 0.42. Kadrlar: docs/looks_samples/srm_recuts_2026-12-13.jpg. Chat shularni Studio'ga yuklab, 14–17-dek 21:00 ga qo'yadi. Asl 53 s fayllarni yuklamang. Yaxshiroq qayta render qilsangiz — almashtiramiz.
+
+
+## BUYURTMA 27 — CI EP-02 TAYYOR (2026-12-19, chat)
+BOSS: `work/certified/ep02v3/ep02_blockbuster_60.mp4` + `upload.md` tayyor va chat tomonidan ko'rib chiqildi (kontakt varaq, stamp, reyting, AI belgisi). Navbatdagi ishga tushishda dup_check + qc dan o'tkazib, CI Buffer'iga (`--ai`) eng yaqin slotga qo'y. state.md CI qatorini yangila. Natijani shu yerga NATIJA (27).
