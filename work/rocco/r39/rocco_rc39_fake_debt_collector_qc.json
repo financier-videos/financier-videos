@@ -1,0 +1,87 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    11.3 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.2 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -2.8 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.0 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 5.7 Mbit/s, 16.6s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": "{\n \"rc\": 0,\n \"match\": 0.952,\n \"rechecked_ok\": [\n  \"debt collector\"\n ],\n \"missing\": [],\n \"numbers_missing\": [],\n \"unverified_2word\": [],\n \"extra\": [\n  \"decolator\"\n ],\n \"heard\": \"Decolator, you owe 900 dollars! Pay today or else! Great! Mail me the paperwork! We don't do paper! Then I don't do 900! Okay, okay! 600... Now my debt's on sale, send it in writing.\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": "1   0.00s range= 6.5 st  gap=0.29  ok  | [urgent] [fast] Debt collector! You owe nine hundred dollars\n 2   3.93s range=19.2 st  gap=0.22  ok  | [curious] Great. Mail me the paperwork.\n 3   5.53s range=15.7 st  gap=0.26  ok  | [nervous] ...We don't do paper.\n 4   7.59s range=12.7 st  gap=0.28  ok  | [deadpan] Then I don't do nine hundred.\n 5   9.41s range= 6.1 st  gap=0.37  ok  | [pleading] [rising] ...Okay, okay! Six hundred?!\n 6  12.09s range=17.8 st  gap=0.3  ok  | [deadpan] Now my debt's on sale? Send it in writing.\n{\"median_f0\": 263.4, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "rocco_rc39_fake_debt_collector_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "SKIP",
+  "note": "no --prev videos given (pass the last 4 videos of this channel)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "15 hard cuts (ffmpeg scene>0.22) in 16.6 s = 1.1 s/cut (need >= 8); engine planned 17"
+ },
+ "12_script": {
+  "status": "SKIP",
+  "note": "no --prev-specs (pass the last 4 specs of this channel)"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 13% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.52, \"motion1\": 0.105, \"title_block\": 0.26} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "PASS",
+  "note": "MIXED  seam 0.121  hist 0.183  luma_jump 0.036  (16.6 s)"
+ },
+ "19_opening_sameness": {
+  "status": "WARN",
+  "note": "{\"/home/user/financier-videos/rocco_voice_test2.mp4\": 0.4, \"/home/user/financier-videos/rocco_voice_test.mp4\": 0.42, \"/home/user/financier-videos/rocco_rc32_fake_charity_text_backfires.mp4\": 0.42, \"/home/user/financier-videos/rocco_rc28_safe_account_backfires.mp4\": 0.41, \"/home/user/financier-videos/rocco_rc27_charity_giftcard_backfires.mp4\": 0.45} | WARN: opening similarity to previous videos max 0.45 - same template; change the first shot (no fixed title block, mascot in a different place/pose/size, different first picture type)"
+ },
+ "15_competitors": {
+  "status": "PASS",
+  "note": "2 fresh benchmark(s) ['Df2KuhziOWZ', 'Dgam0SoontE'] + own winner(s) [] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.20 vs our 'How a Fake '50% Off' Tag Is Made' (83 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: rocco-3d-cast (cast/ovoz), viral-hooks (0-kadr tasma: summa + muddat), viral-youtube-shorts (<=16 s, 1 burilish), viral-captions-and-ctas (tavsif CTA); ishlatilmadi: viral-cartoon-playbook o'lchov vositasi (qc_gate shu o'lchovlarni qiladi)"
+ },
+ "verdict": "PASS"
+}
