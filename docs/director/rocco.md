@@ -20,8 +20,12 @@ Firibgar yozadi → Rocco anqovlik qiladi (kulgi) → 1 ta rasmiy himoya qadami 
 6. `dont_do.md` "Red Flag Rocco" + "Hamma kanallar" bo'limlari bilan solishtir → BOSS tekshiruvi → yuklash → `state.md`.
 7. C ishida: redfrocco Instagram Reel (YouTube havolasidan, `engine/ig_caption.py`, AI belgisi) — video YouTube'da ochiq bo'lsa.
 
-## MA'LUMOT (Studio, 14-dek ~10Z, chat o'qidi)
-11–12 s lik videolar yutyapti: RC-33 'Toll Scammer Texted a Guy With No Car' (0:11) 437 ko'rish ~13 soatda; 'QR Code in a Box' (0:12) 1,101. 30–43 s lik 'Backfires' seriyasi 0–151. Keyingi 3 video ≤15 s (hook → 1 burilish → punchline → himoya qadami 1 jumla). Sinov natijasini results.md ga yoz.
+## MA'LUMOT (Studio, 19-dek, chat o'qidi — 14-dek dagi "≤15 s" qoidasi BEKOR)
+Asosiy o'lchov — "Продолжили смотреть" (lentada swipe qilmaganlar %). Feed ≥60% da tarqatadi.
+- Yuqori: GTA 6 'Free Cheese' (0:48) 62%, 'Penny Plays Dumb' (0:54) 60%, 'Hi Mom' (0:44) 56%, Virus Pop-Up (0:16) 47%.
+- Past: RC-36 '$300 a Day to Like Videos' (0:12) 11%, Toll (0:11) 18.5%, POV Secret Santa 16.7%, QR (0:12) 23%, Puppy (0:11) 27.5%, Landlord (0:17) 29%.
+- 7 kun (12–18 dek): 4.1K ko'rish, obunachi +0 (15). Ko'rishlar soni qisqalikdan emas — 11–12 s videolar ko'p ko'rish oldi, lekin 70–89% darhol swipe.
+QOIDA (keyingi 5 video, bitta o'zgaruvchi — ochilish): 0.0 s da personaj (Penny/Rocco) kameraga firibgarning aniq jumlasini O'Z OVOZI bilan aytadi + ekranda o'sha xabar; birinchi 1 s da harakat. Mavzu: keng tarqalgan/trenddagi firibgarlik (Hi Mom, GTA, toll, Amazon). Uzunlik 25–45 s (dialog + 1 ta himoya qadami). "POV:"/"Backfires" sarlavha formati YO'Q. Maqsad: "Продолжили смотреть" ≥50%. Natija results.md ga.
 
 ## HECH QACHON
 Hujum usuli/skript, real brend logotipi, aldanganni masxara, panika thumbnail, musiqa.

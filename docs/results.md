@@ -301,3 +301,9 @@ Video boshiga: SRM ~910, Rocco ~285 (jami ÷ video).
 QAROR (lean): keyingi hafta kuch SRM'ga — eng yuqori ko'rish/video, 44% qoldi, 75% qidiruvdan; kuniga 1 → sinov sifatida 2 (boss imkon bersa). Rocco: ≤16 s formatda davom. CI: EP-02 59 s chiqmaguncha baho yo'q.
 3 SAVOL: (1) qaysi kanal — SRM; (2) uchalasiga usul — 0.0 s da harakat + aniq raqam/muddat sarlavhada, qisqa (Rocco ≤16 s, SRM ~26–30 s, CI ≤60 s); (3) natija bermayotgan — CI: uzunlik 1:41 → 59 s, rasmlar yetishmaydi.
 STUDIO KERAK: haftalik obunachi farqi, eng yaxshi Short va qoldi %, EP-03..07 harakatli ochilish ishladimi, Rocco ≤16 s vs uzun, 12-dek Rocco jami.
+
+### 2026-12-19 ~17:30 Toshkent — REJA vs HAQIQAT (Studio, chat o'qidi)
+Maqsad: 3 kanal birga oyiga 10M ko'rish (~2.3M/hafta). Haqiqat 12–18 dek: Rocco 4.1K, SRM 6.3K, CI ~0 → ~10.4K/hafta (maqsadning ~0.5%). Shu sur'atda bu oy 10M ga YETMAYMIZ.
+TO'SIQLAR: (1) Shorts lentasida swipe — "Продолжили смотреть" yangi videolarda Rocco 11–47%, SRM 18–38% (feed ≥60% da tarqatadi); eng yaxshilari eski formatlar (Rocco dialog 56–62%, SRM 'Fits Everything' 45–51%). (2) Hajm: kuniga 1×2 kanal; CI 12-dek dan beri chiqmadi (EP-02 rasmlari). (3) Obunachi deyarli 0 (Rocco +0, SRM +3).
+O'ZGARISH (19-dek): rocco.md — "≤15 s" bekor, personaj dialog ochilishi 25–45 s; srm.md — xona+o'lcham+"fits everything" ochilishi, qahramon tarixi 2-qadamdan keyin. Bitta o'zgaruvchi, 5 video, maqsad Rocco ≥50%, SRM ≥45%.
+AI belgisi: Rocco 36 Short'ning hammasiga "Ha" (19-dek, Browser 3).

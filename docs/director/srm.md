@@ -19,5 +19,10 @@ Faqat interyer: kichik xona 3D build-up (Blender). Buck/moliya HECH QACHON. Bata
 5. Metadata: sarlavha (kv. fut + odam + yechim) + #shorts; tavsif oxirida `#smallroommath #smallroom #roomdesign #<mavzu>`; teglar 10–14.
 6. Yuklash: Buffer (SRM Buffer'ga ulangan bo'lsa, `BUFFER_API_KEY`, `channels` bilan id ni top) — aks holda `queue/` (≤3.6 MB) + `docs/upload_queue.md` qatori, chat Studio'da rejalashtiradi. `state.md`.
 
+## MA'LUMOT (Studio, 19-dek, chat o'qidi)
+"Продолжили смотреть" (lentada qolganlar %) epizoddan epizodga tushyapti: EP-01 '108 Sq Ft Bedroom Fits Everything' 51.5% (1,581), 'Every Step Is a Drawer' 45% (1,401), 'Dog Has a Den Under My Bed' 30% (1,248), 'Office by Day, Guest Room by Night' 28.5% (1,203), '3 Kids, 3 Beds' 37.6% (695), 'Secret Reading Nook' 18.2% (617), EP-02b 15.5%, 'Baby in 6 Weeks' 23.9% (1 kun). 7 kun: 6.3K ko'rish, +3 obunachi.
+XULOSA: g'oliblar = xona + aniq o'lcham + "hammasi sig'adi/aqlli mebel" va'dasi (sarlavha ham, 0-kadr ham). Qahramon tarixi (bola, buvi, chaqaloq, muddat) bilan ochilganlar 18–30%.
+QOIDA (EP-10 dan, bitta o'zgaruvchi — ochilish): 0.0 s = bo'sh/tartibsiz xona + katta o'lcham yozuvi ("72 SQ FT"), 1 s ichida birinchi mebel "tushadi"; sarlavha formati "<N> Sq Ft <xona>: <aqlli yechim>" yoki "<N> Sq Ft. Fits Everything." Qahramon/muddat faqat 2-qadamdan keyin. EP-08/EP-09 (rejalangan) o'zgarmaydi — taqqoslash uchun. Maqsad: ≥45%.
+
 ## AI BELGISI
 HA — Buffer'ga `--ai` bilan (Shohjahon 13-dek: "Ha deb belgila"). Oldin `--ai`siz rejalangan postlar chiqqach chat Studio'da "Ha" qo'yadi.
