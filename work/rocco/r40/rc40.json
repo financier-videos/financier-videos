@@ -1,0 +1,327 @@
+{
+ "speed": 1.08,
+ "id": "RC-40",
+ "title": "Fake Amazon Text Wanted a Gift Card. Penny Read the Back",
+ "tail": 1.6,
+ "pause_before": {
+  "3": 0.2,
+  "7": 0.3,
+  "11": 0.35
+ },
+ "grade": "cool",
+ "hot": [
+  "AMAZON",
+  "$999",
+  "LAPTOP",
+  "GIFT",
+  "CARD",
+  "BACK",
+  "STRANGERS",
+  "NEVER"
+ ],
+ "lines": [
+  [
+   "P",
+   "[confused] [reading aloud] \"Amazon alert! Someone bought a nine hundred ninety-nine dollar laptop on your account. Call this number now!\""
+  ],
+  [
+   "P",
+   "[worried] But I don't own a laptop. I'm a piggy bank!"
+  ],
+  [
+   "S",
+   "[sly] [fast] Amazon security, ma'am! To cancel the order, I just need a gift card."
+  ],
+  [
+   "R",
+   "[deadpan] Since when does a store cancel orders with gift cards?"
+  ],
+  [
+   "S",
+   "[nervous] ...It's a new policy. Very new. Since this morning."
+  ],
+  [
+   "P",
+   "[excited] Ooh! I have one gift card!"
+  ],
+  [
+   "S",
+   "[excited] [fast] Perfect! Read me the numbers!"
+  ],
+  [
+   "P",
+   "[sweet] It says... \"Happy birthday, Penny. Love, Grandma.\""
+  ],
+  [
+   "S",
+   "[frustrated] The numbers on the BACK!"
+  ],
+  [
+   "P",
+   "[innocent] The back says... \"Never give this to strangers.\""
+  ],
+  [
+   "S",
+   "[groans] I hate the holidays."
+  ],
+  [
+   "R",
+   "[calm] Real stores never ask for gift cards. Hang up, and check your orders in the app yourself."
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "now!",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 7,
+   "word": "Grandma.",
+   "name": "boing",
+   "gain": 0.3
+  },
+  {
+   "line": 10,
+   "word": "holidays.",
+   "name": "wahwah",
+   "gain": 0.35
+  }
+ ],
+ "sources": "FTC consumer alert on Amazon impersonation scams (2023-2025): scammers text, email or call about a fake suspicious purchase or account problem and ask you to call a number, then ask for gift cards, payment apps or remote access. Amazon says it will never ask you to pay with gift cards or call to ask for payment. Check orders only in the app or the website you type yourself; report at ReportFraud.ftc.gov. Dramatization: the caller is fictional.",
+ "benchmarks": [
+  "Studio 19-dek: 'Penny Plays Dumb With a Scammer' 60% stayed, 'Hi Mom' 56% (character + common scam)",
+  "Df2KuhziOWZ - @tema.na.lyam 2-character scheme dialogue (knowledge_base H)"
+ ],
+ "hypothesis": "New opening rule test #1 (rocco.md MA'LUMOT 19-dek): Penny reads the scam text aloud to camera at 0.0 s while the same text pops on her phone; Amazon impersonation is the most reported business impersonation (FTC), so the widest audience recognises the message; Penny-plays-dumb is our best-stayed format (60%); 30-40 s with a twist every ~5 s (gift card -> 'read the numbers' -> wrong side -> 'never give to strangers').",
+ "prediction": "stayed (\u041f\u0440\u043e\u0434\u043e\u043b\u0436\u0438\u043b\u0438 \u0441\u043c\u043e\u0442\u0440\u0435\u0442\u044c) >= 50% (RC-36..39 old opening 11-29%), views >= Rocco last-5 median",
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "phone",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bright": 1.05,
+   "msgs": [
+    {
+     "t": "Amazon alert!",
+     "at": 0,
+     "col": [
+      230,
+      60,
+      60
+     ],
+     "size": 84
+    },
+    {
+     "t": "$999 laptop\nbought on your\naccount",
+     "at": 0.25,
+     "size": 80
+    },
+    {
+     "t": "CALL NOW",
+     "at": 0.7,
+     "col": [
+      230,
+      60,
+      60
+     ],
+     "size": 90
+    }
+   ],
+   "sender": "Amazon?",
+   "p": "nervous",
+   "rocco": true,
+   "r": "sideeye"
+  },
+  {
+   "line": 0,
+   "from": 0.45,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bright": 1.05,
+   "p": "nervous",
+   "r": "sideeye"
+  },
+  {
+   "line": 0,
+   "from": 0.75,
+   "kind": "phone",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bright": 1.05,
+   "msgs": [
+    {
+     "t": "Amazon alert!",
+     "at": 0,
+     "col": [
+      230,
+      60,
+      60
+     ],
+     "size": 84
+    },
+    {
+     "t": "$999 laptop\nbought on your\naccount",
+     "at": 0.25,
+     "size": 80
+    },
+    {
+     "t": "CALL NOW",
+     "at": 0.7,
+     "col": [
+      230,
+      60,
+      60
+     ],
+     "size": 90
+    }
+   ],
+   "sender": "Amazon?",
+   "p": "shock",
+   "cont": true
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bright": 1.05,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.05,
+   "s": "sly"
+  },
+  {
+   "line": 2,
+   "from": 0.55,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "blur": 1,
+   "r": "sideeye"
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.05,
+   "s": "panic"
+  },
+  {
+   "line": 4,
+   "from": 0.5,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "shocked"
+  },
+  {
+   "line": 6,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.05,
+   "s": "sly"
+  },
+  {
+   "line": 7,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "smug"
+  },
+  {
+   "line": 7,
+   "from": 0.5,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.05,
+   "s": "panic"
+  },
+  {
+   "line": 8,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.05,
+   "s": "angry"
+  },
+  {
+   "line": 9,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "smug"
+  },
+  {
+   "line": 9,
+   "from": 0.6,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "blur": 1,
+   "r": "happy"
+  },
+  {
+   "line": 10,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.05,
+   "s": "panic"
+  },
+  {
+   "line": 11,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 11,
+   "from": 0.45,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "happy"
+  },
+  {
+   "line": 11,
+   "from": 0.7,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "blur": 1,
+   "r": "happy"
+  }
+ ]
+}
