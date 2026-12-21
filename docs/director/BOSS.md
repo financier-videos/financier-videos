@@ -43,6 +43,9 @@ Natija `boss_log.md` ga: `sana | kanal | video | 1..10 ✓/✗ | CHIQSIN/QAYTA |
 - QOIDA: kanalning oxirgi 5 videosi o'rtachasidan ≥40% past natija (ko'rish yoki qoldi %) = MUVAFFAQIYATSIZ → sababi (hook, mavzu, ovoz, uzunlik, ochilish) aniqlanadi va `dont_do.md` ga band bo'ladi. ≥40% yuqori = G'OLIB → nima ishlagani `lessons.md` ga "TAKRORLA" deb yoziladi.
 - Bir formatda ketma-ket 5 video <65% qoldi → Shohjahonga "format to'xtasin" taklifi (o'zing to'xtatma).
 
+## 3b. ZAXIRA QOIDASI (Shohjahon 2026-12-21)
+Har ishga tushishda Rocco va SRM uchun Buffer'da kamida 3 kunlik rejalangan video bo'lishi shart; kam bo'lsa shu ishda to'ldir. Vazifa 1–2 kun ishlamay qolsa ham kanal bo'sh qolmasin. Oxirida state.md: "ZAXIRA: Rocco N, SRM N, CI N".
+
 ## 4. MAQSADDAN CHETGA CHIQMASLIK (haftalik, yakshanba C ishida)
 - Har kanalning MAQSAD jadvali (kanal fayli tepasida) bilan haqiqiy raqamni solishtir → `boss_log.md` ga "HAFTA" qatori: maqsad / haqiqiy / eng yaxshi video / eng yomon video / keyingi hafta 1 ta o'zgarish (faqat bitta — dalil bilan).
 - Yangi qoida/gate/skill yozish TAQIQ (BUYURTMA 14 §6) — faqat `dont_do.md`, `lessons.md` ga dalilli qator va kanal faylidagi jadval/navbat yangilanadi.

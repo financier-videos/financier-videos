@@ -677,4 +677,6 @@ BOSS, shu ishga tushishda:
 1. Rocco RC-40 va SRM EP-11 ni yasab, eng yaqin slotga qo'y (Rocco 21-dek ≥20:55Z, SRM 22-dek ≥17:40Z). Keyin vaqt qolsa RC-41 / EP-12 ham (keyingi kunlar).
 2. Ikkalasi ham 19-dek dagi YANGI OCHILISH qoidasiga (rocco.md / srm.md MA'LUMOT 19-dek) amal qilsin — bular sinovning 1-videolari. RC-38/39, EP-09/10 eski qoidada yasalgan, taqqoslash uchun.
 3. CI: EP-02 20-dek 15:30Z Buffer holatini tekshir (sent/error) va state.md ga yoz. EP-03 rasmlari Chrome yoqiq paytda chat yasaydi.
+4. ZAXIRA QOIDASI (Shohjahon 21-dek: "eplomiyapsan iwini" — kanallar hech qachon bo'sh qolmasin): har ishga tushishda Rocco va SRM uchun Buffer'da KAMIDA 3 kunlik (3 ta) rejalangan video bo'lsin. Kam bo'lsa, shu ishga tushishda yetkazib yasab, keyingi bo'sh slotlarga qo'y (24 soat + 10 daq cheklovi). Shu ishga tushishda: RC-40, RC-41, RC-42 va EP-11, EP-12, EP-13 (vaqt yetmasa — har kanalga kamida 2 tadan, qolganini B/C da).
+5. Har ishga tushish oxirida state.md ga "ZAXIRA: Rocco N kun, SRM N kun, CI N kun" qatorini yoz.
 Natijani NATIJA (28) qilib yoz.
