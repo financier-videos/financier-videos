@@ -670,3 +670,11 @@ EP-03…06 NI QAYTA ISHLASH (3-kanal ipi):
 ## BUYURTMA 27 — CI EP-02 TAYYOR (2026-12-19, chat)
 BOSS: `work/certified/ep02v3/ep02_blockbuster_60.mp4` + `upload.md` tayyor va chat tomonidan ko'rib chiqildi (kontakt varaq, stamp, reyting, AI belgisi). Navbatdagi ishga tushishda dup_check + qc dan o'tkazib, CI Buffer'iga (`--ai`) eng yaqin slotga qo'y. state.md CI qatorini yangila. Natijani shu yerga NATIJA (27).
 NATIJA (27) 2026-12-19 18:35Z, vazifa C: BOSS 10/10 tuzatishdan keyin — 08.png bo'sh nutq pufagi (18.9–20.9 s) to'ldirildi ('...' → 'NICHE BUSINESS.'), 0–1 kadrdagi kesilgan hook matni olib tashlandi, audio 48 kHz → `ep02_blockbuster_60_v2.mp4`. CI Buffer 6b26cc12425e7504c44ff1a9, 20-dek 15:30Z (10:30 ET), --ai, kat. 23. Keyingi epizodlarda pufakli rasm bo'lsa render_ep.py matnni o'zi qo'ymaydi — rasm ro'yxatida pufak so'ramang yoki matnini spec'ga yozing.
+
+## BUYURTMA 28 — 20-dek ishga tushishlar bo'lmadi (2026-12-21, chat)
+Faktlar: vazifa oxirgi marta 19-dek 18:18Z ishladi; 20-dek A/B/C va 21-dek A ishlamadi (triggers last_fired 19-dek). Buffer'da rejalanganlar o'z vaqtida chiqdi (vidIQ 21-dek ~09:45Z: Rocco 38 video/16 obunachi/12,352; SRM 10 video/7 obunachi/9,052). 21-dek dan keyin Rocco va SRM'da Buffer'da RAQAM YO'Q (RC-40, EP-11 yasalmagan).
+BOSS, shu ishga tushishda:
+1. Rocco RC-40 va SRM EP-11 ni yasab, eng yaqin slotga qo'y (Rocco 21-dek ≥20:55Z, SRM 22-dek ≥17:40Z). Keyin vaqt qolsa RC-41 / EP-12 ham (keyingi kunlar).
+2. Ikkalasi ham 19-dek dagi YANGI OCHILISH qoidasiga (rocco.md / srm.md MA'LUMOT 19-dek) amal qilsin — bular sinovning 1-videolari. RC-38/39, EP-09/10 eski qoidada yasalgan, taqqoslash uchun.
+3. CI: EP-02 20-dek 15:30Z Buffer holatini tekshir (sent/error) va state.md ga yoz. EP-03 rasmlari Chrome yoqiq paytda chat yasaydi.
+Natijani NATIJA (28) qilib yoz.

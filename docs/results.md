@@ -312,3 +312,12 @@ AI belgisi: Rocco 36 Short'ning hammasiga "Ha" (19-dek, Browser 3).
 - Rocco: jami 10,886 ko'rish (+602 oxirgi kunda; 12–19 dek +4,163), 36 video, obunachi 15 (+0). Har video raqami: ma'lumot yo'q.
 - SRM: jami 7,283 (+5 oxirgi kunda — 18→19 dek deyarli to'xtagan; EP-08 bugun 17:00Z chiqdi, kunlik raqam hali kirmagan bo'lishi mumkin), 8 video, obunachi 7.
 - CI: EP-02 20-dek 15:30Z da chiqadi; o'lchov 22-dek C.
+
+### 2026-12-21 ~14:45 Toshkent (chat; Chrome ulanmagan, vidIQ bepul jami)
+| Kanal | 18-dek ~18:20Z | 21-dek ~09:45Z | Farq (~2.6 kun) |
+|---|---|---|---|
+| Red Flag Rocco | 36 video, 15 obunachi, 10,284 | 38 video, 16 obunachi, 12,352 | +2 video, +1 obunachi, +2,068 (~790/kun) |
+| Small Room Math | 8 video, 7 obunachi, 7,278 | 10 video, 7 obunachi, 9,052 | +2 video, +0, +1,774 (~680/kun) |
+| Certified Idiots | — | EP-02 Buffer 20-dek 15:30Z (holat tekshirilmagan) | — |
+Reja: oyiga 10M = kuniga ~330K. Hozir ikki kanal birga ~1,500/kun (~45K/oy) → reja bajarilmayapti (~0.5%).
+Yangi ochilish qoidasi (19-dek) bo'yicha hali birorta video chiqmagan: RC-38/39 va EP-09/10 qoidadan oldin yasalgan. Vazifa 20-dek kuni ishlamadi → BUYURTMA 28.
