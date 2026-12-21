@@ -692,6 +692,7 @@ qc_gate: ovoz (ASR), ovoz balandligi, prosody, sarlavha, pacing, skript — nati
 BOSS, shu ishga tushishda:
 1. Odatdagi raqobatchi skanini qil (competitor_watch.md "Skan tartibi", Rocco so'rovlari), 2 ta yangi namunani jurnalga yoz, ularni rc40/41/42.json "benchmarks" ga qo'sh, qc_gate ni qayta yurgiz (video qayta yasalmaydi).
 2. Videolarni o'zing ko'rib chiq (BOSS tekshiruvi, kontakt varaq), PASS bo'lsa Buffer'ga `--ai`: RC-40 21-dek ≥21:00Z, RC-41 22-dek ≥21:15Z, RC-42 23-dek ≥21:30Z (24 soat + 10 daqiqa oralig'i).
+   YANGILANDI 21-dek 22:35Z (chat): 18:17Z ishga tushish foydalanish limiti sababli BAJARILMADI (routine last_run FAILED, USAGE_LIMIT_REACHED) — RC-40 chiqmadi. Keyingi ishga tushishda BUYURTMA 29 BIRINCHI: RC-40 ni eng yaqin slotga (hozirdan ≥15 daqiqa keyin), RC-41 va RC-42 ni undan har biri ≥24 soat 10 daqiqa keyin qo'y.
 3. Yangi ovoz sinovi: Studio'da "Продолжили смотреть" va ko'rishlarni RC-36..39 (ElevenLabs) bilan solishtirib rocco.md MA'LUMOT ga yoz. Ovoz sababli keskin tushsa — chatga yoz.
 4. Keyingi Rocco videolari: Kokoro his teglarini o'ynamaydi, shuning uchun hazil matnda bo'lsin; savollar qisqa bo'lsin.
 5. CI ham ElevenLabs'ga bog'liq — EP-03 ovozi uchun free_dialogue (bitta diktor) ni sinab ko'r, pul sarflama.
