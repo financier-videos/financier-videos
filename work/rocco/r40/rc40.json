@@ -1,7 +1,7 @@
 {
  "speed": 1.08,
  "id": "RC-40",
- "title": "Fake Amazon Text Wanted a Gift Card. Penny Read the Back",
+ "title": "$999 Amazon Text Wanted a Gift Card. Penny Read the Back",
  "tail": 1.6,
  "pause_before": {
   "3": 0.2,
@@ -136,6 +136,21 @@
    "r": "sideeye"
   },
   {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "nervous",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 0,
+   "from": 0.23,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
    "line": 0,
    "from": 0.45,
    "kind": "cu_p",
@@ -143,6 +158,21 @@
    "bright": 1.05,
    "p": "nervous",
    "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "nervous",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 0,
+   "from": 0.6,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
   },
   {
    "line": 0,
@@ -191,12 +221,43 @@
    "r": "sideeye"
   },
   {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.53,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
    "line": 2,
    "from": 0,
    "kind": "slick",
    "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
    "bright": 1.05,
    "s": "sly"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 2,
+   "from": 0.27,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
   },
   {
    "line": 2,
@@ -208,12 +269,43 @@
    "r": "sideeye"
   },
   {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 2,
+   "from": 0.82,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
    "line": 3,
    "from": 0,
    "kind": "cu_r",
    "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
    "blur": 1,
    "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.05,
+    "push": 0.06
+   },
+   "line": 3,
+   "from": 0.52,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
   },
   {
    "line": 4,
@@ -247,6 +339,22 @@
    "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
    "bright": 1.05,
    "s": "sly"
+  },
+  {
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "p": "shock",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.25,
+    "push": 0.06,
+    "fy": 0.42
+   },
+   "line": 6,
+   "from": 0.65,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
   },
   {
    "line": 7,
@@ -305,6 +413,21 @@
    "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
    "blur": 1,
    "r": "smug"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "p": "happy",
+   "r": "smug",
+   "cam": {
+    "z": 1.05,
+    "push": 0.06
+   },
+   "line": 11,
+   "from": 0.22,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
   },
   {
    "line": 11,

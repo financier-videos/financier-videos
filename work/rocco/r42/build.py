@@ -33,7 +33,7 @@ shots=[
  S(line=10,**{"from":0},kind="cu_r",bg=RH,blur=1,r="happy"),
  S(line=10,**{"from":0.45},kind="cu_p",bg=PL,bright=1.05,p="happy",r="happy"),
  S(line=10,**{"from":0.7},kind="cu_r",bg=RH,blur=1,r="smug")]
-spec={"speed":1.08,"id":"RC-42","title":"Fake Court Said Rocco Missed Jury Duty. He Was There","tail":1.6,"pause_before":{"3":0.3,"5":0.3,"10":0.35},"grade":"gold",
+spec={"speed":1.08,"id":"RC-42","title":"$1,500 Jury Duty Fine Call. Rocco Was in That Court","tail":1.6,"pause_before":{"3":0.3,"5":0.3,"10":0.35},"grade":"gold",
  "hot":["JURY","DUTY","$1,500","ARRESTED","TUESDAY","TESTIFYING","FOX","GIFT","CARDS","NEVER"],
  "lines":lines,
  "sfx":[{"line":0,"word":"arrested!\"","name":"ding","gain":0.25},{"line":3,"word":"Testifying.","name":"boing","gain":0.3},{"line":6,"word":"animal!","name":"wahwah","gain":0.35}],

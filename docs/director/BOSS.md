@@ -53,7 +53,7 @@ Har ishga tushishda Rocco va SRM uchun Buffer'da kamida 3 kunlik rejalangan vide
 ## 5. KOMPYUTERSIZ ISHLASH XARITASI
 | Ish | Kompyutersiz yo'l | Yo'q bo'lsa |
 |---|---|---|
-| Ovoz | ElevenLabs API (shu vazifa muhitida kalit bor) | — |
+| Ovoz | Rocco: BEPUL Kokoro (`engine/free_dialogue.py`, 21-dek dan; ElevenLabs to'lanmaydi — Shohjahon "Boshqa ovoz top"). SRM ovozsiz. CI ham ElevenLabs'ga bog'liq (EP-03 dan bepul ovoz kerak) | Pul/kredit sarflaydigan ovoz — faqat Shohjahonning roziligi bilan |
 | Rocco video | `engine/rocco_precheck.py` → rc_render (bulut) | — |
 | SRM video | Blender headless (bpy) bulutda, kerak bo'lsa Runpod GPU (`engine/gpu_render.py`, ≤$1/video) | — |
 | CI rasmlari | QAROR (Shohjahon 2026-12-12 "2-variantda ishla"): BEPUL Flow, kompyuter yoqiq chat bajaradi (ci.md 3-qadam, work/certified/img_orders.md); Gemini billing YO'Q | chat (Chrome, Flow) kompyuter yoqiq paytda rasm qiladi → `work/certified/epNN/img/`; rasm bo'lmasa CI epizod kutadi, jimgina sifatsiz rasm qilinmaydi |

@@ -37,7 +37,7 @@ shots=[
  S(line=11,**{"from":0},kind="cu_r",bg=RS,blur=1,r="smug"),
  S(line=11,**{"from":0.45},kind="cu_p",bg=PK,bright=1.05,p="happy",r="happy"),
  S(line=11,**{"from":0.7},kind="cu_r",bg=RS,blur=1,r="happy")]
-spec={"speed":1.08,"id":"RC-40","title":"Fake Amazon Text Wanted a Gift Card. Penny Read the Back","tail":1.6,"pause_before":{"3":0.2,"7":0.3,"11":0.35},"grade":"cool",
+spec={"speed":1.08,"id":"RC-40","title":"$999 Amazon Text Wanted a Gift Card. Penny Read the Back","tail":1.6,"pause_before":{"3":0.2,"7":0.3,"11":0.35},"grade":"cool",
  "hot":["AMAZON","$999","LAPTOP","GIFT","CARD","BACK","STRANGERS","NEVER"],
  "lines":lines,
  "sfx":[{"line":0,"word":"now!","name":"ding","gain":0.25},{"line":7,"word":"Grandma.","name":"boing","gain":0.3},{"line":10,"word":"holidays.","name":"wahwah","gain":0.35}],

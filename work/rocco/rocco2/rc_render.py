@@ -33,6 +33,11 @@ def F(s):
 
 # ---------------- audio: Text-to-Dialogue with timestamps (cached) ----------------
 def dialogue(lines, cache):
+    # 2026-12-21 Shohjahon: ElevenLabs is not paid any more -> default voice engine = free Kokoro (engine/free_dialogue.py).
+    # FIN_VOICE_ENGINE=eleven brings the old ElevenLabs voices back (only if the subscription is active again).
+    if os.environ.get("FIN_VOICE_ENGINE", "kokoro") != "eleven":
+        import free_dialogue
+        return free_dialogue.dialogue([list(x) for x in lines], cache)
     body = {"inputs": [{"text": t, "voice_id": VOICE[s]} for s, t in lines], "model_id": "eleven_v3"}
     h = hashlib.sha1(json.dumps(body, sort_keys=True).encode()).hexdigest()[:14]
     f = os.path.join(cache, f"dlg_{h}.json")
@@ -809,7 +814,7 @@ def main():
     print(json.dumps({"rc": enc.returncode, "out": out, "seconds": round(total, 2), "cuts": cuts,
                       "renderer": "rc_render", "renderer_path": "work/rocco/rocco2/rc_render.py", "engine_sha": _sha,
                       "rendered_at": _dt.datetime.now(_dt.timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-                      "timings": [[round(lt_[i][0], 2), round(lt_[i][1] - lt_[i][0], 2)] for i in range(len(lines))] + [[round(voice_end, 2), round(total - voice_end, 2)]], "voices": VOICE, "model": "eleven_v3 text-to-dialogue",
+                      "timings": [[round(lt_[i][0], 2), round(lt_[i][1] - lt_[i][0], 2)] for i in range(len(lines))] + [[round(voice_end, 2), round(total - voice_end, 2)]], "voices": (d.get("cast") or VOICE), "model": (d.get("engine") or "eleven_v3 text-to-dialogue"),
                       "lines": [[s, tx, round(lt_[i][0], 2), round(lt_[i][1], 2)] for i, (s, tx) in enumerate(lines)]}))
 
 

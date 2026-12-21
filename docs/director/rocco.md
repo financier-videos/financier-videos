@@ -9,7 +9,7 @@ Faqat shu kanal. Batafsil: `docs/rocco.md`, `docs/visual_hook.md`, `docs/studio_
 | Hajm | kuniga 1 (BUYURTMA 19) | kuniga 1, oraliq ≥20 soat |
 
 ## FORMAT (o'zgarmas)
-Firibgar yozadi → Rocco anqovlik qiladi (kulgi) → 1 ta rasmiy himoya qadami (FTC/FBI/CFPB/AARP). ≤30 s. 0-kadr = firibgarning aniq jumlasi (oq tasma yoki ekran). Ovoz: Rocco `eYibgGvZyWzJUi8HBmQM` + dialog eleven_v3. AI belgisi HA: Buffer'ga `--ai` bilan (Shohjahon 13-dek: "Ha deb belgila" — barcha AI videolar), kategoriya 27, madeForKids false.
+Firibgar yozadi → Rocco anqovlik qiladi (kulgi) → 1 ta rasmiy himoya qadami (FTC/FBI/CFPB/AARP). ≤30 s. 0-kadr = firibgarning aniq jumlasi (oq tasma yoki ekran). Ovoz (2026-12-21 dan, Shohjahon "Boshqa ovoz top" — ElevenLabs to'lanmaydi): BEPUL Kokoro, `engine/free_dialogue.py` (rc_render.py avtomatik ishlatadi; model fayllari `bash engine/setup_env.sh` → /tmp/kokoro). Rocco am_michael +5 yarim ton, Penny af_bella +5, Slick am_puck +6. Kokoro his teglarini ([sly] va h.k.) o'ynay olmaydi — hazil MATNNING o'zida bo'lsin; [fast]/[deadpan] faqat tezlikni o'zgartiradi. Tekshiruv: qc_gate voice_check (ASR ≥0.86). ElevenLabs faqat obuna qayta faollashsa: `FIN_VOICE_ENGINE=eleven`. AI belgisi HA: Buffer'ga `--ai` bilan (Shohjahon 13-dek: "Ha deb belgila" — barcha AI videolar), kategoriya 27, madeForKids false.
 
 ## HAR ISHGA TUSHISH (A 09:17 asosiy; B/C — faqat tayyor video yuklash va o'lchov)
 1. `state.md` Rocco qatori: bugun chiqqanmi? Chiqqan bo'lsa — faqat o'lchov (BOSS.md 3).

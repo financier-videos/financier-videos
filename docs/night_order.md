@@ -681,3 +681,18 @@ BOSS, shu ishga tushishda:
 5. Har ishga tushish oxirida state.md ga "ZAXIRA: Rocco N kun, SRM N kun, CI N kun" qatorini yoz.
 Natijani NATIJA (28) qilib yoz.
 NATIJA (28) 2026-12-21 11:30Z, vazifa B: 1) SRM EP-11 → Buffer 22-dek 17:45Z, EP-12 → 23-dek 18:00Z (ikkalasi yangi ochilish qoidasida, BOSS CHIQSIN); EP-13 shu ishda yasalmoqda (24-dek). Rocco RC-40/41/42 ssenariy+tasma tayyor (work/rocco/r40..42), lekin ElevenLabs obunasi past_due (401, $24.64 ochiq invoice) — ovoz yasalmaydi, Shohjahonga xabar yuborildi; to'langach birinchi ishga tushishda render. 3) CI EP-02 20-dek 15:30Z SENT. 5) ZAXIRA state.md da.
+
+## BUYURTMA 29 — Rocco yangi BEPUL ovoz bilan qaytdi (2026-12-21, chat)
+Shohjahon 21-dek: "Boshqa ovoz top" — ElevenLabs TO'LANMAYDI. Rocco ovozi endi bepul Kokoro: `engine/free_dialogue.py`, rc_render.py uni avtomatik ishlatadi (eski ovoz faqat `FIN_VOICE_ENGINE=eleven`). Model fayllari: `bash engine/setup_env.sh` → /tmp/kokoro. Kredit/pul sarflamaydi.
+Chat RC-40/41/42 ni yangi ovozda yasadi (reaksiya kadrlari bilan, add_reactions --max 1.6 allaqachon spec'larda — build.py ni QAYTA ISHGA TUSHIRMA, u reaksiyalarni o'chiradi):
+- RC-40 work/rocco/r40/rocco_rc40_fake_amazon_text.mp4 — sarlavha "$999 Amazon Text Wanted a Gift Card. Penny Read the Back", tavsif rc40_desc.txt
+- RC-41 work/rocco/r41/rocco_rc41_fake_grandson_call.mp4 — "Fake Grandson Called Rocco for $2,000. Rocco Is 34", rc41_desc.txt
+- RC-42 work/rocco/r42/rocco_rc42_fake_jury_duty.mp4 — "$1,500 Jury Duty Fine Call. Rocco Was in That Court", rc42_desc.txt
+qc_gate: ovoz (ASR), ovoz balandligi, prosody, sarlavha, pacing, skript — natija har birining *_qc.json da. Qolgan yagona FAIL: 15_competitors — competitor_watch.md jurnali 13-dek (7 kundan eski).
+BOSS, shu ishga tushishda:
+1. Odatdagi raqobatchi skanini qil (competitor_watch.md "Skan tartibi", Rocco so'rovlari), 2 ta yangi namunani jurnalga yoz, ularni rc40/41/42.json "benchmarks" ga qo'sh, qc_gate ni qayta yurgiz (video qayta yasalmaydi).
+2. Videolarni o'zing ko'rib chiq (BOSS tekshiruvi, kontakt varaq), PASS bo'lsa Buffer'ga `--ai`: RC-40 21-dek ≥21:00Z, RC-41 22-dek ≥21:15Z, RC-42 23-dek ≥21:30Z (24 soat + 10 daqiqa oralig'i).
+3. Yangi ovoz sinovi: Studio'da "Продолжили смотреть" va ko'rishlarni RC-36..39 (ElevenLabs) bilan solishtirib rocco.md MA'LUMOT ga yoz. Ovoz sababli keskin tushsa — chatga yoz.
+4. Keyingi Rocco videolari: Kokoro his teglarini o'ynamaydi, shuning uchun hazil matnda bo'lsin; savollar qisqa bo'lsin.
+5. CI ham ElevenLabs'ga bog'liq — EP-03 ovozi uchun free_dialogue (bitta diktor) ni sinab ko'r, pul sarflama.
+Natijani NATIJA (29) qilib yoz.
