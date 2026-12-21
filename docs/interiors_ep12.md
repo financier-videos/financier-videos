@@ -1,0 +1,39 @@
+# INTERYER EP-12 — "78 Sq Ft Shared: Each Bunk Is a Private Pod" (7.28 m², 2.6 × 2.8 × 2.6 m, 78.4 sq ft) — skill: small-space-architect
+Yasaldi: 2026-12-21 (EP-11 dan keyingi slot). YANGI OCHILISH QOIDASINING 2-SINOVI (srm.md MA'LUMOT 19-dek).
+
+GIPOTEZA: Studio 19-dek: g'olib = xona + aniq o'lcham + "hammasi sig'adi" — EP-01 '108 Sq Ft Bedroom Fits Everything' 51.5% qoldi (1,581), 'Every Step Is a Drawer' 45% (1,401); qahramon tarixi bilan ochilganlar 18–30% ('Dog Has a Den' 30%, 'Office by Day' 28.5%, 'Baby in 6 Weeks' 23.9%, 'Secret Reading Nook' 18.2%). EP-11 bilan bir xil o'zgaruvchi (ochilish: 0.0 s tartibsiz xona + katta o'lcham yozuvi + 1 s ichida birinchi mebel tushadi, odam faqat 5-qadamdan keyin), xona va yechim boshqa: ikki o'smir bitta xonada — "umumiy xona" qidiruvi va ota-ona og'rig'i keng (1-kadrda yostiq bir karavotdan ikkinchisiga uchadi — janjal ishorasi, qahramonsiz). "Har biriga shaxsiy pod" — saqlanadigan/ulashiladigan g'oya (ikki rang: kimniki qaysi). Ikkala sinov bir yo'nalishda chiqsa (≥45%) — qoida tasdiqlanadi.
+BASHORAT: qoldi ≥45%, ko'rish 48 soatda ≥1.5K (EP-11 dan ko'p bo'lishi mumkin: "shared room" qidiruvi kengroq); izohlarda "top/bottom" javoblari ≥1% ko'rishdan.
+
+Hooklar (7, 3 arxetip): raqam+va'da "78 SQ FT. / 2 BEDS. 2 DESKS. 1 CLOSET?" ✔ tanlandi (8 so'z, lekin 4 ta raqam — ovozsiz ko'z bilan o'qiladi; o'lcham eng katta, pastda chapda; "men/biz" yo'q, qahramon yo'q) + 0.4 s "8.5 × 9.2 FT · 2.6 × 2.8 M" · raqam "78 SQ FT. TWO OF EVERYTHING." · raqam "2 TEENS. 78 SQ FT. 5 MOVES." (qahramon 0-kadrda — qoidaga zid) · natija "EACH BUNK IS A PRIVATE POD" (natijani oldindan aytadi) · natija "ONE WALL, TWO BEDROOMS" · og'riq/savol "WHERE DOES THE 2ND DESK GO?" · og'riq "TWO BEDS. ZERO FLOOR." (o'lchamsiz).
+
+Brief (odatiy holat): 13–16 yoshli ikki aka-uka/opa-singil; kerak: 2 twin karavot, har biriga shaxsiy burchak (chiroq, parda, tokcha), 2 ish stoli, kiyim joyi (ikkiga bo'lingan), sport/poyabzal uchun saqlash. Eshik janub devorda (teshik x 1.7–2.5, ilgak sharqda, ichkariga ochilib sharq devor bo'ylab turadi), deraza sharq devorda (y 1.15–1.95, tokcha 0.9, yuqori 2.1). Shift 2.6 m.
+OLDIN: ikki karavot qarama-qarshi devorlarda (orasida 0.66 m), ular orasida komod, janub devorda past sandiq, polda beanbag, kir kiyim, ryukzak, krossovka. 0.0 s: yostiq A karavotdan B karavotga uchadi (aylanib), ryukzak B karavotdan ag'dariladi, komod ustidan kitob sirpanib tushadi; 0.13 s A karavot uchib chiqadi, 0.3 s dan bunk ramasi tushadi, 0.87 s da qarsillab o'tiradi.
+12 usuldan (EP-01..11 da ishlatilmagan yangi variantlar): 12 bir devor ikki ish: bunk = ikki shaxsiy pod (old panel teshiklari, parda, chiroq, tokcha) — YANGI (EP-03 da 3 karavot edi, pod yo'q) · deraza ostida ikki stol, o'rtada ajratgich — YANGI · 7 shipgacha shkaf ikkiga bo'lingan, ikki rangli sirpanuvchi eshik, ikki qavat ilgich — YANGI bo'linish · 12 ikki sandiq = bitta skameyka (yostiqli) — YANGI · rang kodi: pomidor = A, osmon = B (narvon pog'onalari, parda, stul, shkaf eshigi, sandiq).
+
+| # | Buyum | Joyi (JG burchakdan, m) | O'lchami / izoh |
+|---|---|---|---|
+| 1 | Bunk (2 twin) + narvon | x 0–1.03, y 0.85–2.8 | pastki matras 0.96 × 1.89, z 0.25–0.43; yuqori taxta z 1.35–1.47, matras 1.47–1.65; 3 ustun; narvon janub yuzida x 0.3–0.7, 6 pog'ona (0.3 oraliq) |
+| 2 | Pod old paneli + 2 parda + 2 chiroq + 2 tokcha | sharq yuzi x 1.0–1.03 | pastki teshik y 1.15–2.55, z 0.5–1.2; yuqori teshik z 1.95–2.35, to'siq 1.95 gacha (matrasdan 0.30); parda shimol uchida yig'iladi; chiroq va tokcha g'arb devorda har podda |
+| 3 | Ikki stol bir deraza ostida | sharq devor x 2.1–2.6, y 0.9–2.15, ust 0.74 | har biri 0.62 × 0.5; o'rtada ajratgich (y 1.52, h 0.35); 3 oyoq-panel; 2 stul |
+| 4 | Ikkiga bo'lingan shkaf, shipgacha | shimol devor x 1.4–2.6, y 2.2–2.8, h 2.6 | 2 × 0.58 bo'lim, ilgich 1.0 va 2.0 (ikki qavat), tepada 2.18–2.6 qutilar; 2 sirpanuvchi eshik (oldida joy kerak emas) |
+| 5 | 2 sandiq = 1 skameyka | janub devor x 0.05–1.25, y 0.02–0.42, h 0.45 | har biri 0.58 × 0.4; A sandiq qopqog'i ochiladi; ustida yostiq |
+
+## Tekshiruv (arifmetika)
+- Eshik yoyi: markaz (2.5, 0), radius 0.8 (x 1.7–2.5, y 0–0.8). Skameyka x ≤ 1.25 ✓; stol y ≥ 0.9 (ochiq polotno sharq devor bo'ylab y 0–0.8) ✓; stul A (1.7–2.1, 1.01–1.41): eshik markazigacha eng yaqin nuqta (2.1, 1.01) — 1.09 > 0.8 ✓.
+- Asosiy yo'l eshik → shkaf: bunk (x ≤ 1.03) va stol (x ≥ 2.1) orasi 1.07 m ≥ 0.9 ✓; stullar tortilganda (0.75: x 1.35 gacha) yo'l 0.32 — faqat o'tirganda. Shkaf oldidan stul zonasi y ≤ 2.15 < 2.2 ✓ (sirpanuvchi eshik oldida joy shart emas).
+- Bosh ustidagi joy: yuqori — ship 2.6 − 1.65 = 0.95 ✓ (0.9–1.0); pastki — taxta osti 1.35 − 0.43 = 0.92 ✓. Yuqori to'siq matrasdan 0.30 ✓.
+- Narvon oldi: narvon y 0.79–0.84, skameyka y ≤ 0.42 → 0.37 m (tor, faqat narvonga chiqish uchun; yon tomondan x 1.03 dan ham yondashiladi).
+- Deraza: stol 0.74 < tokcha 0.9 ✓, ajratgich 1.1 gacha — deraza ochilishiga xalal bermaydi (ichkariga ochiladigan bo'lsa ajratgichni 0.15 past qilish kerak — tavsifda emas, chizma uchun).
+- Yuk: bunk 3 ustun + g'arb va shimol devorga mahkamlangan; old panel ustunlar bilan bog'langan (bunk karkasi devor konstruksiyasiga mahkamlanadi).
+- Pol: xona 7.28 m². OLDIN band: karavot A 0.97×1.91=1.853 + karavot B 1.853 + komod 0.62×0.44=0.273 + sandiq 0.9×0.5=0.45 + beanbag 0.5×0.5=0.25 + kir/ryukzak/krossovka 0.24 = 4.919 → bo'sh 32.4% ≈ 32%. KEYIN band: bunk 1.03×1.95=2.009 + narvon 0.4×0.06=0.024 + shkaf 1.2×0.6=0.72 + stol 0.5×1.25=0.625 + 2 stul 2×0.16=0.32 + 2 sandiq 1.2×0.4=0.48 = 4.178 (gilam hisoblanmaydi) → bo'sh 42.6% ≈ 43%. Videoda: 32% → 43% "+ 2 DESKS + A CLOSET".
+
+## Video (25.3 s; 1080×1920, ovozsiz — o'z sfx: yostiq "vush-gup", ryukzak, kitob, bunk ramasi zarbasi, panel siljishi, parda shitirlashi, chiroq chiqillashi, sirpanuvchi eshik, sandiq qopqog'i; fon: yumshoq chirt (snap) + kalimba; tunda musiqa qutisi; −14 LUFS)
+0.0 s: OLD fasad (kamera xonadan TASHQARIDA janubda, biroz sharqdan — EP-11 JSh burchak, EP-10 JG ichkari, EP-09 ShSh, EP-08 ShG); yostiq uchadi, ryukzak tushadi, kitob sirpanadi. Ekranda: PASTDA CHAPDA katta "78 SQ FT" (190 pt, 3° qiyshiq, pomidor) + "2 BEDS. 2 DESKS. 1 CLOSET?" + 0.4 s tepada "8.5 × 9.2 FT · 2.6 × 2.8 M". 0.87 s bunk ramasi qo'nadi → 1.0 s "1/5 TWO BEDS, ONE WALL".
+Qadamlar: 1/5 TWO BEDS, ONE WALL (1.0 s) · 2/5 EACH BED IS A POD (3.0 s; old panel sharqdan siljib keladi, pardalar, chiroqlar, tokchalar) · 3/5 TWO DESKS, ONE WINDOW (5.3 s; B karavot ketadi) · 4/5 CLOSET SPLIT IN HALF (7.9 s; komod ketadi, pomidor eshik sirpanadi — ichida ikki qavat ilgich) · 5/5 2 TRUNKS = 1 BENCH (10.3 s; sandiq va pol uyumi ketadi, qopqoq ochiladi).
+Hikoya (faqat 5-qadamdan keyin): ALL IN 78 SQ FT (12.7 s) · DAY: HOMEWORK (ikki o'smir o'z stolida) · NIGHT: CURTAINS CLOSED (pardalar yopiladi, podlar yonadi, xona xiralashadi) · FLOOR FREE: 32% → 43% + 2 DESKS + A CLOSET (tepadan) → OLDIN/KEYIN (hook burchagi) + "TOP OR BOTTOM BUNK?" (bir so'zli CTA), 1-kadrga loop.
+Ranglar: pomidor #E2483D, osmon #6FAEDB, lilak #B9A5D6, kivi #A8C256, qayin #E6D3B3, ko'mir #2B2B2B, fon to'q petrol #12323A (EP-11 kobalt/marjon/limon/yalpiz + vino, EP-10 olxo'ri/firuza/mandarin + tungi ko'k, EP-09 o'rmon/g'isht/xantal).
+Montaj: retime yo'q, vaqt to'ri 1.0/3.0/5.3/7.9/10.3 s (EP-11 1.1/3.5/6.2/8.7/11.3, EP-10 3.3/5.9/8.7/11.6/14.6).
+Render: Workbench, PNG kadrlar 10 tadan (3 parallel), ffmpeg. Skriptlar: `engine/interiors/build_ep12.py`, `engine/interiors/post_ep12.py`.
+Sarlavha: `78 Sq Ft Shared: Each Bunk Is a Private Pod #shorts` (topic: shared_teen_pods_78sqft).
+Nom tekshiruvi: 0.33 PASS ("room/bedroom" so'zi EP-01/EP-02b bilan 0.50 beradi — o'rniga "Shared").
+Tavsif fayli: queue/srm_ep12_pods_78sqft_desc.txt (3D vizualizatsiya; bunk devor konstruksiyasiga mahkamlanadi; yuqori to'siq matrasdan ≥30 sm, yuqori bunk 6 yoshdan kichiklarga emas).
