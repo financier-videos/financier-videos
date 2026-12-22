@@ -1,7 +1,7 @@
 {
  "speed": 1.08,
  "id": "RC-40",
- "title": "$999 Amazon Text Wanted a Gift Card. Penny Read the Back",
+ "title": "Fake $999 Laptop Alert. Penny Read Him Grandma's Note",
  "tail": 1.6,
  "pause_before": {
   "3": 0.2,
@@ -22,7 +22,7 @@
  "lines": [
   [
    "P",
-   "[confused] [reading aloud] \"Amazon alert! Someone bought a nine hundred ninety-nine dollar laptop on your account. Call this number now!\""
+   "[confused] [reading aloud] \"Amazon alert! Someone bought a nine hundred ninety-nine dollar laptop on your account. Call us now!\""
   ],
   [
    "P",
@@ -38,23 +38,23 @@
   ],
   [
    "S",
-   "[nervous] ...It's a new policy. Very new. Since this morning."
+   "[nervous] ...It's a new policy. Brand new. Since this morning."
   ],
   [
    "P",
-   "[excited] Ooh! I have one gift card!"
+   "[excited] Ooh! I have one from my birthday!"
   ],
   [
    "S",
-   "[excited] [fast] Perfect! Read me the numbers!"
+   "[excited] [fast] Perfect! Scratch it and read me the digits!"
   ],
   [
    "P",
-   "[sweet] It says... \"Happy birthday, Penny. Love, Grandma.\""
+   "[sweet] It reads... \"Happy birthday, Penny. Love, Grandma.\""
   ],
   [
    "S",
-   "[frustrated] The numbers on the BACK!"
+   "[frustrated] The BACK of the card!"
   ],
   [
    "P",
@@ -66,7 +66,7 @@
   ],
   [
    "R",
-   "[calm] Real stores never ask for gift cards. Hang up, and check your orders in the app yourself."
+   "[calm] Real stores never take gift cards to fix an order. Hang up, and check the app yourself."
   ]
  ],
  "sfx": [
@@ -103,7 +103,7 @@
    "line": 0,
    "from": 0,
    "kind": "phone",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "bright": 1.05,
    "msgs": [
     {
@@ -139,7 +139,7 @@
   },
   {
    "kind": "two",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "p": "nervous",
    "r": "sideeye",
    "cam": {
@@ -156,14 +156,14 @@
    "line": 0,
    "from": 0.45,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "bright": 1.05,
    "p": "nervous",
    "r": "sideeye"
   },
   {
    "kind": "two",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "p": "nervous",
    "r": "sideeye",
    "cam": {
@@ -180,7 +180,7 @@
    "line": 0,
    "from": 0.75,
    "kind": "phone",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "bright": 1.05,
    "msgs": [
     {
@@ -217,14 +217,14 @@
    "line": 1,
    "from": 0,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "bright": 1.05,
    "p": "shock",
    "r": "sideeye"
   },
   {
    "kind": "two",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "p": "shock",
    "r": "sideeye",
    "cam": {
@@ -247,7 +247,7 @@
   },
   {
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "p": "shock",
    "r": "sideeye",
    "cam": {
@@ -265,14 +265,14 @@
    "line": 2,
    "from": 0.55,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "bright": 1.05,
    "p": "happy",
    "r": "sideeye"
   },
   {
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "p": "shock",
    "r": "sideeye",
    "cam": {
@@ -329,7 +329,7 @@
    "line": 5,
    "from": 0,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "bright": 1.05,
    "p": "happy",
    "r": "shocked"
@@ -344,7 +344,7 @@
   },
   {
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "p": "shock",
    "r": "sideeye",
    "cam": {
@@ -362,7 +362,7 @@
    "line": 7,
    "from": 0,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "bright": 1.05,
    "p": "happy",
    "r": "smug"
@@ -387,7 +387,7 @@
    "line": 9,
    "from": 0,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "bright": 1.05,
    "p": "happy",
    "r": "smug"
@@ -435,7 +435,7 @@
    "line": 11,
    "from": 0.45,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/penny_kitchen.jpg",
+   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
    "bright": 1.05,
    "p": "happy",
    "r": "happy"

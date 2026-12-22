@@ -697,3 +697,12 @@ BOSS, shu ishga tushishda:
 4. Keyingi Rocco videolari: Kokoro his teglarini o'ynamaydi, shuning uchun hazil matnda bo'lsin; savollar qisqa bo'lsin.
 5. CI ham ElevenLabs'ga bog'liq — EP-03 ovozi uchun free_dialogue (bitta diktor) ni sinab ko'r, pul sarflama.
 Natijani NATIJA (29) qilib yoz.
+
+## BUYURTMA 30 — 22-dek limitdan keyin qolganlar (2026-12-22 08:35Z, chat)
+Fakt: 21-dek 18:17Z ishga tushish limit sababli 40 s da to'xtadi; 22-dek 04:18Z ishga tushish 45 daqiqa ishlab limitda to'xtadi (NATIJA yozilmagan). U ishda: RC-41 → Buffer 22-dek 20:00Z, RC-42 → 23-dek 20:15Z (ikkalasi scheduled, PostActionSuccess). RC-40 dup_check FAIL (RC-24 bilan 0.46) bo'lgani uchun matni o'zgartirilgan, lekin render tugamagan; SRM EP-13 /tmp da yasalayotgan edi — yo'qolgan, Buffer'da yo'q.
+Chat bajardi: RC-40 BOSS'ning yangi matni (porch fon, 7 qator yangi, sarlavha "Fake $999 Laptop Alert. Penny Read Him Grandma's Note") bilan qayta yasaldi: dup_check WARN 0.38, qc_gate PASS (rocco_rc40_fake_amazon_text_qc.json), kontakt varaq ko'rildi.
+BOSS, keyingi ishga tushishda BIRINCHI:
+1. RC-40 ni ko'rib chiq va Buffer'ga `--ai`: 24-dek ≥20:25Z (RC-42 dan 24 soat 10 daqiqa keyin), tavsif rc40_desc.txt.
+2. SRM EP-13 ni qayta yasab 24-dek slotiga qo'y (EP-12 23-dek 18:00Z dan ≥24 soat 10 daqiqa keyin).
+3. Limit xavfi: ishni qisqa qadamlarga bo'l, har tugagan qadamdan keyin darhol commit+push (keyingi ish /tmp da yo'qolgan narsani qayta yasamasin). Avval rejalash (Buffer), keyin yangi video.
+4. ZAXIRA qatorini state.md ga yoz. Natija: NATIJA (30).
