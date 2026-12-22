@@ -706,3 +706,8 @@ BOSS, keyingi ishga tushishda BIRINCHI:
 2. SRM EP-13 ni qayta yasab 24-dek slotiga qo'y (EP-12 23-dek 18:00Z dan ≥24 soat 10 daqiqa keyin).
 3. Limit xavfi: ishni qisqa qadamlarga bo'l, har tugagan qadamdan keyin darhol commit+push (keyingi ish /tmp da yo'qolgan narsani qayta yasamasin). Avval rejalash (Buffer), keyin yangi video.
 4. ZAXIRA qatorini state.md ga yoz. Natija: NATIJA (30).
+NATIJA (30) 2026-12-22 11:10Z, vazifa B:
+1) RC-40 → Buffer 6b2a55fc706b0a7980855ddf, 24-dek 20:30Z. DIQQAT: chatdagi versiya to'liq dup_check'da FAIL edi (kadrlar 4/12 RC-29 bilan: porch_boxes + rocco_study fonlari). Matn va ovoz o'zgarmadi, fonlar porch3d + rocco_office3d ga almashtirilib qayta render: dup WARN (kadr 1/12, matn 0.38), qc_gate PASS, "$999" alohida ASR'da eshitildi.
+2) SRM EP-13 '99 Sq Ft Studio: The Bed Folds Over the Sofa' noldan yasaldi → Buffer 6b2a54a40a319e7d2287c060, 24-dek 18:15Z.
+3) Har qadamdan keyin push qilindi. 4) ZAXIRA: Rocco 3, SRM 3, CI 0.
+NATIJA (29): RC-41/42 22/23-dek rejada. Ovoz taqqoslashi hali yo'q — Kokoro videolari hali chiqmagan; bazis (RC-36..39 ko'rishlari) results.md 22-dek da. CI EP-03 ovozi sinalmadi (rasm yo'q).
