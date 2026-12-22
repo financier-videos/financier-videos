@@ -1,0 +1,181 @@
+{
+ "frames_dir": "work/certified/ep03v3/img",
+ "vo": "/tmp/ep03/vo.wav",
+ "sil": "/tmp/ep03/sil.txt",
+ "case": "CASE #003",
+ "score": "9.2",
+ "title": "THE VASA",
+ "out": "/tmp/ep03/ep03_vasa_60.mp4",
+ "hook_text": "MIGHTIEST WARSHIP\nSANK IN 1 KM",
+ "hook_end": 2.6,
+ "hook_y": 130,
+ "keywords": [
+  "warship",
+  "kilometer",
+  "down",
+  "king",
+  "cannons",
+  "gold",
+  "palace",
+  "bigger",
+  "heavier",
+  "thirty",
+  "anyway",
+  "breeze",
+  "leans",
+  "open",
+  "enemy",
+  "vasa",
+  "idiots",
+  "certified",
+  "bigger",
+  "idiot"
+ ],
+ "board": [
+  [
+   "THE VASA",
+   "9.2"
+  ],
+  [
+   "BLOCKBUSTER",
+   "9.0"
+  ],
+  [
+   "THE EMU WAR",
+   "8.9"
+  ],
+  [
+   "???",
+   "?"
+  ],
+  [
+   "???",
+   "?"
+  ]
+ ],
+ "script": "Sweden built the most powerful warship on Earth. It sailed about one kilometer. Straight down. It's sixteen twenty-eight. You're the king. You're at war, and you're impatient. You want sixty-four bronze cannons. Two gun decks. Gold statues everywhere. Basically a floating palace with anger issues. The builders have a plan. You keep changing it. Bigger. Heavier. And faster, please. Before launch, thirty sailors run from side to side across the deck. The ship rocks so hard they stop the test. The verdict? Launch it anyway. August tenth. Crowds on the shore. A cannon salute. And a breeze. Not a storm. A breeze. The ship leans. Water pours in through the gun ports. The open ones. On a warship. The enemy never fired a single shot. The Vasa. Welcome to the Hall of Idiots. Nine point two out of ten. Certified. New number one. Bigger idiot: the king who kept changing the plans, or the builders who saw the test and said nothing?",
+ "shots": [
+  [
+   "Sweden built",
+   "00.png",
+   "in"
+  ],
+  [
+   "Straight down.",
+   "15.png",
+   "punch"
+  ],
+  [
+   "It's sixteen",
+   "01.png",
+   "punch"
+  ],
+  [
+   "You're at war,",
+   "02.png",
+   "in"
+  ],
+  [
+   "You want sixty-four",
+   "04.png",
+   "in"
+  ],
+  [
+   "Gold statues",
+   "05.png",
+   "up"
+  ],
+  [
+   "Basically a floating",
+   "05.png",
+   "out"
+  ],
+  [
+   "The builders have",
+   "06.png",
+   "in"
+  ],
+  [
+   "Bigger.",
+   "06.png",
+   "punch"
+  ],
+  [
+   "And faster, please.",
+   "01.png",
+   "left"
+  ],
+  [
+   "Before launch,",
+   "08.png",
+   "in"
+  ],
+  [
+   "The ship rocks",
+   "09.png",
+   "punch"
+  ],
+  [
+   "The verdict?",
+   "10.png",
+   "in"
+  ],
+  [
+   "August tenth.",
+   "11.png",
+   "in"
+  ],
+  [
+   "A cannon salute.",
+   "12.png",
+   "out"
+  ],
+  [
+   "And a breeze.",
+   "13.png",
+   "in"
+  ],
+  [
+   "The ship leans.",
+   "14.png",
+   "in"
+  ],
+  [
+   "Water pours",
+   "15.png",
+   "in"
+  ],
+  [
+   "The open ones.",
+   "15.png",
+   "punch"
+  ],
+  [
+   "The enemy never",
+   "18.png",
+   "left"
+  ],
+  [
+   "The Vasa.",
+   "19.png",
+   "in"
+  ],
+  [
+   "Nine point two",
+   "19.png",
+   "stamp"
+  ],
+  [
+   "Bigger idiot:",
+   "20.png",
+   "in"
+  ],
+  [
+   "or the builders",
+   "20.png",
+   "board"
+  ]
+ ],
+ "anchors": {},
+ "words_json": "work/certified/ep03v3/words.json"
+}

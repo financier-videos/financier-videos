@@ -711,3 +711,11 @@ NATIJA (30) 2026-12-22 11:10Z, vazifa B:
 2) SRM EP-13 '99 Sq Ft Studio: The Bed Folds Over the Sofa' noldan yasaldi → Buffer 6b2a54a40a319e7d2287c060, 24-dek 18:15Z.
 3) Har qadamdan keyin push qilindi. 4) ZAXIRA: Rocco 3, SRM 3, CI 0.
 NATIJA (29): RC-41/42 22/23-dek rejada. Ovoz taqqoslashi hali yo'q — Kokoro videolari hali chiqmagan; bazis (RC-36..39 ko'rishlari) results.md 22-dek da. CI EP-03 ovozi sinalmadi (rasm yo'q).
+
+## BUYURTMA 31 — CI EP-03 Vasa tayyor + CI kunlik rejimi (2026-12-22 12:30Z, chat)
+Shohjahon 22-dek: "Nega certified idiots da prosmotrla yoq?" Studio (chat, 22-dek 12:05Z): EP-01 4, EP-02 2 ko'rish; Shorts lentasidagi ko'rsatish 0, ko'rishlarning 100% kanal sahifasidan. Sozlamalar to'g'ri (1080x1920, not MFK, cheklov yo'q). Sabab (taxmin): 10 kunda 2 video — YouTube kanalni sinashni boshlamagan.
+Chat bajardi: EP-03 Vasa 60 s (work/certified/ep03v3/ep03_vasa_60.mp4, 58.9 s, -14.5 LUFS, 48 kHz, 32 kesim) — 17 kadr Flow'da (bepul), ovoz BEPUL Kokoro am_michael (ElevenLabs to'lanmaydi), ASR 0.94 (farq faqat raqam yozilishi), kontakt varaq ep03_sheet.png ko'rildi. Tavsif desc.txt (manbalar, AI belgisi).
+BOSS:
+1. EP-03 ni ko'rib chiq (rejissor) va CI Buffer'ga `--ai --category 23`: 23-dek 15:30Z (slot 10–12 ET). Sarlavha: "Sweden's Mightiest Warship Sank in 1 Kilometer #shorts".
+2. CI HAJMI: kuniga 1. Ovoz endi bepul Kokoro (engine/free_dialogue.py, bitta diktor 'N' = am_michael, tezlik 1.05) — ElevenLabs kutilmaydi. Rasmlar Flow'da (chat, Chrome yoqiq paytda). Keyingi: EP-04 Eiffel (img_orders.md), 60 s.
+3. Natija: NATIJA (31), state.md CI qatori va ZAXIRA.
