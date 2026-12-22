@@ -56,3 +56,4 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 | srm | college_gym_72sqft | Home for Christmas. Mom Made It a Gym. 72 Sq Ft | rejalashtirilgan 20-dek 17:15Z (EP-09, Buffer 6b24bf9dc0c7ba1de17a45ff) |
 | srm | drums_christmas_70sqft | He Got Drums. Where Does the Bed Go? 70 Sq Ft | rejalashtirilgan 21-dek 17:30Z (EP-10, Buffer 6b26126487352906beffe8a0) |
 | srm | studio_wallbed_sofa_99sqft | 99 Sq Ft Studio: The Bed Folds Over the Sofa | rejalashtirilgan 24-dek 18:15Z (EP-13) |
+| rocco | amazon_impersonation | Fake $999 Laptop Alert. Penny Read Him Grandma's Note | rejalashtirilgan 24-dek 20:30Z (RC-40) |

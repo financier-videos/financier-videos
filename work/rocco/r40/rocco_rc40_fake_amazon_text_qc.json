@@ -5,7 +5,7 @@
  },
  "1_platform_check": {
   "status": "PASS",
-  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    38.8 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.3 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.4 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    41.0 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.3 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.3 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
  },
  "2_loudness": {
   "status": "PASS",
@@ -17,15 +17,15 @@
  },
  "4_export": {
   "status": "PASS",
-  "note": "h264 High, 9.3 Mbit/s, 35.1s, stereo"
+  "note": "h264 High, 9.8 Mbit/s, 35.2s, stereo"
  },
  "5_voice_check": {
   "status": "PASS",
-  "note": " a $919.9 laptop in your account. Call us now, but I don't own a laptop. I'm a piggy bank. Amazon security man. You cancel the order. I just need a gift card. Since when does a store cancel orders with gift cards? It's a new policy. Brand new. Since this morning. Ooh, I have one for my birthday. Perfect. Scratch it and read me the digits. It reads... Happy birthday, honey. Love, grandma. Back of the card. The box says, \\\"Never give this to strangers.\\\" I hate the holidays. Real stores. Never take gift cards to fix an order. Hang up and check the app yourself.\"\n}\nWARN numbers not heard: ['999']"
+  "note": "919.9 laptop in your account. Call us now, but I don't own a laptop. I'm a piggy bank. Amazon security man. To cancel the order, I just need a gift card. Since when does a store cancel orders with gift cards? It's a new policy. Brand new. Since this morning. Ooh. I have one for my birthday. Perfect. Scratch it and read me the digits. It reads, \\\"Happy Birthday, Penny. Love, Grandma.\\\" The back of the card. The back says... Never give this to strangers. I hate the holidays. Real stores. Never take gift cards to fix an order. Hang up and check the app yourself.\"\n}\nWARN numbers not heard: ['999']"
  },
  "6_prosody": {
   "status": "PASS",
-  "note": "!\n 7  18.14s range= 8.7 st  gap=0.27  ok  | [excited] [fast] Perfect! Scratch it and read me the digits!\n 8  20.39s range=17.7 st  gap=0.3  ok  | [sweet] It reads... \"Happy birthday, Penny. Love, Grandma.\"\n 9  23.51s range=12.7 st  gap=0.06  ok  | [frustrated] The BACK of the card!\n10  24.44s range=15.5 st  gap=0.31  ok  | [innocent] The back says... \"Never give this to strangers.\"\n11  26.89s range=10.3 st  gap=0.06  ok  | [groans] I hate the holidays.\n12  28.31s range=12.4 st  gap=0.2  ok  | [calm] Real stores never take gift cards to fix an order. Ha\n{\"median_f0\": 197.7, \"flagged_scenes\": 0}"
+  "note": " 7  18.20s range= 8.5 st  gap=0.33  ok  | [excited] [fast] Perfect! Scratch it and read me the digits!\n 8  20.51s range=17.8 st  gap=0.41  ok  | [sweet] It reads... \"Happy birthday, Penny. Love, Grandma.\"\n 9  23.61s range=11.7 st  gap=0.06  ok  | [frustrated] The BACK of the card!\n10  24.55s range=17.9 st  gap=0.33  ok  | [innocent] The back says... \"Never give this to strangers.\"\n11  27.00s range=13.0 st  gap=0.11  ok  | [groans] I hate the holidays.\n12  28.41s range=12.5 st  gap=0.21  ok  | [calm] Real stores never take gift cards to fix an order. Ha\n{\"median_f0\": 191.0, \"flagged_scenes\": 0}"
  },
  "7_title": {
   "status": "PASS",
@@ -33,7 +33,7 @@
  },
  "8_contact_sheet": {
   "status": "LOOK",
-  "note": "rocco_rc40_fake_amazon_text_qc_sheet.png - Read it before posting"
+  "note": "work/rocco/r40/rocco_rc40_fake_amazon_text_qc_sheet.png - Read it before posting"
  },
  "9_color": {
   "status": "PASS",
@@ -41,11 +41,11 @@
  },
  "10_look": {
   "status": "WARN",
-  "note": "FAIL  0.74  (layout 0.75, palette 0.79, tone 0.63)  vs rocco_rc38_utility_shutoff.mp4\nFAIL  0.76  (layout 0.77, palette 0.74, tone 0.77)  vs rocco_rc39_fake_debt_collector.mp4\nok  0.59  (layout 0.79, palette 0.28, tone 0.70)  vs rocco_rc41_fake_grandson_call.mp4\nFAIL  0.77  (layout 0.79, palette 0.73, tone 0.77)  vs rocco_rc42_fake_jury_duty.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+  "note": "ok  0.63  (layout 0.69, palette 0.58, tone 0.59)  vs rocco_rc38_utility_shutoff.mp4\nFAIL  0.70  (layout 0.73, palette 0.64, tone 0.73)  vs rocco_rc39_fake_debt_collector.mp4\nok  0.57  (layout 0.74, palette 0.28, tone 0.71)  vs rocco_rc41_fake_grandson_call.mp4\nok  0.70  (layout 0.74, palette 0.60, tone 0.78)  vs rocco_rc42_fake_jury_duty.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
  },
  "11_pacing": {
   "status": "PASS",
-  "note": "25 hard cuts (ffmpeg scene>0.22) in 35.1 s = 1.4 s/cut (need >= 17); engine planned 28"
+  "note": "25 hard cuts (ffmpeg scene>0.22) in 35.2 s = 1.4 s/cut (need >= 17); engine planned 28"
  },
  "12_script": {
   "status": "PASS",
@@ -57,15 +57,15 @@
  },
  "16_visual_hook": {
   "status": "WARN",
-  "note": "{\"luma0\": 0.68, \"motion1\": 0.197, \"title_block\": 0.77} | WARN: WARN a flat title block covers the centre of frame 1"
+  "note": "{\"luma0\": 0.66, \"motion1\": 0.199, \"title_block\": 0.79} | WARN: WARN a flat title block covers the centre of frame 1"
  },
  "17_loop_seam": {
   "status": "WARN",
-  "note": "JUMP  seam 0.376  hist 0.711  luma_jump 0.311  (35.1 s)"
+  "note": "JUMP  seam 0.332  hist 0.604  luma_jump 0.206  (35.2 s)"
  },
  "19_opening_sameness": {
   "status": "PASS",
-  "note": "{\"/home/claude/financier-videos/financier-videos/rocco_voice_test2.mp4\": 0.36, \"/home/claude/financier-videos/financier-videos/rocco_voice_test.mp4\": 0.33, \"/home/claude/financier-videos/financier-videos/rocco_rc32_fake_charity_text_backfires.mp4\": 0.39, \"/home/claude/financier-videos/financier-videos/rocco_rc28_safe_account_backfires.mp4\": 0.38, \"/home/claude/financier-videos/financier-videos/rocco_rc27_charity_giftcard_backfires.mp4\": 0.42} | PASS: opening similarity to previous videos max 0.42"
+  "note": "{\"/home/user/financier-videos/rocco_voice_test2.mp4\": 0.31, \"/home/user/financier-videos/rocco_voice_test.mp4\": 0.31, \"/home/user/financier-videos/rocco_rc32_fake_charity_text_backfires.mp4\": 0.37, \"/home/user/financier-videos/rocco_rc28_safe_account_backfires.mp4\": 0.41, \"/home/user/financier-videos/rocco_rc27_charity_giftcard_backfires.mp4\": 0.38} | PASS: opening similarity to previous videos max 0.41"
  },
  "15_competitors": {
   "status": "PASS",

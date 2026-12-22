@@ -103,7 +103,7 @@
    "line": 0,
    "from": 0,
    "kind": "phone",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "bright": 1.05,
    "msgs": [
     {
@@ -139,7 +139,7 @@
   },
   {
    "kind": "two",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "p": "nervous",
    "r": "sideeye",
    "cam": {
@@ -156,14 +156,14 @@
    "line": 0,
    "from": 0.45,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "bright": 1.05,
    "p": "nervous",
    "r": "sideeye"
   },
   {
    "kind": "two",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "p": "nervous",
    "r": "sideeye",
    "cam": {
@@ -180,7 +180,7 @@
    "line": 0,
    "from": 0.75,
    "kind": "phone",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "bright": 1.05,
    "msgs": [
     {
@@ -217,14 +217,14 @@
    "line": 1,
    "from": 0,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "bright": 1.05,
    "p": "shock",
    "r": "sideeye"
   },
   {
    "kind": "two",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "p": "shock",
    "r": "sideeye",
    "cam": {
@@ -247,7 +247,7 @@
   },
   {
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "p": "shock",
    "r": "sideeye",
    "cam": {
@@ -265,14 +265,14 @@
    "line": 2,
    "from": 0.55,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "bright": 1.05,
    "p": "happy",
    "r": "sideeye"
   },
   {
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "p": "shock",
    "r": "sideeye",
    "cam": {
@@ -290,13 +290,13 @@
    "line": 3,
    "from": 0,
    "kind": "cu_r",
-   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/rocco_office3d.jpg",
    "blur": 1,
    "r": "sideeye"
   },
   {
    "kind": "two",
-   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/rocco_office3d.jpg",
    "p": "happy",
    "r": "sideeye",
    "cam": {
@@ -321,7 +321,7 @@
    "line": 4,
    "from": 0.5,
    "kind": "cu_r",
-   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/rocco_office3d.jpg",
    "blur": 1,
    "r": "smug"
   },
@@ -329,7 +329,7 @@
    "line": 5,
    "from": 0,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "bright": 1.05,
    "p": "happy",
    "r": "shocked"
@@ -344,7 +344,7 @@
   },
   {
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "p": "shock",
    "r": "sideeye",
    "cam": {
@@ -362,7 +362,7 @@
    "line": 7,
    "from": 0,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "bright": 1.05,
    "p": "happy",
    "r": "smug"
@@ -387,7 +387,7 @@
    "line": 9,
    "from": 0,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "bright": 1.05,
    "p": "happy",
    "r": "smug"
@@ -396,7 +396,7 @@
    "line": 9,
    "from": 0.6,
    "kind": "cu_r",
-   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/rocco_office3d.jpg",
    "blur": 1,
    "r": "happy"
   },
@@ -412,13 +412,13 @@
    "line": 11,
    "from": 0,
    "kind": "cu_r",
-   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/rocco_office3d.jpg",
    "blur": 1,
    "r": "smug"
   },
   {
    "kind": "two",
-   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/rocco_office3d.jpg",
    "p": "happy",
    "r": "smug",
    "cam": {
@@ -435,7 +435,7 @@
    "line": 11,
    "from": 0.45,
    "kind": "cu_p",
-   "bg": "/home/user/financier-videos/assets/toon2d/porch_boxes.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
    "bright": 1.05,
    "p": "happy",
    "r": "happy"
@@ -444,7 +444,7 @@
    "line": 11,
    "from": 0.7,
    "kind": "cu_r",
-   "bg": "/home/user/financier-videos/assets/toon2d/rocco_study.jpg",
+   "bg": "/home/user/financier-videos/assets/toon3d/rocco_office3d.jpg",
    "blur": 1,
    "r": "happy"
   }
