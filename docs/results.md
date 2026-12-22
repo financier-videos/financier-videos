@@ -321,3 +321,17 @@ AI belgisi: Rocco 36 Short'ning hammasiga "Ha" (19-dek, Browser 3).
 | Certified Idiots | — | EP-02 Buffer 20-dek 15:30Z (holat tekshirilmagan) | — |
 Reja: oyiga 10M = kuniga ~330K. Hozir ikki kanal birga ~1,500/kun (~45K/oy) → reja bajarilmayapti (~0.5%).
 Yangi ochilish qoidasi (19-dek) bo'yicha hali birorta video chiqmagan: RC-38/39 va EP-09/10 qoidadan oldin yasalgan. Vazifa 20-dek kuni ishlamadi → BUYURTMA 28.
+### 2026-12-22 ~15:40 Toshkent (vazifa B; vidIQ kanal ro'yxati, 10 kredit; balans 2,454)
+Rocco 38 video, 16 obunachi, 13,152 (+800 / ~25 soat). SRM 11 video, 7 obunachi, 10,199 (+1,147 / ~25 soat). "Qoldi %" vidIQ'da yo'q — ma'lumot yo'q (faqat Studio).
+| Kanal | Video | Yoshi | Ko'rish | Like | Bashorat |
+|---|---|---|---|---|---|
+| Rocco | RC-36 task job (eTgxX3pfZYw) | 5.6 kun | 1,116 | 1 | — |
+| Rocco | RC-35 puppy (Dijk2EF58_U) | 4.6 kun | 1,171 | 6 | — |
+| Rocco | RC-37 landlord (LD9ds5VRxwg) | 3.6 kun | 611 | 5 | median ostida |
+| Rocco | RC-38 power company (Ll0WFiHW0j0) | 2.6 kun | 1,186 | 8 | median ustida |
+| Rocco | RC-39 debt collector (2q8M-VMV3-Y) | 38 soat | 754 | 5 | 48 soat to'lmagan |
+| SRM | EP-07 baby (0sNr7XUD52M) | 3.7 kun | 691 | 4 | <1.5K |
+| SRM | EP-08 grandma (REjfYkmPNHQ) | 2.7 kun | 1,215 | 12 | <1.5K |
+| SRM | EP-09 gym (waq7qr2rTx8) | 41 soat | 983 | 5 | 48 soat to'lmagan |
+| SRM | EP-10 drums (kktudDo2cQk) | 17 soat | 818 | 7 | 48 soat to'lmagan |
+Izoh: RC-36..39 (ElevenLabs, eski ochilish) mediani 935 — RC-41/42/40 (Kokoro + yangi ochilish) shu bilan solishtiriladi. Diqqat: ovoz VA ochilish birga o'zgargan, sababni ajratib bo'lmaydi.
