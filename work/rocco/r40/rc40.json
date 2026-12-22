@@ -91,6 +91,8 @@
  ],
  "sources": "FTC consumer alert on Amazon impersonation scams (2023-2025): scammers text, email or call about a fake suspicious purchase or account problem and ask you to call a number, then ask for gift cards, payment apps or remote access. Amazon says it will never ask you to pay with gift cards or call to ask for payment. Check orders only in the app or the website you type yourself; report at ReportFraud.ftc.gov. Dramatization: the caller is fictional.",
  "benchmarks": [
+  "aNW-wjbMJb0 - roles flip: the victim stays calm, the scammer loses his script (Penny reads the wrong side of the card, Slick breaks: 'I hate the holidays'). YANGI: scam message read aloud by Penny at 0.0 s",
+  "KhOQCpReSGI - short dry replies + one unexpected last word; caller/message on screen in the first 2 s",
   "Studio 19-dek: 'Penny Plays Dumb With a Scammer' 60% stayed, 'Hi Mom' 56% (character + common scam)",
   "Df2KuhziOWZ - @tema.na.lyam 2-character scheme dialogue (knowledge_base H)"
  ],

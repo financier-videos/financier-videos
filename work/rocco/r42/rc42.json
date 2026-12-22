@@ -89,6 +89,8 @@
  ],
  "sources": "U.S. Courts 'Juror Scams' (uscourts.gov) and FTC consumer advice: callers pretend to be court officers or police, say you missed jury duty and must pay a fine now (gift cards, payment apps, crypto) or be arrested. Federal courts do not call, text or email to demand payment or ask for personal information. Hang up and call the clerk of court using the number on the court's official website. Report at ReportFraud.ftc.gov. Dramatization: the caller is fictional.",
  "benchmarks": [
+  "aNW-wjbMJb0 - victim finishes the scammer's story better than he does ('I was in that courthouse. Testifying.'), scammer panics. YANGI: court alibi reversal",
+  "KhOQCpReSGI - short dry replies, deadpan refusal ('Judges don't take gift cards. Or phone calls.')",
   "Studio 19-dek: GTA 'Free Cheese' 62%, 'Penny Plays Dumb' 60% (Rocco outsmarts + Penny comic beat)",
   "knowledge_base F: character + hidden scheme + red flag"
  ],

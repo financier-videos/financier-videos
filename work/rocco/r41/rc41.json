@@ -88,6 +88,8 @@
  ],
  "sources": "FTC consumer advice 'Scammers use AI to enhance their family emergency schemes' (2023) and 'Family emergency scams': a caller pretends to be a grandchild in trouble (jail, accident), asks for money fast and secrecy; voices can be cloned with AI from short clips. Hang up and call the person or another family member at a number you know; agree on a family code word. Report at ReportFraud.ftc.gov. Dramatization: the caller is fictional.",
  "benchmarks": [
+  "aNW-wjbMJb0 - roles flip: the victim names the scammer ('Slick, put the voice machine down') and the scammer panics. YANGI: family code word as the punchline",
+  "KhOQCpReSGI - family phone call, short dry replies in alternating close-ups",
   "Studio 19-dek: 'Hi Mom' 0:44 56% stayed (family emergency, widest audience)",
   "knowledge_base G: dialogue with an early 2nd question 4x views"
  ],

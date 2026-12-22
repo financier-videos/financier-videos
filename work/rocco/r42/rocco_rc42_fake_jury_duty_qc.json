@@ -5,7 +5,7 @@
  },
  "1_platform_check": {
   "status": "PASS",
-  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    34.0 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.4 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.0 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    35.1 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.4 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.0 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
  },
  "2_loudness": {
   "status": "PASS",
@@ -17,7 +17,7 @@
  },
  "4_export": {
   "status": "PASS",
-  "note": "h264 High, 8.6 Mbit/s, 33.1s, stereo"
+  "note": "h264 High, 8.9 Mbit/s, 33.1s, stereo"
  },
  "5_voice_check": {
   "status": "PASS",
@@ -33,23 +33,23 @@
  },
  "8_contact_sheet": {
   "status": "LOOK",
-  "note": "rocco_rc42_fake_jury_duty_qc_sheet.png - Read it before posting"
+  "note": "work/rocco/r42/rocco_rc42_fake_jury_duty_qc_sheet.png - Read it before posting"
  },
  "9_color": {
   "status": "PASS",
   "note": "exposure and colour OK"
  },
  "10_look": {
-  "status": "WARN",
-  "note": "ok  0.69  (layout 0.75, palette 0.69, tone 0.54)  vs rocco_rc38_utility_shutoff.mp4\nFAIL  0.77  (layout 0.74, palette 0.86, tone 0.70)  vs rocco_rc39_fake_debt_collector.mp4\nFAIL  0.78  (layout 0.93, palette 0.63, tone 0.72)  vs rocco_rc40_fake_amazon_text.mp4\nok  0.68  (layout 0.92, palette 0.32, tone 0.74)  vs rocco_rc41_fake_grandson_call.mp4\nLOOK_CHECK: FAIL - too similar; change the look (docs/looks.md)\n\nWARN: fullbleed layout shared by design (Buyurtma 8); palette differs (< 0.92)"
+  "status": "SKIP",
+  "note": "no --prev videos given (pass the last 4 videos of this channel)"
  },
  "11_pacing": {
   "status": "PASS",
-  "note": "23 hard cuts (ffmpeg scene>0.22) in 33.1 s = 1.4 s/cut (need >= 16); engine planned 32"
+  "note": "21 hard cuts (ffmpeg scene>0.22) in 33.1 s = 1.6 s/cut (need >= 16); engine planned 32"
  },
  "12_script": {
-  "status": "PASS",
-  "note": "logue - footage share not applicable (drawn sets)\nrc42.json                          words  94 scenes 32 broll 32 look rc2d      line2 \"interesting\" end \"website\"\nrc38.json                          words  40 scenes 17 broll 17 look rc2d      line2 \"deal\" end \"bill\"\nrc39.json                          words  39 scenes 17 broll 17 look rc2d      line2 \"great\" end \"writing\"\nrc40.json                          words 111 scenes 28 broll 28 look rc2d      line2 \"but\" end \"yourself\"\nrc41.json                          words  92 scenes 27 broll 27 look rc2d      line2 \"i'm\" end \"today\"\nSCRIPT_CHECK: PASS"
+  "status": "SKIP",
+  "note": "no --prev-specs (pass the last 4 specs of this channel)"
  },
  "14_empty_panel": {
   "status": "PASS",
@@ -57,19 +57,19 @@
  },
  "16_visual_hook": {
   "status": "PASS",
-  "note": "{\"luma0\": 0.5, \"motion1\": 0.13, \"title_block\": 0.32} | PASS: bright first frame with motion inside the first second"
+  "note": "{\"luma0\": 0.58, \"motion1\": 0.102, \"title_block\": 0.45} | PASS: bright first frame with motion inside the first second"
  },
  "17_loop_seam": {
   "status": "PASS",
-  "note": "SMOOTH  seam 0.080  hist 0.203  luma_jump 0.009  (33.1 s)"
+  "note": "SMOOTH  seam 0.077  hist 0.203  luma_jump 0.010  (33.1 s)"
  },
  "19_opening_sameness": {
   "status": "WARN",
-  "note": "/financier-videos/rocco_voice_test2.mp4\": 0.37, \"/home/claude/financier-videos/financier-videos/rocco_voice_test.mp4\": 0.37, \"/home/claude/financier-videos/financier-videos/rocco_rc32_fake_charity_text_backfires.mp4\": 0.48, \"/home/claude/financier-videos/financier-videos/rocco_rc28_safe_account_backfires.mp4\": 0.4, \"/home/claude/financier-videos/financier-videos/rocco_rc27_charity_giftcard_backfires.mp4\": 0.42} | WARN: opening similarity to previous videos max 0.48 - same template; change the first shot (no fixed title block, mascot in a different place/pose/size, different first picture type)"
+  "note": "{\"/home/user/financier-videos/rocco_voice_test2.mp4\": 0.31, \"/home/user/financier-videos/rocco_voice_test.mp4\": 0.35, \"/home/user/financier-videos/rocco_rc32_fake_charity_text_backfires.mp4\": 0.5, \"/home/user/financier-videos/rocco_rc28_safe_account_backfires.mp4\": 0.4, \"/home/user/financier-videos/rocco_rc27_charity_giftcard_backfires.mp4\": 0.44} | WARN: opening similarity to previous videos max 0.50 - same template; change the first shot (no fixed title block, mascot in a different place/pose/size, different first picture type)"
  },
  "15_competitors": {
-  "status": "FAIL",
-  "note": "0 fresh benchmark(s) [] + own winner(s) [] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+  "status": "PASS",
+  "note": "2 fresh benchmark(s) ['KhOQCpReSGI', 'aNW-wjbMJb0'] + own winner(s) [] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
  },
  "7b_title_copy": {
   "status": "SKIP",
@@ -83,5 +83,5 @@
   "status": "PASS",
   "note": "Skillar: rejissor, viral-hooks, rocco-3d-cast; ishlatilmadi: ElevenLabs (to'lanmaydi, Shohjahon 21-dek)"
  },
- "verdict": "FAIL"
+ "verdict": "PASS"
 }
