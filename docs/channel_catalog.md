@@ -55,3 +55,4 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 | srm | grandma_walker_80sqft | Grandma Moves In Sunday. 80 Sq Ft + Her Walker | rejalashtirilgan 19-dek 17:00Z (EP-08, Buffer 6b2371e14de1011d29fc3875) |
 | srm | college_gym_72sqft | Home for Christmas. Mom Made It a Gym. 72 Sq Ft | rejalashtirilgan 20-dek 17:15Z (EP-09, Buffer 6b24bf9dc0c7ba1de17a45ff) |
 | srm | drums_christmas_70sqft | He Got Drums. Where Does the Bed Go? 70 Sq Ft | rejalashtirilgan 21-dek 17:30Z (EP-10, Buffer 6b26126487352906beffe8a0) |
+| srm | studio_wallbed_sofa_99sqft | 99 Sq Ft Studio: The Bed Folds Over the Sofa | rejalashtirilgan 24-dek 18:15Z (EP-13) |

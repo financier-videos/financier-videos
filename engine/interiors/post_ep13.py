@@ -1,11 +1,11 @@
 # EP-13 overlay (99 sq ft studio: wall bed over the sofa, one-wall kitchen, drop-leaf table on wheels, pull-out closet; DINNER / NIGHT beats).
-# NEW OPENING RULE test #3: frame 1 = messy studio + big "99 SQ FT" (white label, centred low), cabinet lands at 0.87 s, people only after step 5.
+# NEW OPENING RULE test #3: frame 1 = messy studio + big "99 SQ FT" (white label, top; promise low), cabinet lands at 0.87 s, people only after step 5.
 # Steps at 1.0 / 2.9 / 5.7 / 8.2 / 11.0 s (EP-12 1.0/3.0/5.3/7.9/10.3). Bed: soft shaker + electric-piano chords.
 # Usage: python post_ep13.py render.mp4 before.jpg after.jpg out.mp4 [stills f1,f2..]
 import sys, subprocess, numpy as np, cv2, wave, os
 from PIL import Image, ImageDraw, ImageFont
 W,H,FPS,NR,NF=1080,1920,30,690,780
-GAIN=os.environ.get('GAIN','12.2')   # measured: 12.2 dB -> -13.8 LUFS, true peak -2.2 dBTP
+GAIN=os.environ.get('GAIN','11.4')   # measured: 12.2 dB -> -13.3 LUFS
 FB='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 COB=(243,211,122,255); COR=(194,55,107,255); LEM=(143,168,118,255); MIN=(244,169,136,255); WINE=(42,46,27,255); WHITE=(255,255,255,255); INK=(51,48,44,255); CREAM=(251,248,241,255)
 def sticker(text,size,bg,fg=WHITE,tilt=0.0,pad=(36,22),maxw=1000,rad=22):
@@ -48,14 +48,14 @@ def overlay(fr,f):
             yy,xx=np.mgrid[0:H,0:W]; r=np.sqrt(((xx-470)/560.0)**2+((yy-900)/760.0)**2); g=np.clip(1-r,0,1)**1.4
             NG=(np.stack([0.52-0.34*g,0.46-0.32*g,0.36-0.32*g],2).astype(np.float32), (g[...,None]*np.array([10,40,66],np.float32)))
         fr[:]=np.clip(fr.astype(np.float32)*(1-k*NG[0])+k*NG[1],0,255).astype(np.uint8)
-    if f<=83:   # hook: size label centred low, readable at 0.0 s
+    if f<=83:   # hook: size label on top (EP-12 low-left: opening_check 0.62 FAIL when low)
         al=1 if f<78 else max(0,(83-f)/5)
         sb=1.0+0.03*np.sin(f*0.25); im=cv2.resize(BIG,None,fx=sb,fy=sb,interpolation=cv2.INTER_LINEAR)
-        put(fr,im,(W-im.shape[1])/2,1330-im.shape[0]/2+60,al); put(fr,SUB,(W-SUB.shape[1])/2,1530,al)
-        if f>=12: put(fr,DIM,(W-DIM.shape[1])/2,1655,al*min(1,(f-12)/6))
+        put(fr,im,(W-im.shape[1])/2,200-im.shape[0]/2,al); put(fr,SUB,(W-SUB.shape[1])/2,1440,al)
+        if f>=12: put(fr,DIM,(W-DIM.shape[1])/2,345,al*min(1,(f-12)/6))
     for a,b,ci,ni in CAPI:
         if a<=f<=b:
-            y=1560 if a in (CAPS[6][0],CAPS[7][0]) else 300
+            y=1670 if a==CAPS[0][0] else 1560 if a in (CAPS[6][0],CAPS[7][0]) else 300
             if ni is not None: centre(fr,ni,y-ci.shape[0]/2-40,f,a,b)
             centre(fr,ci,y,f,a+2,b)
 FIRST=None
