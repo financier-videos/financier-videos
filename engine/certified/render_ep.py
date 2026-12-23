@@ -279,6 +279,9 @@ def draw_hook(img, t):
     fm = ImageFont.truetype(FONTS + "ArchivoBlack-Regular.ttf", base)
     longest = max(fm.getlength(l) for l in ht.split("\n"))
     base = min(base, int(base * (W - 160) / longest))
+    # 2026-12-23: the pop started wider than the screen (EP-02 and EP-03 frames 0-1 were cropped) -> never exceed W
+    wide = max(fm.getlength(l) for l in ht.split("\n")) / 104 * base * sc + 56
+    if wide > W - 40: sc *= (W - 40 - 56) / (wide - 56)
     f = ImageFont.truetype(FONTS + "ArchivoBlack-Regular.ttf", int(base * sc))
     d = ImageDraw.Draw(img)
     y = spec.get("hook_y", 300)
