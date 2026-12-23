@@ -1,5 +1,5 @@
 # HOLAT — 3 kanal (xo'jayin har ishga tushishda yangilaydi)
-Yangilangan: 2026-12-23 14:30Z (chat: Studio o'qildi, CI EP-04 chiqqani yozildi, qisqa versiyalar tayyor — BUYURTMA 32); avvalgi 11:05Z (vazifa B: CI EP-03, SRM EP-14, Rocco RC-43 Buffer'da; IG RC-41 chiqdi)
+Yangilangan: 2026-12-23 16:20Z (chat: RC-42, RC-40, RC-43, EP-14 Buffer'da qisqa versiyaga almashtirildi, slotlar o'sha — BUYURTMA 32 bajarildi, qayta qilinmasin); avvalgi 11:05Z (vazifa B: CI EP-03, SRM EP-14, Rocco RC-43 Buffer'da; IG RC-41 chiqdi)
 
 | Kanal | Oxirgi chiqqan | Rejada (sana — havola) | Navbatda tayyor | Bloker |
 |---|---|---|---|---|

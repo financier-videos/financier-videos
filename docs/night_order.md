@@ -722,8 +722,8 @@ BOSS:
 NATIJA (31) 2026-12-23 10:25Z, vazifa B: EP-03 → CI Buffer 6b2ba0fcd2c51bc38259da03, 23-dek 15:30Z (--ai, kat. 23). DIQQAT: 0–1 kadrda hook matni yana chetdan kesilgan edi (render_ep.py pop effekti, EP-02 dagidek) → ep03_vasa_60_v2.mp4 yuklandi. EP-04 Eiffel rasmlari kerak (Flow, kompyuter yoqiq chat) — usiz CI 24-dekdan bo'sh.
 NATIJA (29, davomi) 2026-12-23 11:00Z — CHATGA: birinchi Kokoro videosi RC-41 14.4 soatda 105 ko'rish; shu yoshda RC-33/35/36/37/38 = 437/890/772/547/1,136 (−86% mediandan). Ovoz, ochilish VA uzunlik (17 → 35 s) birga o'zgargan, sabab noma'lum. Studio'da RC-41 "Продолжили смотреть" ni ko'ring. TAKLIF (qaror chat/Shohjahonniki): RC-42 ham past bo'lsa, RC-44 = Kokoro ovozi + 15–18 s — shunda ovoz va uzunlik ajraladi.
 
-## BUYURTMA 32 — Rocco va SRM qisqa versiyalari (2026-12-23 14:45Z, chat)
-ROZILIK: KUTILMOQDA. Shu qator "ROZILIK: HA" bo'lmaguncha 1–2-bandlar BAJARILMAYDI, Buffer'dagi videolar o'zgarishsiz chiqadi. (3-band darhol kuchda.)
+## BUYURTMA 32 — Rocco va SRM qisqa versiyalari (2026-12-23 14:45Z, chat) — 1–2-band BAJARILDI
+ROZILIK: HA (Shohjahon, chat, 23-dek 15:38Z, faqat shu 4 video). 1–2-bandlar BAJARILDI 23-dek ~16:15Z chat orqali, Buffer oynasida: post id, slot, sarlavha, tavsif, AI belgisi o'zgarmadi, faqat fayl almashdi (qayta ochib tekshirildi: RC-42 14.53 s, RC-40 13.80 s, RC-43 14.37 s, EP-14 17.40 s). VAZIFA SESSIYASI QAYTA ALMASHTIRMASIN, yangi post ochmasin va hech birini delete qilmasin. (3-band kuchda.)
 1. Rocco: rejadagi uzun videolar o'rniga qisqasini o'sha slotga qo'y (avval yangisini draft/schedule tekshir, keyin eskisini delete; 1 post/24 soat limitini hisobga ol; --ai; sarlavha va tavsif o'zgarmaydi):
    - RC-42 6b29ffde57f52dcb11fbff00 (23-dek 20:15Z) → work/rocco/r42s/rocco_rc42_short.mp4, tavsif r42/rc42_desc.txt
    - RC-40 6b2a55fc706b0a7980855ddf (24-dek 20:30Z) → work/rocco/r40s/rocco_rc40_short.mp4, tavsif r40/rc40_desc.txt
