@@ -728,6 +728,7 @@ ROZILIK: KUTILMOQDA. Shu qator "ROZILIK: HA" bo'lmaguncha 1–2-bandlar BAJARILM
    - RC-42 6b29ffde57f52dcb11fbff00 (23-dek 20:15Z) → work/rocco/r42s/rocco_rc42_short.mp4, tavsif r42/rc42_desc.txt
    - RC-40 6b2a55fc706b0a7980855ddf (24-dek 20:30Z) → work/rocco/r40s/rocco_rc40_short.mp4, tavsif r40/rc40_desc.txt
    - RC-43 6b2ba9a1b205fc5c2e3abc6c (25-dek 20:45Z) → work/rocco/r43s/rocco_rc43_short.mp4, tavsif r43/rc43_desc.txt
+   dup_check (chat, 14:28Z): uchalasi faqat O'ZINING uzun asl nusxasiga o'xshagani uchun FAIL (r42/r40/r43, ular chiqmaydi); boshqa eski videolarga kadr va matn FAIL yo'q, faqat RC-43 sarlavhasi WARN 0.40. Bu FAIL almashtirishga to'siq emas. LEKIN bitta mavzuning uzun va qisqasi ikkalasi chiqmasin.
 2. SRM: EP-14 6b2ba83817fd51e0afd2f8c0 (25-dek 18:30Z) → queue/srm_ep14_floorbed_90sqft_short.mp4 (17.4 s). EP-12/EP-13 26 s lik o'zgarmaydi — taqqoslash uchun.
 3. Yangi videolar: Rocco 14–20 s, SRM 15–18 s (rocco.md / srm.md MA'LUMOT 23-dek). RC-44 va EP-15 shu qoidada.
 4. CI: EP-04 Eiffel chiqqan — qayta yasalmasin. EP-05 matni va rasm buyurtmasi: work/certified/ep05/script45.txt, img_orders.md. Rasmlar tayyor bo'lgach render.
