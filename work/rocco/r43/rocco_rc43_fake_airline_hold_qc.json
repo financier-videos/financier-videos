@@ -1,0 +1,87 @@
+{
+ "0_freshness": {
+  "status": "PASS",
+  "note": "up to date"
+ },
+ "1_platform_check": {
+  "status": "PASS",
+  "note": "evc)\n  PASS colour       bt709/bt709  (expected bt709/bt709 tagged (or HDR))\n  PASS file size    20.4 MB  (expected <= 262144 MB)\n  PASS audio        aac 2ch 48000Hz  (expected present)\n  WARN subtitles    none  (expected >= 1 language-tagged subtitle track)  (subtitles are optional, but they are the cheapest accessibility win a delivery has)  -> caption.py video.mp4 --mode mux --srt subs.srt:en -o video_subs.mkv (streams are copied)\n  PASS loudness     -14.4 LUFS  (expected -14 \u00b1 2 LUFS)\n  PASS true peak    -4.1 dBTP  (expected <= -1 dBTP (+0.1 dB tolerance))\n  12 checks, 0 failed, 1 warnings"
+ },
+ "2_loudness": {
+  "status": "PASS",
+  "note": "I = -14.3 LUFS (target -14)"
+ },
+ "3_blackdetect": {
+  "status": "PASS",
+  "note": "0 black segments"
+ },
+ "4_export": {
+  "status": "PASS",
+  "note": "h264 High, 6.0 Mbit/s, 28.4s, stereo"
+ },
+ "5_voice_check": {
+  "status": "PASS",
+  "note": " or website never the number in text\"\n ],\n \"missing\": [\n  \"canceled\",\n  \"ticket\",\n  \"you are\",\n  \"pressed\"\n ],\n \"numbers_missing\": [],\n \"unverified_2word\": [\n  \"you are\"\n ],\n \"extra\": [\n  \"cancelled\",\n  \"tickets\",\n  \"you're\",\n  \"press\",\n  \"to\"\n ],\n \"heard\": \"Your flight is cancelled. Call now and pay $200 for new tickets. Call him Penny, on speaker. Airline support, $200 right now. Thank you for calling Penny. Please hold. What? No. You're calling me. For a refund, press 1. To give up press 2. I press 1. Great. Pressing 1 costs $200. That's a scam. You would know, \\\"Fine, I'm pressing to.\\\"\"\n}"
+ },
+ "6_prosody": {
+  "status": "PASS",
+  "note": " 7.2 st  gap=0.22  ok  | [sweet] For a refund, press one. To give up, press two.\n 7  14.82s range=12.7 st  gap=0.11  ok  | [nervous] ...I pressed one.\n 8  15.65s range=12.4 st  gap=0.25  ok  | [sweet] Great! Pressing one costs two hundred dollars.\n 9  18.08s range=11.9 st  gap=0.12  ok  | [angry] That's a scam!\n10  19.18s range= 9.3 st  gap=0.03  ok  | [deadpan] You would know.\n11  20.05s range= 8.8 st  gap=0.21  ok  | [groans] Fine. I'm pressing two.\n12  21.97s range=13.0 st  gap=0.18  ok  | [calm] Flight canceled? Check the airline's own app or websi\n{\"median_f0\": 190.2, \"flagged_scenes\": 0}"
+ },
+ "7_title": {
+  "status": "PASS",
+  "note": "score 94"
+ },
+ "8_contact_sheet": {
+  "status": "LOOK",
+  "note": "work/rocco/r43/rocco_rc43_fake_airline_hold_qc_sheet.png - Read it before posting"
+ },
+ "9_color": {
+  "status": "PASS",
+  "note": "exposure and colour OK"
+ },
+ "10_look": {
+  "status": "SKIP",
+  "note": "no --prev videos given (pass the last 4 videos of this channel)"
+ },
+ "11_pacing": {
+  "status": "PASS",
+  "note": "21 hard cuts (ffmpeg scene>0.22) in 28.4 s = 1.4 s/cut (need >= 14); engine planned 23"
+ },
+ "12_script": {
+  "status": "PASS",
+  "note": "logue - footage share not applicable (drawn sets)\nrc43.json                          words  85 scenes 23 broll 23 look rc2d      line2 \"call\" end \"text\"\nrc40.json                          words 114 scenes 28 broll 28 look rc2d      line2 \"but\" end \"yourself\"\nrc41.json                          words  92 scenes 27 broll 27 look rc2d      line2 \"i'm\" end \"today\"\nrc42.json                          words  94 scenes 32 broll 32 look rc2d      line2 \"interesting\" end \"website\"\nrc39.json                          words  39 scenes 17 broll 17 look rc2d      line2 \"great\" end \"writing\"\nSCRIPT_CHECK: PASS"
+ },
+ "14_empty_panel": {
+  "status": "PASS",
+  "note": "PASS: largest one-colour flat area 13% of the frame (limit 20%)"
+ },
+ "16_visual_hook": {
+  "status": "PASS",
+  "note": "{\"luma0\": 0.62, \"motion1\": 0.12, \"title_block\": 0.11} | PASS: bright first frame with motion inside the first second"
+ },
+ "17_loop_seam": {
+  "status": "WARN",
+  "note": "JUMP  seam 0.263  hist 0.528  luma_jump 0.185  (28.4 s)"
+ },
+ "19_opening_sameness": {
+  "status": "PASS",
+  "note": "{\"/home/user/financier-videos/rocco_voice_test2.mp4\": 0.34, \"/home/user/financier-videos/rocco_voice_test.mp4\": 0.37, \"/home/user/financier-videos/rocco_rc32_fake_charity_text_backfires.mp4\": 0.39, \"/home/user/financier-videos/rocco_rc28_safe_account_backfires.mp4\": 0.36, \"/home/user/financier-videos/rocco_rc27_charity_giftcard_backfires.mp4\": 0.39} | PASS: opening similarity to previous videos max 0.39"
+ },
+ "15_competitors": {
+  "status": "PASS",
+  "note": "2 fresh benchmark(s) ['KhOQCpReSGI', 'aNW-wjbMJb0'] + own winner(s) [] (need 2 fresh in docs/competitor_watch.md <=7 days, or 1 fresh + 1 own winner from docs/own_winners.md <=14 days; spec 'benchmarks' or --benchmarks)"
+ },
+ "7b_title_copy": {
+  "status": "SKIP",
+  "note": "no source titles (spec 'source_titles' / --source-titles)"
+ },
+ "7c_own_title_dup": {
+  "status": "PASS",
+  "note": "max overlap 0.33 vs our 'This Just Happened to Penny' (83 own titles)"
+ },
+ "13_skills_line": {
+  "status": "PASS",
+  "note": "Skillar: rocco.md, viral-hooks, comedy.md, rejissor.md; ishlatilmadi: thumbnail (Short), musiqa (taqiq)"
+ },
+ "verdict": "PASS"
+}
