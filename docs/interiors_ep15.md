@@ -1,4 +1,4 @@
-# EP-15: "Tiny Bedroom: The Bed Lives on the Ceiling" (7.98 m², 2.9 × 2.75 × 2.7 m, 85.8 → "86 sq ft")
+# EP-15: "Tiny Bedroom Genius: Sleep on the Ceiling, Dine Below" (7.98 m², 2.9 × 2.75 × 2.7 m, 85.8 → "86 sq ft")
 Yasaldi: 2026-12-23. Boshidan 17.4 s qilib qurilgan birinchi epizod (srm.md MA'LUMOT 23-dek; EP-14 qisqa versiya — kesilgan).
 
 GIPOTEZA: Studio egri chizig'ida yarmi 9–15 s da ketadi, natija 23-s da edi; bu yerda 5 qadam 14.2 s da tugaydi, eng kuchli kadr (karavot tushishi) 11.3 s da. Sarlavhada "Tiny Bedroom" (qidiruv talabi, srm.md).
@@ -25,4 +25,4 @@ OLDIN: karavot o'rtada, komod, stol, kiyim ilgichi, qutilar. 0.0 s: karavot ship
 1/5 1.0 s · 2/5 3.5 s · 3/5 5.8 s · 4/5 8.3 s · 5/5 11.3 s · OLDIN/KEYIN + "CEILING BED: YES OR NO?" 14.2 s · loop.
 Kamera: g'arbdan ochiladi (avval ishlatilmagan). Ranglar: yalpiz-yashil, pomidor, xantal; fon kulrang-ko'k #6E8FA6.
 Skriptlar: `engine/interiors/build_ep15.py`, `engine/interiors/post_ep15.py`. Tavsif: queue/srm_ep15_ceilingbed_86sqft_desc.txt
-Sarlavha: `Tiny Bedroom: The Bed Lives on the Ceiling #shorts` (topic: ceiling_bed_86sqft)
+Sarlavha: `Tiny Bedroom Genius: Sleep on the Ceiling, Dine Below #shorts` (topic: ceiling_bed_86sqft)
