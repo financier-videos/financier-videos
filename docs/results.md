@@ -344,3 +344,13 @@ Rocco 39 video, 16 obunachi, 13,211. SRM 12 video, 7 obunachi, 12,129 (+1,930 / 
 | SRM | EP-11 closet (eZp5Zd1wFpg) — yangi ochilish #1 | 16 soat | 840 | EP-10 17 soatda 818 — deyarli teng |
 | SRM | EP-10 / EP-09 / EP-08 | 1.7 / 2.7 / 3.7 kun | 827 / 1,235 / 1,222 | EP-10 48 soat bashorati hali |
 Rocco: 11–19 s videolar 556–1,208 oldi; 25–59 s dagi oxirgi 'Backfires' videolar ko'pincha <250. RC-41 da UCH narsa birga o'zgargan (ovoz, ochilish, uzunlik 17→35 s) — sababni ajratib bo'lmaydi; bitta video, 48 soat to'lmagan.
+
+### 2026-12-23 ~19:00 Toshkent (chat, YouTube Studio'dan o'zi o'qidi; 25-noy – 22-dek)
+| Kanal | Ko'rish | Qoldi % | Obunachi | Lenta ulushi |
+|---|---|---|---|---|
+| Rocco | 9,216 (jalb qilingan 2.9K) | 30.5% | 16 (+3) | 95.2% |
+| SRM | 15,456 | 37.5% | +3 | 93.8% |
+| CI | 12 | — | 0 | 0% (75% kanal sahifasi) |
+Rocco uzunlik bo'yicha: 11–23 s 8 ta = 556–1,228; 25–59 s 20 ta = 0–244. RC-41 (35 s): 105 ko'rish, 39.8% qoldi, 65.5% tomosha. RC-38 egri chizig'i 170% → 60%, 8-s da ~105%.
+SRM egri chizig'i (EP-01/08/09/10): 5-s da 87–97%, yarmi 9–15 s da ketgan, oxiri 14–22%. EP-11 (yangi ochilish #1): 841 ko'rish, 43.1% qoldi, 50% tomosha — yangi ochilish EP-01/08 dan yaxshi emas.
+CI: EP-02 (1:00) 3 ko'rish / 3 kun, EP-04 42 daqiqada 0. Sozlamada to'siq topilmadi; telefon tasdig'i yo'qligi sabab emas (Rocco'da ham yo'q).

@@ -1,0 +1,214 @@
+{
+ "speed": 1.06,
+ "id": "RC-42S",
+ "title": "$1,500 Jury Duty Fine Call. Rocco Was in That Court",
+ "tail": 1.2,
+ "pause_before": {
+  "3": 0.2,
+  "5": 0.25,
+  "6": 0.2
+ },
+ "grade": "gold",
+ "hot": [
+  "JURY",
+  "DUTY",
+  "ARRESTED",
+  "TUESDAY",
+  "TESTIFYING",
+  "FOX",
+  "FAKE",
+  "NEVER"
+ ],
+ "lines": [
+  [
+   "S",
+   "[urgent] You skipped jury duty! Fifteen hundred dollars, or you're arrested!"
+  ],
+  [
+   "R",
+   "[curious] Which day?"
+  ],
+  [
+   "S",
+   "[stern] [fast] Tuesday! At the courthouse!"
+  ],
+  [
+   "R",
+   "[deadpan] I was there Tuesday. Testifying."
+  ],
+  [
+   "S",
+   "[nervous] ...Against who?"
+  ],
+  [
+   "R",
+   "[smug] A fox who sells fake fines. Courts never call for money."
+  ],
+  [
+   "S",
+   "[panic] ...That's a very common fox!"
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "arrested!",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 3,
+   "word": "Testifying.",
+   "name": "boing",
+   "gain": 0.3
+  },
+  {
+   "line": 6,
+   "word": "fox!",
+   "name": "wahwah",
+   "gain": 0.35
+  }
+ ],
+ "sources": "U.S. Courts 'Juror Scams' (uscourts.gov) and FTC consumer advice: callers pretend to be court officers or police, say you missed jury duty and must pay a fine now (gift cards, payment apps, crypto) or be arrested. Federal courts do not call, text or email to demand payment or ask for personal information. Hang up and call the clerk of court using the number on the court's official website. Report at ReportFraud.ftc.gov. Dramatization: the caller is fictional.",
+ "benchmarks": [
+  "aNW-wjbMJb0 - victim finishes the scammer's story better than he does ('I was in that courthouse. Testifying.'), scammer panics. YANGI: court alibi reversal",
+  "KhOQCpReSGI - short dry replies, deadpan refusal ('Judges don't take gift cards. Or phone calls.')",
+  "Studio 19-dek: GTA 'Free Cheese' 62%, 'Penny Plays Dumb' 60% (Rocco outsmarts + Penny comic beat)",
+  "knowledge_base F: character + hidden scheme + red flag"
+ ],
+ "hypothesis": "LENGTH TEST (one variable vs the queued long cut): same topic, same free Kokoro voices. Studio 23-dek: all 8 Rocco Shorts of 11-23 s since 25-nov got 556-1,228 views; all 20 of 25-59 s got 0-244, incl. RC-41 (35 s, 105). Shape of RC-38/39 (scammer threat at 0.0 s, dry replies, <=17 s; 44% stayed, 104-106% watched).",
+ "prediction": "views at 48 h 550-1,200 (range of our 11-23 s Shorts); stayed ~40-45%",
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.08,
+   "s": "sly",
+   "r_peek": true,
+   "r": "sideeye"
+  },
+  {
+   "line": 0,
+   "from": 0.36,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "r": "sideeye",
+   "act": "jawdrop",
+   "act_at": 0.1
+  },
+  {
+   "line": 0,
+   "from": 0.68,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.08,
+   "s": "angry"
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "r": "happy"
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.08,
+   "s": "angry"
+  },
+  {
+   "line": 2,
+   "from": 0.6,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 3,
+   "from": 0.55,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.08,
+   "s": "panic"
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.08,
+   "s": "panic"
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 5,
+   "from": 0.32,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.08,
+   "s": "panic"
+  },
+  {
+   "line": 5,
+   "from": 0.55,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "p": "happy",
+   "r": "smug",
+   "cam": {
+    "z": 1.05,
+    "push": 0.06
+   },
+   "line": 5,
+   "from": 0.83,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 6,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_refunds.jpg",
+   "bright": 1.08,
+   "s": "panic"
+  },
+  {
+   "line": 6,
+   "from": 0.7,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon2d/hallway_package.jpg",
+   "blur": 1,
+   "r": "smug"
+  }
+ ]
+}

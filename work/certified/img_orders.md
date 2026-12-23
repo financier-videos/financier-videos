@@ -87,3 +87,21 @@ QAHRAMONLAR: "THE CON MAN — fictional slick 1920s gentleman, pencil moustache,
 | EP-04 | 20 | ci_ep04_20.png | Hall of Idiots: a grand museum gallery with golden frames, several empty frames glowing | KUTILMOQDA |
 | EP-04 | 21 teaser | ci_ep04_21.png | Napoleon-style fictional little general in a bicorne hat running away from an avalanche of cute fluffy rabbits on a meadow | KUTILMOQDA |
 Holat: EP-03 22 kadr, EP-04 22 kadr → work/certified/ep03v2/img/, work/certified/ep04v2/img/. Navbat: EP-02 → EP-03 → EP-04.
+
+HOLAT 23-dek: EP-03 va EP-04 CHIQDI — yuqoridagi EP-03/EP-04 KUTILMOQDA qatorlari YOPIQ.
+
+## EP-05 — Napoleon's rabbits (45 s versiya, work/certified/ep05/script45.txt). UMUMIY USLUB — EP-02 dagi bilan bir xil, 9:16, matnsiz.
+QAHRAMON: "THE GENERAL — fictional short pompous 1800s general, big bicorne hat, white gloves" (haqiqiy portret o'xshashligi EMAS); "THE AIDE — fictional nervous thin officer with a clipboard".
+| epizod | kadr | fayl | prompt | holat |
+|---|---|---|---|---|
+| EP-05 | 0 hook | ci_ep05_00.png | THE GENERAL sprinting toward the camera across a meadow, hat flying off, a huge wave of cute fluffy rabbits chasing right behind him | KUTILMOQDA |
+| EP-05 | 1 | ci_ep05_01.png | Close-up of THE GENERAL horrified, one rabbit sitting on his hat | KUTILMOQDA |
+| EP-05 | 2 | ci_ep05_02.png | THE GENERAL proud on a hill, chest out, map of conquered lands under his boot | KUTILMOQDA |
+| EP-05 | 3 | ci_ep05_03.png | Fancy outdoor lunch in a meadow, officers toasting with glasses of juice, long white table | KUTILMOQDA |
+| EP-05 | 4 | ci_ep05_04.png | THE AIDE buying hundreds of caged rabbits from a smiling farmer, rabbits looking tame and hungry | KUTILMOQDA |
+| EP-05 | 5 | ci_ep05_05.png | Dozens of wooden cages opening at once, rabbits' eyes all locking on the camera | KUTILMOQDA |
+| EP-05 | 6 | ci_ep05_06.png | Rabbits running happily TOWARD THE GENERAL, tiny hearts and forks above their heads | KUTILMOQDA |
+| EP-05 | 7 | ci_ep05_07.png | Top view: the rabbit army splitting into two columns around confused officers | KUTILMOQDA |
+| EP-05 | 8 | ci_ep05_08.png | THE GENERAL squeezed inside an open carriage packed with rabbits, waving a white handkerchief | KUTILMOQDA |
+| EP-05 | 9 | ci_ep05_09.png | THE GENERAL stunned in a spotlight as a giant blank rubber stamp comes down from above | KUTILMOQDA |
+| EP-05 | 10 | ci_ep05_10.png | Split-screen: left THE AIDE holding a rabbit receipt, right THE GENERAL covered in rabbits | KUTILMOQDA |

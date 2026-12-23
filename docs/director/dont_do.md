@@ -18,7 +18,11 @@ Yangi band faqat dalil bilan qo'shiladi: `sana | dalil (video, raqam) | nima qil
 - 2026-12-12 BUYURTMA 20 | kanalda bor 6 mavzu qayta rejalashtirilgan edi | channel_catalog.md da bor mavzu | yangi mavzu
 - qc_gate `19_opening_sameness` | oxirgi Rocco'lar bilan bir xil ochilish | — | 0-kadr = firibgarning aniq jumlasi, har safar boshqa fon
 
+- 2026-12-23 | Studio: 25-noy dan beri 25–59 s lik 20 Shortning hammasi ≤244 ko'rish, 11–23 s lik 8 tasining hammasi ≥556 | 23 s dan uzun Rocco Short | 14–20 s
+- 2026-12-23 | r42s 1-variant: tez aytilgan "You missed jury duty" ASR'da eshitilmadi | birinchi replikada [fast] + ketma-ket s/t/j tovushlari | qisqa aniq so'z, summa alohida gapda, ASR'da summa chiqsin
+
 ## Small Room Math
+- 2026-12-23 | Studio egri chizig'i: 4 epizodda yarmi 9–15 s da ketadi, natija 23-s da | natijani 15 s dan keyin ko'rsatish | 15–18 s, natija ~14-s da
 - 2026-12-12 | EP-01 harakatsiz tayyor xona + katta matn kartalari → 64% swiped | tayyor xona bilan ochish, katta matn kartalari | 0.0 s dan harakat (muammo: odam + tartibsizlik ichida)
 - 2026-12-12 | EP-02b 18.7% qoldi: 2.5 s harakatsiz tartibsiz xona, 53 s | 2 s dan uzun harakatsiz ochilish; ≥45 s | ochilishda harakat, ≤30 s (rejissor hukmi)
 - 2026-12-12 | EP-02 dup_check FAIL (EP-01 shabloni) | oldingi epizod shabloni | yangi ochilish/rang/kamera

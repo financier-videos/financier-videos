@@ -1,0 +1,203 @@
+{
+ "speed": 1.12,
+ "id": "RC-40S",
+ "title": "Fake $999 Laptop Alert. Penny Read Him Grandma's Note",
+ "tail": 1.2,
+ "pause_before": {
+  "3": 0.2,
+  "5": 0.3
+ },
+ "grade": "cool",
+ "hot": [
+  "LAPTOP",
+  "GIFT",
+  "CARD",
+  "PERFECT!",
+  "GRANDMA.",
+  "BACK",
+  "NEVER",
+  "STRANGERS."
+ ],
+ "lines": [
+  [
+   "S",
+   "[urgent] [fast] Someone bought a nine hundred ninety-nine dollar laptop! I need a gift card to cancel it!"
+  ],
+  [
+   "P",
+   "[excited] Ooh! I have one from my birthday!"
+  ],
+  [
+   "S",
+   "[excited] [fast] Perfect! Read me the card!"
+  ],
+  [
+   "P",
+   "[sweet] Happy birthday, Penny. Love, Grandma."
+  ],
+  [
+   "S",
+   "[frustrated] The BACK of the card!"
+  ],
+  [
+   "P",
+   "[innocent] The back says... never give this to strangers."
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "it!",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 3,
+   "word": "Grandma.",
+   "name": "boing",
+   "gain": 0.3
+  },
+  {
+   "line": 5,
+   "word": "strangers.",
+   "name": "wahwah",
+   "gain": 0.35
+  }
+ ],
+ "sources": "FTC consumer alert on Amazon impersonation scams (2023-2025): scammers text, email or call about a fake suspicious purchase or account problem and ask you to call a number, then ask for gift cards, payment apps or remote access. Amazon says it will never ask you to pay with gift cards or call to ask for payment. Check orders only in the app or the website you type yourself; report at ReportFraud.ftc.gov. Dramatization: the caller is fictional.",
+ "benchmarks": [
+  "aNW-wjbMJb0 - roles flip: the victim stays calm, the scammer loses his script (Penny reads the wrong side of the card, Slick breaks: 'I hate the holidays'). YANGI: scam message read aloud by Penny at 0.0 s",
+  "KhOQCpReSGI - short dry replies + one unexpected last word; caller/message on screen in the first 2 s",
+  "Studio 19-dek: 'Penny Plays Dumb With a Scammer' 60% stayed, 'Hi Mom' 56% (character + common scam)",
+  "Df2KuhziOWZ - @tema.na.lyam 2-character scheme dialogue (knowledge_base H)"
+ ],
+ "hypothesis": "LENGTH TEST (one variable vs the queued long cut): same topic, same free Kokoro voices. Studio 23-dek: all 8 Rocco Shorts of 11-23 s since 25-nov got 556-1,228 views; all 20 of 25-59 s got 0-244, incl. RC-41 (35 s, 105). Shape of RC-38/39 (scammer threat at 0.0 s, dry replies, <=17 s; 44% stayed, 104-106% watched).",
+ "prediction": "views at 48 h 550-1,200 (range of our 11-23 s Shorts); stayed ~40-45%",
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.08,
+   "s": "sly"
+  },
+  {
+   "line": 0,
+   "from": 0.34,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
+   "bright": 1.05,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "line": 0,
+   "from": 0.64,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.08,
+   "s": "sly"
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "kind": "two",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
+   "p": "happy",
+   "r": "sideeye",
+   "cam": {
+    "z": 1.0,
+    "push": 0.06
+   },
+   "line": 1,
+   "from": 0.54,
+   "blur": 1,
+   "amb": "room",
+   "_auto": true
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.08,
+   "s": "sly"
+  },
+  {
+   "line": 2,
+   "from": 0.55,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "line": 3,
+   "from": 0.6,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.08,
+   "s": "panic"
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.08,
+   "s": "angry"
+  },
+  {
+   "line": 4,
+   "from": 0.55,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon3d/rocco_office3d.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "line": 5,
+   "from": 0.4,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon2d/slick_giftboxes.jpg",
+   "bright": 1.08,
+   "s": "panic"
+  },
+  {
+   "line": 5,
+   "from": 0.72,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon3d/porch3d.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "sideeye"
+  }
+ ]
+}

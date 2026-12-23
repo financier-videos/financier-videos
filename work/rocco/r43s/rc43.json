@@ -1,0 +1,199 @@
+{
+ "speed": 1.12,
+ "id": "RC-43S",
+ "title": "Fake Airline Wanted $200. Penny Put Him on Hold",
+ "tail": 1.2,
+ "pause_before": {
+  "4": 0.2,
+  "7": 0.25
+ },
+ "grade": "cool",
+ "hot": [
+  "CANCELED!",
+  "TICKET,",
+  "HOLD.",
+  "AIRLINE!",
+  "SCAM!",
+  "APP."
+ ],
+ "lines": [
+  [
+   "S",
+   "[urgent] [fast] Your flight is canceled! Two hundred dollars for a new ticket, now!"
+  ],
+  [
+   "P",
+   "[sweet] Thank you for calling Penny. Please hold."
+  ],
+  [
+   "S",
+   "[confused] Hold? I am the airline!"
+  ],
+  [
+   "P",
+   "[sweet] To give up, press one."
+  ],
+  [
+   "S",
+   "[nervous] ...I pressed one."
+  ],
+  [
+   "P",
+   "[sweet] Great! That costs two hundred dollars."
+  ],
+  [
+   "S",
+   "[angry] That's a scam!"
+  ],
+  [
+   "R",
+   "[deadpan] You would know. I'll check the airline's app."
+  ]
+ ],
+ "sfx": [
+  {
+   "line": 0,
+   "word": "now!",
+   "name": "ding",
+   "gain": 0.25
+  },
+  {
+   "line": 5,
+   "word": "dollars.",
+   "name": "boing",
+   "gain": 0.3
+  },
+  {
+   "line": 7,
+   "word": "app.",
+   "name": "wahwah",
+   "gain": 0.3
+  }
+ ],
+ "sources": "FTC consumer alert 'Scammers impersonate airline customer service representatives' (consumer.ftc.gov, July 2024): contact the airline only through its official app, website, chat or phone number; passenger rights at FlightRights.gov. Read through search results (the host is blocked in this cloud session), not opened directly. Dramatization: the caller is fictional, no real airline is named.",
+ "benchmarks": [
+  "aNW-wjbMJb0 - roles swap: the victim takes over the scammer's own script and he panics. YANGI: victim becomes the call center (hold menu, fee)",
+  "KhOQCpReSGI - short dry replies ('You would know.')",
+  "Studio 19-dek: 'Penny Plays Dumb' 60% stayed"
+ ],
+ "hypothesis": "LENGTH TEST (one variable vs the queued long cut): same topic, same free Kokoro voices. Studio 23-dek: all 8 Rocco Shorts of 11-23 s since 25-nov got 556-1,228 views; all 20 of 25-59 s got 0-244, incl. RC-41 (35 s, 105). Shape of RC-38/39 (scammer threat at 0.0 s, dry replies, <=17 s; 44% stayed, 104-106% watched).",
+ "prediction": "views at 48 h 550-1,200 (range of our 11-23 s Shorts); stayed ~40-45%",
+ "shots": [
+  {
+   "line": 0,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon3d/slick_callcenter3d.jpg",
+   "bright": 1.08,
+   "s": "sly"
+  },
+  {
+   "line": 0,
+   "from": 0.34,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon3d/penny_room3d.jpg",
+   "bright": 1.05,
+   "p": "shock",
+   "r": "sideeye"
+  },
+  {
+   "line": 0,
+   "from": 0.66,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon3d/slick_callcenter3d.jpg",
+   "bright": 1.08,
+   "s": "sly"
+  },
+  {
+   "line": 1,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon3d/penny_room3d.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "line": 1,
+   "from": 0.6,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon3d/slick_callcenter3d.jpg",
+   "bright": 1.08,
+   "s": "panic"
+  },
+  {
+   "line": 2,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon3d/slick_callcenter3d.jpg",
+   "bright": 1.08,
+   "s": "angry"
+  },
+  {
+   "line": 3,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon3d/penny_room3d.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "line": 4,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon3d/slick_callcenter3d.jpg",
+   "bright": 1.08,
+   "s": "panic"
+  },
+  {
+   "line": 5,
+   "from": 0,
+   "kind": "cu_p",
+   "bg": "/home/user/financier-videos/assets/toon3d/penny_room3d.jpg",
+   "bright": 1.05,
+   "p": "happy",
+   "r": "sideeye"
+  },
+  {
+   "line": 5,
+   "from": 0.55,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon3d/slick_callcenter3d.jpg",
+   "bright": 1.08,
+   "s": "panic"
+  },
+  {
+   "line": 6,
+   "from": 0,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon3d/slick_callcenter3d.jpg",
+   "bright": 1.08,
+   "s": "angry"
+  },
+  {
+   "line": 7,
+   "from": 0,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon3d/interrogation3d.jpg",
+   "blur": 1,
+   "r": "smug"
+  },
+  {
+   "line": 7,
+   "from": 0.45,
+   "kind": "slick",
+   "bg": "/home/user/financier-videos/assets/toon3d/slick_callcenter3d.jpg",
+   "bright": 1.08,
+   "s": "panic"
+  },
+  {
+   "line": 7,
+   "from": 0.7,
+   "kind": "cu_r",
+   "bg": "/home/user/financier-videos/assets/toon3d/interrogation3d.jpg",
+   "blur": 1,
+   "r": "smug"
+  }
+ ]
+}

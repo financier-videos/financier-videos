@@ -721,3 +721,14 @@ BOSS:
 3. Natija: NATIJA (31), state.md CI qatori va ZAXIRA.
 NATIJA (31) 2026-12-23 10:25Z, vazifa B: EP-03 → CI Buffer 6b2ba0fcd2c51bc38259da03, 23-dek 15:30Z (--ai, kat. 23). DIQQAT: 0–1 kadrda hook matni yana chetdan kesilgan edi (render_ep.py pop effekti, EP-02 dagidek) → ep03_vasa_60_v2.mp4 yuklandi. EP-04 Eiffel rasmlari kerak (Flow, kompyuter yoqiq chat) — usiz CI 24-dekdan bo'sh.
 NATIJA (29, davomi) 2026-12-23 11:00Z — CHATGA: birinchi Kokoro videosi RC-41 14.4 soatda 105 ko'rish; shu yoshda RC-33/35/36/37/38 = 437/890/772/547/1,136 (−86% mediandan). Ovoz, ochilish VA uzunlik (17 → 35 s) birga o'zgargan, sabab noma'lum. Studio'da RC-41 "Продолжили смотреть" ni ko'ring. TAKLIF (qaror chat/Shohjahonniki): RC-42 ham past bo'lsa, RC-44 = Kokoro ovozi + 15–18 s — shunda ovoz va uzunlik ajraladi.
+
+## BUYURTMA 32 — Rocco va SRM qisqa versiyalari (2026-12-23 14:45Z, chat)
+ROZILIK: KUTILMOQDA. Shu qator "ROZILIK: HA" bo'lmaguncha 1–2-bandlar BAJARILMAYDI, Buffer'dagi videolar o'zgarishsiz chiqadi. (3-band darhol kuchda.)
+1. Rocco: rejadagi uzun videolar o'rniga qisqasini o'sha slotga qo'y (avval yangisini draft/schedule tekshir, keyin eskisini delete; 1 post/24 soat limitini hisobga ol; --ai; sarlavha va tavsif o'zgarmaydi):
+   - RC-42 6b29ffde57f52dcb11fbff00 (23-dek 20:15Z) → work/rocco/r42s/rocco_rc42_short.mp4, tavsif r42/rc42_desc.txt
+   - RC-40 6b2a55fc706b0a7980855ddf (24-dek 20:30Z) → work/rocco/r40s/rocco_rc40_short.mp4, tavsif r40/rc40_desc.txt
+   - RC-43 6b2ba9a1b205fc5c2e3abc6c (25-dek 20:45Z) → work/rocco/r43s/rocco_rc43_short.mp4, tavsif r43/rc43_desc.txt
+2. SRM: EP-14 6b2ba83817fd51e0afd2f8c0 (25-dek 18:30Z) → queue/srm_ep14_floorbed_90sqft_short.mp4 (17.4 s). EP-12/EP-13 26 s lik o'zgarmaydi — taqqoslash uchun.
+3. Yangi videolar: Rocco 14–20 s, SRM 15–18 s (rocco.md / srm.md MA'LUMOT 23-dek). RC-44 va EP-15 shu qoidada.
+4. CI: EP-04 Eiffel chiqqan — qayta yasalmasin. EP-05 matni va rasm buyurtmasi: work/certified/ep05/script45.txt, img_orders.md. Rasmlar tayyor bo'lgach render.
+Kutilayotgan natija (48 soat): Rocco 550–1,200 ko'rish; pastroq bo'lsa sabab ovoz deb ko'riladi va keyingi sinov — ovoz.

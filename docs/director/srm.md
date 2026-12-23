@@ -9,7 +9,7 @@ Faqat interyer: kichik xona 3D build-up (Blender). Buck/moliya HECH QACHON. Bata
 | Hajm | kuniga 1 | kuniga 1, oraliq ≥24 soat |
 
 ## FORMAT
-≤30 s (sinov — EP-02b dalili). 0.0 s dan HARAKAT: muammo (odam + tartibsiz tor xona, qutilar tushadi) → har 2–3 s da yangi qadam (buyum o'sib joylashadi, sq ft hisoblagich) → yakun OLDIN|KEYIN + "pol bo'sh X% → Y%". Ovoz: George `JBFqnCBsd6RMkjVDRZzb` (spetsda boshqasi yozilmagan bo'lsa), sfx −6 dB, −14 LUFS. Musiqa yo'q.
+15–18 s (23-dek Studio dalili pastda; EP-12/13 26 s lik — taqqoslash uchun). 0.0 s dan HARAKAT: muammo (odam + tartibsiz tor xona, qutilar tushadi) → har 2–3 s da yangi qadam (buyum o'sib joylashadi, sq ft hisoblagich) → yakun OLDIN|KEYIN + "pol bo'sh X% → Y%". Ovoz: George `JBFqnCBsd6RMkjVDRZzb` (spetsda boshqasi yozilmagan bo'lsa), sfx −6 dB, −14 LUFS. Musiqa yo'q.
 
 ## HAR ISHGA TUSHISH (A 09:17 asosiy)
 1. `state.md` SRM qatori + `docs/upload_queue.md`: rejada video bormi, bugungi slot bandmi.
@@ -19,10 +19,12 @@ Faqat interyer: kichik xona 3D build-up (Blender). Buck/moliya HECH QACHON. Bata
 5. Metadata: sarlavha (kv. fut + odam + yechim) + #shorts; tavsif oxirida `#smallroommath #smallroom #roomdesign #<mavzu>`; teglar 10–14.
 6. Yuklash: Buffer (SRM Buffer'ga ulangan bo'lsa, `BUFFER_API_KEY`, `channels` bilan id ni top) — aks holda `queue/` (≤3.6 MB) + `docs/upload_queue.md` qatori, chat Studio'da rejalashtiradi. `state.md`.
 
-## MA'LUMOT (Studio, 19-dek, chat o'qidi)
-"Продолжили смотреть" (lentada qolganlar %) epizoddan epizodga tushyapti: EP-01 '108 Sq Ft Bedroom Fits Everything' 51.5% (1,581), 'Every Step Is a Drawer' 45% (1,401), 'Dog Has a Den Under My Bed' 30% (1,248), 'Office by Day, Guest Room by Night' 28.5% (1,203), '3 Kids, 3 Beds' 37.6% (695), 'Secret Reading Nook' 18.2% (617), EP-02b 15.5%, 'Baby in 6 Weeks' 23.9% (1 kun). 7 kun: 6.3K ko'rish, +3 obunachi.
-XULOSA: g'oliblar = xona + aniq o'lcham + "hammasi sig'adi/aqlli mebel" va'dasi (sarlavha ham, 0-kadr ham). Qahramon tarixi (bola, buvi, chaqaloq, muddat) bilan ochilganlar 18–30%.
-QOIDA (EP-10 dan, bitta o'zgaruvchi — ochilish): 0.0 s = bo'sh/tartibsiz xona + katta o'lcham yozuvi ("72 SQ FT"), 1 s ichida birinchi mebel "tushadi"; sarlavha formati "<N> Sq Ft <xona>: <aqlli yechim>" yoki "<N> Sq Ft. Fits Everything." Qahramon/muddat faqat 2-qadamdan keyin. EP-08/EP-09 (rejalangan) o'zgarmaydi — taqqoslash uchun. Maqsad: ≥45%.
+## MA'LUMOT (Studio, 23-dek, chat o'zi o'qidi)
+28 kun: 15.5K ko'rish, 93.8% Shorts lentasi, 4.6% qidiruv. Qoldi % (ko'rish): EP-01 108 Sq Ft 51.6% (1,588) · EP-08 Grandma 49.3% (1,230) · 85 Sq Ft Drawer 45.0% (1,401) · EP-11 Closet 43.1% (841, 1-kun) · EP-10 Drums 41.4% (830) · EP-03 37.6% (702) · EP-09 Gym 36.1% (1,246) · EP-07 Baby 34.0% (694) · EP-05 Dog 30.1% (1,239) · EP-04 Office 28.7% (1,200) · EP-06 Nook 17.7% (629) · EP-02b 15.7% (571).
+TUZATISH: 19-dek dagi "qahramonli ochilish 18–30%" xulosasi to'liq emas — EP-08 (buvi) 49.3% bilan 2-o'rinda. Qahramon taqiqlanmaydi; muhimi 0-kadrda o'lcham + aniq muammo.
+USHLAB QOLISH EGRI CHIZIG'I (EP-01, 08, 09, 10): hammasida tomoshabinning yarmi 9–15 s da ketadi, oxiriga 14–22% yetadi. Video 26–31 s, natija (OLDIN|KEYIN) esa 23-s da — uni ko'pchilik ko'rmaydi.
+QOIDA (EP-14 qisqa versiyadan boshlab, bitta o'zgaruvchi — uzunlik): 15–18 s; 5 qadam ~14 s gacha, darhol OLDIN|KEYIN + savol, loop. Kun/tun va "pol bo'sh %" sahnalari Shorts'dan chiqariladi. Maqsad: qoldi ≥45%, o'rtacha tomosha ≥80% (hozir 47–70%).
+TALAB (YouTube qidiruvi, 23-dek): "This Tiny Bedroom Transformation Is Genius" 65M, "he created a luxurious bedroom 3D animation" 11M, "9 Smart Bedroom Space-Saving Ideas" 205K/2 kun, "2 Kids, 1 Tiny Bedroom! Genius 9m² Transformation" 5.5K/23 soat. Sarlavhada "Tiny Bedroom" + va'da ishlaydi; bizniki faqat "78 Sq Ft Shared..." — navbatdagi epizoddan "Tiny Bedroom" so'zi kiritilsin.
 
 ## AI BELGISI
 HA — Buffer'ga `--ai` bilan (Shohjahon 13-dek: "Ha deb belgila"). Oldin `--ai`siz rejalangan postlar chiqqach chat Studio'da "Ha" qo'yadi.
