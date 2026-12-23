@@ -354,3 +354,15 @@ Rocco: 11–19 s videolar 556–1,208 oldi; 25–59 s dagi oxirgi 'Backfires' vi
 Rocco uzunlik bo'yicha: 11–23 s 8 ta = 556–1,228; 25–59 s 20 ta = 0–244. RC-41 (35 s): 105 ko'rish, 39.8% qoldi, 65.5% tomosha. RC-38 egri chizig'i 170% → 60%, 8-s da ~105%.
 SRM egri chizig'i (EP-01/08/09/10): 5-s da 87–97%, yarmi 9–15 s da ketgan, oxiri 14–22%. EP-11 (yangi ochilish #1): 841 ko'rish, 43.1% qoldi, 50% tomosha — yangi ochilish EP-01/08 dan yaxshi emas.
 CI: EP-02 (1:00) 3 ko'rish / 3 kun, EP-04 42 daqiqada 0. Sozlamada to'siq topilmadi; telefon tasdig'i yo'qligi sabab emas (Rocco'da ham yo'q).
+
+### 2026-12-23 ~23:25 Toshkent (vazifa C; vidIQ, 10 kredit; "qoldi %" — ma'lumot yo'q, faqat Studio)
+Kanal jami (vidIQ, kechikishi mumkin): Rocco 13,211 / 16 obunachi; SRM 12,166 / 7 obunachi.
+| Kanal | Video | Yoshi | Ko'rish | Bashorat bilan |
+|---|---|---|---|---|
+| Rocco | RC-41 grandson (35 s, Kokoro) | 22 soat | 106 (14 soatda 105 — to'xtagan) | past; 23 s dan uzun |
+| Rocco | RC-39 debt collector | 2.9 kun | 792 | RC-36..39 mediani 956 dan past |
+| Rocco | RC-38 / RC-37 / RC-36 / RC-35 | 4–7 kun | 1,206 / 613 / 1,119 / 1,173 | — |
+| SRM | EP-12 pods (26 s, yangi ochilish #2) | ~15 daqiqa | 79 | juda erta |
+| SRM | EP-11 closet (yangi ochilish #1) | 24.6 soat | 843 (16 soatda 840 — to'xtagan) | 48 soat to'lmagan |
+| SRM | EP-10 drums | 2 kun | 862 | 48 soat to'ldi; EP-07/08/09 (691/1,222/1,237) oralig'ida |
+| CI | EP-03 / EP-04 | bugun chiqdi | ma'lumot yo'q (CI vidIQ'ga ulanmagan) | — |
