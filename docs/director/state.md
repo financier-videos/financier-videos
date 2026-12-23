@@ -1,5 +1,5 @@
 # HOLAT — 3 kanal (xo'jayin har ishga tushishda yangilaydi)
-Yangilangan: 2026-12-23 18:25Z (tashxis: docs/diagnosis_2026-12-23.md; 5 sarlavha o'zgardi; YANGI ROCCO/SRM VIDEO REJALANMASIN — yo'nalish qarori Shohjahonda); 16:20Z (chat: RC-42, RC-40, RC-43, EP-14 Buffer'da qisqa versiyaga almashtirildi, slotlar o'sha — BUYURTMA 32 bajarildi, qayta qilinmasin); avvalgi 11:05Z (vazifa B: CI EP-03, SRM EP-14, Rocco RC-43 Buffer'da; IG RC-41 chiqdi)
+Yangilangan: 2026-12-23 18:25Z (tashxis: docs/diagnosis_2026-12-23.md; 5 sarlavha o'zgardi; yo'nalish qarori Shohjahonda, u javob berguncha odatdagi reja o'zgarmaydi); 16:20Z (chat: RC-42, RC-40, RC-43, EP-14 Buffer'da qisqa versiyaga almashtirildi, slotlar o'sha — BUYURTMA 32 bajarildi, qayta qilinmasin); avvalgi 11:05Z (vazifa B: CI EP-03, SRM EP-14, Rocco RC-43 Buffer'da; IG RC-41 chiqdi)
 
 | Kanal | Oxirgi chiqqan | Rejada (sana — havola) | Navbatda tayyor | Bloker |
 |---|---|---|---|---|
