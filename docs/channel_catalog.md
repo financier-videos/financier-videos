@@ -62,3 +62,5 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 | rocco | voice_clone_call | Fake Grandson Called Rocco for $2,000. Rocco Is 34 | rejalashtirilgan 22-dek 20:00Z (RC-41) |
 | rocco | jury_duty | $1,500 Jury Duty Fine Call. Rocco Was in That Court | rejalashtirilgan 23-dek 20:15Z (RC-42) |
 | ci | vasa_warship | Sweden's Mightiest Warship Sank in 1 Kilometer | rejalashtirilgan EP-03, CI Buffer 6b2ba0fcd2c51bc38259da03, 23-dek 15:30Z |
+| srm | raised_floor_bed_90sqft | 90 Sq Ft: Raise the Floor, Hide the Bed Inside | rejalashtirilgan 25-dek 18:30Z (EP-14, Buffer 6b2ba83817fd51e0afd2f8c0) |
+| rocco | fake_airline_support | Fake Airline Wanted $200. Penny Put Him on Hold | rejalashtirilgan 25-dek 20:45Z (RC-43, Buffer 6b2ba9a1b205fc5c2e3abc6c) |
