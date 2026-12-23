@@ -61,3 +61,4 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 | srm | shared_teen_pods_78sqft | 78 Sq Ft Shared: Each Bunk Is a Private Pod | rejalashtirilgan 23-dek 18:00Z (EP-12) |
 | rocco | voice_clone_call | Fake Grandson Called Rocco for $2,000. Rocco Is 34 | rejalashtirilgan 22-dek 20:00Z (RC-41) |
 | rocco | jury_duty | $1,500 Jury Duty Fine Call. Rocco Was in That Court | rejalashtirilgan 23-dek 20:15Z (RC-42) |
+| ci | vasa_warship | Sweden's Mightiest Warship Sank in 1 Kilometer | rejalashtirilgan EP-03, CI Buffer 6b2ba0fcd2c51bc38259da03, 23-dek 15:30Z |

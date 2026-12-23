@@ -335,3 +335,12 @@ Rocco 38 video, 16 obunachi, 13,152 (+800 / ~25 soat). SRM 11 video, 7 obunachi,
 | SRM | EP-09 gym (waq7qr2rTx8) | 41 soat | 983 | 5 | 48 soat to'lmagan |
 | SRM | EP-10 drums (kktudDo2cQk) | 17 soat | 818 | 7 | 48 soat to'lmagan |
 Izoh: RC-36..39 (ElevenLabs, eski ochilish) mediani 935 — RC-41/42/40 (Kokoro + yangi ochilish) shu bilan solishtiriladi. Diqqat: ovoz VA ochilish birga o'zgargan, sababni ajratib bo'lmaydi.
+### 2026-12-23 ~15:30 Toshkent (vazifa B; vidIQ, 15 kredit)
+Rocco 39 video, 16 obunachi, 13,211. SRM 12 video, 7 obunachi, 12,129 (+1,930 / ~24 soat). "Qoldi %" — ma'lumot yo'q (faqat Studio).
+| Kanal | Video | Yoshi | Ko'rish | Izoh |
+|---|---|---|---|---|
+| Rocco | RC-41 grandson (yi9mUTMI-LA) — 1-video: Kokoro ovozi + yangi ochilish + 35 s | 14 soat | 105 | shu yoshda RC-33/35/36/37/38: 437 / 890 / 772 / 547 / 1,136 (median 772) → −86%; vidIQ 24 soat prognozi 104–120 |
+| Rocco | RC-39 / RC-38 / RC-37 | 2.6 / 3.6 / 4.6 kun | 793 / 1,208 / 613 | |
+| SRM | EP-11 closet (eZp5Zd1wFpg) — yangi ochilish #1 | 16 soat | 840 | EP-10 17 soatda 818 — deyarli teng |
+| SRM | EP-10 / EP-09 / EP-08 | 1.7 / 2.7 / 3.7 kun | 827 / 1,235 / 1,222 | EP-10 48 soat bashorati hali |
+Rocco: 11–19 s videolar 556–1,208 oldi; 25–59 s dagi oxirgi 'Backfires' videolar ko'pincha <250. RC-41 da UCH narsa birga o'zgargan (ovoz, ochilish, uzunlik 17→35 s) — sababni ajratib bo'lmaydi; bitta video, 48 soat to'lmagan.

@@ -719,3 +719,4 @@ BOSS:
 1. EP-03 ni ko'rib chiq (rejissor) va CI Buffer'ga `--ai --category 23`: 23-dek 15:30Z (slot 10–12 ET). Sarlavha: "Sweden's Mightiest Warship Sank in 1 Kilometer #shorts".
 2. CI HAJMI: kuniga 1. Ovoz endi bepul Kokoro (engine/free_dialogue.py, bitta diktor 'N' = am_michael, tezlik 1.05) — ElevenLabs kutilmaydi. Rasmlar Flow'da (chat, Chrome yoqiq paytda). Keyingi: EP-04 Eiffel (img_orders.md), 60 s.
 3. Natija: NATIJA (31), state.md CI qatori va ZAXIRA.
+NATIJA (31) 2026-12-23 10:25Z, vazifa B: EP-03 → CI Buffer 6b2ba0fcd2c51bc38259da03, 23-dek 15:30Z (--ai, kat. 23). DIQQAT: 0–1 kadrda hook matni yana chetdan kesilgan edi (render_ep.py pop effekti, EP-02 dagidek) → ep03_vasa_60_v2.mp4 yuklandi. EP-04 Eiffel rasmlari kerak (Flow, kompyuter yoqiq chat) — usiz CI 24-dekdan bo'sh.
