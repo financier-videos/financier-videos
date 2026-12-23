@@ -2,7 +2,7 @@ from PIL import Image, ImageDraw, ImageFont
 W,BH=1080,470
 im=Image.new("RGBA",(W,BH),(186,226,248,255)); d=ImageDraw.Draw(im)
 f=ImageFont.truetype("/home/user/financier-videos/assets/fonts/ArchivoBlack-Regular.ttf",76)
-L=["“Flight canceled! Pay","$200 to rebook!”"]
+L=["“Flight canceled!","New ticket: $200!”"]
 y=95
 for i,s in enumerate(L):
     while d.textlength(s,font=f)>W-220 and f.size>50: f=ImageFont.truetype("/home/user/financier-videos/assets/fonts/ArchivoBlack-Regular.ttf",f.size-2)
