@@ -90,18 +90,9 @@ Holat: EP-03 22 kadr, EP-04 22 kadr → work/certified/ep03v2/img/, work/certifi
 
 HOLAT 23-dek: EP-03 va EP-04 CHIQDI — yuqoridagi EP-03/EP-04 KUTILMOQDA qatorlari YOPIQ.
 
-## EP-05 — Napoleon's rabbits (45 s versiya, work/certified/ep05/script45.txt). UMUMIY USLUB — EP-02 dagi bilan bir xil, 9:16, matnsiz.
-QAHRAMON: "THE GENERAL — fictional short pompous 1800s general, big bicorne hat, white gloves" (haqiqiy portret o'xshashligi EMAS); "THE AIDE — fictional nervous thin officer with a clipboard".
-| epizod | kadr | fayl | prompt | holat |
-|---|---|---|---|---|
-| EP-05 | 0 hook | ci_ep05_00.png | THE GENERAL sprinting toward the camera across a meadow, hat flying off, a huge wave of cute fluffy rabbits chasing right behind him | KUTILMOQDA |
-| EP-05 | 1 | ci_ep05_01.png | Close-up of THE GENERAL horrified, one rabbit sitting on his hat | KUTILMOQDA |
-| EP-05 | 2 | ci_ep05_02.png | THE GENERAL proud on a hill, chest out, map of conquered lands under his boot | KUTILMOQDA |
-| EP-05 | 3 | ci_ep05_03.png | Fancy outdoor lunch in a meadow, officers toasting with glasses of juice, long white table | KUTILMOQDA |
-| EP-05 | 4 | ci_ep05_04.png | THE AIDE buying hundreds of caged rabbits from a smiling farmer, rabbits looking tame and hungry | KUTILMOQDA |
-| EP-05 | 5 | ci_ep05_05.png | Dozens of wooden cages opening at once, rabbits' eyes all locking on the camera | KUTILMOQDA |
-| EP-05 | 6 | ci_ep05_06.png | Rabbits running happily TOWARD THE GENERAL, tiny hearts and forks above their heads | KUTILMOQDA |
-| EP-05 | 7 | ci_ep05_07.png | Top view: the rabbit army splitting into two columns around confused officers | KUTILMOQDA |
-| EP-05 | 8 | ci_ep05_08.png | THE GENERAL squeezed inside an open carriage packed with rabbits, waving a white handkerchief | KUTILMOQDA |
-| EP-05 | 9 | ci_ep05_09.png | THE GENERAL stunned in a spotlight as a giant blank rubber stamp comes down from above | KUTILMOQDA |
-| EP-05 | 10 | ci_ep05_10.png | Split-screen: left THE AIDE holding a rabbit receipt, right THE GENERAL covered in rabbits | KUTILMOQDA |
+## EP-05 — Napoleon's rabbits (46 s, work/certified/ep05/). 14 RASM FLOW'DA TAYYOR (23-dek 16:20Z, bepul), hali ko'chirilmagan
+Loyiha: Flow (Browser 1, CI hisobi) "дек. 23 - 20:53". Matnlar: work/certified/ep05/prompts.py (00–13; 11 — kucherlar versiyasi, ofitserli eskisi ishlatilmasin).
+Oyna yig'ilgan bo'lgani uchun skrinshot olinmadi, rasmlar KO'Z BILAN KO'RILMAGAN. Oyna ochilganda: har birini to'liq o'lchamda ko'rib img/NN.png ga saqla, yomonini qayta yasat, keyin:
+  cp work/certified/ep05/{vo.wav,words.json,sil.txt} /tmp/ep05/ && python3 work/certified/ep05/mkspec.py && python3 -I engine/certified/render_ep.py work/certified/ep05/spec.json
+Sinov render (rangli kartochkalar bilan): 25 kesim, 46.9 s, -14.5 LUFS, yozuvlar sig'adi. ASR to'g'ri. Fakt: qamchini ofitserlar emas, kucherlar chalgan (Mental Floss/Thiébault) — matn tuzatildi.
+CHIQARISHGA RUXSAT YO'Q: tayyor bo'lgach Shohjahondan "ha" so'raladi, shungacha Buffer'ga qo'yilmasin.
