@@ -12,7 +12,7 @@ lines=[
  ["P","[sweet] Great! Pressing one costs two hundred dollars."],
  ["S","[angry] That's a scam!"],
  ["R","[deadpan] You would know."],
- ["S","[groans] ...Can I still press two?"],
+ ["S","[groans] Fine. I'm pressing two."],
  ["R","[calm] Flight canceled? Check the airline's own app or website. Never the number in a text."]]
 S=lambda **k:k
 P=lambda l,f,p,**k:S(line=l,**{"from":f},kind="cu_p",bg=PR,bright=1.05,p=p,r="sideeye",**k)
@@ -24,7 +24,7 @@ shots=[P(0,0,"shock"),L(0,0.35,"sly",msg="\"NEW TICKET: $200!\""),P(0,0.68,"nerv
 spec={"speed":1.08,"id":"RC-43","title":"Fake Airline Wanted $200. Penny Put Him on Hold","tail":1.6,"pause_before":{"6":0.25,"9":0.35,"11":0.35},"grade":"cool",
  "hot":["CANCELED","$200","TICKET","HOLD","REFUND","SCAM","APP","NEVER"],
  "lines":lines,
- "sfx":[{"line":0,"word":"ticket!\"","name":"ding","gain":0.25},{"line":7,"word":"dollars.","name":"boing","gain":0.3},{"line":10,"word":"two?","name":"wahwah","gain":0.35}],
+ "sfx":[{"line":0,"word":"ticket!\"","name":"ding","gain":0.25},{"line":7,"word":"dollars.","name":"boing","gain":0.3},{"line":10,"word":"two.","name":"wahwah","gain":0.35}],
  "sources":"FTC consumer alert 'Scammers impersonate airline customer service representatives' (consumer.ftc.gov, July 2024): contact the airline only through its official app, website, chat or phone number; passenger rights at FlightRights.gov. Read through search results (the host is blocked in this cloud session), not opened directly. Dramatization: the caller is fictional, no real airline is named.",
  "benchmarks":["aNW-wjbMJb0 - roles swap: the victim takes over the scammer's own script and he panics. YANGI: victim becomes the call center (hold menu, fee)","KhOQCpReSGI - short dry replies ('You would know.')","Studio 19-dek: 'Penny Plays Dumb' 60% stayed"],
  "hypothesis":"New opening rule test #4 (Penny reads the threat at 0.0 s). Holiday flights 24 Dec - 2 Jan = the message is topical; everyone has suffered a phone menu, so the joke needs no scam knowledge; Penny leads (best stayed format 60%). New joke mechanic vs RC-40..42 (reading the card / age / alibi): the scammer is put through a call-center menu and charged his own $200.",

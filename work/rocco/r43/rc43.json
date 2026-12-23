@@ -62,7 +62,7 @@
   ],
   [
    "S",
-   "[groans] ...Can I still press two?"
+   "[groans] Fine. I'm pressing two."
   ],
   [
    "R",
@@ -84,7 +84,7 @@
   },
   {
    "line": 10,
-   "word": "two?",
+   "word": "two.",
    "name": "wahwah",
    "gain": 0.35
   }
