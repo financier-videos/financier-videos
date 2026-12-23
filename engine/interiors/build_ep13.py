@@ -175,7 +175,7 @@ def pulse(f,a,b,c,d): return sm(u(f,a,b))*(1-sm(u(f,c,d)))
 ST={'m_bed':(4,None,0),'m_box':(20,None,0),'m_rack':(84,None,0),'m_ch':(98,None,0),'m_tab':(100,None,0),'m_frg':(170,None,0),'m_fl':(244,None,0),
  'cab':(None,9,'drop'),'tower':(None,46,'drop'),'sofa':(None,86,'slide'),'pil':(None,100,'pop'),'kit':(None,180,'drop'),'kwall':(None,200,'pop'),'kpot':(None,214,'pop'),
  'tab':(None,252,'drop'),'st0':(None,264,'pop'),'st1':(None,270,'pop'),'clo':(None,328,'drop'),'rug':(None,398,'pop'),
- 'ppl':(None,452,'win',526),'food':(None,444,'win',526),'slp':(None,560,'win',604)}
+ 'ppl':(None,452,'win',526),'food':(None,444,'win',526),'slp':(None,560,'win',588)}
 SKIP=('bed','leaf1','leaf2','pull','mpz','mpan','door')
 def gstate(n,f):
     v=ST[n]; ex,en,kind=v[:3]; Z=Vector((0,0,0)); O=Vector((1,1,1))

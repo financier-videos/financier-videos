@@ -434,7 +434,10 @@ def env_track(wav, segs):
     who = np.full(n, "", dtype=object)
     for s in segs:
         a, b = int(s["start_time_seconds"] * FPS), int(s["end_time_seconds"] * FPS)
-        who[a:b] = next((k for k, v in VOICE.items() if v == s["voice_id"]), "R")
+        # 2026-12-23: the free Kokoro cast has other voice ids than VOICE, so every line fell back to "R" and Rocco's mouth moved for
+        # everyone while Slick and Penny spoke with closed mouths (RC-40..43). The dialogue line knows its speaker.
+        li = s.get("dialogue_input_index")
+        who[a:b] = LINE_SPK[li] if li is not None and li < len(LINE_SPK) else next((k for k, v in VOICE.items() if v == s["voice_id"]), "R")
     return e, who
 
 
@@ -605,7 +608,7 @@ def grade(im, name):
     return Image.fromarray(np.clip(a, 0, 232).astype(np.uint8), "RGB").convert("RGBA")
 
 
-CAP_Y = [0.885]
+CAP_Y = [0.765]  # 2026-12-23: was 0.885, under the YouTube title area and over Rocco's face in the corner
 
 
 def caption(im, chunk, active):
@@ -651,7 +654,7 @@ def main():
     cache = os.environ.get("FIN_TTS_CACHE", os.path.join(tempfile.gettempdir(), "fin_tts_cache")); os.makedirs(cache, exist_ok=True)
     lines = [tuple(x) for x in spec["lines"]]
     LINE_SPK[:] = [a for a, _ in lines]; HOT.update(w.upper() for w in spec.get("hot", []))
-    CAP_Y[0] = spec.get("cap_y", 0.885)
+    CAP_Y[0] = spec.get("cap_y", 0.765)
     if "brand" in spec: BRAND[:] = [spec["brand"][0], tuple(spec["brand"][1])]
     d, mp3 = dialogue(lines, cache)
     spd = float(spec.get("speed", 1.0))  # snappier delivery (benchmarks: punchline 100-150 ms after the setup); pitch kept (atempo)

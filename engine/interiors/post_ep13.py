@@ -51,11 +51,11 @@ def overlay(fr,f):
     if f<=83:   # hook: size label on top (EP-12 low-left: opening_check 0.62 FAIL when low)
         al=1 if f<78 else max(0,(83-f)/5)
         sb=1.0+0.03*np.sin(f*0.25); im=cv2.resize(BIG,None,fx=sb,fy=sb,interpolation=cv2.INTER_LINEAR)
-        put(fr,im,(W-im.shape[1])/2,200-im.shape[0]/2,al); put(fr,SUB,(W-SUB.shape[1])/2,1440,al)
+        put(fr,im,(W-im.shape[1])/2,200-im.shape[0]/2,al); put(fr,SUB,(W-SUB.shape[1])/2,1050,al)
         if f>=12: put(fr,DIM,(W-DIM.shape[1])/2,345,al*min(1,(f-12)/6))
     for a,b,ci,ni in CAPI:
         if a<=f<=b:
-            y=1670 if a==CAPS[0][0] else 1560 if a in (CAPS[6][0],CAPS[7][0]) else 300
+            y=1330 if a==CAPS[0][0] else 1330 if a in (CAPS[6][0],CAPS[7][0]) else 300
             if ni is not None: centre(fr,ni,y-ci.shape[0]/2-40,f,a,b)
             centre(fr,ci,y,f,a+2,b)
 FIRST=None
