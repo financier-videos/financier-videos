@@ -4,7 +4,7 @@
 import sys, subprocess, numpy as np, cv2, wave, os
 from PIL import Image, ImageDraw, ImageFont
 W,H,FPS,NR,NF=1080,1920,30,425,522
-GAIN=os.environ.get('GAIN','11.4')   # measured: 12.2 dB -> -13.3 LUFS
+GAIN=os.environ.get('GAIN','9.7')   # measured on EP-15
 FB='/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf'
 COB=(240,167,46,255); COR=(217,82,58,255); LEM=(214,232,208,255); MIN=(143,176,140,255); WINE=(38,54,66,255); WHITE=(255,255,255,255); INK=(43,46,50,255); CREAM=(251,248,241,255)
 def sticker(text,size,bg,fg=WHITE,tilt=0.0,pad=(36,22),maxw=1000,rad=22):
