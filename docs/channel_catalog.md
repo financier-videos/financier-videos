@@ -65,3 +65,4 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 | srm | raised_floor_bed_90sqft | Tiny Bedroom: The Bed Hides Under a Raised Floor | rejalashtirilgan 25-dek 18:30Z (EP-14, Buffer 6b2ba83817fd51e0afd2f8c0) |
 | rocco | fake_airline_support | The Scammer Called. She Put HIM on Hold 💀 | rejalashtirilgan 25-dek 20:45Z (RC-43, Buffer 6b2ba9a1b205fc5c2e3abc6c) |
 | ci | eiffel_tower_sale | He Bought the Eiffel Tower. It's Still in Paris. | chiqdi EP-04, 23-dek ~13:05Z (chat, Studio) |
+| srm | ceiling_bed_86sqft | Tiny Bedroom Genius: Sleep on the Ceiling, Dine Below | rejalashtirilgan 26-dek 18:45Z (EP-15, Buffer 6b2c14a876b44d588696e07c) |
