@@ -55,13 +55,13 @@ Ro'yxat 2026-12-12 da kanallarning Shorts sahifasidan ko'chirildi (Rocco 31 publ
 | srm | grandma_walker_80sqft | Grandma Moves In Sunday. 80 Sq Ft + Her Walker | rejalashtirilgan 19-dek 17:00Z (EP-08, Buffer 6b2371e14de1011d29fc3875) |
 | srm | college_gym_72sqft | Home for Christmas. Mom Made It a Gym. 72 Sq Ft | rejalashtirilgan 20-dek 17:15Z (EP-09, Buffer 6b24bf9dc0c7ba1de17a45ff) |
 | srm | drums_christmas_70sqft | He Got Drums. Where Does the Bed Go? 70 Sq Ft | rejalashtirilgan 21-dek 17:30Z (EP-10, Buffer 6b26126487352906beffe8a0) |
-| srm | studio_wallbed_sofa_99sqft | 99 Sq Ft Studio: The Bed Folds Over the Sofa | rejalashtirilgan 24-dek 18:15Z (EP-13, Buffer 6b2a54a40a319e7d2287c060) |
-| rocco | amazon_impersonation | Fake $999 Laptop Alert. Penny Read Him Grandma's Note | rejalashtirilgan 24-dek 20:30Z (RC-40, Buffer 6b2a55fc706b0a7980855ddf) |
+| srm | studio_wallbed_sofa_99sqft | Tiny Studio, 99 Sq Ft: The Bed Folds Over the Sofa | rejalashtirilgan 24-dek 18:15Z (EP-13, Buffer 6b2a54a40a319e7d2287c060) |
+| rocco | amazon_impersonation | Scammer Wanted Penny's Gift Card. Grandma Said No 💀 | rejalashtirilgan 24-dek 20:30Z (RC-40, Buffer 6b2a55fc706b0a7980855ddf) |
 | srm | closet_carts_64sqft | 64 Sq Ft: The Closet Rolls Out Under the Loft | rejalashtirilgan 22-dek 17:45Z (EP-11) |
 | srm | shared_teen_pods_78sqft | 78 Sq Ft Shared: Each Bunk Is a Private Pod | rejalashtirilgan 23-dek 18:00Z (EP-12) |
 | rocco | voice_clone_call | Fake Grandson Called Rocco for $2,000. Rocco Is 34 | rejalashtirilgan 22-dek 20:00Z (RC-41) |
-| rocco | jury_duty | $1,500 Jury Duty Fine Call. Rocco Was in That Court | rejalashtirilgan 23-dek 20:15Z (RC-42) |
+| rocco | jury_duty | Jury Duty Scammer Called the Wrong Raccoon 💀 | rejalashtirilgan 23-dek 20:15Z (RC-42) |
 | ci | vasa_warship | Sweden's Mightiest Warship Sank in 1 Kilometer | rejalashtirilgan EP-03, CI Buffer 6b2ba0fcd2c51bc38259da03, 23-dek 15:30Z |
-| srm | raised_floor_bed_90sqft | 90 Sq Ft: Raise the Floor, Hide the Bed Inside | rejalashtirilgan 25-dek 18:30Z (EP-14, Buffer 6b2ba83817fd51e0afd2f8c0) |
-| rocco | fake_airline_support | Fake Airline Wanted $200. Penny Put Him on Hold | rejalashtirilgan 25-dek 20:45Z (RC-43, Buffer 6b2ba9a1b205fc5c2e3abc6c) |
+| srm | raised_floor_bed_90sqft | Tiny Bedroom: The Bed Hides Under a Raised Floor | rejalashtirilgan 25-dek 18:30Z (EP-14, Buffer 6b2ba83817fd51e0afd2f8c0) |
+| rocco | fake_airline_support | The Scammer Called. She Put HIM on Hold 💀 | rejalashtirilgan 25-dek 20:45Z (RC-43, Buffer 6b2ba9a1b205fc5c2e3abc6c) |
 | ci | eiffel_tower_sale | He Bought the Eiffel Tower. It's Still in Paris. | chiqdi EP-04, 23-dek ~13:05Z (chat, Studio) |
