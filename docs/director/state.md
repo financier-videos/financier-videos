@@ -1,5 +1,5 @@
 # HOLAT — 3 kanal (xo'jayin har ishga tushishda yangilaydi)
-Yangilangan: 2026-12-24 05:00Z (vazifa A: RC-44 Buffer'da; IG RC-42 chiqdi); avvalgi 2026-12-23 18:40Z (vazifa C: SRM EP-15 Buffer'da; EP-12 va CI EP-03 chiqdi; failed 0); avvalgi 2026-12-23 18:25Z (tashxis: docs/diagnosis_2026-12-23.md; 5 sarlavha o'zgardi; yo'nalish qarori Shohjahonda, u javob berguncha odatdagi reja o'zgarmaydi); 16:20Z (chat: RC-42, RC-40, RC-43, EP-14 Buffer'da qisqa versiyaga almashtirildi, slotlar o'sha — BUYURTMA 32 bajarildi, qayta qilinmasin); avvalgi 11:05Z (vazifa B: CI EP-03, SRM EP-14, Rocco RC-43 Buffer'da; IG RC-41 chiqdi)
+Yangilangan: 2026-12-24 10:30Z (vazifa B: faqat tekshiruv va o'lchov, yangi video yo'q; failed 0; RC-42 14 soatda 284, EP-12 16 soatda 876); avvalgi 2026-12-24 05:00Z (vazifa A: RC-44 Buffer'da; IG RC-42 chiqdi); avvalgi 2026-12-23 18:40Z (vazifa C: SRM EP-15 Buffer'da; EP-12 va CI EP-03 chiqdi; failed 0); avvalgi 2026-12-23 18:25Z (tashxis: docs/diagnosis_2026-12-23.md; 5 sarlavha o'zgardi; yo'nalish qarori Shohjahonda, u javob berguncha odatdagi reja o'zgarmaydi); 16:20Z (chat: RC-42, RC-40, RC-43, EP-14 Buffer'da qisqa versiyaga almashtirildi, slotlar o'sha — BUYURTMA 32 bajarildi, qayta qilinmasin); avvalgi 11:05Z (vazifa B: CI EP-03, SRM EP-14, Rocco RC-43 Buffer'da; IG RC-41 chiqdi)
 
 | Kanal | Oxirgi chiqqan | Rejada (sana — havola) | Navbatda tayyor | Bloker |
 |---|---|---|---|---|
@@ -8,3 +8,5 @@ Yangilangan: 2026-12-24 05:00Z (vazifa A: RC-44 Buffer'da; IG RC-42 chiqdi); avv
 | Top Certified Idiots | EP-03 Vasa (23-dek 15:30Z sent, 9YWrhujUrCQ); EP-04 Eiffel (23-dek ~13:05Z, fikD4MKC0ZA) — QAYTA YASALMASIN | — | — | EP-05 Napoleon's rabbits: ovoz, spec, tavsif tayyor; 14 rasm Flow'da, ko'chirish kerak (CI Chrome oynasi ekranda ochiq bo'lsin) — img_orders.md. Shohjahon ruxsatisiz rejalanmasin |
 
 ZAXIRA: Rocco 3, SRM 3 (24-dek kechqurun 2 ga tushadi → EP-16 C yoki ertangi A da), CI 0 (EP-05 rasmlari kutilmoqda)
+
+OCHIQ (24-dek 10:30Z): EP-13 (18:15Z), RC-40 (20:30Z), EP-14, RC-43 ning tuzatilgan nusxalari chatda tayyor (repoda fayl YO'Q), almashtirish Shohjahonning "ha"sini kutadi (docs/diagnosis_2026-12-23.md). Vazifa almashtirmaydi; javob bo'lmasa hozirgi nusxalar chiqadi. RC-42 ning 48 soatlik hukmi: 25-dek C ishida.

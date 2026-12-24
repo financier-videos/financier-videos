@@ -366,3 +366,13 @@ Kanal jami (vidIQ, kechikishi mumkin): Rocco 13,211 / 16 obunachi; SRM 12,166 / 
 | SRM | EP-11 closet (yangi ochilish #1) | 24.6 soat | 843 (16 soatda 840 — to'xtagan) | 48 soat to'lmagan |
 | SRM | EP-10 drums | 2 kun | 862 | 48 soat to'ldi; EP-07/08/09 (691/1,222/1,237) oralig'ida |
 | CI | EP-03 / EP-04 | bugun chiqdi | ma'lumot yo'q (CI vidIQ'ga ulanmagan) | — |
+
+### 2026-12-24 ~15:25 Toshkent (vazifa B; vidIQ, 10 kredit, qoldiq 2,178; "qoldi %" — ma'lumot yo'q, faqat Studio)
+| Kanal | Video | Yoshi | Ko'rish | Taqqoslash |
+|---|---|---|---|---|
+| Rocco | RC-42 jury duty (15 s, Kokoro) | 14 soat | 284, 1 like | ~14 soatda RC-33/35/36/37/38 = 437/890/772/547/1,136 (mediana 772) → −63%; RC-41 (35 s) 105 dan yaxshi. Bashorat 550–1,200 (48 soat) — hukm 25-dek 20:15Z dan keyin |
+| Rocco | RC-41 (35 s, Kokoro) | 38 soat | 109 | to'xtagan |
+| Rocco | RC-39 / RC-38 / RC-37 / RC-35 | 3.6–6.6 kun | 792 / 1,206 / 613 / 1,174 | o'zgarmadi |
+| SRM | EP-12 pods (26 s, yangi ochilish #2) | 16 soat | 876 | EP-11 840 (16 soat), EP-10 818 (17 soat) — deyarli teng |
+| SRM | EP-11 / EP-10 / EP-09 / EP-08 | 1.7–4.7 kun | 855 / 883 / 1,237 / 1,222 | o'zgarmadi |
+Dastlabki kuzatuv (1 video, isbot emas): Kokoro ovozli Rocco qisqa bo'lganda ham eski videolardan past; ovoz, og'iz harakati (eski render) va mavzu birga o'zgargan. BUYURTMA 32: past qolsa keyingi sinov — ovoz.
