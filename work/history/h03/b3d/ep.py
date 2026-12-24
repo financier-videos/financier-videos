@@ -11,7 +11,7 @@ def tree(seed):
 def track(x0=-45, x1=95, hur=(), stand_=True, finish=None):
     Lk.sky(SKY); Lk.sun(-48, 36, 4.6, '#FFE4B8'); K.fog(.0035, 26, HZ); g = Geo(); g.add([(-260, -60, 0), (300, -60, 0), (300, 220, 0), (-260, 220, 0)], [[0, 1, 2, 3]], mat('turf', '#7FA84A', .95, var=.25, vscale=.25, bump=.5, bscale=5, col2='#94B55A')); st = mat('turf2', '#8DBB55', .95, var=.15, vscale=.6, bump=.5, bscale=6)
     for i in range(int((x1 - x0) / 4)): 
-        if i % 2: x = x0 + i * 4; g.add([(x, -40, .012), (x + 4, -40, .012), (x + 4, 5.5, .012), (x, 5.5, .012)], [[0, 1, 2, 3]], st)
+        if i % 2: x = x0 + i * 4; g.add([(x, -40, .002), (x + 4, -40, .002), (x + 4, 5.5, .002), (x, 5.5, .002)], [[0, 1, 2, 3]], st)
     w = mat('rail', '#FBF8F0', .5, var=.03, coat=.2); g.tube((x0, 5.6, 1.15), (x1, 5.6, 1.15), .075, .075, w, 8); [g.tube((x, 5.6, 0), (x, 5.75, 1.15), .055, .055, w, 6) for x in np.arange(x0, x1, 2.6)]; obj(g.done('turf')); r = random.Random(3); T = [tree(i) for i in range(5)]
     for i in range(46): x = r.uniform(-90, 150); y = r.uniform(34, 70); obj(T[i % 5], (x, y, -.2), (0, 0, r.uniform(0, 6)), r.uniform(1.0, 1.8))
     for h in hur: hedge(h)
