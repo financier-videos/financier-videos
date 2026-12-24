@@ -1,5 +1,6 @@
 """cartoon horse (faces -y like person) + rider poses"""
 from stage import *
+import os
 def horse(name, col='#8A5330', mane='#3A2418', blaze=True, silks='#D9433A', num=None, saddle=True):
     root = empty(name); body = empty('hb', (0, 0, 1.62), root); H_ = {'root': root, 'body': body}; c = mat('horse' + col, col, .5, var=.12, vscale=1.5, coat=.25); m = mat('mane' + mane, mane, .8, var=.15, bump=.3, bscale=12); hf = mat('hoof', '#2A211C', .5); wh = mat('blaze', '#F4EDE0', .6)
     g = Geo(); g.ball((0, .05, 0), (.50, 1.05, .52), c, 24, 16); g.ball((0, .78, .06), (.52, .58, .56), c, 22, 14); g.ball((0, -.62, .02), (.47, .52, .55), c, 22, 14)
@@ -39,6 +40,6 @@ def ride(P, t, ph=0, mood='happy', look=(0, 0)):
     for k, s in (('L', 1), ('R', -1)): P['leg' + k].rotation_euler = (-.55, s * 1.0, 0); P['arm' + k].rotation_euler = (-1.15 + .15 * math.sin(w), s * .15, 0); P['fore' + k].rotation_euler = (-.4, 0, 0)
 def slump(P, t, ph=0, k=1, amp=1.0, hz=2.3):
     """k 0..1: from riding to out cold on the horse's neck"""
-    w = (t + ph) * 2 * pi * hz; f = amp; ride(P, t, ph, 'calm'); P['hip'].location.z = lerp(.62, .50, k) + .07 * math.sin(w + .8) * f; P['hip'].rotation_euler = (lerp(.55, 1.12, k) + .10 * math.sin(w) * f, .16 * math.sin(w * .5) * f * k, .10 * math.sin(w * .5 + 1) * f * k); P['neck'].rotation_euler = (lerp(-.45, .28, k) + .16 * math.sin(w + 1.4) * f * k, .22 * math.sin(w * .5 + .6) * f * k, 0)
+    w = (t + ph) * 2 * pi * hz; f = amp; ride(P, t, ph, 'calm'); P['hip'].location.z = lerp(.62, .50, k) + .07 * math.sin(w + .8) * f; P['hip'].rotation_euler = (lerp(.55, 1.10, k) + .07 * math.sin(w) * f, .06 * math.sin(w * .5) * f * k, (float(os.environ.get('HZ', -.5)) + .08 * math.sin(w * .5 + 1) * f) * k); P['hip'].location.x = float(os.environ.get('HX', -.3)) * k; P['neck'].rotation_euler = (lerp(-.45, float(os.environ.get('NX', -1.0)), k) + .12 * math.sin(w + 1.4) * f * k, (float(os.environ.get('NY', .3)) + .14 * math.sin(w * .5 + .6) * f) * k, float(os.environ.get('NZ', -.55)) * k)   # hangs beside the neck on the camera side, face visible
     for q, s in (('L', 1), ('R', -1)): P['arm' + q].rotation_euler = (lerp(-1.15, -1.0 + .45 * math.sin(w + s) * f, k), s * (.22 + .12 * math.sin(w * .5) * f * k), 0); P['fore' + q].rotation_euler = (lerp(-.4, .25 * math.sin(w + 2 + s) * f - .1, k), 0, 0)
     face(P, 'calm', (0, -.4), .93 * k, (.45, .4, .10))

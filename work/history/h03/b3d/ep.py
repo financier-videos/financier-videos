@@ -50,7 +50,7 @@ def b_hook(): track(finish=12); A['F'] = field([SK]); dust(); A['cf'] = [Spray(1
 def f_hook(t):
     x = 1.5 + 8.6 * t; Q, P = A['F'][0]; run_(Q, x, 0, t, 0); Q['mouth'].location.z = .42; slump(P, t); crowd(t); A['du'].ring(t, .9, .05, 2.0, 1, 1.4, (x - .8, 0)); A['k'].location = (x + 6, -12, 7)
     for i, s in enumerate(A['cf']): s.ring(t + i, 3.5, 4.2, 4, sm(u(t, 1.0, 1.3)), 6, (x + 1, 0))
-    aim(cam, (x + 7.4 - .35 * t, -5.6, 2.5), (x + .25, .2, 2.35), .03 * math.sin(t * 9), 27)
+    aim(cam, (x + 7.4 - .35 * t, -4.5, 2.5), (x + .25, .1, 2.35), .03 * math.sin(t * 9), 25)
 def stable():
     Lk.sky(SKY); Lk.sun(-140, 34, 3.6, '#FFE0AE'); K.fog(.006, 22, HZ); wd = mat('barn', '#A8743F', .85, var=.3, vscale=1.4, bump=.4, bscale=7, stretch=(5, 5, .6)); dk = mat('barn2', '#7A4E2A', .85, var=.25, bump=.3); g = Geo(); g.box((0, 0, -.05), (30, 26, .1), mat('straw', '#D8B565', .95, var=.4, vscale=1.8, bump=.8, bscale=9, col2='#B98F45')); [g.box((-8 + i * .8, 4, 3), (.76, .2, 6), wd, bev=.03) for i in range(21)]
     for x in (-4.6, 0, 4.6): g.box((x, 3.86, 1.95), (2.9, .2, 3.6), mat('hole', '#241812', 1)); g.box((x, 3.7, .75), (3.1, .2, 1.5), dk, bev=.04); g.box((x, 3.6, 1.5), (3.3, .3, .16), dk, bev=.03); [g.box((x + s * 1.6, 3.65, 2), (.22, .3, 4), dk, bev=.03) for s in (-1, 1)]
