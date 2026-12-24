@@ -9,8 +9,17 @@ FPS = 24; pi = math.pi; shot, mode = sys.argv[1], sys.argv[2]; scale = float(sys
 BW = int(os.environ.get('BW', 648)); W, H = int(BW * scale) // 2 * 2, int(BW * 16 / 9 * scale) // 2 * 2; S = K.reset(W, H, int(os.environ.get('SPP', 10)), FPS); cam = S.camera
 lerp = lambda a, b, k: a + (b - a) * k
 A = {}; ZM = {}
+# rest: pose + face; no blink in the first half second, so a shot never opens on closed eyes
 def rest(P, st, t, ph=0, mood='calm', look=(0, 0), blinkseed=0, mouth=None):
-    pose(P, st, t, ph); b = 1 if ((t * .43 + blinkseed * .37) % 1) < .045 else 0; face(P, mood, look, b, mouth)
+    pose(P, st, t, ph); b = 1 if t > .5 and ((t * .43 + blinkseed * .37) % 1) < .045 else 0; face(P, mood, look, b, mouth)
+def grin(P, w=.17, h=.15):
+    """a real open smile (flat top, round bottom, teeth) in place of the round mouth; call once in b_, then P['mouth'] stays hidden"""
+    yy = lambda x, z: -.425 + 1.25 * x * x + .55 * z * z; g = Geo(); n = 18; mo = mat('mouth', '#4A1418', .5, var=0); wt = mat('teeth', '#FFFDF6', .4, var=0)
+    top = [(-w + 2 * w * i / n) for i in range(n + 1)]; bz = lambda x: -h * math.sqrt(max(0, 1 - (x / w) ** 2)); up = lambda x: .035 * (x / w) ** 2
+    for m, d, f in ((mo, 0, 1.0), (wt, -.006, .30)):
+        for a, b in zip(top[:-1], top[1:]):
+            q = [(a, up(a)), (b, up(b)), (b, up(b) + (bz(b) - up(b)) * f), (a, up(a) + (bz(a) - up(a)) * f)]; g.add([(x, yy(x, z) + d, z) for x, z in q], [[0, 1, 2, 3]], m)
+    o = obj(g.done('grin'), (0, 0, .30), parent=P['mouth'].parent); [setattr(c, 'hide_render', True) for c in P['mouth'].children]; return o
 def talk(t, a=.7): return (.8, .7, .25 + a * abs(math.sin(t * 13) * math.sin(t * 5.3 + 1)))
 class Spray:
     def __init__(s, n=260, seed=2, r=.095, col='#F4F3E8'):
@@ -54,7 +63,7 @@ def run(SH, here):
         from scipy.interpolate import PchipInterpolator as PI
         q = [x for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(here)), 'tl.json'))) if x['shot'] == shot][0]; m = q.get('map')
         lt = lambda T: float(PI([a for a, _ in m], [c for _, c in m])(min(max(T - q['start'], m[0][0]), m[-1][0]))) if m else T - q['start'] + q.get('t0', 0)
-        st, of = int(os.environ.get('STEP', 1)), int(os.environ.get('OFF', 0)); L = [(lt(i / FPS), f'{out}/{i:05d}.jpg') for i in range(round(q['start'] * FPS), round(q['end'] * FPS)) if i % st == of and int(os.environ.get('FA', 0)) <= i <= int(os.environ.get('FB', 10**9))]
+        st, of = int(os.environ.get('STEP', 1)), int(os.environ.get('OFF', 0)); L = [(lt(i / FPS), f'{out}/{i:05d}.jpg') for i in range(round(q['start'] * FPS), round(q['end'] * FPS)) if i % st == of and (not os.environ.get('FR') or str(i) in os.environ['FR'].split(',')) and int(os.environ.get('FA', 0)) <= i <= int(os.environ.get('FB', 10**9))]
     else: L = [(float(x), f'{out}/{shot}_{float(x):05.2f}.jpg') for x in sys.argv[3].split(',')]
     for t, p in L:
         if mode == 'tl' and os.path.exists(p): continue
