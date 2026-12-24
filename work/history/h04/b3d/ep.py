@@ -50,6 +50,16 @@ def b_hook():
 def f_hook(t):
     P = A['p']; k = u(t, 2.05, 2.42) ** 2.2; bo = .10 * math.exp(-max(0, t - 2.42) * 7) * abs(math.sin((t - 2.42) * 16)) if t > 2.42 else 0; A['c']['hinge'].rotation_euler.x = 1.62 * (1 - k) + bo; rest(P, 'idle', t, 0, 'smile' if t < 1.6 else 'worry', (0, .05) if t < 1.7 else (0, -.5)); sitpose(P, t); w = sm(u(t, .15, .45)) * (1 - sm(u(t, 1.5, 1.8))); P['armR'].rotation_euler = (lerp(-1.0, -.5, w), lerp(-.3, -2.2 + .25 * math.sin(t * 15), w), 0); P['foreR'].rotation_euler = (lerp(-.55, -.2, w), .35 * w * math.sin(t * 15), 0)
     s = .10 * math.exp(-max(0, t - 2.42) * 6) * (t > 2.42); P['root'].hide_render = False; aim(cam, (.25 - .1 * t + s * math.sin(t * 70), -8.6 + .42 * min(t, 2.4), 2.15 + s * math.cos(t * 60)), (0, 0, 1.05), .25 * s * math.sin(t * 50), 25)
+def b_hookb():   # stronger first second: the crate drops in, thud, dust
+    b_hook(); g = Geo(); dm = mat('dust', '#CDBD9B', 1, var=.04, emit=.10); [g.ball((dx, dy, dz), rr, dm, 20, 14) for dx, dy, dz, rr in ((0, 0, 0, .75), (.6, .1, .05, .5), (-.55, -.1, 0, .55), (.1, .2, .5, .5), (-.2, -.3, .35, .42))]; m = g.done('dust'); r = random.Random(9); A['du'] = [(obj(m), (i / 34) * 2 * math.pi + r.uniform(-.08, .08), r.uniform(.6, 1.3)) for i in range(34)]
+def f_hookb(t):
+    f_hook(t); P = A['p']; q = t / .22; dz = 1.75 * (1 - q * q) if q < 1 else .16 * math.exp(-(t - .22) * 9) * abs(math.sin((t - .22) * 17)); C = A['c']['root']
+    if 'z0' not in A: A['z0'] = (C.location.z, P['root'].location.z, .10, .10)
+    a = A['z0']; C.location.z = a[0] + dz; hop = 0 if q < 1 else .55 * max(0, math.sin((t - .22) * 9.5)) * (t < .55); P['root'].location.z = a[1] + dz + .45 * hop; tl_ = 0
+    for k, o, ph in (('m', A['m'], 1.0), ('m2', A['m2'], .75)): o.location.z = .10 + dz + hop * ph; o.rotation_euler.y = (1 if k == 'm' else -1) * .5 * hop
+    face(P, 'shock' if t < .75 else 'smile' if t < 1.6 else 'worry', (0, .05) if t < 1.7 else (0, -.5), 0)
+    for o, an, sp in A['du']: e = u(t, .20, 1.0); o.hide_render = not 0 < e < 1; d = 1.5 + 1.9 * sp * (1 - (1 - e) ** 3); o.location = (d * math.cos(an) * 1.05, d * math.sin(an) * .8, .12 + .45 * e * sp); o.scale = ((.10 + .17 * e * sp) * (1 - e ** 2),) * 3; o.rotation_euler = (0, 0, an * 3)
+    s = .13 * math.exp(-max(0, t - .22) * 8) * (t > .22); cam.location.z += s * math.cos(t * 70); cam.location.x += .6 * s * math.sin(t * 55)
 # ---------- 2 stuck in London
 def london():
     Lk.sky(GREY); Lk.sun(-40, 38, 1.7, '#E8EEF2'); K.fog(.010, 16, srgb('#C9D0D2')); floor('#8B9094', .35, 'wet', '#6F767B', .25, 14); g = Geo(); br = mat('brick', '#9A5A48', .9, var=.2, bump=.3, bscale=12); br2 = mat('brick2', '#7D5A50', .9, var=.2, bump=.3, bscale=12); wn = mat('win', '#4C6E7C', .1, coat=1); wh = mat('trimw', '#EFE9DC', .7)
@@ -225,6 +235,6 @@ def f_bill(t):
     A['t'].location = (X + .03, Y - .10, Z - .28); A['t'].hide_render = L < .9; 
     for i, o in enumerate(A['ln']): s = .35 + .42 + .14 * i; o.hide_render = s > min(L, 1.75); p = at(s); o.location = (p[0], p[1] - .012, p[2])
     Q = A['q']; rest(Q, 'idle', t, 0, 'angry' if t < 2.4 else 'calm', (.7, 0), mouth=talk(t, .5) if t < 2.2 else None); Q['armL'].rotation_euler = (-1.25, .1, 0); Q['foreL'].rotation_euler = (-.2, 0, 0); P = A['p']; T1 = 2.45; rest(P, 'idle' if t < T1 else 'shrug', t, 0, 'worry' if t < 1.9 else 'calm' if t < T1 else 'smile', (-.6, -.6) if t < 1.9 else (-.7, .1) if t < T1 else (0, .05)); go = sm(u(t, T1 + .75, T1 + 1.5)); aim(cam, (.25 - .06 * t, -11.8 + .2 * t, 2.4), (.05, 0, 2.1), 0, 25)
-ZM.update(hook=1.5, stuck=1.32, build=1.18, label=1.55, paris=1.15, bombay=1.45, perth=1.35, wall=1.35, hitch=1.3, bday=1.25, bill=1.25)
-SH = dict(hook=(b_hook, f_hook, 4), stuck=(b_stuck, f_stuck, 5), build=(b_build, f_build, 8), label=(b_label, f_label, 5), paris=(b_paris, f_paris, 2), bombay=(b_bombay, f_bombay, 5), perth=(b_perth, f_perth, 3), wall=(b_wall, f_wall, 5), hitch=(b_hitch, f_hitch, 2), bday=(b_bday, f_bday, 3), bill=(b_bill, f_bill, 5))
+ZM.update(hookb=1.5, hook=1.5, stuck=1.32, build=1.18, label=1.55, paris=1.15, bombay=1.45, perth=1.35, wall=1.35, hitch=1.3, bday=1.25, bill=1.25)
+SH = dict(hookb=(b_hookb, f_hookb, 3), hook=(b_hook, f_hook, 4), stuck=(b_stuck, f_stuck, 5), build=(b_build, f_build, 8), label=(b_label, f_label, 5), paris=(b_paris, f_paris, 2), bombay=(b_bombay, f_bombay, 5), perth=(b_perth, f_perth, 3), wall=(b_wall, f_wall, 5), hitch=(b_hitch, f_hitch, 2), bday=(b_bday, f_bday, 3), bill=(b_bill, f_bill, 5))
 if __name__ == '__main__': run(SH, __file__)
