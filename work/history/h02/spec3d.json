@@ -36,8 +36,8 @@
   "caught",
   "four",
   "pardoned",
-  "museum",
-  "gone"
+  "statue",
+  "him."
  ],
  "shots": [
   {
@@ -329,19 +329,19 @@
    "cap_y": 0.77,
    "sfx": [
     [
-     "shimmer",
-     0.1,
-     0.1
+     "birds",
+     0,
+     0.09
     ],
     [
-     "crickets",
-     2.3,
-     0.14
+     "whoosh",
+     2.6,
+     0.12
     ],
     [
-     "bonk",
-     1.9,
-     0.1
+     "pop",
+     3.4,
+     0.22
     ]
    ]
   }
