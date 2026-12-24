@@ -35,3 +35,16 @@ Tavsif 1-qatori: RC-42 "You missed jury duty" → "You skipped jury duty"; RC-40
 **CI EP-05 birinchi soniya**: "Napoleon ran away. From rabbits." (1.6 s) 00.png quvish kadri ustida; hozirgi "He beat half of Europe..." ikkinchi gap bo'ladi.
 **CI keyingi mavzular, paradoks ramkasi (faktlar yozishdan oldin tekshirilsin)**: 1814 London pivo toshqini "London Drowned in Beer. Nobody Paid."; 1964 Reg Spiers o'zini qutida jo'natgani "He Mailed Himself Home. It Worked."; 1386 Falaise cho'chqa sudi "They Put a Pig on Trial. With a Lawyer?"
 **SRM birinchi soniya**: ko'z balandligidagi FOTOREAL tor xona, odam eshikni ochadi, eshik karavotga uriladi; yozuv "The door hits the bed."; 1.2 s da karavot polga kiradi.
+
+## 24-dek: birinchi ko'rik davrida o'zgargan matnlar (eski -> yangi)
+| Qayerda | Eski | Yangi |
+|---|---|---|
+| RC-43 tavsifi (Buffer) | Call now and pay $200 for a new ticket! | $200 for a new ticket, now! |
+| RC-43 tavsifi (Buffer) | a text, email or social media reply | a call, text, email or social media reply |
+| SRM EP-12 tavsifi (Studio) | and no floor left | and hardly any floor left |
+| CI Vasa tavsifi (Studio) | the king who kept changing the plans, or the builders who saw the failed stability test and said nothing? | the king who kept rushing it, or the admiral who stopped the failing stability test and let it sail anyway? |
+| CI Vasa tavsifi (Studio) | the stability test before launch | the stability test before it sailed |
+
+## 24-dek: ikkinchi ko'rik (yangi tekshiruvchi, 9 ta fayl)
+Navbatdagi beshtasining hammasida ko'zga tashlanadigan kamchilik bor; to'rtta tuzatilgan nusxa navbatdagidan yaxshi (EP-13, EP-14, RC-40, RC-43). EP-15 da birinchi yozuvlar YouTube tugmalari ostida, 8.3-10.8 s dagi 4-qadam kadri zaif; tuzatilgan nusxasi yo'q. EP-14 tavsifida "76%" emas, 75% bo'lishi kerak. Almashtirish faqat uning "ha"si bilan.
+RC-42 chiqdi (24-dek 01:15), 3 soatda 248 ko'rish.
