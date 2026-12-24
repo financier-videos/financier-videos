@@ -50,7 +50,7 @@ def register(G):
         o = .55 + .3 * t; A['water'].update(t, o); R = A['rig']; R.location = (.4, 0, .6 - 1.5 * t); R.rotation_euler = (math.radians(5), math.radians(17 + 6 * t), 0)
         for i, b in enumerate(A['b']): th = 2.1 * i + .9; b.location = (24 * math.cos(th), 24 * math.sin(th), .5); b.rotation_euler = (0, 0, th)
         A['bo'].location = (33, 12, 0); A['sp'].ring(t, 7, A['water'].z(7, 0, o), 6, 1, 5); y = -29 - t * 5.5
-        A['p1']['root'].location = (-1.0, y, 1.33); A['p2']['root'].location = (1.0, y + 1.3, 1.33); rest(A['p1'], 'run', t * 1.15, 0, 'fear', (.2, .1)); rest(A['p2'], 'panic', t * 1.15, .17, 'shock', (-.2, .3)); aim(cam, (-3.6, y - 5.4, 1.9), (.7, y + 2.6, 3.7), .05, 24)
+        A['p1']['root'].location = (-1.0, y, 1.33); A['p2']['root'].location = (1.0, y + 1.3, 1.33); rest(A['p1'], 'run', t * 1.15, 0, 'shock', (.2, .5), .5); rest(A['p2'], 'panic', t * 1.15, .17, 'shock', (-.2, .5), .5); A['p1']['neck'].rotation_euler.x = -.30; A['p2']['neck'].rotation_euler.x = -.30; aim(cam, (-3.6, y - 5.4, 1.9), (.7, y + 2.6, 3.7), .05, 24)
     # ---- sink + closeup
     def b_sink():
         A.update(lakeset(south)); K.fog(.0066, 18, WARM); A['rig'], *_ = rigset(); A['sp'] = Spray(320); A['p'] = person('a', '#3E6C9E', '#33475C', '#F2B417', (-2.3, -24.5, -1.25)); Lk.area((4, -42, 8), (-2, -25, 1), 900, 6, '#FFE4C0')
@@ -98,7 +98,7 @@ def register(G):
         for k in range(64): sd = 1 if k % 2 else -1; s = r.uniform(.75, 1.25); obj(T[k % 6], (sd * r.uniform(10, 26), k * 2.5 - 14 + r.uniform(-1, 1), 1.0), (0, 0, r.uniform(0, 6)), s)
         g = Geo(); rd = mat('reed', '#8C8A45', .9, var=.3)
         for i in range(700): sd = r.choice((-1, 1)); x = sd * r.uniform(7.3, 9.6); y = r.uniform(-18, 150); g.tube((x, y, -.5), (x + r.uniform(-.3, .3), y + r.uniform(-.3, .3), r.uniform(1.2, 2.6)), .05, .012, rd, 4, False)
-        obj(g.done('reeds')); A['bo'] = obj(K.shrimpboat()); A['bo'].rotation_mode = 'XYZ'; A['p'] = person('cap', '#EDE6D6', '#33475C', '#2F5C8A', (0, 0, 0), sc=.8); A['sp'] = Spray(260, 4, .15); Lk.area((0, 0, 9), (0, 14, 2), 1000, 6, '#FFE4C0'); A['ar'] = bpy.data.objects[-1]
+        obj(g.done('reeds')); A['bo'] = obj(K.shrimpboat()); A['bo'].rotation_mode = 'XYZ'; A['p'] = person('cap', '#EDE6D6', '#33475C', '#2F5C8A', (0, 0, 0), sc=.8); A['sp'] = Spray(560, 4, .075); Lk.area((0, 0, 9), (0, 14, 2), 1000, 6, '#FFE4C0'); A['ar'] = bpy.data.objects[-1]
     def f_canal(t):
         y = 14 + 9.5 * t; A['mp'].inputs['Location'].default_value = (0, -t * .95, 0); B = A['bo']; w = math.sin(t * 5); B.location = (.7 * math.sin(t * 2.1), y, .30 + .16 * math.sin(t * 6)); B.rotation_euler = (.07 * math.sin(t * 6 + 1) - .05, .12 * w, pi + .16 * math.sin(t * 2.1 + 1)); mw = B.rotation_euler.to_matrix(); P = A['p']; P['root'].location = B.location + mw @ Vector((0, 2.15, .95)); P['root'].rotation_euler = (mw @ Euler((0, 0, pi)).to_matrix()).to_euler(); rest(P, 'panic', t * 1.1, 0, 'shock', (.3 * w, .1)); A['sp'].ring(t, 2.2, .1, 5, 1, 1.6, (B.location.x, y + 1.5)); aim(cam, (1.5 - .5 * t, y - 11.6, 3.5), (0, y + 2, 2.6), .03 * w, 25)
     # ---- electrician
@@ -114,7 +114,7 @@ def register(G):
             y = -2 + i * 7.5; g = Geo(); g.tube((0, 0, 0), (0, 0, 1.4), .03, .03, mat('metal', '#77797A'), 6); g.tube((0, 0, -.15), (0, 0, .1), .42, .12, gr, 16); mm = mat(f'bulb{i}', '#FFE3A8', emit=24); g.ball((0, 0, -.2), .22, mm, 14, 10); obj(g.done('hl'), (-.4 if i % 2 else .3, y, 5.4)); p = Lk.point((-.4 if i % 2 else .3, y, 4.7), 420, '#FFE6C6', .3); A['L'].append((p, mm))
         A['p'] = person('el', '#C08A4A', '#3B4652', '#EDE6D6', (.15, -.05, .15), .55, lamp=True); A['mi'] = [person(f'r{i}', c, '#3B4652', '#F2B417', (x, y, .15), 0, lamp=True) for i, (x, y, c) in enumerate(((-2.2, 9, '#B5533C'), (-.8, 12, '#3E6C9E'), (-2.6, 15, '#6E7F4A'), (.6, 17, '#7A5C86')))]; A['fill'] = Lk.area((-3, -8, 4.5), (.6, 0, 2), 260, 3, '#FFEBD8')
     def f_elec(t):
-        on = 1 if t < 1.35 else (int((t - 1.35) * 5.2) % 2 == 1)
+        on = 1 if t < 1.35 else (int((t - 1.35) * 2.7) % 2 == 1)
         for p, m in A['L']: p.data.energy = 420 if on else 6; m.node_tree.nodes['Principled BSDF'].inputs['Emission Strength'].default_value = 24 if on else .3
         A['fill'].data.energy = 260 if on else 70; A['wat'].location.z = .15 + .16 * t; A['wat'].location.y = -.6 * math.sin(t * 1.4); P = A['p']; k = sm(u(t, .95, 1.3)); lv = (.5 if t < 1.35 else (.5 if on else -.45)); A['lev'].rotation_euler = (lv * -1.0 + .0, -.1, 0)
         rest(P, 'idle', t, 0, 'worry' if t < .9 else 'effort' if t < 2.6 else 'shock', (-.7, -.8) if t < .8 else (.8, .1)); P['root'].rotation_euler.z = lerp(-.1, .75, k); P['neck'].rotation_euler = (lerp(.25, 0, k), 0, lerp(-.5, -.35, k)); P['armR'].rotation_euler = (-1.75 * k - .12 * (lv < 0) + .35 * (lv < 0), -.35, 0); P['armL'].rotation_euler = (-1.7 * k, .15, 0); P['foreL'].rotation_euler = P['foreR'].rotation_euler = (-.25, 0, 0)
@@ -139,7 +139,7 @@ def register(G):
         aim(cam, (-1.0 + .5 * t, -13.2 - .45 * t, 2.5 + .35 * t), (0, 0, 4.3 + .15 * t), 0, 25)
     # ---- barges pop up
     def b_pop():
-        A.update(lakeset(south)); K.fog(.0066, 18, WARM); A['b'] = [obj(K.barge()) for _ in range(5)]; A['sp'] = [Spray(130, 2 + i, .2) for i in range(5)]; A['rb'] = obj(rowboat(), (-1.9, -26, .05), (0, 0, 1.2)); A['p'] = person('a', '#3E6C9E', '#33475C', '#F2B417', (-1.9, -26.1, .45), .4); Lk.area((5, -44, 8), (-1, -27, 2), 700, 7, '#FFE4C0')
+        A.update(lakeset(south)); K.fog(.0066, 18, WARM); A['b'] = [obj(K.barge()) for _ in range(5)]; A['sp'] = [Spray(260, 2 + i, .10) for i in range(5)]; A['rb'] = obj(rowboat(), (-1.9, -26, .05), (0, 0, 1.2)); A['p'] = person('a', '#3E6C9E', '#33475C', '#F2B417', (-1.9, -26.1, .45), .4); Lk.area((5, -44, 8), (-1, -27, 2), 700, 7, '#FFE4C0')
     def f_pop(t):
         A['water'].update(t, .0); T0 = [.80, 1.0, 1.28, 1.5, 1.72]; XY = [(3.2, -9), (-6.5, -4), (8.5, 2), (-1.0, 4), (-13, 6)]
         for i, b in enumerate(A['b']):
@@ -156,4 +156,20 @@ def register(G):
         A['water'].update(t, 0.0); k = sm(u(t, 1.15, 1.55)); A['dk'].location = (2.6 - .5 * t, -20, .30 + .06 * math.sin(t * 3)); A['dk'].rotation_euler = (.05 * math.sin(t * 3), .06 * math.sin(t * 2), .9 + .2 * t); A['sp'].ring(t, .5, .05, 2.6, 1 - u(t, 2.0, 2.7), 1.0, (0, -6))
         for P, s, ph in ((A['p1'], 1, 0), (A['p2'], -1, .5)): rest(P, 'idle' if t < 1.5 else ('shrug' if s < 0 else 'idle'), t, ph, 'calm' if t < 1.2 else 'worry', (s * .8 * k, 0), ph + .2); P['root'].rotation_euler.z = lerp(pi - .25 * s, s * 1.0, k)
         aim(cam, (.5 - .15 * t, -39.4 + .5 * t, 3.9), (0, -22, 3.5), 0, 25)
-    SH.update(calm=(b_calm, f_calm, 4.1), stuck=(b_stuck, f_stuck, 1.7), lean=(b_lean, f_lean, 2.1), ran=(b_ran, f_ran, 1.4), sink=(b_sink, f_sink, 5.0), where=(b_sink, f_where, 1.9), plug=(b_plug, f_plug, 2.9), barge=(b_barge, f_barge, 2.4), canal=(b_canal, f_canal, 2.7), elec=(b_elec, f_elec, 3.7), out=(b_out, f_out, 3.0), pop=(b_pop, f_pop, 3.0), end=(b_end, f_end, 3.2))
+    # ---- dry lake
+    def b_dry():
+        Lk.sky(); Lk.sun(-58, 22, 4.8); K.fog(.0050, 22, WARM); Lk.ground(9, True); Lk.forest(95, lambda x, y: not (abs(x) < 13 and y < -18)); L = [(-7.5, -14, .5, .30, .5), (8.5, -9, -.7, -.22, 1.9), (3.0, 11, .3, .34, .2), (-15, 3, .2, -.3, 2.6), (15, 13, -.2, .25, 1.1)]
+        for x, y, a, b, c in L: gz = gzz(x, y); obj(K.barge(), (x, y, gz + .55), (a * .6, b * .8, c))
+        x, y = 1.2, -15.0; A['bo'] = obj(K.shrimpboat(), (x, y, gzz(x, y) + .75), (0, .55, 2.5)); A['p1'] = person('a', '#3E6C9E', '#33475C', '#F2B417', (-1.05, -25.6, gzz(-1.05, -25.6) + .05)); A['p2'] = person('b', '#C08A4A', '#5A4A3A', '#F2B417', (1.25, -25.2, gzz(1.25, -25.2) + .05)); r = random.Random(4); g = Geo(); fm = mat('fish', '#9FB4B8', .25, .3, coat=.6)
+        for i in range(10): x, y = r.uniform(-7, 7), r.uniform(-27, -12); z = gzz(x, y) + .12; a = r.uniform(0, 6); d = Vector((math.cos(a), math.sin(a), 0)); g.ball((x, y, z), (.30, .16, .10), fm, 12, 8); q = Vector((x, y, z)) + d * .38; g.tube((x, y, z), q, .05, .14, fm, 6)
+        obj(g.done('fish')); g = Geo(); dk = mat('pit', '#120C08', 1, var=.1); V = []; n = 60
+        for q, (rr, z) in enumerate(((10.2, 99), (9.6, -14), (9.0, -22), (8.6, -40))): V += [(rr * math.cos(2 * pi * j / n), rr * math.sin(2 * pi * j / n), z if z < 90 else gzz(rr * math.cos(2 * pi * j / n), rr * math.sin(2 * pi * j / n)) - .25) for j in range(n)]
+        g.add(V, [(q * n + j, (q + 1) * n + j, (q + 1) * n + (j + 1) % n, q * n + (j + 1) % n) for q in range(3) for j in range(n)] + [list(range(3 * n, 4 * n))], dk, True); obj(g.done('pit')); Lk.area((4, -44, 9), (0, -27, 2), 1000, 7, '#FFE4C0')
+    def gzz(x, y):
+        import bpy as B; o = [q for q in B.data.objects if q.name.startswith(GN)][0]; ok, p, n, i = o.ray_cast(Vector((x, y, 60)), Vector((0, 0, -1))); return p.z if ok else 0
+    GN = 'ground'
+    def f_dry(t):
+        k = sm(u(t, .1, .45)); 
+        for P, s, ph in ((A['p1'], 1, .5), (A['p2'], -1, .8)): rest(P, 'grab' if t > .25 else 'idle', t, ph, 'shock', (.5 * s, .1), .5); P['root'].rotation_euler.z = lerp(pi, s * .55, k); P['neck'].rotation_euler.x = -.55 * k
+        aim(cam, (.25 - .2 * t, -36.4 + 1.1 * t, 4.4), (.1, -18, .35), .0, 25)
+    SH.update(dry=(b_dry, f_dry, 1.6), calm=(b_calm, f_calm, 4.1), stuck=(b_stuck, f_stuck, 1.7), lean=(b_lean, f_lean, 2.1), ran=(b_ran, f_ran, 1.4), sink=(b_sink, f_sink, 5.0), where=(b_sink, f_where, 1.9), plug=(b_plug, f_plug, 2.9), barge=(b_barge, f_barge, 2.4), canal=(b_canal, f_canal, 2.7), elec=(b_elec, f_elec, 3.7), out=(b_out, f_out, 3.0), pop=(b_pop, f_pop, 3.0), end=(b_end, f_end, 3.2))

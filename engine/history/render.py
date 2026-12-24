@@ -47,7 +47,7 @@ def grade(im):
     g = sp.get("grade", {}); x = im.astype(np.float32) / 255; c = g.get("contrast", 1.15); x = np.clip((x - .5) * c + .5 + g.get("lift", .03), 0, 1); x = x * (1 - g.get("s", .35)) + (x * x * (3 - 2 * x)) * g.get("s", .35)
     l = x @ np.array([.114, .587, .299], np.float32); x = l[..., None] + (x - l[..., None]) * g.get("sat", 1.2); x = np.clip(x, 0, 1); b = cv2.GaussianBlur(np.clip(x - .72, 0, 1), (0, 0), 9); x = 1 - (1 - x) * (1 - b * g.get("bloom", .7)); return (np.clip(x, 0, 1) * 255).astype(np.uint8)
 def seq(sh, t):
-    i = min(NF - 1, int(round(t * FPS))); a, z = int(round(sh["t0"] * FPS)), int(round(sh["t1"] * FPS)); im = seq_raw(i)
+    i = min(NF - 1, int(round(t * FPS))); a, z = int(round(sh.get("s0", sh["t0"]) * FPS)), int(round(sh.get("s1", sh["t1"]) * FPS)); im = seq_raw(i)
     if im is None:
         p = next((k for k in range(i - 1, a - 1, -1) if seq_raw(k) is not None), None); n = next((k for k in range(i + 1, z) if seq_raw(k) is not None), None)
         if p is None and n is None: return np.full((H, W, 3), 90, np.uint8)
@@ -55,6 +55,9 @@ def seq(sh, t):
         else:
             A, B = seq_raw(p), seq_raw(n); u = (i - p) / (n - p); ga, gb = cv2.cvtColor(A, 6), cv2.cvtColor(B, 6); dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); f = dis.calc(ga, gb, None); b = dis.calc(gb, ga, None); h, w = ga.shape; X, Y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
             wa = cv2.remap(A, X - f[..., 0] * u, Y - f[..., 1] * u, 1, borderMode=cv2.BORDER_REPLICATE); wb = cv2.remap(B, X - b[..., 0] * (1 - u), Y - b[..., 1] * (1 - u), 1, borderMode=cv2.BORDER_REPLICATE); im = cv2.addWeighted(wa, 1 - u, wb, u, 0)
+    if "zoom" in sh:   # punch-in: [z0, cx0, cy0, z1, cx1, cy1]
+        z0, x0, y0, z1, x1, y1 = sh["zoom"]; q = ease((t - sh["t0"]) / (sh["t1"] - sh["t0"])) * .6 + .4 * (t - sh["t0"]) / (sh["t1"] - sh["t0"]); h, w = im.shape[:2]; zz = z0 + (z1 - z0) * q; cw, ch = w / zz, h / zz; cx = min(w - cw / 2, max(cw / 2, (x0 + (x1 - x0) * q) * w)); cy = min(h - ch / 2, max(ch / 2, (y0 + (y1 - y0) * q) * h))
+        im = grade(im); return cv2.addWeighted(*(lambda b: (b, 1.4, cv2.GaussianBlur(b, (0, 0), 2.0), -.4, 0))(cv2.warpAffine(im, np.float32([[W / cw, 0, -(cx - cw / 2) * W / cw], [0, H / ch, -(cy - ch / 2) * H / ch]]), (W, H), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)))
     im = cv2.resize(grade(im), (W, H), interpolation=cv2.INTER_LANCZOS4); return cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0)
 def frame(sh, t):
     if "frames" in sp: return seq(sh, t)
@@ -152,7 +155,7 @@ def cap_img(g):
     if key in CC: return CC[key]
     ws = [re.sub(r"[.,:;!]+$", "", sp.get("spell", {}).get(norm(WT[k]["word"]), WT[k]["word"])).upper() for k in g]; size = 104; f = ImageFont.truetype(FONT, size)
     d = ImageDraw.Draw(Image.new("RGBA", (8, 8)))
-    while sum(d.textlength(w, font=f) for w in ws) + d.textlength(" ", font=f) * (len(ws) - 1) > 900: size -= 4; f = ImageFont.truetype(FONT, size)
+    while sum(d.textlength(w, font=f) for w in ws) + d.textlength(" ", font=f) * (len(ws) - 1) > 745: size -= 4; f = ImageFont.truetype(FONT, size)
     spc = d.textlength(" ", font=f); tw = sum(d.textlength(w, font=f) for w in ws) + spc * (len(ws) - 1); im = Image.new("RGBA", (int(tw) + 80, size + 90), (0, 0, 0, 0)); d = ImageDraw.Draw(im); x = 40
     for w, k in zip(ws, g):
         hot = norm(WT[k]["word"]) in HOT; d.text((x + 4, 46), w, font=f, fill=(0, 0, 0, 120), stroke_width=15, stroke_fill=(0, 0, 0, 120)); d.text((x, 38), w, font=f, fill=(255, 214, 40) if hot else (255, 255, 255), stroke_width=13, stroke_fill=(28, 22, 20)); x += d.textlength(w, font=f) + spc

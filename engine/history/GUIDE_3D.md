@@ -10,3 +10,4 @@ When: a 30-45 s vertical history Short with strong first second. Cost: zero cred
 8. **Render every second frame** (`q.sh`, STEP=2, two queues at once); render.py fills the missing ones by optical flow. It is resumable: finished frames are skipped.
 9. **Put together**: `render.py spec3d.json out.mp4` adds captions, labels, sound, music, grade, 1080x1920 24 fps, -14 LUFS.
 10. **Review** by someone who sees only the video; fix; then ask for the yes to publish.
+11. **From the first review.** Show the claim of the first sentence within 3 s (dry lake on "disappeared"). Fast camera moves need every frame rendered (STEP=1), flow in-betweens ghost there. Captions max 745 px wide, never over faces. Text labels help shots that don't read alone ("SALT MINE"). Punch-in crops (`zoom` in spec) break long calm shots. No more than 2 light flashes a second.

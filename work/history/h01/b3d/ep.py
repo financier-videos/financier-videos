@@ -5,7 +5,7 @@ import bpy, numpy as np
 from mathutils import Vector, Euler, noise as mn
 import kit as K, lake as Lk
 from kit import mat, Geo, obj, empty, sm, u, srgb, person, face, pose, spline, aim
-NK = float(os.environ.get('NK', -.45)); FPS = 24; pi = math.pi
+NK = float(os.environ.get('NK', -.62)); FPS = 24; pi = math.pi
 shot, mode = sys.argv[1], sys.argv[2]; scale = float(sys.argv[5]) if mode == 'still' and len(sys.argv) > 5 else 1
 BW = int(os.environ.get('BW', 720)); W, H = int(BW * scale) // 2 * 2, int(BW * 16 / 9 * scale) // 2 * 2; S = K.reset(W, H, int(os.environ.get('SPP', 28)), FPS); cam = S.camera
 lerp = lambda a, b, k: a + (b - a) * k
@@ -36,7 +36,7 @@ def f_run(t):
         th = 2.1 * i + .6 + t * (.35 + .1 * i); r = [15.5, 12.5, 19][i] - t * .7; z = A['water'].z(r, 0, o) + .5; b.location = (r * math.cos(th), r * math.sin(th), z); sl = math.atan(2 * 11.5 * r / (9.2 ** 2) / (1 + (r / 9.2) ** 2) ** 2); b.rotation_euler = (0, 0, th + .15); b.rotation_euler = (Euler((0, 0, th)).to_matrix() @ Euler((0, -sl, 0)).to_matrix()).to_euler()
     th = 4.6 + t * .3; A['bo'].location = (22 * math.cos(th), 22 * math.sin(th), -.6); A['bo'].rotation_euler = (.1, .15, th)
     A['sp'].ring(t, 9.5, A['water'].z(9.5, 0, o), 6, 1, 5)
-    y = -27.5 - t * 3.6; A['p1']['root'].location = (-1.1 + .1 * math.sin(t * 5), y, 1.33); A['p2']['root'].location = (1.05, y + 1.1, 1.33); rest(A['p1'], 'panic', t, 0, 'shock', (.4 * math.sin(t * 5), .7)); rest(A['p2'], 'run', t, .17, 'shock', (-.3, .7)); A['p1']['neck'].rotation_euler.x = A['p2']['neck'].rotation_euler.x = NK
+    y = -27.5 - t * 3.6; A['p1']['root'].location = (-1.1 + .1 * math.sin(t * 5), y, 1.33); A['p2']['root'].location = (1.05, y + 1.1, 1.33); rest(A['p1'], 'panic', t, 0, 'shock', (.4 * math.sin(t * 5), .9), .5); rest(A['p2'], 'run', t, .17, 'shock', (-.3, .9), .5); A['p1']['neck'].rotation_euler.x = A['p2']['neck'].rotation_euler.x = NK
     aim(cam, (1.6 + .4 * math.sin(t * .8), y - 6.6 + .3 * t, 7.6 + .3 * t), (.9, y + 3.6, 2.6 - .1 * t), .02 * math.sin(t * 7) - .03, 23)
 def b_dive():
     C = lakeset(lambda x, y: not (abs(x) < 12 and y < -20)); A.update(C); A['up'] = K.CUR[0]; A['rig'], A['der'], A['pla'] = rigset(); A['sp'] = Spray(260); A['b'] = [obj(K.barge()) for _ in range(3)]
@@ -80,7 +80,7 @@ b, f, D = SH[shot]; b(); out = sys.argv[4] if mode != 'frames' else sys.argv[5];
 if mode == 'tl':   # timeline mode: ep.py SHOT tl T0 T1 outdir : global 24 fps frames, local time from tl.json
     import json; TL = json.load(open('/home/claude/financier-videos/work/history/h01/b3d/tl.json')); q = [x for x in TL if x['shot'] == shot][0]
     def loc_t(T): m = q.get('map'); d = T - q['start']; return (lambda k: float(k))(__import__('scipy.interpolate', fromlist=['x']).PchipInterpolator([a for a, _ in m], [b for _, b in m])(min(max(d, m[0][0]), m[-1][0]))) if m else d + q.get('t0', 0)
-    a, z = round(q['start'] * FPS), round(q['end'] * FPS); st_ = int(os.environ.get('STEP', 1)); of = int(os.environ.get('OFF', 0)); L = [(loc_t(i / FPS), f'{out}/{i:05d}.jpg') for i in range(a, z) if i % st_ == of]
+    a, z = round(q['start'] * FPS), round(q['end'] * FPS); st_ = int(os.environ.get('STEP', 1)); of = int(os.environ.get('OFF', 0)); L = [(loc_t(i / FPS), f'{out}/{i:05d}.jpg') for i in range(a, z) if i % st_ == of and int(os.environ.get('FA', 0)) <= i <= int(os.environ.get('FB', 10**9))]
 elif mode == 'still': L = [(float(x), f'{out}/{shot}_{float(x):05.2f}.jpg') for x in sys.argv[3].split(',')]
 else: L = [(i / FPS, f'{out}/{i:04d}.jpg') for i in range(int(sys.argv[3]), int(sys.argv[4]), int(os.environ.get('STEP', 1)))]
 for t, p in L:
