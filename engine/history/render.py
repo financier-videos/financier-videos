@@ -27,6 +27,9 @@ for s in sp["shots"]:
 SH[0]["t0"] = 0.0
 for a, b in zip(SH[:-1], SH[1:]): a["t1"] = b["t0"]
 SH[-1]["t1"] = END
+if sp.get("frames"):   # cut on whole frames, or the first frame of a new shot is drawn with the old shot's zoom
+    for a in SH: a["t0"] = round(a["t0"] * FPS) / FPS; a["t1"] = round(a["t1"] * FPS) / FPS
+    SH[-1]["t1"] = END
 IM = {}
 def img(n):
     if n not in IM:
