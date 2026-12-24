@@ -7,14 +7,14 @@ fx kinds: spray, dust, snow, rain, bubbles, sparks, steam, confetti, lines, flas
 import json, sys, os, re, math, subprocess, wave
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
-W, H, FPS = 1080, 1920, 30
+W, H = 1080, 1920
 ROOT = "/home/claude/financier-videos/"
-sp = json.load(open(sys.argv[1])); out = sys.argv[2]
+sp = json.load(open(sys.argv[1])); out = sys.argv[2]; FPS = sp.get("fps", 30)
 FONT = ROOT + "assets/fonts/" + sp.get("font", "LilitaOne-Regular.ttf")
 WT = json.load(open(sp["words"]))["words"]
 norm = lambda s: re.sub(r"[^a-z0-9]", "", s.lower())
 vdur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", sp["vo"]]))
-END = vdur + sp.get("tail", 0.35); NF = int(END * FPS)
+END = sp.get("end") or vdur + sp.get("tail", 0.35); NF = int(END * FPS)
 def find(ph, k0):
     toks = [norm(x) for x in ph.split()]
     for k in range(k0, len(WT) - len(toks) + 1):
@@ -22,6 +22,7 @@ def find(ph, k0):
     raise SystemExit("phrase not found: " + ph)
 SH = []; k0 = 0
 for s in sp["shots"]:
+    if "t0" in s: SH.append(dict(s)); continue
     k = find(s["at"], k0); k0 = k; SH.append(dict(s, t0=max(0, WT[k]["start"] - 0.06 + s.get("dt", 0))))
 SH[0]["t0"] = 0.0
 for a, b in zip(SH[:-1], SH[1:]): a["t1"] = b["t0"]
@@ -35,7 +36,28 @@ def img(n):
     return IM[n]
 YY, XX = np.mgrid[0:H, 0:W].astype(np.float32)
 def ease(p): p = min(1, max(0, p)); return p * p * (3 - 2 * p)
+# ---------- 3D frame sequence (spec "frames": dir of 00000.jpg.. at fps); missing frames are filled by optical flow inside a shot
+SQ = {}
+def seq_raw(i):
+    if i not in SQ:
+        if len(SQ) > 24: SQ.clear()
+        SQ[i] = cv2.imread(f"{sp['frames']}/{i:05d}.jpg") if i >= 0 else None
+    return SQ[i]
+def grade(im):
+    g = sp.get("grade", {}); x = im.astype(np.float32) / 255; c = g.get("contrast", 1.15); x = np.clip((x - .5) * c + .5 + g.get("lift", .03), 0, 1); x = x * (1 - g.get("s", .35)) + (x * x * (3 - 2 * x)) * g.get("s", .35)
+    l = x @ np.array([.114, .587, .299], np.float32); x = l[..., None] + (x - l[..., None]) * g.get("sat", 1.2); x = np.clip(x, 0, 1); b = cv2.GaussianBlur(np.clip(x - .72, 0, 1), (0, 0), 9); x = 1 - (1 - x) * (1 - b * g.get("bloom", .7)); return (np.clip(x, 0, 1) * 255).astype(np.uint8)
+def seq(sh, t):
+    i = min(NF - 1, int(round(t * FPS))); a, z = int(round(sh["t0"] * FPS)), int(round(sh["t1"] * FPS)); im = seq_raw(i)
+    if im is None:
+        p = next((k for k in range(i - 1, a - 1, -1) if seq_raw(k) is not None), None); n = next((k for k in range(i + 1, z) if seq_raw(k) is not None), None)
+        if p is None and n is None: return np.full((H, W, 3), 90, np.uint8)
+        if p is None or n is None: im = seq_raw(n if p is None else p)
+        else:
+            A, B = seq_raw(p), seq_raw(n); u = (i - p) / (n - p); ga, gb = cv2.cvtColor(A, 6), cv2.cvtColor(B, 6); dis = cv2.DISOpticalFlow_create(cv2.DISOPTICAL_FLOW_PRESET_MEDIUM); f = dis.calc(ga, gb, None); b = dis.calc(gb, ga, None); h, w = ga.shape; X, Y = np.meshgrid(np.arange(w, dtype=np.float32), np.arange(h, dtype=np.float32))
+            wa = cv2.remap(A, X - f[..., 0] * u, Y - f[..., 1] * u, 1, borderMode=cv2.BORDER_REPLICATE); wb = cv2.remap(B, X - b[..., 0] * (1 - u), Y - b[..., 1] * (1 - u), 1, borderMode=cv2.BORDER_REPLICATE); im = cv2.addWeighted(wa, 1 - u, wb, u, 0)
+    im = cv2.resize(grade(im), (W, H), interpolation=cv2.INTER_LANCZOS4); return cv2.addWeighted(im, 1.35, cv2.GaussianBlur(im, (0, 0), 1.6), -.35, 0)
 def frame(sh, t):
+    if "frames" in sp: return seq(sh, t)
     a = img(sh["img"]); ih, iw = a.shape[:2]; lt = t - sh["t0"]; D = max(0.05, sh["t1"] - sh["t0"]); p = lt / D
     z0, x0, y0, z1, x1, y1 = sh.get("cam", [1.0, .5, .5, 1.12, .5, .5]); q = ease(p) if sh.get("ease", 1) else p
     z = z0 * (z1 / z0) ** q; cx, cy = x0 + (x1 - x0) * q, y0 + (y1 - y0) * q
