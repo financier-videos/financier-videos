@@ -76,7 +76,7 @@ def car(col='#D63A34'):
 def chunkmesh(s, seed=0):
     g = Geo(); g.ball((0, 0, 0), (s, s * .72, s * .42), mat('blub', '#E9B7A6', .45, var=.2, vscale=2, bump=.2, coat=.4, col2='#F6DACB'), 14, 10, rough=.5, seed=seed); g.ball((0, 0, s * .16), (s * .97, s * .70, s * .36), mat('whale', '#5D7183'), 14, 10, rough=.5, seed=seed); return g.done('chunk')
 def highway(name, loc, rz=0, hat='#F08A24', shirt='#F08A24'): return person(name, shirt, '#3B4652', hat, loc, rz)
-def expert(loc, rz=0): P = person('ex', '#8A7B5E', '#5B4F3C', None, loc, rz, tie=True); hair(P, '#8A8178'); fedora(P); return P
+def expert(loc, rz=0): P = person('ex', '#8A7B5E', '#5B4F3C', None, loc, rz, tie=True); hair(P, '#8A8178'); fedora(P, wide=.09); return P
 CR = [('#3E8E7E', '#7A4A2A', 0), ('#D9566B', '#E0B04A', 1), ('#4A72B0', '#2E2320', 0), ('#E0A63A', '#5A3A22', 1), ('#7A5C9E', '#C9763A', 0), ('#C8583C', '#2E2320', 1), ('#5E9BC4', '#8A5A30', 0)]
 def civ(i, loc, rz=0, sc=1): c, h, l = CR[i % 7]; P = person(f'cv{i}', c, ['#33475C', '#6B5A46', '#4A4A52'][i % 3], None, loc, rz, sc); hair(P, h, l); return P
 # ------------ shots
@@ -98,10 +98,10 @@ def f_long(t):
     aim(cam, (lerp(-7.2, 2.9, k), lerp(-11.0, -11.5, sm(u(t, 2.4, 3.4))), 2.1), (lerp(-5.6, 2.9, k), 0, 2.35), 0, lerp(23, 25, k))
 def b_road():
     beach(); A['w'] = whale(); A['w'].location = (0, 6, 0); g = Geo(); ye = mat('lane', '#FFD23C', .7, var=.1); [g.box((x, -3.0, .14), (1.7, .28, .04), ye) for x in range(-24, 25, 3)]; wh = mat('lanew', '#F7F5EE', .7, var=.08); g.box((0, -7.0, .13), (60, .22, .04), wh); g.box((0, 1.0, .13), (60, .22, .04), wh); obj(g.done('lanes')); A['t'] = truck(); A['t2'] = None
-    g = Geo(); st = mat('metal', '#77797A', .35, .9); g.tube((0, .10, 0), (0, .10, 4.0), .08, .08, st, 10); g.box((0, 0, 4.3), (2.9, .10, 1.7), mat('sign', '#1F7A4D', .5, var=.05), bev=.03); g.box((0, .02, 4.3), (3.05, .08, 1.85), mat('signw', '#F7F5EE', .5), bev=.03); A['s'] = obj(g.done('sign'), (2.0, -1.0, 0)); text3d('HIGHWAY', (0, -.07, 4.62), .62, mat('txt', '#FFFFFF', .6), parent=A['s']); text3d('(IT IS A BEACH)', (0, -.07, 3.95), .33, mat('txt', '#FFFFFF', .6), parent=A['s']); A['p'] = highway('d1', (0, 0, 0), 0); A['q'] = highway('d2', (0, 0, 0), 0, '#F2B417'); A['du'] = Spray(80, 4, .16, '#E2C793'); A['g'] = [obj(gull(), (3.6 + i * .8, -4.2 - .3 * i, .05), (0, 0, .6 - .3 * i)) for i in range(2)]; Lk.area((3, -20, 9), (0, -4, 2), 1100, 7, '#FFF0D8')
+    g = Geo(); st = mat('metal', '#77797A', .35, .9); g.tube((0, .10, 0), (0, .10, 4.0), .08, .08, st, 10); g.box((0, 0, 4.3), (2.9, .10, 1.7), mat('sign', '#1F7A4D', .5, var=.05), bev=.03); g.box((0, .02, 4.3), (3.05, .08, 1.85), mat('signw', '#F7F5EE', .5), bev=.03); A['s'] = obj(g.done('sign'), (2.0, -1.0, 0)); text3d('HIGHWAY DEPT.', (0, -.07, 4.60), .47, mat('txt', '#FFFFFF', .6), parent=A['s']); text3d('(YES, THE BEACH TOO)', (0, -.07, 3.96), .34, mat('txt', '#FFFFFF', .6), parent=A['s']); A['p'] = highway('d1', (0, 0, 0), 0); A['q'] = highway('d2', (0, 0, 0), 0, '#F2B417'); A['du'] = Spray(110, 4, .06, '#E2C793'); A['g'] = [obj(gull(), (3.6 + i * .8, -4.2 - .3 * i, .05), (0, 0, .6 - .3 * i)) for i in range(2)]; Lk.area((3, -20, 9), (0, -4, 2), 1100, 7, '#FFF0D8')
 def f_road(t):
     sea(t); k = sm(u(t, -.1, .45)); b = 1 + .25 * math.exp(-t * 5) * math.sin(t * 26); A['s'].scale = (k * b, k * b, k * b + .001); x = lerp(17, -.9, sm(u(t, 2.35, 3.6)) ); T = A['t']; T.location = (x, -5.0, .1 + .03 * math.sin(t * 40) * (t < 3.6)); T.rotation_euler = (0, -.05 * math.exp(-max(0, t - 3.5) * 4) * (t > 3.4), 0); A['du'].ring(t, .7, .1, 2.2, sm(u(t, 2.4, 2.7)) * (1 - sm(u(t, 3.5, 4.2))), 1.0, (x + 3, -5.0))
-    for i, (P, dx) in enumerate(((A['p'], -2.9), (A['q'], -4.1))): on = sm(u(t, 3.65 + .15 * i, 3.95 + .15 * i)); P['root'].location = ((-2.4, -1.05)[i], -6.7 - .25 * i, .1); P['root'].scale = (max(.001, on),) * 3; P['root'].hide_render = on < .02; rest(P, 'idle', t, i, 'smile', (.4 - .8 * i, .1)); P['root'].rotation_euler.z = (.25, -.25)[i]
+    for i, (P, dx) in enumerate(((A['p'], -2.9), (A['q'], -4.1))): on = sm(u(t, 3.5 + .12 * i, 3.85 + .12 * i)); P['root'].location = ((-2.4, -1.05)[i] + x + .9, lerp(-6.25, -6.7 - .25 * i, on), lerp(.62, .1, on) + .5 * math.sin(pi * on)); rest(P, 'idle', t, i, 'smile', (.4 - .8 * i, .1)); P['root'].rotation_euler.z = (.25, -.25)[i]
     for i, o in enumerate(A['g']): o.rotation_euler.z = (.6 - .3 * i) + (.9 if (t * .9 + i * .4) % 1 < .5 else 0)
     j = sm(u(t, 2.2, 3.4)); aim(cam, (lerp(1.2, .6, j), lerp(-13.5, -16.0, j), 2.2), (lerp(1.6, .3, j), -2, lerp(3.35, 2.75, j)), 0, 25)
 def b_plan():
@@ -165,7 +165,7 @@ def b_end(): b_car()
 def f_end(t):
     sea(t); crush(1); A['ck'].location = (.10, -2.05, .98); A['ck'].rotation_euler = (0, 0, .4); E = A['e']; E['root'].location = (1.0, -6.4, .05); k = sm(u(t, .9, 1.25)); rest(E, 'idle', t, 0, 'worry', (-.8 * (1 - k), .0), blinkseed=1.4, mouth=(.7, .5, .10)); E['root'].rotation_euler.z = lerp(-.9, 0, k); 
     for o, z, r in A['sp'].O: o.hide_render = True
-    A['g'][0].location = (.2, -2.2, 1.42); A['g'][0].rotation_euler.z = .4 + (.8 if (t * .9) % 1 < .4 else 0); A['g'][0].scale = (1.3,) * 3; A['g'][0].hide_render = t < 1.7
+    A['g'][0].location = (-1.35, -2.4, 1.36); A['g'][0].rotation_euler.z = .4 + (.8 if (t * .9) % 1 < .4 else 0); A['g'][0].scale = (1.3,) * 3; A['g'][0].hide_render = t < 1.7
     aim(cam, (.75, -13.4 + .75 * t, 2.35), (.35, -3, 1.72), 0, lerp(26, 31, sm(u(t, 0, 2.4))))
 ZM.update(plan=1.0, hook=1.0, car=1.05)
 SH = dict(hook=(b_hook, f_hook, 4), long=(b_long, f_long, 4.3), road=(b_road, f_road, 5), plan=(b_plan, f_plan, 4.4), warn=(b_warn, f_warn, 4.7), crowd=(b_crowd, f_crowd, 4), boom=(b_boom, f_crowd, 2), rain=(b_rain, f_rain, 1.3), still=(b_still, f_still, 3.5), car=(b_car, f_car, 6), end=(b_end, f_end, 2.5))

@@ -112,7 +112,7 @@ def person(name, shirt='#3E6C9E', trousers='#33475C', hat='#F2B417', loc=(0, 0, 
     root = empty(name, loc); root.rotation_euler = (0, 0, rz); root.scale = (sc,) * 3
     sk = mat('skin' + skin, skin, .55, var=.05, sss=.25); eye = mat('eye', '#FFFFFF', .15, var=0, coat=.5); blk = mat('pupil', '#120F0E', .1, var=0, coat=1); sh = mat('sh' + shirt, shirt, .85, var=.12, vscale=5, bump=.12, bscale=26); tr = mat('tr' + trousers, trousers, .9, var=.15, vscale=5, bump=.12, bscale=26); bt = mat('boot', '#5B3A22', .6); mo = mat('mouth', '#4A1418', .5, var=0); tg = mat('tongue', '#C8505A', .5, var=0)
     P = {'root': root}; hip = empty('hip', (0, 0, .62), root); P['hip'] = hip
-    g = Geo(); g.ball((0, 0, .40), (.33, .25, .42), sh, 20, 14); g.ball((0, 0, .08), (.31, .24, .20), tr, 18, 10); g.box((0, 0, .15), (.60, .46, .07), mat('belt', '#3A2618', .5), bev=.03)
+    g = Geo(); g.ball((0, 0, .40), (.33, .25, .42), sh, 20, 14); g.ball((0, 0, .08), (.31, .24, .20), tr, 18, 10); g.box((0, 0, .15), (.60, .46, .07), mat('belt', '#3A2618', .9), bev=.03)
     g.box((0, -.25, .15), (.10, .03, .08), mat('brass', '#D9A63A', .3, .8, var=0), bev=.01)
     if tie: g.box((0, -.25, .52), (.09, .03, .3), mat('tie', '#A33327', .6), bev=.01)
     obj(g.done('torso'), parent=hip)

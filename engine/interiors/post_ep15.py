@@ -22,7 +22,7 @@ def bigtext():   # one line, centred, bottom (EP-14 bottom right, EP-13 top)
     d.text((40,-15),'86',font=a,fill=COR,stroke_width=14,stroke_fill=WHITE); d.text((490,128),'SQ FT',font=b,fill=WHITE,stroke_width=12,stroke_fill=INK); return np.array(im)
 BIG=bigtext()
 SUB=sticker('THE BED EATS THE ROOM',70,COB,INK,tilt=1.5)
-DIM=pill('9.5 × 9 FT  ·  2.9 × 2.75 M')
+DIM=pill('9′6″ × 9′0″  ·  2.9 × 2.75 M')
 CAPS=[(30,98,'BED RIDES TO THE CEILING','1/5',COR,WHITE),(106,168,'A SOFA FITS UNDER IT','2/5',MIN,INK),
       (176,243,'COFFEE TABLE GROWS UP','3/5',COB,INK),(251,331,'DESK + CLOSET + SHOE WALL','4/5',LEM,INK),(338,425,'BEDTIME: IT COMES DOWN','5/5',COR,WHITE)]
 CAPI=[(a,b,sticker(t,76,bg,fg),pill(n) if n else None) for a,b,t,n,bg,fg in CAPS]
@@ -43,7 +43,7 @@ def overlay(fr,f):
     if f<=27:   # hook label
         al=1 if f<23 else max(0,(27-f)/4)
         sb=1.0+0.03*np.sin(f*0.35); im=cv2.resize(BIG,None,fx=sb,fy=sb,interpolation=cv2.INTER_LINEAR)
-        put(fr,im,(W-im.shape[1])/2,1400,al); put(fr,SUB,(W-SUB.shape[1])/2,215,al)
+        put(fr,im,(W-im.shape[1])/2,1270,al); put(fr,SUB,(W-SUB.shape[1])/2,215,al)
     if 30<=f<=98: put(fr,DIM,(W-DIM.shape[1])/2,1640,min(1,(f-30)/6,(98-f)/5))
     for a,b,ci,ni in CAPI:
         if a<=f<=b:

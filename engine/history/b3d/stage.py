@@ -45,8 +45,8 @@ def hair(P, col='#5A3A22', long=False):
     for i in range(7): g.ball((-.30 + .1 * i, -.36 + .05 * abs(i - 3), 1.0 - .03 * abs(i - 3)), (.10, .12, .10), m, 10, 8)
     if long: g.ball((0, .22, .42), (.50, .32, .55), m, 20, 12)
     obj(g.done('hair'), parent=P['neck'])
-def fedora(P, col='#6B4A2E'):
-    g = Geo(); m = mat('fed' + col, col, .8, var=.1); g.ball((0, 0, .86), (.74, .70, .045), m, 30, 8); g.tube((0, 0, .84), (0, 0, 1.22), .50, .40, m, 28); g.ball((0, 0, 1.21), (.40, .40, .07), m, 24, 8); g.tube((0, 0, .87), (0, 0, .96), .512, .49, mat('band2', '#2B2320', .6), 28); obj(g.done('fed'), parent=P['neck'])
+def fedora(P, col='#6B4A2E', wide=0):
+    g = Geo(); m = mat('fed' + col, col, .8, var=.1); g.ball((0, 0, .86), (.74 + wide, .70 + wide, .045), m, 30, 8); g.tube((0, 0, .84), (0, 0, 1.22), .50 + wide, .40 + wide, m, 28); g.ball((0, 0, 1.21), (.40 + wide, .40 + wide, .07), m, 24, 8); g.tube((0, 0, .87), (0, 0, .96), .512 + wide, .49 + wide, mat('band2', '#2B2320', .6), 28); obj(g.done('fed'), parent=P['neck'])
 def run(SH, here):
     if shot not in SH: raise SystemExit('Error: no shot ' + shot)
     b, f, D = SH[shot]; b(); out = sys.argv[4]; os.makedirs(out, exist_ok=True)

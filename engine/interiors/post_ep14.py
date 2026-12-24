@@ -23,7 +23,7 @@ def bigtext():
     d.text((680,-30),'90',font=a,fill=COB,anchor='ra',stroke_width=14,stroke_fill=INK); d.text((680,318),'SQ FT',font=b,fill=WHITE,anchor='ra',stroke_width=12,stroke_fill=INK); return np.array(im)
 BIG=bigtext()
 SUB=sticker('BED + SOFA + OFFICE + CLOSET?',58,MIN,INK,tilt=-1.5)
-DIM=pill('10.2 × 8.9 FT  ·  3.1 × 2.7 M')
+DIM=pill('10′2″ × 8′10″  ·  3.1 × 2.7 M')
 CAPS=[(30,82,'RAISE THE FLOOR 16 INCHES','1/5',COR,WHITE),(92,168,'BED ROLLS OUT FROM UNDER IT','2/5',COB,INK),
       (182,240,'HALFWAY, IT\'S A SOFA','3/5',MIN,INK),(252,338,'OFFICE + CLOSET ON TOP','4/5',COR,WHITE),(346,394,'FLOOR HATCH FOR LUGGAGE','5/5',COB,INK),
       (402,430,'ALL IN 90 SQ FT',None,MIN,INK),(440,476,'9 AM: WORK',None,LEM,INK),(490,534,'8 PM: MOVIE',None,COB,INK),(550,606,'11 PM: BED',None,MIN,INK),

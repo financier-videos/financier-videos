@@ -20,7 +20,7 @@ def sticker(text,size,bg,fg=WHITE,tilt=0.0,pad=(36,22),maxw=1000,rad=22):
 def pill(text,bg=WINE): return sticker(text,50,bg,pad=(26,12))
 BIG=sticker('99 SQ FT',200,CREAM,COR,pad=(46,30),rad=60,maxw=940)
 SUB=sticker('BED + SOFA + KITCHEN + TABLE?',60,COR,WHITE)
-DIM=pill('11 × 8.9 FT  ·  3.4 × 2.7 M')
+DIM=pill('11′2″ × 8′10″  ·  3.4 × 2.7 M')
 CAPS=[(30,80,'BED FOLDS INTO THE WALL','1/5',COR,WHITE),(88,164,'IT LANDS ON THE SOFA','2/5',COB,INK),
       (172,240,'KITCHEN ON ONE WALL','3/5',LEM,INK),(248,322,'10-INCH TABLE SEATS 4','4/5',MIN,INK),(330,392,'CLOSET PULLS OUT','5/5',COR,WHITE),
       (400,427,'ALL IN 99 SQ FT',None,COB,INK),(446,526,'DINNER FOR FOUR',None,LEM,INK),(544,606,'NIGHT: BED DOWN',None,MIN,INK),

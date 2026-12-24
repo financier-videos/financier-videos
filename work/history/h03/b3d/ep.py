@@ -43,10 +43,10 @@ def jh(x, hs, r=3.4):
         if abs(x - h) < r: q = (x - h) / r; return math.cos(q * pi / 2) ** .8, .32 * q
     return 0, 0
 def run_(Q, x, y, t, ph=0, hs=(), look=(0, 0)): Q['root'].location = (x, y, 0); Q['root'].rotation_euler = (0, 0, RY); j, p = jh(x, hs); gallop(Q, t, ph, j, p, look); return j
-def dust(n=90): A['du'] = Spray(n, 4, .11, '#A9B26A')
+def dust(n=90): A['du'] = Spray(n * 2, 4, .05, '#A9B26A')
 def key(x, y, e=900): return Lk.area((x + 2, y - 12, 8), (x, y, 2), e, 6, '#FFF3DE')
 # ---- shots
-def b_hook(): track(finish=12); A['F'] = field([SK]); dust(); A['cf'] = [Spray(70, 11 + i, .09, c) for i, c in enumerate(('#F2C230', '#D9566B', '#4A9BD0'))]; A['k'] = key(8, 0)
+def b_hook(): track(finish=12); A['F'] = field([SK]); dust(); A['cf'] = [Spray(110, 11 + i, .042, c) for i, c in enumerate(('#F2C230', '#D9566B', '#4A9BD0'))]; A['k'] = key(8, 0)
 def f_hook(t):
     x = 1.5 + 8.6 * t; Q, P = A['F'][0]; run_(Q, x, 0, t, 0); Q['mouth'].location.z = .42; slump(P, t); crowd(t); A['du'].ring(t, .9, .05, 2.0, 1, 1.4, (x - .8, 0)); A['k'].location = (x + 6, -12, 7)
     for i, s in enumerate(A['cf']): s.ring(t + i, 3.5, 4.2, 4, sm(u(t, 1.0, 1.3)), 6, (x + 1, 0))
@@ -83,7 +83,7 @@ def f_jump(t):   # 0-3.5: first hedge at t~1.0 and heart stops at the second (t~
 def b_flop(): track(hur=(8, 20, 32, 44)); A['F'] = field([SK, G3]); dust(120); A['k'] = key(0, 0, 1000)
 def f_flop(t):
     x = 1.2 + 9.4 * t; hs = (8, 20, 32, 44); Q, P = A['F'][0]; j = run_(Q, x, -1.2, t, 0, hs, (0, .1)); slump(P, t, 0, 1, 1.25); P['hip'].location.z += .22 * j; P['hip'].rotation_euler.x -= .45 * j; [P['arm' + s].rotation_euler.__setattr__('x', P['arm' + s].rotation_euler.x - 1.3 * j) for s in 'LR']; q2, p2 = A['F'][1]; run_(q2, x - 2.6 - .9 * t, 2.4, t, .4, hs); ride(p2, t, .4, 'shock', (.8, 0)); crowd(t); A['du'].ring(t, 1.2, .05, 2.2, 1, 2, (x - 1, -1)); A['k'].location = (x + 4, -13, 8); aim(cam, (x + 6.3, -8.6, 2.5 + .1 * t), (x + .3, 0, 2.6), .02 * math.sin(t * 10), 25)
-def b_fin(): track(finish=16); A['F'] = field([SK, FV]); dust(120); A['k'] = key(0, 0, 1000); A['cf'] = [Spray(90, 11 + i, .10, c) for i, c in enumerate(('#F2C230', '#D9566B', '#4A9BD0'))]
+def b_fin(): track(finish=16); A['F'] = field([SK, FV]); dust(120); A['k'] = key(0, 0, 1000); A['cf'] = [Spray(140, 11 + i, .045, c) for i, c in enumerate(('#F2C230', '#D9566B', '#4A9BD0'))]
 def f_fin(t):
     x = 16 - 1.45 * 7.4 + 7.4 * min(t, 1.45) + 2.6 * max(0, t - 1.45); tt = min(t, 1.45) + .35 * max(0, t - 1.45); Q, P = A['F'][0]; run_(Q, x, -1.6, tt); slump(P, tt); q, p = A['F'][1]; run_(q, x - 1.9, 1.0, tt, .2); ride(p, tt, .2, 'shock' if t > 1.5 else 'effort', (.9, 0)); p['neck'].rotation_euler.z = .5 * sm(u(t, 1.4, 1.8)); crowd(t); A['k'].location = (x + 3, -13, 8); A['du'].ring(tt, 1.3, .05, 2.4, 1, 3, (x - 1, 0))
     for i, s in enumerate(A['cf']): s.ring(t + i, 3, 4.6, 5, sm(u(t, 1.45, 1.7)), 7, (16.5, 0))
@@ -92,7 +92,7 @@ def civ2(i, loc, rz=0, sc=1):
     c, h = [('#D9566B', '#5A3A22'), ('#4A72B0', '#2E2320'), ('#E0A63A', '#C9763A'), ('#3E8E7E', '#8A8178'), ('#7A5C9E', '#E0B04A'), ('#C8583C', '#2E2320')][i % 6]; P = person(f'cc{i}', c, ['#33475C', '#6B5A46', '#4A4A52'][i % 3], None, loc, rz, sc, tie=i % 2 == 1); hair(P, h, i % 2 == 0); 
     if i % 2: fedora(P, ['#6B4A2E', '#3E3A38', '#8A7B5E'][i // 2])
     return P
-def b_cong(): track(finish=-9); A['F'] = field([SK]); A['c'] = [(civ2(i, (x, y, 0), rz), st) for i, (x, y, rz, st) in enumerate(((-3.0, -1.7, .9, 'cheer'), (-.35, -2.75, 2.55, 'shake'), (-1.6, 1.8, .3, 'cheer'), (3.9, .4, -1.0, 'cheer'), (4.4, -2.9, -.9, 'cheer'), (-4.4, .4, 1.0, 'cheer')))]; key(0, 0, 1100); A['cf'] = [Spray(60, 11 + i, .08, c) for i, c in enumerate(('#F2C230', '#D9566B', '#4A9BD0'))]
+def b_cong(): track(finish=-9); A['F'] = field([SK]); A['c'] = [(civ2(i, (x, y, 0), rz), st) for i, (x, y, rz, st) in enumerate(((-3.0, -1.7, .9, 'cheer'), (-.35, -2.75, 2.55, 'shake'), (-1.6, 1.8, .3, 'cheer'), (3.9, .4, -1.0, 'cheer'), (4.4, -2.9, -.9, 'cheer'), (-4.4, .4, 1.0, 'cheer')))]; key(0, 0, 1100); A['cf'] = [Spray(90, 11 + i, .045, c) for i, c in enumerate(('#F2C230', '#D9566B', '#4A9BD0'))]
 def f_cong(t):
     crowd(t); Q, P = A['F'][0]; Q['root'].location = (.4, 0, 0); Q['root'].rotation_euler.z = .75; stand(Q, t, 0, (0, 0), .05); slump(P, 0, .1, 1, .3); w = math.sin(t * 13) * (t < 3.0) ; [s.ring(t + i, 3.5, 4.2, 4, 1 - .9 * u(t, 1.8, 2.6), 6, (0, 0)) for i, s in enumerate(A['cf'])]
     qt = sm(u(t, 2.45, 2.8))
@@ -114,7 +114,7 @@ def f_judge(t):
 def b_end():
     track(x0=-60, x1=60); A['F'] = field([SK]); g = Geo(); gd = mat('pod', '#F4EDE0', .6, var=.05); g.box((0, 0, .65), (4.4, 3.2, 1.3), gd, bev=.07); g.box((-3.4, 0, .4), (2.4, 2.8, .8), gd, bev=.06); g.box((3.4, 0, .28), (2.4, 2.8, .56), gd, bev=.06); obj(g.done('pod')); [text3d(s, (x, -y, z), h, mat('redt', '#C8402F', .6), ext=.03) for s, x, y, z, h in (('1', 0, 1.63, .66, 1.1), ('2', -3.4, 1.43, .42, .65), ('3', 3.4, 1.43, .30, .45))]; g = Geo(); rs = mat('rose', '#D0342C', .6, var=.2); lf = mat('rl', '#4F7E3A', .8)
     for i in range(26): a = 2 * pi * i / 26; p = (.62 * math.sin(a), -.12 - .30 * math.cos(a) * 1.0, -.10 + .62 * -math.cos(a) * .9 + .25); g.ball(p, .15, rs if i % 3 else lf, 10, 8, rough=.3, seed=i)
-    obj(g.done('garl'), (0, -.15, .10), (-.55, 0, 0), parent=A['F'][0][0]['neck']); g = Geo(); go = mat('gold', '#E8B33A', .22, .9, var=.05); g.tube((0, 0, 0), (0, 0, .15), .34, .30, mat('drk2', '#3A2A20'), 20); g.tube((0, 0, .15), (0, 0, .5), .09, .07, go, 14); g.tube((0, 0, .5), (0, 0, 1.15), .18, .42, go, 22); [g.tube((s * .38, 0, 1.0), (s * .60, 0, .85), .04, .04, go, 8) for s in (-1, 1)]; [g.tube((s * .60, 0, .85), (s * .25, 0, .62), .04, .04, go, 8) for s in (-1, 1)]; obj(g.done('cup'), (1.6, -1.1, 1.3), sc=1.2); key(0, 0, 1100); A['cf'] = [Spray(60, 11 + i, .08, c) for i, c in enumerate(('#F2C230', '#D9566B', '#4A9BD0'))]
+    obj(g.done('garl'), (0, -.15, .10), (-.55, 0, 0), parent=A['F'][0][0]['neck']); g = Geo(); go = mat('gold', '#E8B33A', .22, .9, var=.05); g.tube((0, 0, 0), (0, 0, .15), .34, .30, mat('drk2', '#3A2A20'), 20); g.tube((0, 0, .15), (0, 0, .5), .09, .07, go, 14); g.tube((0, 0, .5), (0, 0, 1.15), .18, .42, go, 22); [g.tube((s * .38, 0, 1.0), (s * .60, 0, .85), .04, .04, go, 8) for s in (-1, 1)]; [g.tube((s * .60, 0, .85), (s * .25, 0, .62), .04, .04, go, 8) for s in (-1, 1)]; obj(g.done('cup'), (1.6, -1.1, 1.3), sc=1.2); key(0, 0, 1100); A['cf'] = [Spray(90, 11 + i, .045, c) for i, c in enumerate(('#F2C230', '#D9566B', '#4A9BD0'))]
 def f_end(t):
     crowd(t, .8); Q, P = A['F'][0]; Q['root'].location = (-.2, .25, 1.3); Q['root'].rotation_euler.z = .55; stand(Q, t, 0, (0, .1)); Q['neck'].rotation_euler.x = -.10; Q['mouth'].scale = (1.3, 1.2, 1.4); slump(P, 0, .1, 1, .3); sl = sm(u(t, 2.35, 2.6)); P['hip'].rotation_euler.y = .28 * sl + .05 * math.sin(t * 20) * math.exp(-max(0, t - 2.6) * 5) * (t > 2.6); [s.ring(t + i, 4, 5.6, 4, 1, 8, (0, 0)) for i, s in enumerate(A['cf'])]; aim(cam, (.9 - .25 * t, -13.8 + .35 * t, 2.2 + .28 * t), (0, 0, 3.15 + .05 * t), 0, 25)
 ZM.update({k: 1.2 for k in ('hook', 'stable', 'meet', 'jump', 'flop', 'fin', 'cong', 'judge', 'end')})

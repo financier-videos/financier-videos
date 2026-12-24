@@ -76,7 +76,7 @@ EAST=['wallE_a','wallE_b','wallE_c','bsE']; WEST=['wallW','bsW']
 group('plat',(0.75,1.35,0.2))
 box('pf_t1',(0,0.64,0.38),(1.5,2.06,0.04),'ash','plat'); box('pf_t2',(0,0,0.38),(0.70,0.64,0.04),'ash','plat'); box('pf_t3',(1.42,0,0.38),(0.08,0.64,0.04),'ash','plat'); box('pf_t4',(0.70,0,0.38),(0.72,0.06,0.04),'ash','plat'); box('pf_t5',(0.70,0.62,0.38),(0.72,0.02,0.04),'ash','plat')
 for k in range(7): box(f'pf_g{k}',(0,0.72+0.29*k,0.4195),(1.5,0.008,0.002),'ash2','plat')
-box('pf_f1',(1.47,0,0),(0.03,0.69,0.38),'ultra','plat'); box('pf_m',(0.0,0.66,0),(1.5,0.03,0.38),'ash2','plat'); box('pf_w',(0,0.69,0),(0.03,2.0,0.38),'ash2','plat'); box('pf_n',(0,2.67,0),(1.5,0.03,0.38),'ash2','plat')
+box('pf_f1',(1.47,0,0),(0.036,0.694,0.379),'ultra','plat'); box('pf_m',(0.0,0.66,0),(1.5,0.03,0.38),'ash2','plat'); box('pf_w',(0,0.69,0),(0.03,2.0,0.38),'ash2','plat'); box('pf_n',(0,2.67,0),(1.5,0.03,0.38),'ash2','plat')
 box('pf_s',(0,0.0,0),(1.5,0.02,0.38),'ash2','plat'); box('pf_led',(1.49,0.70,0.372),(0.012,1.96,0.008),'led','plat')
 box('pf_st',(1.50,0.12,0),(0.30,0.50,0.21),'ash','plat'); box('pf_sr',(1.795,0.16,0.03),(0.008,0.42,0.15),'mari','plat')
 # 2 bed on casters: 1.22 x 1.93, hidden x 0.24-1.46; out x 1.52-2.74
@@ -150,8 +150,8 @@ def sm(x): x=clamp(x); return x*x*(3-2*x)
 def back(x,s=1.9): x=clamp(x)-1; return 1+(s+1)*x**3+s*x*x
 def u(f,a,b): return clamp((f-a)/float(b-a))
 def pulse(f,a,b,c,d): return sm(u(f,a,b))*(1-sm(u(f,c,d)))
-ST={'m_bed':(4,None,0),'m_box':(12,None,0),'m_war':(16,None,0),'m_dsk':(80,None,0),'m_fl':(76,None,0),
- 'plat':(None,9,'drop'),'cush':(None,190,'pop'),'desk':(None,250,'drop'),'chair':(None,270,'pop'),'shelf':(None,262,'pop'),'clo':(None,284,'drop'),
+ST={'m_bed':(4,None,0),'m_box':(6,None,0),'m_war':(8,None,0),'m_dsk':(80,None,0),'m_fl':(76,None,0),
+ 'plat':(None,17,'drop'),'cush':(None,190,'pop'),'desk':(None,250,'drop'),'chair':(None,270,'pop'),'shelf':(None,262,'pop'),'clo':(None,284,'drop'),
  'ewall':(None,398,'pop'),'rug':(None,404,'pop'),'wrk':(None,436,'win',476),'ppl':(None,488,'win',532),'slp':(None,566,'win',606),'bpil':(None,556,'win',606)}
 SKIP=('hatch','mpl','mlam','msu','door','cd0','cd1')
 def gstate(n,f):
@@ -215,7 +215,7 @@ def apply(f):
     HAT.rotation_euler=(0,math.radians(-88)*hatk(f),0); CD[1].location=GB['cd1']+Vector((0,-0.56*cdk(f),0))
     q=scrk(f); SCR.scale=Vector((1,1,max(q,0.001))) if q>0.01 else Vector((0,0,0))
     if f>=490: GR['cush'].scale=GR['cush'].scale*(1-pulse(f,536,546,612,620))
-    q=u(f,1,16); SUIT.location=GB['msu']+Vector((0.25*q,0.62*q,0.35*4*q*(1-q)*0.5-1.35*q*q)); SUIT.rotation_euler=(math.radians(-115)*q,0,0)
+    q=u(f,1,16); SUIT.location=GB['msu']+Vector((0.25*q,0.62*q,0.35*4*q*(1-q)*0.5)); SUIT.rotation_euler=(math.radians(-25)*q,0,0)
     q=u(f,2,18); MP.location=GB['mpl']+Vector((0.55*q,-0.25*q,0.9*4*q*(1-q)*0.55)); MP.rotation_euler=(0,math.radians(200)*q,math.radians(60)*q)
     for n in KIDS:
         z=GR[n].scale.length<1e-4
