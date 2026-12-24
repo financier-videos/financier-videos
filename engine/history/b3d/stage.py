@@ -54,7 +54,7 @@ def run(SH, here):
         from scipy.interpolate import PchipInterpolator as PI
         q = [x for x in json.load(open(os.path.join(os.path.dirname(os.path.abspath(here)), 'tl.json'))) if x['shot'] == shot][0]; m = q.get('map')
         lt = lambda T: float(PI([a for a, _ in m], [c for _, c in m])(min(max(T - q['start'], m[0][0]), m[-1][0]))) if m else T - q['start'] + q.get('t0', 0)
-        st, of = int(os.environ.get('STEP', 1)), int(os.environ.get('OFF', 0)); L = [(lt(i / FPS), f'{out}/{i:05d}.jpg') for i in range(round(q['start'] * FPS), round(q['end'] * FPS)) if i % st == of]
+        st, of = int(os.environ.get('STEP', 1)), int(os.environ.get('OFF', 0)); L = [(lt(i / FPS), f'{out}/{i:05d}.jpg') for i in range(round(q['start'] * FPS), round(q['end'] * FPS)) if i % st == of and int(os.environ.get('FA', 0)) <= i <= int(os.environ.get('FB', 10**9))]
     else: L = [(float(x), f'{out}/{shot}_{float(x):05.2f}.jpg') for x in sys.argv[3].split(',')]
     for t, p in L:
         if mode == 'tl' and os.path.exists(p): continue

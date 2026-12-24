@@ -174,6 +174,11 @@ LB = [(label_img(a), b, c) for a, b, c in sp.get("labels", [])]
 def full(i):
     t = i / FPS; sh = next(s for s in SH if s["t0"] <= t < s["t1"]) if t < SH[-1]["t1"] else SH[-1]; fr = frame(sh, t)
     g = next((g for j, g in enumerate(G) if WT[g[0]]["start"] - .03 <= t < (WT[G[j + 1][0]]["start"] - .03 if j + 1 < len(G) and WT[G[j + 1][0]]["start"] - WT[g[-1]]["end"] < .5 else WT[g[-1]]["end"] + .25)), None)
+    cut = max((s["t0"] for s in SH if s["t0"] <= t), default=0)
+    if g and cut > WT[g[0]]["start"] and WT[g[-1]]["end"] - .06 <= cut: g = None   # words said before the cut do not hang over it
+    if g and not sp.get("hang"):
+        nx = next((s["t0"] for s in SH if s["t0"] > t), 1e9)
+        if WT[g[0]]["start"] > nx - .10: g = None   # words of the next shot wait for the cut
     if g:
         u = (t - WT[g[0]]["start"] + .03) / .12; s = .82 + .22 * min(1, u) - (.04 * min(1, max(0, u - 1))); paste(fr, cap_img(g), W / 2, H * sh.get("cap_y", sp.get("cap_y", .775)), s)
     for im, a, b in LB:
