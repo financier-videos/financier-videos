@@ -64,16 +64,20 @@ def runtrain(T, x, y, t, v):
 def rails(y):
     g = Geo(); [g.box((x, y, .06), (.28, 2.4, .12), mat('sleeper', '#6B4A33', .9, var=.2), bev=.02) for x in np.arange(-30, 40, .8)]; [g.box((5, y + s * .72, .16), (70, .09, .12), mat('metal', '#77797A', .35, .9)) for s in (-1, 1)]; obj(g.done('rails'))
 # ---------- shots
-def b_hook():
-    street(); A['p'] = captain((0, 0, 0)); A['s'] = [soldier(i, (0, 0, 0)) for i in range(10)]; Lk.area((2, -12, 7), (0, 0, 1.8), 1100, 6, '#FFF0D8')
-def f_hook(t):
-    P = A['p']; T = 1.9; go = max(0, T - t); march(P, t, 0, 1 if t < T else 0); face(P, 'calm', (0, .05)); P['root'].location = (0, -2.6 + .9 * go, 0); 
+def b_hook():   # he walks out of city hall with the town's money, the soldiers bring the mayor
+    street(hall=True); A['p'] = captain((0, 0, 0)); A['m'] = mayor((0, 0, 0)); A['s'] = [soldier(i, (0, 0, 0), 0, False) for i in range(10)]; r = random.Random(11)
+    sk = mat('sack', '#C9A873', .95, var=.2, bump=.4, bscale=14); g = Geo(); g.ball((0, 0, 0), (.62, .52, .58), sk, 20, 14, rough=.15, seed=2); g.tube((0, 0, .46), (0, 0, .74), .17, .30, sk, 14); g.tube((0, 0, .50), (0, 0, .56), .20, .20, mat('rope', '#8A5E3A', .9), 14); A['bg'] = obj(g.done('sack')); bn = mat('bnote', '#8FB56E', .8, var=.1); bn2 = mat('bnote2', '#E9DFC8', .8); g = Geo(); g.box((0, 0, 0), (.34, .19, .012), bn); g.box((0, 0, 0), (.15, .11, .02), bn2); me = g.done('bn'); A['bn'] = [(obj(me), r.uniform(-2.6, 2.6), r.uniform(-2.6, 3.0), r.uniform(0, 5.2), r.uniform(0, 6.3), r.uniform(.8, 1.4)) for _ in range(46)]
+    A['tg'] = empty('tag', (0, 0, 0), A['p']['root']); A['bg'].scale = (.80,) * 3; g = Geo(); g.tube((0, 0, .02), (0, 0, .30), .012, .012, mat('strg', '#2A211C', .8), 6); g.box((0, 0, -.22), (1.06, .05, .54), mat('tagc', '#F2D98A', .7), bev=.04); obj(g.done('tgb'), parent=A['tg']); text3d('USED', (0, -.045, -.22), .34, mat('stamp', '#C8302A', .5), parent=A['tg'], ext=.006); Lk.area((2, -12, 7), (0, 0, 1.8), 1300, 6, '#FFF0D8')
+def f_hook(t):   # 0 out of the door, money in the air | 2.3 stops, the price tag swings out: USED
+    P, M = A['p'], A['m']; T = 2.25; go = max(0, T - t); mv = t < T; march(P, t * 1.15, 0, 1 if mv else 0); face(P, 'smile', (0, .05) if t < T + .35 else (.7, -.6) if t < T + 1.0 else (0, 0)); P['root'].location = (.42, -2.5 + 1.5 * go, 0); P['root'].rotation_euler.z = -.12
+    P['armR'].rotation_euler = (-1.35, .1, 0); P['armL'].rotation_euler = (-1.35, -.1, 0); P['foreR'].rotation_euler = (-.25, -.55, 0); P['foreL'].rotation_euler = (-.25, .55, 0); A['bg'].location = (P['root'].location.x + .08, P['root'].location.y - .86, 1.18 + .06 * abs(math.sin(t * 11)) * mv); A['bg'].rotation_euler = (0, .10 * math.sin(t * 9) * mv, 0)
+    k = u(t, T + .05, T + .30); A['tg'].scale = (max(.001, sm(k)),) * 3; A['tg'].location = (.98, -.62, 2.55); A['tg'].rotation_euler = (0, .55 * math.exp(-max(0, t - T - .1) * 2.2) * math.sin((t - T) * 11) * (t > T), 0)
+    ym = .2 + 1.25 * go; M['root'].location = (-1.28, ym, .42 + .10 * abs(math.sin(t * 7))); M['root'].rotation_euler = (0, .10 * math.sin(t * 8), .15); rest(M, 'idle', t, 0, 'shock', (.8, 0)); M['armL'].rotation_euler = (0, 1.7, 0); M['armR'].rotation_euler = (0, -1.7, 0); [M['leg' + q].rotation_euler.__setattr__('x', w * 1.0 * math.sin(t * 15)) for q, w in (('L', 1), ('R', -1))]
     for i, S_ in enumerate(A['s']):
-        row, c = i // 5, i % 5; S_['root'].location = ((c - 2) * 1.32 + .6 * (row % 2) - .3, .3 + 1.5 * row + .9 * go, 0); march(S_, t, 0, 1 if t < T else 0); face(S_, 'calm', (0, 0)); k = sm(u(t, T + .12, T + .30)); 
-        if k > 0: salute(S_, k)
-        S_['hip'].location.z += .05 * math.exp(-max(0, t - T) * 10) * (t > T)
-    if t > T + .4: face(P, 'smile', (.6 * math.sin((t - T) * 3), 0))
-    aim(cam, (.35 - .1 * t, -13.2 + .35 * t, 2.7), (0, 0, 2.0), 0, 25)
+        if i < 2: S_['root'].location = (-1.28 + (-1 if i == 0 else 1) * .98, ym + .15, 0); march(S_, t * 1.15, 0, 1 if mv else 0); face(S_, 'calm', (0, 0)); S_['arm' + 'LR'[i]].rotation_euler = (-.2, (1.35 if i == 0 else -1.35), 0)
+        else: c, w = (i - 2) % 4, (i - 2) // 4; S_['root'].location = ((1.75 + .95 * w) if i < 6 else (-2.9 - .95 * (w - 1)), .9 + 1.35 * c, 0); rest(S_, 'idle', t, i * .3, 'calm', (0, 0), i); salute(S_, 1); S_['root'].rotation_euler.z = -.25 if i < 6 else .25
+    for o, x, y, z, a, sp in A['bn']: zz = 4.6 - ((4.6 - z + 1.25 * t * sp) % 4.9); o.location = (x + .30 * math.sin(t * 2.6 * sp + a), y, zz); o.rotation_euler = (1.1 * math.sin(t * 4 * sp + a), 1.2 * math.cos(t * 3.4 * sp + a), a + t * 1.5); o.hide_render = zz < .02
+    q = sm(u(t, T - .15, T + .55)); aim(cam, (lerp(.1, .45, q), lerp(-10.9, -9.4, q), lerp(2.5, 2.6, q)), (lerp(-.05, .35, q), 0, lerp(2.35, 2.0, q)), 0, 25)
 def b_shoe():
     street(dull=True); A['c'] = captain((-.2, -1.4, 0), .1, uniform=False); A['p'] = captain((-.2, -1.4, 0), .1); A['s'] = [soldier(i, (0, 0, 0)) for i in range(4)]; g = Geo(); g.box((0, 0, .5), (1.5, .6, .12), mat('bench', '#8A5A30', .8, var=.2), bev=.03); [g.tube((s * .6, 0, 0), (s * .6, 0, .5), .06, .06, mat('bench', '#8A5A30', .8), 8) for s in (-1, 1)]; bt = mat('boot', '#5B3A22', .6); [(g.ball((x, -.12, .66), (.13, .26, .11), bt, 14, 8), g.tube((x, .04, .64), (x, .04, 1.05), .12, .13, bt, 14)) for x in (-.45, -.15, .25, .55)]; A['bn'] = obj(g.done('bench'), (1.75, -1.2, 0)); g = Geo(); g.box((0, 0, 0), (2.5, .08, .8), mat('shs', '#7A3A2A', .6), bev=.04); o = obj(g.done('sgn'), (1.7, 7.2, 3.6), sc=1.2); text3d('SHOES', (0, -.06, 0), .5, mat('goldt', '#F2D27A', .4), parent=o); A['cf'] = Spray(60, 4, .05, '#F7F1DE'); Lk.area((2, -12, 7), (0, 0, 1.8), 1000, 6, '#FFF3E2')
 def f_shoe(t):

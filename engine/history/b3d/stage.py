@@ -7,6 +7,7 @@ import kit as K, lake as Lk
 from kit import mat, Geo, obj, empty, sm, u, srgb, person, face, pose, spline, aim
 FPS = 24; pi = math.pi; shot, mode = sys.argv[1], sys.argv[2]; scale = float(sys.argv[5]) if mode == 'still' and len(sys.argv) > 5 else 1
 BW = int(os.environ.get('BW', 648)); W, H = int(BW * scale) // 2 * 2, int(BW * 16 / 9 * scale) // 2 * 2; S = K.reset(W, H, int(os.environ.get('SPP', 10)), FPS); cam = S.camera
+if os.environ.get('TH'): S.render.threads_mode = 'FIXED'; S.render.threads = int(os.environ['TH'])
 lerp = lambda a, b, k: a + (b - a) * k
 A = {}; ZM = {}
 # rest: pose + face; no blink in the first half second, so a shot never opens on closed eyes
