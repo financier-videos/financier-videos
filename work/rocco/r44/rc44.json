@@ -1,7 +1,7 @@
 {
  "speed": 1.08,
  "id": "RC-44",
- "title": "Scam Call: Penny's Social Security Number Got Arrested",
+ "title": "$500 Scam Call: Penny's Number Goes to Jail",
  "tail": 1.2,
  "pause_before": {
   "5": 0.2,
@@ -20,7 +20,7 @@
  "lines": [
   [
    "S",
-   "[urgent] Your Social Security number is suspended! Send five hundred dollars today!"
+   "[urgent] Your Social Security number is suspended! Five hundred dollars, today!"
   ],
   [
    "P",
@@ -36,7 +36,7 @@
   ],
   [
    "S",
-   "[angry] [fast] Money now, or it goes to jail!"
+   "[angry] Five hundred, or it goes to jail!"
   ],
   [
    "P",
@@ -94,11 +94,11 @@
    "bg": "/home/user/financier-videos/assets/toon3d/slick_yacht3d.jpg",
    "bright": 1.0,
    "blur": 1,
-   "s": "sly"
+   "s": "angry"
   },
   {
    "line": 0,
-   "from": 0.36,
+   "from": 0.27,
    "kind": "cu_p",
    "bg": "/home/user/financier-videos/assets/toon3d/penny_night3d.jpg",
    "bright": 1.08,
@@ -107,7 +107,7 @@
   },
   {
    "line": 0,
-   "from": 0.64,
+   "from": 0.6,
    "kind": "slick",
    "bg": "/home/user/financier-videos/assets/toon3d/slick_yacht3d.jpg",
    "bright": 1.0,

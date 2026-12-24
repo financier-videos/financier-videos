@@ -2,11 +2,11 @@ import json, subprocess, sys
 A="/home/user/financier-videos/assets/toon3d/"
 PR=A+'penny_night3d.jpg'; SC=A+'slick_yacht3d.jpg'; RB=A+'street_door3d.jpg'
 lines=[
- ["S","[urgent] Your Social Security number is suspended! Send five hundred dollars today!"],
+ ["S","[urgent] Your Social Security number is suspended! Five hundred dollars, today!"],
  ["P","[innocent] Suspended? What did it do?"],
  ["S","[nervous] [fast] Crimes! Lots of crimes!"],
  ["P","[puzzled] But it's only nine digits!"],
- ["S","[angry] [fast] Money now, or it goes to jail!"],
+ ["S","[angry] Five hundred, or it goes to jail!"],
  ["P","[sweet] Good. It needs to learn."],
  ["S","[panic] That's not how this works!"],
  ["R","[deadpan] Right. Numbers don't get suspended. Scammers do. Hang up."]]
@@ -14,9 +14,9 @@ S=lambda **k:k
 P=lambda l,f,p,**k:S(line=l,**{"from":f},kind="cu_p",bg=PR,bright=1.08,p=p,r="sideeye",**k)
 L=lambda l,f,s,**k:S(line=l,**{"from":f},kind="slick",bg=SC,bright=1.0,blur=1,s=s,**k)
 R=lambda l,f,r,**k:S(line=l,**{"from":f},kind="cu_r",bg=RB,bright=1.05,blur=1,r=r,cam={"z":1.15,"push":0.04,"fy":0.56},**k)
-shots=[L(0,0,"sly"),P(0,0.36,"shock"),L(0,0.64,"sly"),P(1,0,"nervous"),L(2,0,"panic"),P(3,0,"shock"),L(4,0,"angry"),P(4,0.62,"shock"),
+shots=[L(0,0,"angry"),P(0,0.27,"shock"),L(0,0.6,"sly"),P(1,0,"nervous"),L(2,0,"panic"),P(3,0,"shock"),L(4,0,"angry"),P(4,0.62,"shock"),
  P(5,0,"happy"),L(5,0.6,"panic"),L(6,0,"panic"),R(7,0,"smug"),L(7,0.42,"panic"),R(7,0.68,"smug")]
-spec={"speed":1.08,"id":"RC-44","title":"Scam Call: Penny's Social Security Number Got Arrested","tail":1.2,"pause_before":{"5":0.2,"7":0.25},"grade":"cool",
+spec={"speed":1.08,"id":"RC-44","title":"$500 Scam Call: Penny's Number Goes to Jail","tail":1.2,"pause_before":{"5":0.2,"7":0.25},"grade":"cool",
  "hot":["SUSPENDED!","SUSPENDED?","CRIMES!","JAIL!","LEARN.","SCAMMERS","UP."],
  "lines":lines,
  "sfx":[{"line":0,"word":"today!","name":"ding","gain":0.25},{"line":5,"word":"learn.","name":"boing","gain":0.3},{"line":7,"word":"up.","name":"wahwah","gain":0.3}],
